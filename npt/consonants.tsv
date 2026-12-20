@@ -1,0 +1,604 @@
+﻿page	printed_page	col_row	place	manner	seq	shape_ids	in_main	style	parallels	chapter9_readings	missing_shapes
+92	166	0.1/1	bilabial	semi-nasal +	65	1684	1	单形		#1684 74/1918	
+92	166	0.2/1	bilabial rounded	semi-nasal +	66	2154	1	单形			
+92	166	0.3/1	palatalized bilabial	semi-nasal +	67	2155	1	单形			
+92	166	0.4/1	uvularized bilabial	semi-nasal +	68	2156	1	单形			
+92	166	0.5/1	labial-apical	semi-nasal +	69	2157	1	单形			
+92	166	1.1/1	labiodental	semi-nasal +	80	2168	1	单形			
+92	166	1.2/1	labiodental rounded	semi-nasal +	70	2158	1	单形			
+92	166	1.3/1	palatalized labiodental	semi-nasal +	71	2159	1	单形			
+92	166	1.4/1	uvularized labiodental	semi-nasal +	72	2160	1	单形			
+92	166	1.5/1	dental–bilabial	semi-nasal +	73	2161	1	单形			
+92	166	2.1/1	pre-dental	semi-nasal +	74	2162	1	单形			
+92	166	2.3/1	dental	semi-nasal +	75	2163	1	单形			
+92	166	2.4/1	dental rounded	semi-nasal +	76	2164	1	单形			
+92	166	2.5/1	labiodentalized dental	semi-nasal +	77	2165	1	单形			
+92	166	2.6/1	uvularized dental	semi-nasal +	78	2166	1	单形			
+92	166	2.7/1	denti-alveolar	semi-nasal +	79	2167	1	单形			
+92	166	3.1/1	alveolar	semi-nasal +	922	1685	1	单形		#1685 74/1954	
+92	166	0.1/2	bilabial	nasal +	222	279	1	单形		#279 71/625 73/72 85/2179 85/2196 85/2720 89/678 89/896 90/1936 90/1956 90/1979 90/2003 90/2033 90/2058	
+92	166	0.2/2	bilabial rounded	nasal +	270	1635	1	单形		#1635 71/683 73/240	
+92	166	0.3/2	palatalized bilabial	nasal +	223	1640	1	单形		#1640 73/324	
+92	166	0.4/2	uvularized bilabial	nasal +	275	1641	1	单形		#1641 73/407	
+92	166	0.5/2	labial-apical	nasal +	520	1650	1	单形		#1650 73/1362	
+92	166	1.1/2	labiodental	nasal +	523	926	1	单形		#926 71/619 73/1073 73/1467 73/1933 74/682 85/2284 85/2313 85/2760	
+92	166	1.2/2	labiodental rounded	nasal +	367	1646	1	单形		#1646 73/1104	
+92	166	1.3/2	palatalized labiodental	nasal +	415	1647	1	单形		#1647 73/1125	
+92	166	1.4/2	uvularized labiodental	nasal +	417	1648	1	单形		#1648 73/1148	
+92	166	1.5/2	dental–bilabial	nasal +	418	1654	1	单形		#1654 73/2051	
+92	166	2.1/2	pre-dental	nasal +	420	2178	1	单形			
+92	166	2.3/2	dental	nasal +	979	1645	1	单形		#1645 73/997	
+92	166	2.4/2	dental rounded	nasal +	1006	2203	1	单形			
+92	166	2.5/2	labiodentalized dental	nasal +	421	2179	1	单形			
+92	166	2.6/2	uvularized dental	nasal +	1024	2207	1	单形			
+92	166	2.7/2	denti-alveolar	nasal +	1032	1651	1	单形		#1651 73/1433	
+92	166	3.1/2	alveolar	nasal +	927	270	1	单形		#270 71/674 73/547 73/991 85/2182 85/2196 85/2543 85/2799 85/2923 86/452 86/1117 86/2359 86/2397 86/2893 86/2921 87/837 87/1444 87/2089 87/2119	
+92	166	0.1/3	bilabial	stop −	224	280	1	单形		#280 71/628 74/3010 79/2586 80/195 86/398 86/416 86/736 86/1229 87/83 88/2369 89/758 89/820 90/2232	
+92	166	0.2/3	bilabial rounded	stop −	271	1636	1	单形		#1636 71/686 74/3058	
+92	166	0.3/3	palatalized bilabial	stop −	273	1707	1	单形		#1707 74/3088	
+92	166	0.4/3	uvularized bilabial	stop −	285	1709	1	单形		#1709 74/3117	
+92	166	0.5/3	labial-apical	stop −	333	1098	1	单形		#1098 75/281	
+92	166	1.1/3	labiodental	stop −	521	1910	1	单形		#1910 80/240 80/1138	
+92	166	1.5/3	dental–bilabial	stop −	472	1711	1	单形		#1711 75/136	
+92	166	2.1/3	pre-dental	stop −	492	1719	1	单形		#1719 75/1136	
+92	166	2.3/3	dental	stop −	981	278	1	单形		#278 71/680 75/363 75/683 75/1026 75/1061 78/2418 79/1300 79/1341 79/1510 79/2199 79/2606 80/203 86/425 86/452 88/352 88/976 90/2083 90/2107	
+92	166	2.4/3	dental rounded	stop −	1007	775	1	单形		#775 75/1182	
+92	166	2.5/3	labiodentalized dental	stop −	968	1717	1	单形		#1717 75/1096	
+92	166	2.6/3	uvularized dental	stop −	1026	883	1	单形		#883 75/1210	
+92	166	2.7/3	denti-alveolar	stop −	1033	1212	1	单形		#1212 75/1160	
+92	166	3.1/3	alveolar	stop −	928	345	1	单形		#345 71/677 71/888 75/383 75/986 75/1240 87/1426 88/509	
+92	166	0.1/4	bilabial	stop +	225	151	1	单形		#151 71/630 74/3013 79/2589 80/199 86/401 86/416 86/739 87/1444 87/2066 88/2505 89/896	
+92	166	0.2/4	bilabial rounded	stop +	272	1637	1	单形		#1637 71/688 74/3061	
+92	166	0.3/4	palatalized bilabial	stop +	274	1708	1	单形		#1708 74/3091	
+92	166	0.4/4	uvularized bilabial	stop +	286	1710	1	单形		#1710 74/3120	
+92	166	0.5/4	labial-apical	stop +	334	1099	1	单形		#1099 75/284	
+92	166	1.1/4	labiodental	stop +	522	1911	1	单形		#1911 80/244 80/1141	
+92	166	1.5/4	dental–bilabial	stop +	473	1712	1	单形		#1712 75/139	
+92	166	2.1/4	pre-dental	stop +	493	1720	1	单形		#1720 75/1139	
+92	166	2.3/4	dental	stop +	982	128	1	单形		#128 71/682 75/366 75/686 75/1029 75/1064 79/1303 79/1345 79/1514 79/2202 79/2609 80/207 85/2457 86/427 86/452 86/742	
+92	166	2.4/4	dental rounded	stop +	1008	776	1	单形		#776 75/1185	
+92	166	2.5/4	labiodentalized dental	stop +	970	1718	1	单形		#1718 75/1099	
+92	166	2.6/4	uvularized dental	stop +	1027	1108	1	单形		#1108 75/1213	
+92	166	2.7/4	denti-alveolar	stop +	1034	1171	1	单形		#1171 75/1163	
+92	166	3.1/4	alveolar	stop +	929	629	1	单形		#629 71/679 71/891 75/386 75/989 75/1243 86/2338 86/2359 86/2382 86/2397	
+92	166	0.1/5	bilabial	stop-strictive −	226	1912	1	单形		#1912 80/447	
+92	166	0.2/5	bilabial rounded	stop-strictive −	287	2173	1	单形			
+92	166	1.1/5	labiodental	stop-strictive −	368	1053	1	单形		#1053 79/2904 80/75 80/472 80/906	
+92	166	2.1/5	pre-dental	stop-strictive −	372	1914	1	单形		#1914 80/553	
+92	166	2.3/5	dental	stop-strictive −	983	605	1	单形		#605 71/913 80/569	
+92	166	2.4/5	dental rounded	stop-strictive −	1009	2204	1	单形			
+92	166	2.6/5	uvularized dental	stop-strictive −	987	2201	1	单形			
+92	166	3.1/5	alveolar	stop-strictive −	930	478	1	单形		#478 80/587 80/2383	
+92	166	0.1/6	bilabial	stop-strictive +	227	1913	1	单形		#1913 80/450	
+92	166	0.2/6	bilabial rounded	stop-strictive +	288	2174	1	单形			
+92	166	1.1/6	labiodental	stop-strictive +	370	976	1	单形		#976 79/2907 80/78 80/475 80/909	
+92	166	2.1/6	pre-dental	stop-strictive +	373	1915	1	单形		#1915 80/556	
+92	166	2.3/6	dental	stop-strictive +	985	1225	1	单形		#1225 71/916 80/572	
+92	166	2.4/6	dental rounded	stop-strictive +	1010	2205	1	单形			
+92	166	2.6/6	uvularized dental	stop-strictive +	988	2202	1	单形			
+92	166	3.1/6	alveolar	stop-strictive +	931	1226	1	单形		#1226 80/590 80/2386	
+92	166	2.1/7	pre-dental	grooved stop-strictive −	526 527 528	1479 352 1480	1	括号	2.3/7	#352 71/649 71/918 79/2910 80/1915	
+92	166	2.3/7	dental	grooved stop-strictive −	989	352	1	单形	2.1/7	#352 71/649 71/918 79/2910 80/1915	
+92	166	2.4/7	dental rounded	grooved stop-strictive −	1011	1923	1	单形		#1923 80/2076	
+92	166	2.5/7	labiodentalized dental	grooved stop-strictive −	972	1925	1	单形		#1925 80/2111	
+92	166	2.7/7	denti-alveolar	grooved stop-strictive −	943	1219	1	单形		#1219 80/2007	
+92	166	3.1/7	alveolar	grooved stop-strictive −	933	1146	1	单形		#1146 80/2184 80/2393	
+92	166	2.1/8	pre-dental	grooved stop-strictive +	529 530 531	1479 353 1480	1	括号	2.3/8	#353 71/651 71/921 79/2913 80/1918 86/2569	
+92	166	2.3/8	dental	grooved stop-strictive +	990	353	1	单形	2.1/8	#353 71/651 71/921 79/2913 80/1918 86/2569	
+92	166	2.4/8	dental rounded	grooved stop-strictive +	1012	1924	1	单形		#1924 80/2079	
+92	166	2.5/8	labiodentalized dental	grooved stop-strictive +	974	1926	1	单形		#1926 80/2114	
+92	166	2.7/8	denti-alveolar	grooved stop-strictive +	944	1922	1	单形		#1922 80/2010	
+92	166	3.1/8	alveolar	grooved stop-strictive +	935	1147	1	单形		#1147 80/2186 80/2396	
+92	166	0.1/9	bilabial	constrictive −	229	980	1	单形		#980 76/2186	
+92	166	0.2/9	bilabial rounded	constrictive −	234	1753	1	单形		#1753 76/2214	
+92	166	0.3/9	palatalized bilabial	constrictive −	232	2169	1	单形			
+92	166	0.4/9	uvularized bilabial	constrictive −	276	2171	1	单形			
+92	166	0.5/9	labial-apical	constrictive −	278	1755	1	单形		#1755 76/2237	
+92	166	1.1/9	labiodental	constrictive −	280	285	1	单形		#285 71/622 76/866 76/1029 76/2258 80/195 80/240 85/2313 86/1278 86/2143 86/2157 87/56 87/137 87/615 87/897	
+92	166	1.2/9	labiodental rounded	constrictive −	375	1757	1	单形		#1757 76/2292	
+92	166	1.3/9	palatalized labiodental	constrictive −	378	1759	1	单形		#1759 76/2325	
+92	166	1.4/9	uvularized labiodental	constrictive −	380	1761	1	单形		#1761 76/2357	
+92	166	2.1/9	pre-dental	constrictive −	382	1765	1	单形		#1765 76/2425 77/612	
+92	166	2.2/9	pro-dental	constrictive −	386	1767	1	单形		#1767 76/2592	
+92	166	2.3/9	dental	constrictive −	1014	387	1	单形		#387 71/858 71/900 76/1224 76/1298 76/2441 76/2633 77/618 86/2200 86/2220	
+92	166	2.4/9	dental rounded	constrictive −	1018	1769	1	单形		#1769 76/2983	
+92	166	2.6/9	uvularized dental	constrictive −	1038	1771	1	单形		#1771 76/3010 77/624	
+92	166	3.1/9	alveolar	constrictive −	937	1021	1	单形		#1021 76/3028 77/629 77/797	
+92	166	0.1/10	bilabial	constrictive +	231	1498	1	单形		#1498 76/2189	
+92	166	0.2/10	bilabial rounded	constrictive +	235	1754	1	单形		#1754 76/2217	
+92	166	0.3/10	palatalized bilabial	constrictive +	233	2170	1	单形			
+92	166	0.4/10	uvularized bilabial	constrictive +	277	2172	1	单形			
+92	166	0.5/10	labial-apical	constrictive +	279	1756	1	单形		#1756 76/2240	
+92	166	1.1/10	labiodental	constrictive +	281	152	1	单形		#152 71/624 76/869 76/1032 76/2261 80/199 80/244 86/2146	
+92	166	1.2/10	labiodental rounded	constrictive +	376	1758	1	单形		#1758 76/2295	
+92	166	1.3/10	palatalized labiodental	constrictive +	379	1760	1	单形		#1760 76/2328	
+92	166	1.4/10	uvularized labiodental	constrictive +	381	1762	1	单形		#1762 76/2360	
+92	166	2.1/10	pre-dental	constrictive +	384	2177	1	单形			
+92	166	2.2/10	pro-dental	constrictive +	387	1768	1	单形		#1768 76/2595	
+92	166	2.3/10	dental	constrictive +	1016	372	1	单形		#372 71/861 71/903 76/2444 76/2636 77/621 86/2203 86/2220	
+92	166	2.4/10	dental rounded	constrictive +	1019	1770	1	单形		#1770 76/2986	
+92	166	2.6/10	uvularized dental	constrictive +	1039	1772	1	单形		#1772 76/3013 77/627	
+92	166	3.1/10	alveolar	constrictive +	938	1020	1	单形		#1020 76/3031 77/632 77/800	
+92	166	2.2/11	pro-dental	grooved constrictive −	524	2180	1	单形			
+92	166	2.3/11	dental	grooved constrictive −	991	133	1	单形		#133 71/639 71/841 71/905 76/1264 76/1461 76/3202 76/3275 77/646 85/2313 85/2487 86/1215 86/1607 86/2247 86/2262 86/2463 88/494	
+92	166	2.4/11	dental rounded	grooved constrictive −	1020	1065	1	单形		#1065 76/3348	
+92	166	2.5/11	labiodentalized dental	grooved constrictive −	975	1779	1	单形		#1779 76/3325	
+92	166	2.6/11	uvularized dental	grooved constrictive −	1028	621	1	单形		#621 77/34 77/658	
+92	166	2.7/11	denti-alveolar	grooved constrictive −	945	619	1	单形		#619 76/1467 76/3245 77/652	
+92	166	3.1/11	alveolar	grooved constrictive −	939	804	1	单形		#804 77/52 77/664 77/816 86/3101	
+92	166	2.2/12	pro-dental	grooved constrictive +	525	2181	1	单形			
+92	166	2.3/12	dental	grooved constrictive +	992	273	1	单形		#273 71/641 71/844 71/908 76/3205 76/3278 77/649 86/2250 86/2466 86/2564	
+92	166	2.4/12	dental rounded	grooved constrictive +	1021	1067	1	单形		#1067 76/3351	
+92	166	2.5/12	labiodentalized dental	grooved constrictive +	977	1780	1	单形		#1780 76/3328	
+92	166	2.6/12	uvularized dental	grooved constrictive +	1030	1781	1	单形		#1781 77/37 77/661	
+92	166	2.7/12	denti-alveolar	grooved constrictive +	946	1208	1	单形		#1208 76/3248 77/655	
+92	166	3.1/12	alveolar	grooved constrictive +	941	989	1	单形		#989 77/55 77/667 77/819	
+92	166	0.1/13	bilabial	approximant −	237	780	1	单形		#780 71/757 75/225 81/2322 87/665 87/837	
+92	166	0.2/13	bilabial rounded	approximant −	239	2028	1	单形		#2028 81/2351	
+92	166	0.3/13	palatalized bilabial	approximant −	243	2030	1	单形		#2030 81/2413	
+92	166	0.4/13	uvularized bilabial	approximant −	282	2032	1	单形		#2032 81/2446	
+92	166	1.1/13	labiodental	approximant −	392	2034	1	单形		#2034 81/2476	
+92	166	1.2/13	labiodental rounded	approximant −	388	2035	1	单形		#2035 81/2510	
+92	166	1.3/13	palatalized labiodental	approximant −	422	2037	1	单形		#2037 81/2543	
+92	166	1.4/13	uvularized labiodental	approximant −	425	2039	1	单形		#2039 81/2575	
+92	166	2.3/13	dental	approximant −	993	1047	1	单形		#1047 81/2646	
+92	166	3.1/13	alveolar	approximant −	947	2041	1	单形		#2041 81/2682	
+92	166	0.1/14	bilabial	approximant +	238	662	1	单形		#662 71/759 81/2324 87/668 87/862	
+92	166	0.2/14	bilabial rounded	approximant +	241	2029	1	单形		#2029 81/2354	
+92	166	0.3/14	palatalized bilabial	approximant +	244	2031	1	单形		#2031 81/2416	
+92	166	0.4/14	uvularized bilabial	approximant +	283	2033	1	单形		#2033 81/2449	
+92	166	1.1/14	labiodental	approximant +	393	937	1	单形		#937 71/762 81/2479 83/1381 88/73 88/330 88/352	
+92	166	1.2/14	labiodental rounded	approximant +	390	2036	1	单形		#2036 81/2513	
+92	166	1.3/14	palatalized labiodental	approximant +	423	2038	1	单形		#2038 81/2546	
+92	166	1.4/14	uvularized labiodental	approximant +	426	2040	1	单形		#2040 81/2577	
+92	166	2.3/14	dental	approximant +	995	786	1	单形		#786 81/2649	
+92	166	3.1/14	alveolar	approximant +	949	654	1	单形		#654 81/2685	
+92	166	2.3/15	dental	lateralized approximant +	1035	2074	1	单形		#2074 83/979	
+92	166	3.1/15	alveolar	lateralized approximant +	951	668	1	单形		#668 83/994	
+92	166	0.1/16	bilabial	trill +	246	656	1	单形		#656 83/2781 84/985 88/808 88/848	
+92	166	2.3/16	dental	trill +	997 998 999	1479 456 1480	1	括号	3.1/16	#456 71/631 72/724 72/2585 72/302 83/2367 83/2504 84/991 84/1169 84/1177 84/1181 88/868 88/889 88/1170 88/1191 88/1252 88/1266 89/2758 89/2843 90/2107	
+92	166	3.1/16	alveolar	trill +	953	456	1	单形	2.3/16	#456 71/631 72/724 72/2585 72/302 83/2367 83/2504 84/991 84/1169 84/1177 84/1181 88/868 88/889 88/1170 88/1191 88/1252 88/1266 89/2758 89/2843 90/2107	
+92	166	3.1/17	alveolar	constrictive trill −	954	1852	1	单形		#1852 78/1113 83/2974	
+92	166	3.1/18	alveolar	constrictive trill +	956	1853	1	单形		#1853 78/1116 83/2977	
+92	166	0.1/19	bilabial	tap +	248	2091	1	单形		#2091 84/400	
+92	166	1.1/19	labiodental	tap +	250	965	1	单形			
+92	166	2.3/19	dental	tap +	1000 1001 1002	1479 597 1480	1	括号	3.1/19	#597 71/632 72/734 72/2586 72/350 84/79 84/190 84/1012 84/1177 84/1181 86/452 86/3078 87/83 88/1048 88/1074 88/1094 88/1118 88/1170 88/1191 88/1252 88/1266 89/2761 90/1119 90/1360 90/1810 90/1956 90/2003 90/2058 90/2202 90/2232	
+92	166	3.1/19	alveolar	tap +	958	597	1	单形	2.3/19	#597 71/632 72/734 72/2586 72/350 84/79 84/190 84/1012 84/1177 84/1181 86/452 86/3078 87/83 88/1048 88/1074 88/1094 88/1118 88/1170 88/1191 88/1252 88/1266 89/2761 90/1119 90/1360 90/1810 90/1956 90/2003 90/2058 90/2202 90/2232	
+92	166	1.1/20	labiodental	flap +	533	2093	1	单形		#2093 84/639	
+92	166	3.1/20	alveolar	flap +	967	598	1	单形		#598 72/748 72/2594 72/411 84/654 84/760 84/1030	
+92	166	0.5/21	labial-apical	lateral +	335	2114	1	单形		#2114 84/2079	
+92	166	2.3/21	dental	lateral +	1003	2108	1	单形		#2108 84/1658	
+92	166	2.4/21	dental rounded	lateral +	1022	2206	1	单形			
+92	166	2.6/21	uvularized dental	lateral +	1040	2209	1	单形			
+92	166	2.7/21	denti-alveolar	lateral +	1036	2109	1	单形		#2109 84/1684	
+92	166	3.1/21	alveolar	lateral +	961	287	1	单形		#287 71/618 71/882 71/892 82/3247 84/1594 86/1607 86/2338 86/2359 86/2382 86/2397 87/862 87/897 87/2089 87/2424 88/2252 88/2267 89/2239 90/1112 90/1319 90/1567 90/1619 90/1776 90/1803 90/1936 90/1979 90/2033 90/2083 90/2232	
+92	166	2.3/22	dental	lateral constrictive −	1004	1862	1	单形		#1862 78/1622 84/2407	
+92	166	3.1/22	alveolar	lateral constrictive −	962	931	1	单形		#931 71/875 71/895 78/1592 84/2347 87/1898 87/1921 87/2043 87/2066 87/2119	
+92	166	2.3/23	dental	lateral constrictive +	1005	1863	1	单形		#1863 78/1625 84/2410	
+92	166	3.1/23	alveolar	lateral constrictive +	963	1000	1	单形		#1000 71/878 71/898 78/1595 84/2350 87/1924 87/2046 87/2089	
+92	166	2.3/24	dental	unilateral +	1037	2208	1	单形			
+92	166	3.1/24	alveolar	unilateral +	965	602	1	单形		#602 71/880 71/893 84/2196	
+92	166	3.1/25	alveolar	semilateral +	1041	2126	1	单形		#2126 85/55	
+92	166	3.1/26	alveolar	lateral tap +	959	601	1	单形		#601 84/567 90/1098	
+93	167	3.1/1	alveolar	semi-nasal +	65	1685	1	单形 · 跨页复列		#1685 74/1954	
+93	167	3.2/1	alveolar rounded	semi-nasal +	67	2210	1	单形			
+93	167	3.3/1	labiodentalized alveolar	semi-nasal +	68	2211	1	单形			
+93	167	3.5/1	velarized alveolar	semi-nasal +	75	2218	1	单形			
+93	167	3.6/1	uvularized alveolar	semi-nasal +	76	2219	1	单形			
+93	167	4.1/1	apico-postalveolar	semi-nasal +	77	1693	1	单形		#1693 74/2356	
+93	167	4.2/1	apico-postalveolar rounded	semi-nasal +	74	2217	1	单形			
+93	167	4.5/1	apico-palatal	semi-nasal +	69	2212	1	单形			
+93	167	4.6/1	apico-palatal rounded	semi-nasal +	70	2213	1	单形			
+93	167	5.1/1	postalveo-palatal	semi-nasal +	1038	2245	1	单形			
+93	167	5.4/1	velarized postalveolar	semi-nasal +	71	2214	1	单形			
+93	167	6.1/1	prepalatal	semi-nasal +	1039	2246	1	单形			
+93	167	6.4/1	labiodentalized palatal	semi-nasal +	72	2215	1	单形			
+93	167	7.1/1	palatal	semi-nasal +	934	1675	1	单形		#1675 74/1047	
+93	167	7.2/1	palatal rounded	semi-nasal +	73	2216	1	单形			
+93	167	3.1/2	alveolar	nasal +	155	270	1	单形 · 跨页复列		#270 71/674 73/547 73/991 85/2182 85/2196 85/2543 85/2799 85/2923 86/452 86/1117 86/2359 86/2397 86/2893 86/2921 87/837 87/1444 87/2089 87/2119	
+93	167	3.2/2	alveolar rounded	nasal +	220	774	1	单形		#774 73/575	
+93	167	3.3/2	labiodentalized alveolar	nasal +	156	1649	1	单形		#1649 73/1221 74/551	
+93	167	3.5/2	velarized alveolar	nasal +	586	1642	1	单形		#1642 73/649 73/844	
+93	167	3.6/2	uvularized alveolar	nasal +	593	2236	1	单形			
+93	167	4.1/2	apico-postalveolar	nasal +	339	927	1	单形		#927 73/2702 85/2378 85/2410 86/60	
+93	167	4.2/2	apico-postalveolar rounded	nasal +	401	1658	1	单形		#1658 73/2753	
+93	167	4.5/2	apico-palatal	nasal +	518	1659	1	单形		#1659 73/2808	
+93	167	4.6/2	apico-palatal rounded	nasal +	547	1660	1	单形		#1660 73/2859	
+93	167	5.1/2	postalveo-palatal	nasal +	885	1661	1	单形		#1661 73/3066	
+93	167	5.4/2	velarized postalveolar	nasal +	886	1663	1	单形		#1663 73/3099	
+93	167	6.1/2	prepalatal	nasal +	948	1054	1	单形		#1054 73/3060 74/53 86/3373 88/532	
+93	167	6.4/2	labiodentalized palatal	nasal +	949	2241	1	单形			
+93	167	7.1/2	palatal	nasal +	933	799	1	单形		#799 71/634 73/3145 85/2434 85/2457 85/2872	
+93	167	7.2/2	palatal rounded	nasal +	1015	1664	1	单形		#1664 73/3168	
+93	167	3.1/3	alveolar	stop −	157	345	1	单形 · 跨页复列		#345 71/677 71/888 75/383 75/986 75/1240 87/1426 88/509	
+93	167	3.2/3	alveolar rounded	stop −	222	1721	1	单形		#1721 75/1268	
+93	167	3.5/3	velarized alveolar	stop −	277	1723	1	单形		#1723 75/1297	
+93	167	3.6/3	uvularized alveolar	stop −	588	2231	1	单形			
+93	167	4.1/3	apico-postalveolar	stop −	340	476	1	单形		#476 75/1367 80/248 85/2410 86/129 86/1117	
+93	167	4.2/3	apico-postalveolar rounded	stop −	403	1725	1	单形		#1725 75/1421	
+93	167	4.3/3	velarized apico-postalveolar	stop −	441	1727	1	单形		#1727 75/1459	
+93	167	4.4/3	velarized apico-postalveolar rounded	stop −	483	1729	1	单形		#1729 75/1506	
+93	167	4.5/3	apico-palatal	stop −	519	661	1	单形		#661 75/1529	
+93	167	4.6/3	apico-palatal rounded	stop −	549	1732	1	单形		#1732 75/1561	
+93	167	5.1/3	postalveo-palatal	stop −	615 616 617	1479 1888 1480	1	括号		#1888 79/717	
+93	167	5.2/3	postalveo-palatal protruded	stop −	669 670 671	1479 1886 1480	1	括号		#1886 79/709	
+93	167	5.4/3	velarized postalveolar	stop −	703 704 705	1479 1892 1480	1	括号		#1892 79/733	
+93	167	5.5/3	velarized postalveolar protruded	stop −	734 735 736	1479 1890 1480	1	括号		#1890 79/725	
+93	167	6.1/3	prepalatal	stop −	907	1088	1	单形		#1088 75/1914 86/3376	
+93	167	6.2/3	bilabialized prepalatal	stop −	783 784 785	1479 1740 1480	1	括号		#1740 75/1945	
+93	167	7.1/3	palatal	stop −	935	667	1	单形		#667 75/1641 75/1803 80/256 86/1191 86/1215	
+93	167	7.2/3	palatal rounded	stop −	980	1734	1	单形		#1734 75/1738	
+93	167	3.1/4	alveolar	stop +	158	629	1	单形 · 跨页复列		#629 71/679 71/891 75/386 75/989 75/1243 86/2338 86/2359 86/2382 86/2397	
+93	167	3.2/4	alveolar rounded	stop +	224	1722	1	单形		#1722 75/1271	
+93	167	3.5/4	velarized alveolar	stop +	279	1724	1	单形		#1724 75/1300	
+93	167	3.6/4	uvularized alveolar	stop +	589	2232	1	单形			
+93	167	4.1/4	apico-postalveolar	stop +	342	928	1	单形		#928 75/1370 80/252 86/1131	
+93	167	4.2/4	apico-postalveolar rounded	stop +	404	1726	1	单形		#1726 75/1424	
+93	167	4.3/4	velarized apico-postalveolar	stop +	443	1728	1	单形		#1728 75/1462	
+93	167	4.4/4	velarized apico-postalveolar rounded	stop +	485	1730	1	单形		#1730 75/1509	
+93	167	4.5/4	apico-palatal	stop +	521	1731	1	单形		#1731 75/1532	
+93	167	4.6/4	apico-palatal rounded	stop +	551	1733	1	单形		#1733 75/1564	
+93	167	5.1/4	postalveo-palatal	stop +	618 619 620	1479 1889 1480	1	括号		#1889 79/721	
+93	167	5.2/4	postalveo-palatal protruded	stop +	672 673 674	1479 1887 1480	1	括号		#1887 79/713	
+93	167	5.4/4	velarized postalveolar	stop +	706 707 708	1479 1893 1480	1	括号		#1893 79/737	
+93	167	5.5/4	velarized postalveolar protruded	stop +	737 738 739	1479 1891 1480	1	括号		#1891 79/729	
+93	167	6.1/4	prepalatal	stop +	908	1105	1	单形		#1105 75/1917 86/3379	
+93	167	6.2/4	bilabialized prepalatal	stop +	786 787 788	1479 1741 1480	1	括号		#1741 75/1948	
+93	167	7.1/4	palatal	stop +	937	670	1	单形		#670 75/1644 75/1806 80/260 86/1194 86/1229 86/1239 86/1496	
+93	167	7.2/4	palatal rounded	stop +	982	1735	1	单形		#1735 75/1741	
+93	167	3.1/5	alveolar	stop-strictive −	159	478	1	单形 · 跨页复列		#478 80/587 80/2383	
+93	167	3.2/5	alveolar rounded	stop-strictive −	226	1916	1	单形		#1916 80/615	
+93	167	4.1/5	apico-postalveolar	stop-strictive −	344	1918	1	单形		#1918 80/653	
+93	167	4.2/5	apico-postalveolar rounded	stop-strictive −	346	1920	1	单形		#1920 80/695	
+93	167	7.1/5	palatal	stop-strictive −	939	1052	1	单形		#1052 80/87 81/128	
+93	167	7.2/5	palatal rounded	stop-strictive −	1017	1959	1	单形		#1959 81/153	
+93	167	3.1/6	alveolar	stop-strictive +	160	1226	1	单形 · 跨页复列		#1226 80/590 80/2386	
+93	167	3.2/6	alveolar rounded	stop-strictive +	229	1917	1	单形		#1917 80/618	
+93	167	4.1/6	apico-postalveolar	stop-strictive +	345	1919	1	单形		#1919 80/656	
+93	167	4.2/6	apico-postalveolar rounded	stop-strictive +	347	1921	1	单形		#1921 80/698	
+93	167	7.1/6	palatal	stop-strictive +	940	692	1	单形		#692 80/90 81/131	
+93	167	7.2/6	palatal rounded	stop-strictive +	1018	1960	1	单形		#1960 81/156	
+93	167	3.1/7	alveolar	grooved stop-strictive −	162	1146	1	单形 · 跨页复列		#1146 80/2184 80/2393	
+93	167	3.2/7	alveolar rounded	grooved stop-strictive −	227	1927	1	单形		#1927 80/2212	
+93	167	3.5/7	velarized alveolar	grooved stop-strictive −	281	1933	1	单形		#1933 80/2458	
+93	167	4.1/7	apico-postalveolar	grooved stop-strictive −	348	1148	1	单形		#1148 80/81 80/2526	
+93	167	4.2/7	apico-postalveolar rounded	grooved stop-strictive −	445	1937	1	单形		#1937 80/2562	
+93	167	4.3/7	velarized apico-postalveolar	grooved stop-strictive −	602	1939	1	单形		#1939 80/2600	
+93	167	4.4/7	velarized apico-postalveolar rounded	grooved stop-strictive −	581	2229	1	单形			
+93	167	4.5/7	apico-palatal	grooved stop-strictive −	606	1941	1	单形		#1941 80/2623	
+93	167	4.6/7	apico-palatal rounded	grooved stop-strictive −	608	1943	1	单形		#1943 80/2653	
+93	167	5.1/7	postalveo-palatal	grooved stop-strictive −	878	690	1	单形		#690 71/718 69/2501 78/2798 79/79 79/717 79/2166 80/2772	
+93	167	5.2/7	postalveo-palatal protruded	grooved stop-strictive −	881	1634	1	单形		#1634 71/671 71/922 78/2398 78/2704 78/3118 79/72 79/709 79/1341 79/2160 80/2813	
+93	167	5.3/7	postalveo-palatal over-rounded	grooved stop-strictive −	883	1629	1	单形		#1629 71/709 69/2507 78/3158 80/2875	
+93	167	5.4/7	velarized postalveolar	grooved stop-strictive −	952	1878	1	单形		#1878 78/2870 79/95 79/733 80/2993	
+93	167	5.5/7	velarized postalveolar protruded	grooved stop-strictive −	950	1876	1	单形		#1876 78/2841 79/87 79/725 80/3032	
+93	167	6.1/7	prepalatal	grooved stop-strictive −	909	691	1	单形		#691 71/654 80/3082 86/3382	
+93	167	6.2/7	bilabialized prepalatal	grooved stop-strictive −	922	779	1	单形		#779 71/751 80/3119	
+93	167	6.3/7	prepalatal rounded	grooved stop-strictive −	926	1953	1	单形		#1953 80/3147	
+93	167	3.1/8	alveolar	grooved stop-strictive +	164	1147	1	单形 · 跨页复列		#1147 80/2186 80/2396	
+93	167	3.2/8	alveolar rounded	grooved stop-strictive +	611	1928	1	单形		#1928 80/2215	
+93	167	3.5/8	velarized alveolar	grooved stop-strictive +	282	1934	1	单形		#1934 80/2461	
+93	167	4.1/8	apico-postalveolar	grooved stop-strictive +	350	1149	1	单形		#1149 80/84 80/2529	
+93	167	4.2/8	apico-postalveolar rounded	grooved stop-strictive +	446	1938	1	单形		#1938 80/2565	
+93	167	4.3/8	velarized apico-postalveolar	grooved stop-strictive +	604	1940	1	单形		#1940 80/2603	
+93	167	4.4/8	velarized apico-postalveolar rounded	grooved stop-strictive +	582	2230	1	单形			
+93	167	4.5/8	apico-palatal	grooved stop-strictive +	607	1942	1	单形		#1942 80/2626	
+93	167	4.6/8	apico-palatal rounded	grooved stop-strictive +	609	1944	1	单形		#1944 80/2656	
+93	167	5.1/8	postalveo-palatal	grooved stop-strictive +	879	1183	1	单形		#1183 71/720 69/2504 78/2801 79/83 79/721 79/2169 80/2775	
+93	167	5.2/8	postalveo-palatal protruded	grooved stop-strictive +	882	277	1	单形		#277 71/673 71/925 78/2707 78/3121 79/75 79/713 79/1345 79/2163 80/2816	
+93	167	5.3/8	postalveo-palatal over-rounded	grooved stop-strictive +	884	1630	1	单形		#1630 71/711 69/2510 78/3161 80/2878	
+93	167	5.4/8	velarized postalveolar	grooved stop-strictive +	954	1879	1	单形		#1879 78/2873 79/99 79/737 80/2996	
+93	167	5.5/8	velarized postalveolar protruded	grooved stop-strictive +	951	1877	1	单形		#1877 78/2844 79/91 79/729 80/3035	
+93	167	6.1/8	prepalatal	grooved stop-strictive +	911	1110	1	单形		#1110 71/656 80/3085 86/3385	
+93	167	6.2/8	bilabialized prepalatal	grooved stop-strictive +	924	778	1	单形		#778 71/753 80/3122	
+93	167	6.3/8	prepalatal rounded	grooved stop-strictive +	927	1954	1	单形		#1954 80/3150	
+93	167	3.1/9	alveolar	constrictive −	166	1021	1	单形 · 跨页复列		#1021 76/3028 77/629 77/797	
+93	167	3.2/9	alveolar rounded	constrictive −	168	1773	1	单形		#1773 76/3052	
+93	167	4.1/9	apico-postalveolar	constrictive −	351	1775	1	单形		#1775 76/3081	
+93	167	4.2/9	apico-postalveolar rounded	constrictive −	353	1777	1	单形		#1777 76/3116	
+93	167	7.1/9	palatal	constrictive −	942	347	1	单形		#347 71/637 71/864 77/2094 80/211 80/256 86/3045 86/3078 86/3221 88/976	
+93	167	7.2/9	palatal rounded	constrictive −	1020	1819	1	单形		#1819 77/2122	
+93	167	3.1/10	alveolar	constrictive +	167	1020	1	单形 · 跨页复列		#1020 76/3031 77/632 77/800	
+93	167	3.2/10	alveolar rounded	constrictive +	169	1774	1	单形		#1774 76/3055	
+93	167	4.1/10	apico-postalveolar	constrictive +	352	1776	1	单形		#1776 76/3084	
+93	167	4.2/10	apico-postalveolar rounded	constrictive +	354	1778	1	单形		#1778 76/3119	
+93	167	7.1/10	palatal	constrictive +	944	492	1	单形		#492 71/867 77/2097 77/2192 80/215 80/260 86/3048 86/3101 86/3122	
+93	167	7.2/10	palatal rounded	constrictive +	1021	1820	1	单形		#1820 77/2125	
+93	167	3.1/11	alveolar	grooved constrictive −	170	804	1	单形 · 跨页复列		#804 77/52 77/664 77/816 86/3101	
+93	167	3.2/11	alveolar rounded	grooved constrictive −	230	1066	1	单形		#1066 77/77	
+93	167	3.5/11	velarized alveolar	grooved constrictive −	283	1787	1	单形		#1787 77/456	
+93	167	3.6/11	uvularized alveolar	grooved constrictive −	590	2233	1	单形			
+93	167	4.1/11	apico-postalveolar	grooved constrictive −	355	933	1	单形		#933 71/847 77/1061 80/203 80/248 86/2807 86/2842	
+93	167	4.2/11	apico-postalveolar rounded	grooved constrictive −	448	1791	1	单形		#1791 77/1102	
+93	167	4.3/11	velarized apico-postalveolar	grooved constrictive −	594	1793	1	单形		#1793 77/1140	
+93	167	4.4/11	velarized apico-postalveolar rounded	grooved constrictive −	583	1795	1	单形		#1795 77/1191	
+93	167	4.5/11	apico-palatal	grooved constrictive −	598	1797	1	单形		#1797 77/1214	
+93	167	4.6/11	apico-palatal rounded	grooved constrictive −	600	1799	1	单形		#1799 77/1250	
+93	167	5.1/11	postalveo-palatal	grooved constrictive −	888	763	1	单形		#763 71/712 71/737 77/1424 79/2216	
+93	167	5.2/11	postalveo-palatal protruded	grooved constrictive −	892	356	1	单形		#356 71/666 71/739 71/853 71/909 77/1465 78/2424 79/1510 79/2210 86/2319 86/2338 86/2359 86/2541	
+93	167	5.3/11	postalveo-palatal over-rounded	grooved constrictive −	894	764	1	单形		#764 71/704 71/740 77/1522	
+93	167	5.4/11	velarized postalveolar	grooved constrictive −	898	765	1	单形		#765 77/1643	
+93	167	5.5/11	velarized postalveolar protruded	grooved constrictive −	902	622	1	单形		#622 77/1681	
+93	167	6.1/11	prepalatal	grooved constrictive −	913	767	1	单形		#767 71/644 71/744 77/1726 86/3388	
+93	167	6.2/11	bilabialized prepalatal	grooved constrictive −	928	768	1	单形		#768 71/746 71/742 77/1764	
+93	167	6.3/11	prepalatal rounded	grooved constrictive −	931	769	1	单形		#769 77/1792	
+93	167	3.1/12	alveolar	grooved constrictive +	172	989	1	单形 · 跨页复列		#989 77/55 77/667 77/819	
+93	167	3.2/12	alveolar rounded	grooved constrictive +	232	1068	1	单形		#1068 77/80	
+93	167	3.5/12	velarized alveolar	grooved constrictive +	284	1788	1	单形		#1788 77/459	
+93	167	3.6/12	uvularized alveolar	grooved constrictive +	591	2234	1	单形			
+93	167	4.1/12	apico-postalveolar	grooved constrictive +	357	934	1	单形		#934 71/850 77/1064 80/207 80/252 86/2810 86/2893	
+93	167	4.2/12	apico-postalveolar rounded	grooved constrictive +	450	1792	1	单形		#1792 77/1105	
+93	167	4.3/12	velarized apico-postalveolar	grooved constrictive +	596	1794	1	单形		#1794 77/1143	
+93	167	4.4/12	velarized apico-postalveolar rounded	grooved constrictive +	584	1796	1	单形		#1796 77/1194	
+93	167	4.5/12	apico-palatal	grooved constrictive +	599	1798	1	单形		#1798 77/1217	
+93	167	4.6/12	apico-palatal rounded	grooved constrictive +	601	1800	1	单形		#1800 77/1253	
+93	167	5.1/12	postalveo-palatal	grooved constrictive +	890	970	1	单形		#970 71/715 77/1427 79/2219	
+93	167	5.2/12	postalveo-palatal protruded	grooved constrictive +	893	759	1	单形		#759 71/668 71/856 71/912 77/1468 79/1514 79/2213 86/2322 86/2382 86/2397 86/2546 87/2431	
+93	167	5.3/12	postalveo-palatal over-rounded	grooved constrictive +	896	1638	1	单形		#1638 71/706 77/1525	
+93	167	5.4/12	velarized postalveolar	grooved constrictive +	900	1811	1	单形		#1811 77/1646	
+93	167	5.5/12	velarized postalveolar protruded	grooved constrictive +	903	1812	1	单形		#1812 77/1684	
+93	167	6.1/12	prepalatal	grooved constrictive +	915	1069	1	单形		#1069 71/646 77/1729 86/3391	
+93	167	6.2/12	bilabialized prepalatal	grooved constrictive +	930	777	1	单形		#777 71/748 77/1767	
+93	167	6.3/12	prepalatal rounded	grooved constrictive +	932	1814	1	单形		#1814 77/1795	
+93	167	3.1/13	alveolar	approximant −	174	2041	1	单形 · 跨页复列		#2041 81/2682	
+93	167	4.1/13	apico-postalveolar	approximant −	359	2042	1	单形		#2042 81/2711	
+93	167	4.2/13	apico-postalveolar rounded	approximant −	406	2043	1	单形		#2043 81/2752	
+93	167	4.5/13	apico-palatal	approximant −	523	2045	1	单形		#2045 81/2775	
+93	167	4.6/13	apico-palatal rounded	approximant −	552	2047	1	单形		#2047 81/2809	
+93	167	6.1/13	prepalatal	approximant −	916	2049	1	单形		#2049 81/2898	
+93	167	6.2/13	bilabialized prepalatal	approximant −	789	2239	1	单形			
+93	167	7.1/13	palatal	approximant −	945	1048	1	单形		#1048 81/2947	
+93	167	7.2/13	palatal rounded	approximant −	1022	1049	1	单形	7.5/13	#1049 81/2975	
+93	167	3.1/14	alveolar	approximant +	176	654	1	单形 · 跨页复列		#654 81/2685	
+93	167	4.1/14	apico-postalveolar	approximant +	360	1019	1	单形		#1019 81/2714 86/2921	
+93	167	4.2/14	apico-postalveolar rounded	approximant +	408	2044	1	单形		#2044 81/2755	
+93	167	4.5/14	apico-palatal	approximant +	525	2046	1	单形		#2046 81/2778	
+93	167	4.6/14	apico-palatal rounded	approximant +	554	2048	1	单形		#2048 81/2812	
+93	167	6.1/14	prepalatal	approximant +	918	491	1	单形		#491 81/2901	
+93	167	6.2/14	bilabialized prepalatal	approximant +	790	2240	1	单形			
+93	167	7.1/14	palatal	approximant +	1041 1042	364 2248	1	并列		#364 71/725 69/2395 81/2950 84/2676 85/1898 85/2943 86/1291 86/3133 87/897 88/140 88/360 88/494 89/1328 89/1529 89/1545 89/1582 89/1593 89/1601	
+93	167	7.2/14	palatal rounded	approximant +	1023 1040	496 2247	1	并列		#496 81/2978	
+93	167	3.1/15	alveolar	lateralized approximant +	178	668	1	单形 · 跨页复列		#668 83/994	
+93	167	3.5/15	velarized alveolar	lateralized approximant +	587	2075	1	单形		#2075 83/1021	
+93	167	3.6/15	uvularized alveolar	lateralized approximant +	313	2224	1	单形			
+93	167	4.1/15	apico-postalveolar	lateralized approximant +	362	2076	1	单形		#2076 83/1047 83/1374	
+93	167	4.2/15	apico-postalveolar rounded	lateralized approximant +	410	610	1	单形		#610 83/1179 85/2410 86/1090 86/1117 86/1131 88/81 88/1631 88/1656 88/1755 88/1945 89/2783 90/1592 90/1650 90/1782	
+93	167	4.3/15	velarized apico-postalveolar	lateralized approximant +	452	2077	1	单形		#2077 83/1083	
+93	167	4.4/15	velarized apico-postalveolar rounded	lateralized approximant +	487	1015	1	单形		#1015 83/1226	
+93	167	3.1/16	alveolar	trill +	180	456	1	单形 · 跨页复列	2.3/16	#456 71/631 72/724 72/2585 72/302 83/2367 83/2504 84/991 84/1169 84/1177 84/1181 88/868 88/889 88/1170 88/1191 88/1252 88/1266 89/2758 89/2843 90/2107	
+93	167	3.2/16	alveolar rounded	trill +	234	2084	1	单形		#2084 83/2433	
+93	167	3.5/16	velarized alveolar	trill +	286	1017	1	单形		#1017 83/2602	
+93	167	3.6/16	uvularized alveolar	trill +	314	2225	1	单形			
+93	167	4.1/16	apico-postalveolar	trill +	364	477	1	单形		#477 83/2671 84/996 88/1379 88/1564 88/2037	
+93	167	4.5/16	apico-palatal	trill +	526	2086	1	单形		#2086 83/2691 88/2058	
+93	167	6.1/16	prepalatal	trill +	919	2087	1	单形		#2087 83/2712 84/1001	
+93	167	3.1/17	alveolar	constrictive trill −	181	1852	1	单形 · 跨页复列		#1852 78/1113 83/2974	
+93	167	3.1/18	alveolar	constrictive trill +	183	1853	1	单形 · 跨页复列		#1853 78/1116 83/2977	
+93	167	3.1/19	alveolar	tap +	185	597	1	单形 · 跨页复列	2.3/19	#597 71/632 72/734 72/2586 72/350 84/79 84/190 84/1012 84/1177 84/1181 86/452 86/3078 87/83 88/1048 88/1074 88/1094 88/1118 88/1170 88/1191 88/1252 88/1266 89/2761 90/1119 90/1360 90/1810 90/1956 90/2003 90/2058 90/2202 90/2232	
+93	167	3.2/19	alveolar rounded	tap +	235	2088	1	单形		#2088 84/130	
+93	167	3.5/19	velarized alveolar	tap +	287	1018	1	单形		#1018 84/275 87/615	
+93	167	3.6/19	uvularized alveolar	tap +	315	2226	1	单形			
+93	167	4.1/19	apico-postalveolar	tap +	367	2089	1	单形		#2089 84/338 84/1018	
+93	167	4.5/19	apico-palatal	tap +	369	2228	1	单形			
+93	167	6.1/19	prepalatal	tap +	960	2090	1	单形		#2090 84/355	
+93	167	3.1/20	alveolar	flap +	612	598	1	单形 · 跨页复列		#598 72/748 72/2594 72/411 84/654 84/760 84/1030	
+93	167	3.5/20	velarized alveolar	flap +	613	2237	1	单形			
+93	167	3.6/20	uvularized alveolar	flap +	614	2238	1	单形			
+93	167	4.1/20	apico-postalveolar	flap +	365	1051	1	单形		#1051 84/681 88/1552	
+93	167	4.5/20	apico-palatal	flap +	368	2094	1	单形		#2094 84/701 84/1042	
+93	167	3.1/21	alveolar	lateral +	188	287	1	单形 · 跨页复列		#287 71/618 71/882 71/892 82/3247 84/1594 86/1607 86/2338 86/2359 86/2382 86/2397 87/862 87/897 87/2089 87/2424 88/2252 88/2267 89/2239 90/1112 90/1319 90/1567 90/1619 90/1776 90/1803 90/1936 90/1979 90/2033 90/2083 90/2232	
+93	167	3.2/21	alveolar rounded	lateral +	237	2110	1	单形		#2110 84/1739 84/2129	
+93	167	3.5/21	velarized alveolar	lateral +	288	481	1	单形		#481 82/3250 84/1764 84/3129 88/2490 88/2505 90/1686	
+93	167	3.6/21	uvularized alveolar	lateral +	316	2227	1	单形			
+93	167	4.1/21	apico-postalveolar	lateral +	372	938	1	单形		#938 84/1860 88/2301 88/2326	
+93	167	4.2/21	apico-postalveolar rounded	lateral +	411	2116	1	单形		#2116 84/2135	
+93	167	4.3/21	velarized apico-postalveolar	lateral +	453	2111	1	单形		#2111 84/1896	
+93	167	4.5/21	apico-palatal	lateral +	529	2112	1	单形		#2112 84/1917	
+93	167	4.6/21	apico-palatal rounded	lateral +	555	2117	1	单形		#2117 84/2138	
+93	167	5.1/21	postalveo-palatal	lateral +	904	2113	1	单形		#2113 84/1994	
+93	167	6.1/21	prepalatal	lateral +	920	1003	1	单形		#1003 84/1934 86/3394	
+93	167	7.1/21	palatal	lateral +	947	652	1	单形		#652 71/633 71/886 82/3253 84/2010 88/2345 88/2369 88/2402 89/2011 89/2157 89/2242	
+93	167	3.1/22	alveolar	lateral constrictive −	189	931	1	单形 · 跨页复列		#931 71/875 71/895 78/1592 84/2347 87/1898 87/1921 87/2043 87/2066 87/2119	
+93	167	3.5/22	velarized alveolar	lateral constrictive −	192	2148	1	单形		#2148 87/2156	
+93	167	4.1/22	apico-postalveolar	lateral constrictive −	373	1864	1	单形		#1864 78/1646 84/2438	
+93	167	5.1/22	postalveo-palatal	lateral constrictive −	966	1868	1	单形		#1868 78/1705 84/2531	
+93	167	6.1/22	prepalatal	lateral constrictive −	962	1866	1	单形		#1866 78/1665 84/2458 87/2150	
+93	167	7.1/22	palatal	lateral constrictive −	956	1870	1	单形		#1870 78/1724 84/2550 87/2153	
+93	167	3.1/23	alveolar	lateral constrictive +	190	1000	1	单形 · 跨页复列		#1000 71/878 71/898 78/1595 84/2350 87/1924 87/2046 87/2089	
+93	167	3.5/23	velarized alveolar	lateral constrictive +	193	2220	1	单形			
+93	167	4.1/23	apico-postalveolar	lateral constrictive +	375	1865	1	单形		#1865 78/1649 84/2441	
+93	167	5.1/23	postalveo-palatal	lateral constrictive +	968	1869	1	单形		#1869 78/1708 84/2534	
+93	167	6.1/23	prepalatal	lateral constrictive +	964	1867	1	单形		#1867 78/1667 84/2461	
+93	167	7.1/23	palatal	lateral constrictive +	958	1871	1	单形		#1871 78/1727 84/2553	
+93	167	3.1/24	alveolar	unilateral +	194	602	1	单形 · 跨页复列		#602 71/880 71/893 84/2196	
+93	167	3.4/24	alveo-prevelar	unilateral +	260	2120	1	单形		#2120 84/2223	
+93	167	3.5/24	velarized alveolar	unilateral +	290	2121	1	单形		#2121 84/2251	
+93	167	3.6/24	uvularized alveolar	unilateral +	592	2235	1	单形			
+93	167	5.1/24	postalveo-palatal	unilateral +	196	2221	1	单形			
+93	167	6.1/24	prepalatal	unilateral +	197	2222	1	单形			
+93	167	7.1/24	palatal	unilateral +	970	2242	1	单形			
+93	167	3.1/25	alveolar	semilateral +	198	2126	1	单形 · 跨页复列		#2126 85/55	
+93	167	3.5/25	velarized alveolar	semilateral +	199	680	1	单形		#680 84/2726 84/2796	
+93	167	4.1/25	apico-postalveolar	semilateral +	200	2223	1	单形			
+93	167	6.1/25	prepalatal	semilateral +	972	2244	1	单形			
+93	167	7.1/25	palatal	semilateral +	971	2243	1	单形			
+93	167	3.1/26	alveolar	lateral tap +	186	601	1	单形 · 跨页复列		#601 84/567 90/1098	
+93	167	4.1/26	apico-postalveolar	lateral tap +	370	1024	1	单形		#1024 84/592	
+93	167	4.5/26	apico-palatal	lateral tap +	527	2092	1	单形		#2092 84/612	
+94	168	7.2/1	palatal rounded	semi-nasal +	334	2216	1	单形 · 跨页复列			
+94	168	7.3/1	uvularized palatal	semi-nasal +	335	2271	1	单形			
+94	168	7.4/1	postpalatal	semi-nasal +	336	2272	1	单形			
+94	168	8.1/1	prevelar	semi-nasal +	337	2273	1	单形			
+94	168	8.4/1	provelar	semi-nasal +	332	2269	1	单形			
+94	168	8.5/1	provelar rounded	semi-nasal +	333	2270	1	单形			
+94	168	9.1/1	velar	semi-nasal +	338	1674	1	单形		#1674 74/840	
+94	168	9.2/1	velar rounded	semi-nasal +	340	2274	1	单形			
+94	168	9.3/1	velar–bilabial	semi-nasal +	341	2275	1	单形			
+94	168	9.4/1	labiodentalized velar	semi-nasal +	342	2276	1	单形			
+94	168	9.5/1	velar–dental/alveolar	semi-nasal +	343	2277	1	单形			
+94	168	10.1/1	uvular	semi-nasal +	344	2278	1	单形			
+94	168	10.2/1	uvular rounded	semi-nasal +	345	2279	1	单形			
+94	168	10.3/1	pharyngealized uvular	semi-nasal +	346	2280	1	单形			
+94	168	10.4/1	pharyngealized uvular rounded	semi-nasal +	347	2281	1	单形			
+94	168	7.2/2	palatal rounded	nasal +	287	1664	1	单形 · 跨页复列		#1664 73/3168	
+94	168	7.3/2	uvularized palatal	nasal +	325	2263	1	单形			
+94	168	7.4/2	postpalatal	nasal +	276	1666	1	单形		#1666 74/152	
+94	168	8.1/2	prevelar	nasal +	304	1667	1	单形		#1667 74/289	
+94	168	8.4/2	provelar	nasal +	306	2259	1	单形			
+94	168	8.5/2	provelar rounded	nasal +	307	2260	1	单形			
+94	168	9.1/2	velar	nasal +	735	388	1	单形		#388 71/663 74/256 74/324 85/2478 85/2487 85/2849 85/2980 86/2220 87/163 90/1619 90/1650	
+94	168	9.2/2	velar rounded	nasal +	758	1669	1	单形		#1669 74/420	
+94	168	9.3/2	velar–bilabial	nasal +	374	781	1	单形		#781 73/2151	
+94	168	9.4/2	labiodentalized velar	nasal +	737	1673	1	单形		#1673 74/579	
+94	168	9.5/2	velar–dental/alveolar	nasal +	348	2282	1	单形			
+94	168	10.1/2	uvular	nasal +	772	659	1	单形		#659 74/344 85/2520 85/2543 86/343	
+94	168	10.2/2	uvular rounded	nasal +	792	1670	1	单形		#1670 74/423	
+94	168	10.3/2	pharyngealized uvular	nasal +	809	2291	1	单形			
+94	168	10.4/2	pharyngealized uvular rounded	nasal +	819	2292	1	单形			
+94	168	7.2/3	palatal rounded	stop −	130	1734	1	单形 · 跨页复列		#1734 75/1738	
+94	168	7.3/3	uvularized palatal	stop −	298	2253	1	单形			
+94	168	7.4/3	postpalatal	stop −	277	1738	1	单形		#1738 75/1812	
+94	168	8.1/3	prevelar	stop −	308	1424	1	单形		#1424 75/2061	
+94	168	9.1/3	velar	stop −	738	183	1	单形		#183 71/658 75/2024 75/2091 79/2631 80/211 80/219 86/467 86/484 88/562 88/1074 88/1094 88/1118 88/1170 88/1191 88/1301 88/1339 88/2326	
+94	168	9.2/3	velar rounded	stop −	760	1742	1	单形		#1742 75/2116	
+94	168	9.3/3	velar–bilabial	stop −	375	782	1	单形		#782 75/2162	
+94	168	9.5/3	velar–dental/alveolar	stop −	349	2283	1	单形			
+94	168	10.1/3	uvular	stop −	773	698	1	单形		#698 75/2213 80/264 86/745 86/859 86/959	
+94	168	10.2/3	uvular rounded	stop −	793	1746	1	单形		#1746 75/2299	
+94	168	10.3/3	pharyngealized uvular	stop −	810	1744	1	单形		#1744 75/2246	
+94	168	10.4/3	pharyngealized uvular rounded	stop −	821	1748	1	单形		#1748 75/2340	
+94	168	11.2/3	pharyngeal	stop −	627	956	1	单形		#956 75/2387	
+94	168	7.2/4	palatal rounded	stop +	132	1735	1	单形 · 跨页复列		#1735 75/1741	
+94	168	7.3/4	uvularized palatal	stop +	299	2254	1	单形			
+94	168	7.4/4	postpalatal	stop +	278	1739	1	单形		#1739 75/1814	
+94	168	8.1/4	prevelar	stop +	310	632	1	单形		#632 75/2064	
+94	168	9.1/4	velar	stop +	739	276	1	单形		#276 71/660 75/2027 75/2094 79/2634 80/215 80/223 85/2820 86/470 86/484 86/623 86/699 89/2191	
+94	168	9.2/4	velar rounded	stop +	761	1743	1	单形		#1743 75/2119	
+94	168	9.3/4	velar–bilabial	stop +	376	783	1	单形		#783 75/2165	
+94	168	9.5/4	velar–dental/alveolar	stop +	351	2284	1	单形			
+94	168	10.1/4	uvular	stop +	775	657	1	单形		#657 75/2216 80/268 86/936	
+94	168	10.2/4	uvular rounded	stop +	795	1747	1	单形		#1747 75/2302	
+94	168	10.3/4	pharyngealized uvular	stop +	812	1745	1	单形		#1745 75/2249	
+94	168	10.4/4	pharyngealized uvular rounded	stop +	823	1749	1	单形		#1749 75/2343	
+94	168	11.2/4	pharyngeal	stop +	629	1075	1	单形		#1075 75/2390	
+94	168	12.1/3–4	laryngeal	stop (spans −/+)	732	480	1	跨行		#480 75/2597 86/1527 86/1607 87/1123 87/1336 88/848 88/2643	
+94	168	12.2/3–4	laryngeal rounded	stop (spans −/+)	734	1750	1	跨行		#1750 75/2627	
+94	168	7.2/5	palatal rounded	stop-strictive −	289	1959	1	单形 · 跨页复列		#1959 81/153	
+94	168	7.3/5	uvularized palatal	stop-strictive −	328	2265	1	单形			
+94	168	7.4/5	postpalatal	stop-strictive −	279	2249	1	单形			
+94	168	8.1/5	prevelar	stop-strictive −	312	1963	1	单形		#1963 81/201	
+94	168	9.1/5	velar	stop-strictive −	740	1898	1	单形		#1898 79/2916 81/230 81/258	
+94	168	9.2/5	velar rounded	stop-strictive −	762	1965	1	单形		#1965 81/285	
+94	168	10.1/5	uvular	stop-strictive −	776	1908	1	单形		#1908 80/93 81/301	
+94	168	10.2/5	uvular rounded	stop-strictive −	796	1967	1	单形		#1967 81/330	
+94	168	10.3/5	pharyngealized uvular	stop-strictive −	538	1969	1	单形		#1969 81/361	
+94	168	10.4/5	pharyngealized uvular rounded	stop-strictive −	569	1971	1	单形		#1971 81/403	
+94	168	7.2/6	palatal rounded	stop-strictive +	290	1960	1	单形 · 跨页复列		#1960 81/156	
+94	168	7.3/6	uvularized palatal	stop-strictive +	329	2266	1	单形			
+94	168	7.4/6	postpalatal	stop-strictive +	330	2267	1	单形			
+94	168	8.1/6	prevelar	stop-strictive +	314	1964	1	单形		#1964 81/204	
+94	168	9.1/6	velar	stop-strictive +	741	1899	1	单形		#1899 79/2919 81/233 81/261	
+94	168	9.2/6	velar rounded	stop-strictive +	763	1966	1	单形		#1966 81/288	
+94	168	10.1/6	uvular	stop-strictive +	778	1909	1	单形		#1909 80/96 81/304	
+94	168	10.2/6	uvular rounded	stop-strictive +	798	1968	1	单形		#1968 81/333	
+94	168	10.3/6	pharyngealized uvular	stop-strictive +	539	1970	1	单形		#1970 81/364	
+94	168	10.4/6	pharyngealized uvular rounded	stop-strictive +	570	1972	1	单形		#1972 81/406	
+94	168	7.2/9	palatal rounded	constrictive −	292	1819	1	单形 · 跨页复列		#1819 77/2122	
+94	168	7.3/9	uvularized palatal	constrictive −	300	2255	1	单形			
+94	168	7.4/9	postpalatal	constrictive −	280	1823	1	单形		#1823 77/2432	
+94	168	8.1/9	prevelar	constrictive −	316	1825	1	单形		#1825 77/2767	
+94	168	9.1/9	velar	constrictive −	743	199	1	单形		#199 71/665 71/870 77/2506 77/2797 87/23 87/56 87/233 87/258 87/366	
+94	168	9.2/9	velar rounded	constrictive −	765	1786	1	单形		#1786 77/325 77/2533	
+94	168	10.1/9	uvular	constrictive −	779	939	1	单形		#939 77/2819 78/1361 80/219 80/264 87/105 87/137 87/245 87/376 87/462	
+94	168	10.2/9	uvular rounded	constrictive −	800	1827	1	单形		#1827 77/2847 78/1367	
+94	168	10.3/9	pharyngealized uvular	constrictive −	813	1828	1	单形		#1828 77/2878 78/1373	
+94	168	10.4/9	pharyngealized uvular rounded	constrictive −	825	1830	1	单形		#1830 77/2921	
+94	168	11.1/9	prepharyngeal	constrictive −	603	954	1	单形		#954 77/2956	
+94	168	11.2/9	pharyngeal	constrictive −	631	940	1	单形		#940 77/2976 78/1379 87/591 87/615	
+94	168	11.3/9	pharyngeal rounded	constrictive −	653	1832	1	单形		#1832 77/3008	
+94	168	12.1/9	laryngeal	constrictive −	683	707	1	单形		#707 77/3036	
+94	168	12.2/9	laryngeal rounded	constrictive −	703	1834	1	单形		#1834 77/3066	
+94	168	7.2/10	palatal rounded	constrictive +	293	1820	1	单形 · 跨页复列		#1820 77/2125	
+94	168	7.3/10	uvularized palatal	constrictive +	301	2256	1	单形			
+94	168	7.4/10	postpalatal	constrictive +	746	1824	1	单形		#1824 77/2435	
+94	168	8.1/10	prevelar	constrictive +	318	1826	1	单形		#1826 77/2770	
+94	168	9.1/10	velar	constrictive +	744	653	1	单形		#653 71/873 77/2509 77/2800 87/26 87/83 87/248 87/369	
+94	168	9.2/10	velar rounded	constrictive +	766	1430	1	单形		#1430 77/328 77/2535	
+94	168	10.1/10	uvular	constrictive +	780	664	1	单形		#664 77/2822 78/1364 80/223 80/268 87/108 87/163 87/236 87/265 87/379 87/467 88/1301 89/2770	
+94	168	10.2/10	uvular rounded	constrictive +	801	1431	1	单形		#1431 77/2850 78/1370	
+94	168	10.3/10	pharyngealized uvular	constrictive +	815	1829	1	单形		#1829 77/2881 78/1376	
+94	168	10.4/10	pharyngealized uvular rounded	constrictive +	827	1831	1	单形		#1831 77/2924	
+94	168	11.1/10	prepharyngeal	constrictive +	605	1080	1	单形		#1080 77/2959	
+94	168	11.2/10	pharyngeal	constrictive +	632	1076	1	单形		#1076 77/2979 78/1381	
+94	168	11.3/10	pharyngeal rounded	constrictive +	655	1833	1	单形		#1833 77/3011	
+94	168	12.1/10	laryngeal	constrictive +	685	708	1	单形		#708 77/3039	
+94	168	12.2/10	laryngeal rounded	constrictive +	705	1835	1	单形		#1835 77/3069	
+94	168	7.2/13	palatal rounded	approximant −	294	1049	1	单形 · 跨页复列	7.5/13	#1049 81/2975	
+94	168	7.3/13	uvularized palatal	approximant −	302	2257	1	单形			
+94	168	7.4/13	postpalatal	approximant −	323	2261	1	单形			
+94	168	7.5/13	postpalatal rounded	approximant −	322	1049	1	单形	7.2/13	#1049 81/2975	
+94	168	8.1/13	prevelar	approximant −	320	2054	1	单形		#2054 82/63	
+94	168	8.2/13	prevelar rounded	approximant −	207	2056	1	单形		#2056 82/92	
+94	168	8.4/13	provelar	approximant −	750	2289	1	单形			
+94	168	8.5/13	provelar rounded	approximant −	749	2288	1	单形			
+94	168	9.1/13	velar	approximant −	747	1050	1	单形		#1050 82/107	
+94	168	9.2/13	velar rounded	approximant −	767	1002	1	单形		#1002 82/132	
+94	168	10.1/13	uvular	approximant −	782	1073	1	单形		#1073 82/1033 88/1339	
+94	168	10.2/13	uvular rounded	approximant −	802	2060	1	单形		#2060 82/1061	
+94	168	10.3/13	pharyngealized uvular	approximant −	816	2062	1	单形		#2062 82/1091	
+94	168	10.4/13	pharyngealized uvular rounded	approximant −	828	2063	1	单形		#2063 82/1134	
+94	168	11.1/13	prepharyngeal	approximant −	607	669	1	单形		#669 82/1158	
+94	168	11.2/13	pharyngeal	approximant −	633	1077	1	单形		#1077 82/1178	
+94	168	11.3/13	pharyngeal rounded	approximant −	657	2065	1	单形		#2065 82/1210	
+94	168	12.1/13	laryngeal	approximant −	687	153	1	单形		#153 82/1255 82/1457 86/484 86/1117 87/679 87/1415 87/1426 87/1444 88/2326 90/1567 90/1592	
+94	168	12.2/13	laryngeal rounded	approximant −	707	2067	1	单形		#2067 82/1285	
+94	168	7.2/14	palatal rounded	approximant +	295 297	496 2247	1	并列 · 跨页复列		#496 81/2978	
+94	168	7.3/14	uvularized palatal	approximant +	303	2258	1	单形			
+94	168	7.4/14	postpalatal	approximant +	296 283	671 2250	1	并列			
+94	168	7.5/14	postpalatal rounded	approximant +	281 856	495 2297	1	并列		#495 69/2310 69/2426 82/299 82/419 82/482 88/195 88/363 88/532	
+94	168	8.1/14	prevelar	approximant +	324 284	2262 2251	1	并列			
+94	168	8.2/14	prevelar rounded	approximant +	209 285	2057 2252	1	并列		#2057 82/95	
+94	168	8.4/14	provelar	approximant +	770 857	493 2298	1	并列		#493 82/314 82/437 82/497 82/2392 88/143 88/366 88/562	
+94	168	8.5/14	provelar rounded	approximant +	769 858	2059 2299	1	并列		#2059 82/338	
+94	168	9.1/14	velar	approximant +	751 859	1583 2300	1	并列		#1583 82/110 84/2682	
+94	168	9.2/14	velar rounded	approximant +	768 860	171 2301	1	并列		#171 71/729 82/135 88/198 88/369 88/509 89/1331 90/1686 90/1715	
+94	168	10.1/14	uvular	approximant +	784	665	1	单形		#665 82/1036 89/2773	
+94	168	10.2/14	uvular rounded	approximant +	803	2061	1	单形		#2061 82/1063	
+94	168	10.3/14	pharyngealized uvular	approximant +	817	666	1	单形		#666 82/1094	
+94	168	10.4/14	pharyngealized uvular rounded	approximant +	830	2064	1	单形		#2064 82/1137	
+94	168	11.1/14	prepharyngeal	approximant +	608	941	1	单形		#941 82/1161 87/674 87/1085 87/1339	
+94	168	11.2/14	pharyngeal	approximant +	635	955	1	单形		#955 82/1181 87/897 87/1212	
+94	168	11.3/14	pharyngeal rounded	approximant +	659	2066	1	单形		#2066 82/1213	
+94	168	12.1/14	laryngeal	approximant +	688	437	1	单形		#437 82/1258 82/1460 87/682 87/1418 87/1444	
+94	168	12.2/14	laryngeal rounded	approximant +	709	2068	1	单形		#2068 82/1288	
+94	168	8.3/15	postalveolar prevelar rounded	lateralized approximant +	326	634	1	单形		#634 83/1293 83/1684 88/78 88/1628 88/1774 88/1976 89/2780 90/1592 90/1650 90/1715 90/1785	
+94	168	9.6/15	uvulo-postalveolarized velar rounded	lateralized approximant +	832	1016	1	单形		#1016 83/1339 83/1687	
+94	168	10.1/16	uvular	trill +	786	614	1	单形		#614 83/2383 84/1006 88/908 88/963 88/976 89/2767 89/2849	
+94	168	10.2/16	uvular rounded	trill +	805	2085	1	单形		#2085 83/2454	
+94	168	8.1/17	prevelar	constrictive trill −	854	2295	1	单形			
+94	168	9.1/17	velar	constrictive trill −	852	2293	1	单形			
+94	168	10.1/17	uvular	constrictive trill −	787	1854	1	单形		#1854 78/1248 83/2880	
+94	168	10.2/17	uvular rounded	constrictive trill −	806	1856	1	单形		#1856 78/1275 83/2886	
+94	168	10.3/17	pharyngealized uvular	constrictive trill −	540	1858	1	单形		#1858 78/1305 83/2892	
+94	168	11.2/17	pharyngeal	constrictive trill −	636	1860	1	单形		#1860 78/1325 83/2898	
+94	168	8.1/18	prevelar	constrictive trill +	855	2296	1	单形			
+94	168	9.1/18	velar	constrictive trill +	853	2294	1	单形			
+94	168	10.1/18	uvular	constrictive trill +	789	1855	1	单形		#1855 78/1251 83/2883	
+94	168	10.2/18	uvular rounded	constrictive trill +	808	1857	1	单形		#1857 78/1278 83/2889	
+94	168	10.3/18	pharyngealized uvular	constrictive trill +	542	1859	1	单形		#1859 78/1308 83/2895	
+94	168	11.2/18	pharyngeal	constrictive trill +	637	1861	1	单形		#1861 78/1328 83/2901	
+94	168	10.1/19	uvular	tap +	791	1014	1	单形		#1014 84/371 84/1024	
+94	168	8.1/21	prevelar	lateral +	327	2264	1	单形			
+94	168	9.1/21	velar	lateral +	752	1001	1	单形		#1001 84/2022 84/2869 88/2530 88/2643 89/1969 89/2540	
+94	168	9.2/21	velar rounded	lateral +	454	2119	1	单形		#2119 84/2144	
+94	168	9.5/21	velar–dental/alveolar	lateral +	754	2290	1	单形			
+94	168	10.1/21	uvular	lateral +	507	658	1	单形		#658 84/2035 88/2423 88/2569	
+94	168	9.1/22	velar	lateral constrictive −	755	1872	1	单形		#1872 78/1739 84/2565	
+94	168	10.1/22	uvular	lateral constrictive −	508	1874	1	单形		#1874 78/1755 84/2582	
+94	168	9.1/23	velar	lateral constrictive +	756	1873	1	单形		#1873 78/1742 84/2568 89/2482	
+94	168	10.1/23	uvular	lateral constrictive +	509	1875	1	单形		#1875 78/1758 84/2585	
+94	168	8.1/25	prevelar	semilateral +	197	2124	1	单形		#2124 84/2711	
+94	168	9.1/25	velar	semilateral +	442	2285	1	单形			
+94	168	9.2/25	velar rounded	semilateral +	331	2268	1	单形			
+94	168	10.1/25	uvular	semilateral +	444	2287	1	单形			
+94	168	10.2/25	uvular rounded	semilateral +	443	2286	1	单形			

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SimonCani NPT　@@TITLE@@</title>
+<style>
+@font-face{font-family:NPT;src:url(data:font/otf;base64,@@FONT@@) format('opentype')}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1220px;padding:30px 22px;background:#f4f5ef;color:#193733;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+a{color:#006354;text-decoration-thickness:1px;text-underline-offset:4px}
+p{color:#4d6460;margin:10px 0}h1,h2{line-height:1.4;margin:10px 0}h2{font-size:20px}small{font:600 15px system-ui}
+nav{display:flex;position:sticky;top:0;gap:12px;background:#193733;padding:14px;margin:26px 0 12px;align-items:center;flex-wrap:wrap;color:white}
+select,input,button{padding:7px;border-radius:3px;border:0;color:#193733;background:white;font:inherit;max-width:100%}
+input{flex:1}button{cursor:pointer}output{min-width:76px}article:not([hidden]){display:grid;gap:24px;grid-template-columns:1fr 1.25fr 1.15fr;background:white;padding:24px;margin:12px 0;border-left:5px solid #acd2bd;scroll-margin-top:100px}
+article[data-status="待核"]{border-left-color:#b24623}article[data-status="另写"]{border-left-color:#bf9b4a}
+article[data-status="待核"] b{color:#a84120}b{color:#006354;font-size:14px}
+img{width:100%;display:block;max-width:355px;margin:10px 0}img.list{max-height:54px;object-fit:contain;object-position:left center}
+.sample{display:grid;grid-template-columns:55px minmax(85px,1fr) minmax(130px,1.3fr);align-items:center;border-top:1px solid #dae6df;min-height:67px}
+.sample a{font-size:14px}.sample.wide{grid-template-columns:55px 1fr}.wide code{grid-column:2}.wide .font{font-size:32px}.font{font:39px/1.5 NPT;color:#006354;white-space:pre}code{font:14px/1.5 Consolas,monospace;color:#4d6460}
+@media(max-width:1050px){article:not([hidden]){grid-template-columns:1fr 1fr}.place{grid-column:1/-1}nav{position:static}}
+@media(max-width:736px){body{padding:16px 10px}article:not([hidden]){grid-template-columns:1fr;padding:13px;gap:14px}h1{font-size:25px}.sample{grid-template-columns:51px 1fr 1.4fr}.font{font-size:36px}code{font-size:12px}}
+</style>
+@@HEADER@@
+<nav><select id="section" aria-label="小节"><option value="">全部小节</option>@@SECTIONS@@</select>
+<select id="status" aria-label="对照结果"><option value="">全部结果</option><option value="待核">待复核</option><option value="另写">与另写相同</option><option value="主符号">主符号相同</option>@@OPTIONS@@</select>
+<input id="q" type="search" aria-label="搜索" placeholder="搜部位、字形号或码位"><button id="reset">重置</button><output id="count"></output></nav>
+<main>@@CARDS@@</main>
+<script>
+const el=id=>document.getElementById(id),section=el('section'),state=el('status'),q=el('q');
+const rows=Array.from(document.querySelectorAll('article'));
+const strings=rows.map(r=>r.textContent.toLowerCase());
+function apply(){
+ const key=q.value.trim().toLowerCase();let total=0;
+ rows.forEach((r,i)=>{
+   const hit=/^#\d+$/.test(key)?(strings[i].match(/#\d+/g)||[]).includes(key):strings[i].includes(key);
+   r.hidden=!hit||(!!section.value&&section.value!==r.dataset.sec)||(!!state.value&&state.value!==r.dataset.status);
+   if(!r.hidden)total++;
+ });
+ el('count').textContent=total+' / '+rows.length;
+}
+for(const x of [section,state,q])x.oninput=apply;
+el('reset').onclick=()=>{q.value=state.value=section.value='';apply()};
+apply();
+</script></html>

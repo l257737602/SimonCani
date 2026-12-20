@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SimonCani NPT　新增 93 形的 171 处原页</title>
+<style>
+@font-face{font-family:NPT;src:url(data:font/otf;base64,@@FONT@@) format("opentype")}
+*{box-sizing:border-box}
+body{max-width:1210px;margin:auto;padding:26px;color:#193733;background:#f4f5ef;font:16px/1.65 "Microsoft YaHei",sans-serif}
+h1{font-size:clamp(23px,4vw,33px);margin:18px 0 4px;letter-spacing:.02em}
+header p{margin:0 0 15px}header a{margin-right:18px;white-space:nowrap}
+a{color:#006354;text-underline-offset:.18em}
+small,code,header p{color:#48635d}code{font-size:15px}
+nav{position:sticky;top:0;background:#f4f5ef;padding:12px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #c3d4cd}
+button,input,select{font:inherit;border:1px solid #abc2b9;border-radius:5px;padding:5px 10px;background:white;color:inherit}
+input{width:270px;max-width:100%}
+button{cursor:pointer}#same{background:#006354;color:white}
+button:hover{border-color:#006354}output{margin-left:auto;color:#006354}
+article{display:grid;grid-template-columns:212px minmax(270px,440px) 1fr;gap:24px;align-items:center;background:white;margin:9px 0;padding:16px;scroll-margin-top:110px}
+article[hidden]{display:none}article:target{outline:2px solid #a84120}
+.address{display:flex;align-items:center;gap:12px}
+.ink{font:66px/1.65 NPT;color:#006354;width:100px;text-align:center;user-select:all}
+.subset{overflow-wrap:anywhere;font:13px/1.5 Consolas,monospace;color:#627b74}
+strong{color:#a84120}img{display:block;width:100%;height:auto}
+@media(max-width:900px){article{grid-template-columns:200px 1fr;gap:12px}article>div:last-child{grid-column:1/-1}nav{position:static}body{padding:12px}}
+@media(max-width:590px){article{display:block}output{margin:0}.address{justify-content:center}.photo{margin:0 0 12px}}
+</style>
+<header>
+<a href="chapter-refs.html">全书章号</a><a href="reading.html">逐处核对</a><a href="review.html">全书索引</a><a href="finish-vowels.png">第 8 章对照图</a><a href="finish-other.png">其余字形对照图</a>
+<h1>补入主版的 93 形与 171 处原页</h1>
+<p>绿色为 SimonCani NPT 0.180 的可复制原形码，橙色三角指向原页。页码按 PDF 页序，斜线后为绘制序号。<br>
+试试筛选「同样提取为 í」，比较不同字体对象在 0xED 上的印形。原形码仅供本项目排印。</p>
+</header>
+<nav>
+<button id="same">同样提取为 í</button>
+<select id="book" aria-label="来源文件"><option value="">四份 PDF</option><option value="0">FIRST　0–6 章</option><option value="1">MAIN　7–14 章</option><option value="2">22A　第 22 章上</option><option value="3">22B　第 22 章下</option></select>
+<input type="search" aria-label="检索字形与出处" id="find" placeholder="#1549、U+F060D、0xED 或说明">
+<button id="reset">重置</button><output id="count" aria-live="polite">93 形　171 处</output>
+</nav>
+<main>@@CARDS@@</main>
+<p id="none" hidden>没有符合的原页。可按重置查看全部。</p>
+<script>
+const el=id=>document.getElementById(id),rows=Array.from(document.querySelectorAll("article"));
+const indexed=rows.map(r=>r.textContent.toLowerCase()),book=el("book"),find=el("find");
+function filter(){
+  let hits=0,ids=new Set();
+  const raw=find.value.trim(),q=raw.toLowerCase();
+  rows.forEach((r,i)=>{
+    const d=r.dataset;
+    const hit=/^#\d+$/.test(raw)?raw==="#"+d.sid:Array.from(raw).length===1?raw===d.raw||raw.codePointAt(0)===0xf0000+Number(d.sid):indexed[i].includes(q);
+    r.hidden=!hit||!!(book.value&&book.value!==d.doc);
+    if(!r.hidden){hits++;ids.add(d.sid)}
+  });
+  el("count").textContent=ids.size+" 形　"+hits+" 处";
+  el("none").hidden=hits!==0;
+}
+function search(text){book.value="";find.value=text;filter()}
+el("same").onclick=()=>search("í");
+el("reset").onclick=()=>search("");
+book.onchange=find.oninput=filter;
+filter();
+</script></html>

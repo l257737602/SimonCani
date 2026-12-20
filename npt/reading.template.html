@@ -1,0 +1,103 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SimonCani · NPT 逐处核对</title>
+<style>
+@@STUDYCSS@@
+.font.abbrev{font-feature-settings:'dlig' 1}
+.font.study{font-family:Study;color:#915124}
+@font-face{font-family:NPT;src:url(data:font/otf;base64,@@FONT@@) format('opentype')}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1500px;padding:0 3vw 48px;background:#f5f6f0;color:#143632;font:15px/1.65 "Microsoft YaHei",sans-serif}
+h1{font-size:32px;line-height:1.25;margin-bottom:12px}a{color:#076553;text-underline-offset:3px}
+nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 0;background:#f5f6f0;position:sticky;top:0;z-index:1;border-bottom:1px solid #c7d6d0}
+button,input,select{border:1px solid #aabfb7;border-radius:5px;background:white;padding:8px 10px;font:inherit;color:inherit}
+button{cursor:pointer}button:hover,button:focus{background:#e3eeea}input{flex:1;min-width:190px}
+#issues{background:#963f1d;color:white;border-color:#963f1d}#count{font-weight:bold}
+table{border-collapse:collapse;width:100%;table-layout:fixed}th{text-align:left;font-size:14px;padding:12px}
+td{padding:16px 12px;vertical-align:middle;background:white;border-bottom:6px solid #f5f6f0;overflow-wrap:anywhere;font-size:14px}
+td:nth-child(2),td:last-child,th:nth-child(2),th:last-child{text-align:center}
+img{width:100%;max-width:440px;height:auto;display:block;margin:auto}
+code,.seq,.muted{color:#4c6562;font:13px/1.6 Consolas,monospace}code{display:block}
+.font{font:40px/1.6 NPT;font-kerning:normal;color:#006354}.tied{font-feature-settings:'liga' 0}.half{font-feature-settings:'ss01' 1}.phone{font-feature-settings:'ss02' 1}.dots{font-feature-settings:'ss03' 1}.graphs{font-feature-settings:'ss04' 1}.letter{font-feature-settings:'ss05' 1}
+.tag{white-space:nowrap;display:inline-block;margin:0 8px 5px 0;padding:1px 6px;background:#e2eeeb;border-radius:4px;color:#075747;font-size:13px}
+.warn{background:#f9e1d2;color:#8e3816}.book{background:#eaedf6;color:#3f517a}
+
+.font.stacked{font-feature-settings:'ss06' 1}.font.spoken{font-feature-settings:'ss07' 1}.font.reduced{font-feature-settings:'ss08' 1}
+.font.fixed{color:#654e38;font-size:34px}
+.copy{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin:6px auto}
+.copy button{padding:4px 7px;font-size:13px;color:#fff;background:#096657}
+.copy button+button{background:#e1eee9;color:#074438}
+.copy button:hover{background:#18423a;color:white}summary{cursor:pointer;color:#43625d;font-size:13px}
+#feedback{position:fixed;z-index:2;bottom:24px;left:50%;transform:translateX(-50%);background:#163e38;color:white;padding:12px 22px;border-radius:8px}
+#feedback:empty{display:none}tr:target td{background:#fff4da}tr{scroll-margin-top:130px}p{max-width:1100px;margin:6px 0}#empty{margin:25px auto;text-align:center}
+@media(max-width:860px){nav{position:static}thead{display:none}table,tbody{display:block}tr:not([hidden]){display:grid;grid-template-columns:1fr 1fr;background:white;margin-top:12px}td{border:0;padding:10px}td:first-child,td:nth-child(2){grid-column:1/-1}td:first-child br{display:none}td:first-child>*{margin-right:10px}}
+</style>
+<h1>SimonCani　原页逐处核对</h1>
+<p>第 7–14 章　/　0.180　 ·　<a href="romance.html">§7.32 双向对照表</a>　 ·　<a href="scope.html">799 形核查</a>　 ·　<a href="contrasts-740.png">§7.40 十八组辨形</a>　 ·　<a href="chapter-refs.html">全书 90 处章号</a>　 ·　<a href="finished.html">新增 93 形的 171 处原页</a>　 ·　<a href="chapter7.png">四处图文分歧</a>　 ·　<a href="half-rounded.png">半圆唇校样</a>　 ·　<a href="vowel-dots.png">第 8 章上点和下点</a>　 ·　<a href="chapter9.png">新增辅音校样</a>　 ·　<a href="nasals.png">鼻音图文对照</a>　 ·　<a href="stops.html">塞音与塞擦音全部 192 组</a>　 ·　<a href="stops.png">12 组差异</a>　 ·　<a href="stop-forms.png">新增 63 形</a>　 ·　<a href="details.html">§10.5–8 全部 351 项</a>　 ·　<a href="series-1.png">补字校样 1</a>　 ·　<a href="series-2.png">补字校样 2</a>　 ·　<a href="series-3.png">附录补字</a>　 ·　<a href="series-4.png">标题及附标</a>　 ·　<a href="phonics.png">第 11–14 章补字</a>　 ·　<a href="chapter-signs.png">章号与复制值</a>　 ·　<a href="review.html">回到全书字形索引</a></p>
+<p>红色三角标出此处的印形。图下依次为字形编号、字体对象号、原始字节。点击页码可打开 MAIN 原书，点击序号可定位本行。</p>
+<p><a href="inputs.html">244 条输入与 Word 校样</a>保留原页和按坐标复排的图像。绿色样字显示输入效果，棕色样字可直接复制到使用 SimonCani NPT 的文档中。</p>
+<p>§8.29 写 42 个过渡符号。图 8.12 和图 8.15 中排各有 43 处，按格列出供复核。</p>
+<p>「详表待核」列出 §10.5–8 正文与配图的 11 组差异。检索「图文待核」可查看 6 组尚未对应的塞音和塞擦音。图 10.1 以列号/行序定位。「同形查表」仅表示轮廓相同。第 9 章起印刷页码和前章有重叠，请以 PDF 页序和绘制序号回查。ss02 为可选的辅音附标排法。ss03 将 15 个半塞音专用字形排成纵向双点形。ss04 仅将 a–z 换为原书的斜体小写。ss05 用于 §7.40 右侧的 7 种字母异体。</p>
+<p>右栏用内嵌字体试排。原校样版的 93 种专有字形均可在主测试版试排。附标若需底字，另加 o 示范。项目码和原形码供本项目使用。分歧项按正文示范，复制前请核对原图。</p>
+<nav><button id="pending">本批输入</button><button id="alphabets">§7.40 辨形</button><button id="chapters">章号 Ch</button><button id="cedilla">后四章的 Ç</button><button id="cells">发声图例</button><button id="generic">类别符号</button><button id="clicks">搭嘴音</button><button id="principal">33 个主调</button><button id="tunes">语调</button><button id="para">副语音</button><button id="issues">图 7.1 分歧</button><button id="between">图 8.12 计数</button><button id="variants">辅音异读</button><button id="phones">辅音附标</button><button id="chart">图 10.1</button><button id="nasals">鼻音图文差异</button><button id="stops">塞音及塞擦音差异</button><button id="dots">半塞音双点</button><button id="detail">详表待核</button><button id="appendix">第 10 章附录</button><button id="signs">标题及附标</button><select id="section" aria-label="图号或小节"><option value="">全部图表及小节</option></select>
+<select id="category" aria-label="记录类型"><option value="">全部类型</option></select>
+<input type="search" id="query" aria-label="检索" placeholder="如 #919、U+1DC5、鼻化、半高">
+<button id="reset">重置</button><span id="count">@@TOTAL@@ 条</span></nav>
+<table><colgroup><col style="width:15%"><col style="width:37%"><col style="width:28%"><col style="width:20%"></colgroup>
+<thead><tr><th>出处与序号</th><th>原页实图</th><th>此处的读法</th><th>试排与输入码</th></tr></thead>
+<tbody>@@ROWS@@</tbody></table><p id="empty" hidden>没有匹配记录。可按重置返回全部记录。</p>
+<div id="feedback" role="status" aria-live="polite"></div>
+<script>
+const el=id=>document.getElementById(id);
+const spelling=s=>s.split(" ").map(x=>String.fromCodePoint(parseInt(x.slice(2),16))).join("");
+async function copyInput(button){
+  const value=spelling(button.dataset.code);
+  let success=false;
+  try{await navigator.clipboard.writeText(value);success=true}catch{
+    const field=document.createElement("textarea");
+    field.value=value;field.style.position="fixed";field.style.top="0";document.body.appendChild(field);
+    field.select();
+    try{success=document.execCommand("copy")}catch{}finally{field.remove()}
+  }
+  const msg=el("feedback");
+  msg.textContent=success?"已复制，请在文档中选用 SimonCani NPT":"剪贴板受限，请选择样字手动复制";
+  clearTimeout(copyInput.timer);copyInput.timer=setTimeout(()=>{msg.textContent=""},2800);
+}
+document.onclick=e=>{if(e.target.dataset?.code)copyInput(e.target)};
+const rows=Array.from(document.querySelectorAll("tbody tr"));
+const section=el("section"),category=el("category"),query=el("query");
+for(const [field,box] of [["ref",section],["kind",category]]){
+  for(const value of new Set(rows.map(r=>r.dataset[field]))) box.add(new Option(value,value));
+}
+const index=rows.map(r=>r.textContent.toLowerCase());
+function filter(){
+  const q=query.value.trim().toLowerCase();
+  let n=0;
+  rows.forEach((r,i)=>{
+    const hit=/^#\d+$/.test(q)?r.dataset.shapes.split(" ").includes(q):index[i].includes(q);
+    r.hidden=!hit||!!(section.value&&section.value!==r.dataset.ref)||!!(category.value&&category.value!==r.dataset.kind);
+    if(!r.hidden)n++;
+  });
+  el("count").textContent=n+" / "+rows.length+" 条";el("empty").hidden=n!==0;
+}
+function reset(kind=""){category.value=kind;section.value="";query.value="";filter()}
+for(const x of [section,category,query])x.oninput=filter;
+el("reset").onclick=()=>reset();
+for(const [id,kind] of [["chapters","章号连字"],["cells","发声图例"],["generic","类别符号"],["clicks","搭嘴音"],["principal","主调"],["tunes","语调"],["para","副语音"]]){
+  el(id).onclick=()=>reset(kind);
+}
+el("cedilla").onclick=()=>{reset();query.value="此处提取为 Ç";filter()};
+el("variants").onclick=()=>reset("异读");
+el("phones").onclick=()=>{reset();query.value="ss02=1";filter()};
+el("nasals").onclick=()=>{reset();query.value="两处印形不同";filter()};
+el("stops").onclick=()=>{reset();query.value="图文异形";filter()};
+el("pending").onclick=()=>{reset();query.value="本批输入";filter()};
+el("alphabets").onclick=()=>{reset();section.value="§7.40";filter()};
+el("dots").onclick=()=>{reset();query.value="ss03=1";filter()};
+el("signs").onclick=()=>reset("排印对形");
+el("appendix").onclick=()=>{reset();query.value="10.9.";filter()};
+el("detail").onclick=()=>{reset();query.value="详表待核";filter()};
+el("chart").onclick=()=>{reset();section.value="10.1";filter()};
+el("issues").onclick=()=>reset("分歧");
+el("between").onclick=()=>{reset();section.value="8.12";filter()};
+filter();
+</script></html>

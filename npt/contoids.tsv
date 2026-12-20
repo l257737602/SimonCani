@@ -1,0 +1,604 @@
+﻿pdf_page	row	place_code	place	manner	paint_seq	slot_ids	shape_ids	display_codes	all_in_NPT	overprint_seq
+92	1	0.1	bilabial	semi-nasal +	65	5703	1684	U+AB3A	1	
+92	1	0.2	bilabial rounded	semi-nasal +	66	5704	2154	U+F086A	1	
+92	1	0.3	palatalized bilabial	semi-nasal +	67	5705	2155	U+F086B	1	
+92	1	0.4	uvularized bilabial	semi-nasal +	68	5706	2156	U+F086C	1	
+92	1	0.5	labial-apical	semi-nasal +	69	5707	2157	U+F086D	1	
+92	1	1.1	labiodental	semi-nasal +	80	5718	2168	U+E253	1	
+92	1	1.2	labiodental rounded	semi-nasal +	70	5708	2158	U+F086E	1	
+92	1	1.3	palatalized labiodental	semi-nasal +	71	5709	2159	U+F086F	1	
+92	1	1.4	uvularized labiodental	semi-nasal +	72	5710	2160	U+F0870	1	
+92	1	1.5	dental–bilabial	semi-nasal +	73	5711	2161	U+F0871	1	
+92	1	2.1	pre-dental	semi-nasal +	74	5712	2162	U+F0872	1	
+92	1	2.3	dental	semi-nasal +	75	5713	2163	U+E263	1	
+92	1	2.4	dental rounded	semi-nasal +	76	5714	2164	U+F0874	1	
+92	1	2.5	labiodentalized dental	semi-nasal +	77	5715	2165	U+F0875	1	
+92	1	2.6	uvularized dental	semi-nasal +	78	5716	2166	U+F0876	1	
+92	1	2.7	denti-alveolar	semi-nasal +	79	5717	2167	U+F0877	1	
+92	1	3.1	alveolar	semi-nasal +	922	5886	1685	U+E255	1	
+92	2	0.1	bilabial	nasal +	222	5741	279	U+006D	1	
+92	2	0.2	bilabial rounded	nasal +	270	5768	1635	U+F0663	1	
+92	2	0.3	palatalized bilabial	nasal +	223	5742	1640	U+E1E7	1	
+92	2	0.4	uvularized bilabial	nasal +	275	5773	1641	U+1D6F	1	
+92	2	0.5	labial-apical	nasal +	520	5835	1650	U+F0672	1	
+92	2	1.1	labiodental	nasal +	523	5838	926	U+0271	1	
+92	2	1.2	labiodental rounded	nasal +	367	5798	1646	U+E1F3	1	
+92	2	1.3	palatalized labiodental	nasal +	415	5820	1647	U+E1F5	1	
+92	2	1.4	uvularized labiodental	nasal +	417	5821	1648	U+E1F7	1	
+92	2	1.5	dental–bilabial	nasal +	418	5822	1654	U+E1F9	1	
+92	2	2.1	pre-dental	nasal +	420	5824	2178	U+F0882	1	
+92	2	2.3	dental	nasal +	979	5919	1645	U+E1FF	1	
+92	2	2.4	dental rounded	nasal +	1006	5932	2203	U+E201	1	
+92	2	2.5	labiodentalized dental	nasal +	421	5825	2179	U+F0883	1	
+92	2	2.6	uvularized dental	nasal +	1024	5946	2207	U+E203	1	
+92	2	2.7	denti-alveolar	nasal +	1032	5951	1651	U+E205	1	
+92	2	3.1	alveolar	nasal +	927	5887	270	U+006E	1	
+92	3	0.1	bilabial	stop −	224	5743	280	U+0070	1	
+92	3	0.2	bilabial rounded	stop −	271	5769	1636	U+E272	1	
+92	3	0.3	palatalized bilabial	stop −	273	5771	1707	U+E274	1	
+92	3	0.4	uvularized bilabial	stop −	285	5782	1709	U+F06AD	1	
+92	3	0.5	labial-apical	stop −	333	5790	1098	U+F044A	1	
+92	3	1.1	labiodental	stop −	521	5836	1910	U+E27A	1	
+92	3	1.5	dental–bilabial	stop −	472	5830	1711	U+F06AF	1	
+92	3	2.1	pre-dental	stop −	492	5833	1719	U+E288	1	
+92	3	2.3	dental	stop −	981	5878	278	U+0074	1	
+92	3	2.4	dental rounded	stop −	1007	5933	775	U+E28C	1	
+92	3	2.5	labiodentalized dental	stop −	968	5913	1717	U+F06B5	1	
+92	3	2.6	uvularized dental	stop −	1026	5947	883	U+1D75	1	
+92	3	2.7	denti-alveolar	stop −	1033	5952	1212	U+F04BC	1	
+92	3	3.1	alveolar	stop −	928	5888	345	U+F0159	1	
+92	4	0.1	bilabial	stop +	225	5744	151	U+0062	1	
+92	4	0.2	bilabial rounded	stop +	272	5770	1637	U+E273	1	
+92	4	0.3	palatalized bilabial	stop +	274	5772	1708	U+F06AC	1	
+92	4	0.4	uvularized bilabial	stop +	286	5783	1710	U+F06AE	1	
+92	4	0.5	labial-apical	stop +	334	5791	1099	U+F044B	1	
+92	4	1.1	labiodental	stop +	522	5837	1911	U+E27B	1	
+92	4	1.5	dental–bilabial	stop +	473	5831	1712	U+F06B0	1	
+92	4	2.1	pre-dental	stop +	493	5834	1720	U+E289	1	
+92	4	2.3	dental	stop +	982	5920	128	U+0064	1	
+92	4	2.4	dental rounded	stop +	1008	5934	776	U+E28D	1	
+92	4	2.5	labiodentalized dental	stop +	970	5914	1718	U+F06B6	1	
+92	4	2.6	uvularized dental	stop +	1027	5948	1108	U+F0454	1	
+92	4	2.7	denti-alveolar	stop +	1034	5953	1171	U+F0493	1	
+92	4	3.1	alveolar	stop +	929	5889	629	U+F0275	1	
+92	5	0.1	bilabial	stop-strictive −	226	5745	1912	U+F0778	1	
+92	5	0.2	bilabial rounded	stop-strictive −	287	5784	2173	U+F087D	1	
+92	5	1.1	labiodental	stop-strictive −	368	5799	1053	U+F041D	1	
+92	5	2.1	pre-dental	stop-strictive −	372	5803	1914	U+F077A	1	
+92	5	2.3	dental	stop-strictive −	983	5921	605	U+E308	1	
+92	5	2.4	dental rounded	stop-strictive −	1009	5935	2204	U+F089C	1	
+92	5	2.6	uvularized dental	stop-strictive −	987	5923	2201	U+F0899	1	
+92	5	3.1	alveolar	stop-strictive −	930	5890	478	U+E310	1	
+92	6	0.1	bilabial	stop-strictive +	227	5746	1913	U+F0779	1	
+92	6	0.2	bilabial rounded	stop-strictive +	288	5785	2174	U+F087E	1	
+92	6	1.1	labiodental	stop-strictive +	370	5801	976	U+E305	1	
+92	6	2.1	pre-dental	stop-strictive +	373	5804	1915	U+F077B	1	
+92	6	2.3	dental	stop-strictive +	985	5922	1225	U+E309	1	
+92	6	2.4	dental rounded	stop-strictive +	1010	5936	2205	U+F089D	1	
+92	6	2.6	uvularized dental	stop-strictive +	988	5924	2202	U+F089A	1	
+92	6	3.1	alveolar	stop-strictive +	931	5891	1226	U+E311	1	
+92	7	2.1	pre-dental	grooved stop-strictive −	526 527 528	5841 5842 5843	1479 352 1480	U+F05C7 U+02A6 U+F05C8	1	
+92	7	2.3	dental	grooved stop-strictive −	989	5842	352	U+02A6	1	
+92	7	2.4	dental rounded	grooved stop-strictive −	1011	5937	1923	U+F0783	1	
+92	7	2.5	labiodentalized dental	grooved stop-strictive −	972	5915	1925	U+F0785	1	
+92	7	2.7	denti-alveolar	grooved stop-strictive −	943	5898	1219	U+F04C3	1	
+92	7	3.1	alveolar	grooved stop-strictive −	933	5892	1146	U+F047A	1	
+92	8	2.1	pre-dental	grooved stop-strictive +	529 530 531	5841 5844 5843	1479 353 1480	U+F05C7 U+02A3 U+F05C8	1	
+92	8	2.3	dental	grooved stop-strictive +	990	5844	353	U+02A3	1	
+92	8	2.4	dental rounded	grooved stop-strictive +	1012	5938	1924	U+F0784	1	
+92	8	2.5	labiodentalized dental	grooved stop-strictive +	974	5916	1926	U+F0786	1	
+92	8	2.7	denti-alveolar	grooved stop-strictive +	944	5899	1922	U+F0782	1	
+92	8	3.1	alveolar	grooved stop-strictive +	935	5893	1147	U+E34D	1	
+92	9	0.1	bilabial	constrictive −	229	5748	980	U+03C6	1	
+92	9	0.2	bilabial rounded	constrictive −	234	5753	1753	U+E3F2	1	
+92	9	0.3	palatalized bilabial	constrictive −	232	5751	2169	U+E3F4	1	
+92	9	0.4	uvularized bilabial	constrictive −	276	5774	2171	U+F087B	1	
+92	9	0.5	labial-apical	constrictive −	278	5776	1755	U+F06DB	1	
+92	9	1.1	labiodental	constrictive −	280	5778	285	U+0066	1	
+92	9	1.2	labiodental rounded	constrictive −	375	5805	1757	U+F06DD	1	
+92	9	1.3	palatalized labiodental	constrictive −	378	5807	1759	U+F06DF	1	
+92	9	1.4	uvularized labiodental	constrictive −	380	5809	1761	U+F06E1	1	
+92	9	2.1	pre-dental	constrictive −	382	5811	1765	U+F06E5	1	
+92	9	2.2	pro-dental	constrictive −	386	5813	1767	U+F06E7	1	
+92	9	2.3	dental	constrictive −	1014	5939	387	U+03B8	1	
+92	9	2.4	dental rounded	constrictive −	1018	5941	1769	U+F06E9	1	
+92	9	2.6	uvularized dental	constrictive −	1038	5957	1771	U+F06EB	1	
+92	9	3.1	alveolar	constrictive −	937	5894	1021	U+01A8	1	
+92	10	0.1	bilabial	constrictive +	231	5750	1498	U+00DF	1	
+92	10	0.2	bilabial rounded	constrictive +	235	5754	1754	U+F06DA	1	
+92	10	0.3	palatalized bilabial	constrictive +	233	5752	2170	U+E3F5	1	
+92	10	0.4	uvularized bilabial	constrictive +	277	5775	2172	U+F087C	1	
+92	10	0.5	labial-apical	constrictive +	279	5777	1756	U+F06DC	1	
+92	10	1.1	labiodental	constrictive +	281	5779	152	U+0076	1	
+92	10	1.2	labiodental rounded	constrictive +	376	5806	1758	U+E3FD	1	
+92	10	1.3	palatalized labiodental	constrictive +	379	5808	1760	U+E3FF	1	
+92	10	1.4	uvularized labiodental	constrictive +	381	5810	1762	U+E401	1	
+92	10	2.1	pre-dental	constrictive +	384	5812	2177	U+F0881	1	
+92	10	2.2	pro-dental	constrictive +	387	5814	1768	U+E407	1	
+92	10	2.3	dental	constrictive +	1016	5940	372	U+00F0	1	
+92	10	2.4	dental rounded	constrictive +	1019	5942	1770	U+E40B	1	
+92	10	2.6	uvularized dental	constrictive +	1039	5958	1772	U+E40F	1	
+92	10	3.1	alveolar	constrictive +	938	5895	1020	U+E411	1	
+92	11	2.2	pro-dental	grooved constrictive −	524	5839	2180	U+F0884	1	
+92	11	2.3	dental	grooved constrictive −	991	5925	133	U+0073	1	
+92	11	2.4	dental rounded	grooved constrictive −	1020	5943	1065	U+E452	1	
+92	11	2.5	labiodentalized dental	grooved constrictive −	975	5917	1779	U+F06F3	1	
+92	11	2.6	uvularized dental	grooved constrictive −	1028	5949	621	U+F026D	1	
+92	11	2.7	denti-alveolar	grooved constrictive −	945	5900	619	U+F026B	1	
+92	11	3.1	alveolar	grooved constrictive −	939	5896	804	U+E460	1	
+92	12	2.2	pro-dental	grooved constrictive +	525	5840	2181	U+F0885	1	
+92	12	2.3	dental	grooved constrictive +	992	5926	273	U+007A	1	
+92	12	2.4	dental rounded	grooved constrictive +	1021	5944	1067	U+F042B	1	
+92	12	2.5	labiodentalized dental	grooved constrictive +	977	5918	1780	U+F06F4	1	
+92	12	2.6	uvularized dental	grooved constrictive +	1030	5950	1781	U+1D76	1	
+92	12	2.7	denti-alveolar	grooved constrictive +	946	5901	1208	U+F04B8	1	
+92	12	3.1	alveolar	grooved constrictive +	941	5897	989	U+2C6C	1	
+92	13	0.1	bilabial	approximant −	237	5755	780	U+F030C	1	
+92	13	0.2	bilabial rounded	approximant −	239	5757	2028	U+F07EC	1	
+92	13	0.3	palatalized bilabial	approximant −	243	5759	2030	U+F07EE	1	
+92	13	0.4	uvularized bilabial	approximant −	282	5780	2032	U+F07F0	1	
+92	13	1.1	labiodental	approximant −	392	5817	2034	U+E4E8	1	
+92	13	1.2	labiodental rounded	approximant −	388	5815	2035	U+E4EA	1	
+92	13	1.3	palatalized labiodental	approximant −	422	5826	2037	U+F07F5	1	
+92	13	1.4	uvularized labiodental	approximant −	425	5828	2039	U+F07F7	1	
+92	13	2.3	dental	approximant −	993	5927	1047	U+03D1	1	
+92	13	3.1	alveolar	approximant −	947	5902	2041	U+E4F2	1	
+92	14	0.1	bilabial	approximant +	238	5756	662	U+03B2	1	
+92	14	0.2	bilabial rounded	approximant +	241	5758	2029	U+F07ED	1	
+92	14	0.3	palatalized bilabial	approximant +	244	5760	2031	U+E4E5	1	
+92	14	0.4	uvularized bilabial	approximant +	283	5781	2033	U+F07F1	1	
+92	14	1.1	labiodental	approximant +	393	5818	937	U+028B	1	
+92	14	1.2	labiodental rounded	approximant +	390	5816	2036	U+E4EB	1	
+92	14	1.3	palatalized labiodental	approximant +	423	5827	2038	U+E4ED	1	
+92	14	1.4	uvularized labiodental	approximant +	426	5829	2040	U+E4EF	1	
+92	14	2.3	dental	approximant +	995	5928	786	U+F0312	1	
+92	14	3.1	alveolar	approximant +	949	5903	654	U+E4F3	1	
+92	15	2.3	dental	lateralized approximant +	1035	5954	2074	U+E553	1	
+92	15	3.1	alveolar	lateralized approximant +	951	5904	668	U+E555	1	
+92	16	0.1	bilabial	trill +	246	5762	656	U+0299	1	
+92	16	2.3	dental	trill +	997 998 999	5841 5880 5843	1479 456 1480	U+F05C7 U+0072 U+F05C8	1	
+92	16	3.1	alveolar	trill +	953	5880	456	U+0072	1	
+92	17	3.1	alveolar	constrictive trill −	954	5905	1852	U+E5B0	1	
+92	18	3.1	alveolar	constrictive trill +	956	5906	1853	U+E5B1	1	
+92	19	0.1	bilabial	tap +	248	5763	2091	U+F082B	1	
+92	19	1.1	labiodental	tap +	250	5765	965	U+2C71	1	
+92	19	2.3	dental	tap +	1000 1001 1002	5841 5907 5843	1479 597 1480	U+F05C7 U+F0255 U+F05C8	1	
+92	19	3.1	alveolar	tap +	958	5907	597	U+F0255	1	
+92	20	1.1	labiodental	flap +	533	5845	2093	U+E59B	1	
+92	20	3.1	alveolar	flap +	967	5912	598	U+E59D	1	
+92	21	0.5	labial-apical	lateral +	335	5792	2114	U+F0842	1	
+92	21	2.3	dental	lateral +	1003	5929	2108	U+E5D3	1	
+92	21	2.4	dental rounded	lateral +	1022	5945	2206	U+F089E	1	
+92	21	2.6	uvularized dental	lateral +	1040	5959	2209	U+E5D7	1	
+92	21	2.7	denti-alveolar	lateral +	1036	5955	2109	U+F083D	1	
+92	21	3.1	alveolar	lateral +	961	5876	287	U+F011F	1	
+92	22	2.3	dental	lateral constrictive −	1004	5930	1862	U+F0746	1	
+92	22	3.1	alveolar	lateral constrictive −	962	5909	931	U+026C	1	
+92	23	2.3	dental	lateral constrictive +	1005	5931	1863	U+F0747	1	
+92	23	3.1	alveolar	lateral constrictive +	963	5910	1000	U+E623	1	
+92	24	2.3	dental	unilateral +	1037	5956	2208	U+F08A0	1	
+92	24	3.1	alveolar	unilateral +	965	5911	602	U+03BB	1	
+92	25	3.1	alveolar	semilateral +	1041	5960	2126	U+F084E	1	
+92	26	3.1	alveolar	lateral tap +	959	5908	601	U+F0259	1	
+93	1	3.1	alveolar	semi-nasal +	65	5886	1685	U+E255	1	
+93	1	3.2	alveolar rounded	semi-nasal +	67	5962	2210	U+F08A2	1	
+93	1	3.3	labiodentalized alveolar	semi-nasal +	68	5963	2211	U+F08A3	1	
+93	1	3.5	velarized alveolar	semi-nasal +	75	5970	2218	U+F08AA	1	
+93	1	3.6	uvularized alveolar	semi-nasal +	76	5971	2219	U+F08AB	1	
+93	1	4.1	apico-postalveolar	semi-nasal +	77	5972	1693	U+E257	1	
+93	1	4.2	apico-postalveolar rounded	semi-nasal +	74	5969	2217	U+F08A9	1	
+93	1	4.5	apico-palatal	semi-nasal +	69	5964	2212	U+F08A4	1	
+93	1	4.6	apico-palatal rounded	semi-nasal +	70	5965	2213	U+F08A5	1	
+93	1	5.1	postalveo-palatal	semi-nasal +	1038	6182	2245	U+E25B	1	
+93	1	5.4	velarized postalveolar	semi-nasal +	71	5966	2214	U+F08A6	1	
+93	1	6.1	prepalatal	semi-nasal +	1039	6183	2246	U+F08C6	1	
+93	1	6.4	labiodentalized palatal	semi-nasal +	72	5967	2215	U+F08A7	1	
+93	1	7.1	palatal	semi-nasal +	934	6148	1675	U+E25F	1	
+93	1	7.2	palatal rounded	semi-nasal +	73	5968	2216	U+F08A8	1	
+93	2	3.1	alveolar	nasal +	155	5887	270	U+006E	1	
+93	2	3.2	alveolar rounded	nasal +	220	5982	774	U+F0306	1	
+93	2	3.3	labiodentalized alveolar	nasal +	156	5973	1649	U+F0671	1	
+93	2	3.5	velarized alveolar	nasal +	586	6074	1642	U+1D70	1	
+93	2	3.6	uvularized alveolar	nasal +	593	6081	2236	U+F08BC	1	
+93	2	4.1	apico-postalveolar	nasal +	339	6008	927	U+0273	1	
+93	2	4.2	apico-postalveolar rounded	nasal +	401	6038	1658	U+E21B	1	
+93	2	4.5	apico-palatal	nasal +	518	6056	1659	U+E223	1	
+93	2	4.6	apico-palatal rounded	nasal +	547	6064	1660	U+E225	1	
+93	2	5.1	postalveo-palatal	nasal +	885	6116	1661	U+E227	1	
+93	2	5.4	velarized postalveolar	nasal +	886	6117	1663	U+E229	1	
+93	2	6.1	prepalatal	nasal +	948	6157	1054	U+E22B	1	
+93	2	6.4	labiodentalized palatal	nasal +	949	6158	2241	U+E22D	1	
+93	2	7.1	palatal	nasal +	933	6147	799	U+F031F	1	1003
+93	2	7.2	palatal rounded	nasal +	1015	6175	1664	U+E231	1	
+93	3	3.1	alveolar	stop −	157	5888	345	U+F0159	1	
+93	3	3.2	alveolar rounded	stop −	222	5983	1721	U+F06B9	1	
+93	3	3.5	velarized alveolar	stop −	277	5994	1723	U+F06BB	1	
+93	3	3.6	uvularized alveolar	stop −	588	6076	2231	U+F08B7	1	
+93	3	4.1	apico-postalveolar	stop −	340	6009	476	U+0288	1	
+93	3	4.2	apico-postalveolar rounded	stop −	403	6039	1725	U+E2A4	1	
+93	3	4.3	velarized apico-postalveolar	stop −	441	6045	1727	U+F06BF	1	
+93	3	4.4	velarized apico-postalveolar rounded	stop −	483	6053	1729	U+F06C1	1	
+93	3	4.5	apico-palatal	stop −	519	6057	661	U+E2AA	1	
+93	3	4.6	apico-palatal rounded	stop −	549	6065	1732	U+E2AC	1	
+93	3	5.1	postalveo-palatal	stop −	615 616 617	5841 6097 5843	1479 1888 1480	U+F05C7 U+E2B0 U+F05C8	1	
+93	3	5.2	postalveo-palatal protruded	stop −	669 670 671	5841 6100 5843	1479 1886 1480	U+F05C7 U+F075E U+F05C8	1	
+93	3	5.4	velarized postalveolar	stop −	703 704 705	5841 6102 5843	1479 1892 1480	U+F05C7 U+F0764 U+F05C8	1	
+93	3	5.5	velarized postalveolar protruded	stop −	734 735 736	5841 6104 5843	1479 1890 1480	U+F05C7 U+F0762 U+F05C8	1	
+93	3	6.1	prepalatal	stop −	907	6129	1088	U+F0440	1	
+93	3	6.2	bilabialized prepalatal	stop −	783 784 785	5841 6106 5843	1479 1740 1480	U+F05C7 U+E2BA U+F05C8	1	
+93	3	7.1	palatal	stop −	935	6149	667	U+0063	1	1004
+93	3	7.2	palatal rounded	stop −	980	6173	1734	U+F06C6	1	
+93	4	3.1	alveolar	stop +	158	5889	629	U+F0275	1	
+93	4	3.2	alveolar rounded	stop +	224	5984	1722	U+F06BA	1	
+93	4	3.5	velarized alveolar	stop +	279	5995	1724	U+F06BC	1	
+93	4	3.6	uvularized alveolar	stop +	589	6077	2232	U+F08B8	1	
+93	4	4.1	apico-postalveolar	stop +	342	6010	928	U+0256	1	
+93	4	4.2	apico-postalveolar rounded	stop +	404	6040	1726	U+F06BE	1	
+93	4	4.3	velarized apico-postalveolar	stop +	443	6046	1728	U+F06C0	1	
+93	4	4.4	velarized apico-postalveolar rounded	stop +	485	6054	1730	U+F06C2	1	
+93	4	4.5	apico-palatal	stop +	521	6058	1731	U+E2AB	1	
+93	4	4.6	apico-palatal rounded	stop +	551	6066	1733	U+E2AD	1	
+93	4	5.1	postalveo-palatal	stop +	618 619 620	5841 6098 5843	1479 1889 1480	U+F05C7 U+E2B1 U+F05C8	1	
+93	4	5.2	postalveo-palatal protruded	stop +	672 673 674	5841 6101 5843	1479 1887 1480	U+F05C7 U+1D81 U+F05C8	1	
+93	4	5.4	velarized postalveolar	stop +	706 707 708	5841 6103 5843	1479 1893 1480	U+F05C7 U+F0765 U+F05C8	1	
+93	4	5.5	velarized postalveolar protruded	stop +	737 738 739	5841 6105 5843	1479 1891 1480	U+F05C7 U+F0763 U+F05C8	1	
+93	4	6.1	prepalatal	stop +	908	6130	1105	U+E2B9	1	
+93	4	6.2	bilabialized prepalatal	stop +	786 787 788	5841 6107 5843	1479 1741 1480	U+F05C7 U+E2BB U+F05C8	1	
+93	4	7.1	palatal	stop +	937	6150	670	U+025F	1	1006
+93	4	7.2	palatal rounded	stop +	982	6174	1735	U+F06C7	1	
+93	5	3.1	alveolar	stop-strictive −	159	5890	478	U+E310	1	
+93	5	3.2	alveolar rounded	stop-strictive −	226	5985	1916	U+F077C	1	
+93	5	4.1	apico-postalveolar	stop-strictive −	344	6011	1918	U+F077E	1	
+93	5	4.2	apico-postalveolar rounded	stop-strictive −	346	6013	1920	U+F0780	1	
+93	5	7.1	palatal	stop-strictive −	939	6151	1052	U+E318	1	1008
+93	5	7.2	palatal rounded	stop-strictive −	1017	6176	1959	U+F07A7	1	
+93	6	3.1	alveolar	stop-strictive +	160	5891	1226	U+E311	1	
+93	6	3.2	alveolar rounded	stop-strictive +	229	5987	1917	U+F077D	1	
+93	6	4.1	apico-postalveolar	stop-strictive +	345	6012	1919	U+F077F	1	
+93	6	4.2	apico-postalveolar rounded	stop-strictive +	347	6014	1921	U+F0781	1	
+93	6	7.1	palatal	stop-strictive +	940	6152	692	U+F02B4	1	1009
+93	6	7.2	palatal rounded	stop-strictive +	1018	6177	1960	U+F07A8	1	
+93	7	3.1	alveolar	grooved stop-strictive −	162	5892	1146	U+F047A	1	
+93	7	3.2	alveolar rounded	grooved stop-strictive −	227	5986	1927	U+F0787	1	
+93	7	3.5	velarized alveolar	grooved stop-strictive −	281	5996	1933	U+F078D	1	
+93	7	4.1	apico-postalveolar	grooved stop-strictive −	348	6015	1148	U+F047C	1	
+93	7	4.2	apico-postalveolar rounded	grooved stop-strictive −	445	6047	1937	U+F0791	1	
+93	7	4.3	velarized apico-postalveolar	grooved stop-strictive −	602	6088	1939	U+F0793	1	
+93	7	4.4	velarized apico-postalveolar rounded	grooved stop-strictive −	581	6070	2229	U+F08B5	1	
+93	7	4.5	apico-palatal	grooved stop-strictive −	606	6090	1941	U+F0795	1	
+93	7	4.6	apico-palatal rounded	grooved stop-strictive −	608	6092	1943	U+F0797	1	
+93	7	5.1	postalveo-palatal	grooved stop-strictive −	878	6110	690	U+E362	1	
+93	7	5.2	postalveo-palatal protruded	grooved stop-strictive −	881	6112	1634	U+F0662	1	
+93	7	5.3	postalveo-palatal over-rounded	grooved stop-strictive −	883	6114	1629	U+F065D	1	
+93	7	5.4	velarized postalveolar	grooved stop-strictive −	952	6161	1878	U+F0756	1	
+93	7	5.5	velarized postalveolar protruded	grooved stop-strictive −	950	6159	1876	U+F0754	1	
+93	7	6.1	prepalatal	grooved stop-strictive −	909	6131	691	U+F02B3	1	
+93	7	6.2	bilabialized prepalatal	grooved stop-strictive −	922	6139	779	U+02A8	1	
+93	7	6.3	prepalatal rounded	grooved stop-strictive −	926	6141	1953	U+F07A1	1	
+93	8	3.1	alveolar	grooved stop-strictive +	164	5893	1147	U+E34D	1	
+93	8	3.2	alveolar rounded	grooved stop-strictive +	611	6094	1928	U+F0788	1	
+93	8	3.5	velarized alveolar	grooved stop-strictive +	282	5997	1934	U+F078E	1	
+93	8	4.1	apico-postalveolar	grooved stop-strictive +	350	6016	1149	U+AB66	1	
+93	8	4.2	apico-postalveolar rounded	grooved stop-strictive +	446	6048	1938	U+F0792	1	
+93	8	4.3	velarized apico-postalveolar	grooved stop-strictive +	604	6089	1940	U+F0794	1	
+93	8	4.4	velarized apico-postalveolar rounded	grooved stop-strictive +	582	6071	2230	U+F08B6	1	
+93	8	4.5	apico-palatal	grooved stop-strictive +	607	6091	1942	U+E35F	1	
+93	8	4.6	apico-palatal rounded	grooved stop-strictive +	609	6093	1944	U+F0798	1	
+93	8	5.1	postalveo-palatal	grooved stop-strictive +	879	6111	1183	U+E363	1	
+93	8	5.2	postalveo-palatal protruded	grooved stop-strictive +	882	6113	277	U+F0115	1	
+93	8	5.3	postalveo-palatal over-rounded	grooved stop-strictive +	884	6115	1630	U+E367	1	
+93	8	5.4	velarized postalveolar	grooved stop-strictive +	954	6162	1879	U+F0757	1	
+93	8	5.5	velarized postalveolar protruded	grooved stop-strictive +	951	6160	1877	U+F0755	1	
+93	8	6.1	prepalatal	grooved stop-strictive +	911	6132	1110	U+F0456	1	
+93	8	6.2	bilabialized prepalatal	grooved stop-strictive +	924	6140	778	U+02A5	1	
+93	8	6.3	prepalatal rounded	grooved stop-strictive +	927	6142	1954	U+F07A2	1	
+93	9	3.1	alveolar	constrictive −	166	5894	1021	U+01A8	1	
+93	9	3.2	alveolar rounded	constrictive −	168	5974	1773	U+F06ED	1	
+93	9	4.1	apico-postalveolar	constrictive −	351	6017	1775	U+F06EF	1	
+93	9	4.2	apico-postalveolar rounded	constrictive −	353	6019	1777	U+F06F1	1	
+93	9	7.1	palatal	constrictive −	942	6153	347	U+F015B	1	1011
+93	9	7.2	palatal rounded	constrictive −	1020	6178	1819	U+E41A	1	
+93	10	3.1	alveolar	constrictive +	167	5895	1020	U+E411	1	
+93	10	3.2	alveolar rounded	constrictive +	169	5975	1774	U+E413	1	
+93	10	4.1	apico-postalveolar	constrictive +	352	6018	1776	U+E415	1	
+93	10	4.2	apico-postalveolar rounded	constrictive +	354	6020	1778	U+E417	1	
+93	10	7.1	palatal	constrictive +	944	6154	492	U+029D	1	1013
+93	10	7.2	palatal rounded	constrictive +	1021	6179	1820	U+E41B	1	
+93	11	3.1	alveolar	grooved constrictive −	170	5896	804	U+E460	1	
+93	11	3.2	alveolar rounded	grooved constrictive −	230	5988	1066	U+E462	1	
+93	11	3.5	velarized alveolar	grooved constrictive −	283	5998	1787	U+F06FB	1	
+93	11	3.6	uvularized alveolar	grooved constrictive −	590	6078	2233	U+F08B9	1	
+93	11	4.1	apico-postalveolar	grooved constrictive −	355	6021	933	U+0282	1	
+93	11	4.2	apico-postalveolar rounded	grooved constrictive −	448	6049	1791	U+E46E	1	
+93	11	4.3	velarized apico-postalveolar	grooved constrictive −	594	6082	1793	U+F0701	1	
+93	11	4.4	velarized apico-postalveolar rounded	grooved constrictive −	583	6072	1795	U+F0703	1	
+93	11	4.5	apico-palatal	grooved constrictive −	598	6084	1797	U+E474	1	
+93	11	4.6	apico-palatal rounded	grooved constrictive −	600	6086	1799	U+E476	1	
+93	11	5.1	postalveo-palatal	grooved constrictive −	888	6118	763	U+0286	1	
+93	11	5.2	postalveo-palatal protruded	grooved constrictive −	892	6120	356	U+0283	1	
+93	11	5.3	postalveo-palatal over-rounded	grooved constrictive −	894	6122	764	U+F02FC	1	
+93	11	5.4	velarized postalveolar	grooved constrictive −	898	6124	765	U+F02FD	1	
+93	11	5.5	velarized postalveolar protruded	grooved constrictive −	902	6126	622	U+F026E	1	
+93	11	6.1	prepalatal	grooved constrictive −	913	6133	767	U+015F	1	
+93	11	6.2	bilabialized prepalatal	grooved constrictive −	928	6143	768	U+0255	1	
+93	11	6.3	prepalatal rounded	grooved constrictive −	931	6145	769	U+E494	1	
+93	12	3.1	alveolar	grooved constrictive +	172	5897	989	U+2C6C	1	
+93	12	3.2	alveolar rounded	grooved constrictive +	232	5989	1068	U+E463	1	
+93	12	3.5	velarized alveolar	grooved constrictive +	284	5999	1788	U+F06FC	1	
+93	12	3.6	uvularized alveolar	grooved constrictive +	591	6079	2234	U+F08BA	1	
+93	12	4.1	apico-postalveolar	grooved constrictive +	357	6022	934	U+0290	1	
+93	12	4.2	apico-postalveolar rounded	grooved constrictive +	450	6050	1792	U+F0700	1	
+93	12	4.3	velarized apico-postalveolar	grooved constrictive +	596	6083	1794	U+F0702	1	
+93	12	4.4	velarized apico-postalveolar rounded	grooved constrictive +	584	6073	1796	U+F0704	1	
+93	12	4.5	apico-palatal	grooved constrictive +	599	6085	1798	U+E475	1	
+93	12	4.6	apico-palatal rounded	grooved constrictive +	601	6087	1800	U+F0708	1	
+93	12	5.1	postalveo-palatal	grooved constrictive +	890	6119	970	U+0293	1	
+93	12	5.2	postalveo-palatal protruded	grooved constrictive +	893	6121	759	U+F02F7	1	
+93	12	5.3	postalveo-palatal over-rounded	grooved constrictive +	896	6123	1638	U+E47D	1	
+93	12	5.4	velarized postalveolar	grooved constrictive +	900	6125	1811	U+F0713	1	
+93	12	5.5	velarized postalveolar protruded	grooved constrictive +	903	6127	1812	U+F0714	1	
+93	12	6.1	prepalatal	grooved constrictive +	915	6134	1069	U+E491	1	
+93	12	6.2	bilabialized prepalatal	grooved constrictive +	930	6144	777	U+0291	1	
+93	12	6.3	prepalatal rounded	grooved constrictive +	932	6146	1814	U+E495	1	
+93	13	3.1	alveolar	approximant −	174	5902	2041	U+E4F2	1	
+93	13	4.1	apico-postalveolar	approximant −	359	6023	2042	U+E4F4	1	
+93	13	4.2	apico-postalveolar rounded	approximant −	406	6041	2043	U+E4F6	1	
+93	13	4.5	apico-palatal	approximant −	523	6059	2045	U+E4F8	1	
+93	13	4.6	apico-palatal rounded	approximant −	552	6067	2047	U+E4FA	1	
+93	13	6.1	prepalatal	approximant −	916	6135	2049	U+E4FC	1	
+93	13	6.2	bilabialized prepalatal	approximant −	789	6108	2239	U+F08BF	1	
+93	13	7.1	palatal	approximant −	945	6155	1048	U+1E29	1	
+93	13	7.2	palatal rounded	approximant −	1022	6180	1049	U+E502	1	
+93	14	3.1	alveolar	approximant +	176	5903	654	U+E4F3	1	
+93	14	4.1	apico-postalveolar	approximant +	360	6024	1019	U+F03FB	1	
+93	14	4.2	apico-postalveolar rounded	approximant +	408	6042	2044	U+E4F7	1	
+93	14	4.5	apico-palatal	approximant +	525	6060	2046	U+E4F9	1	
+93	14	4.6	apico-palatal rounded	approximant +	554	6068	2048	U+E4FB	1	
+93	14	6.1	prepalatal	approximant +	918	6136	491	U+E4FD	1	
+93	14	6.2	bilabialized prepalatal	approximant +	790	6109	2240	U+F08C0	1	
+93	14	7.1	palatal	approximant +	1041 1042	6185 6186	364 2248	U+006A U+F08C8	1	
+93	14	7.2	palatal rounded	approximant +	1023 1040	6181 6184	496 2247	U+E503 U+F08C7	1	
+93	15	3.1	alveolar	lateralized approximant +	178	5904	668	U+E555	1	
+93	15	3.5	velarized alveolar	lateralized approximant +	587	6075	2075	U+F081B	1	
+93	15	3.6	uvularized alveolar	lateralized approximant +	313	6004	2224	U+F08B0	1	
+93	15	4.1	apico-postalveolar	lateralized approximant +	362	6025	2076	U+F081C	1	
+93	15	4.2	apico-postalveolar rounded	lateralized approximant +	410	6043	610	U+F0262	1	
+93	15	4.3	velarized apico-postalveolar	lateralized approximant +	452	6051	2077	U+F081D	1	
+93	15	4.4	velarized apico-postalveolar rounded	lateralized approximant +	487	6055	1015	U+F03F7	1	
+93	16	3.1	alveolar	trill +	180	5880	456	U+0072	1	
+93	16	3.2	alveolar rounded	trill +	234	5990	2084	U+F0824	1	
+93	16	3.5	velarized alveolar	trill +	286	6000	1017	U+F03F9	1	
+93	16	3.6	uvularized alveolar	trill +	314	6005	2225	U+F08B1	1	
+93	16	4.1	apico-postalveolar	trill +	364	6026	477	U+027D	1	
+93	16	4.5	apico-palatal	trill +	526	6061	2086	U+E57F	1	
+93	16	6.1	prepalatal	trill +	919	6137	2087	U+E581	1	
+93	17	3.1	alveolar	constrictive trill −	181	5905	1852	U+E5B0	1	
+93	18	3.1	alveolar	constrictive trill +	183	5906	1853	U+E5B1	1	
+93	19	3.1	alveolar	tap +	185	5907	597	U+F0255	1	
+93	19	3.2	alveolar rounded	tap +	235	5991	2088	U+F0828	1	
+93	19	3.5	velarized alveolar	tap +	287	6001	1018	U+1D73	1	
+93	19	3.6	uvularized alveolar	tap +	315	6006	2226	U+F08B2	1	
+93	19	4.1	apico-postalveolar	tap +	367	6028	2089	U+E593	1	
+93	19	4.5	apico-palatal	tap +	369	6030	2228	U+E595	1	
+93	19	6.1	prepalatal	tap +	960	6165	2090	U+F082A	1	
+93	20	3.1	alveolar	flap +	612	5912	598	U+E59D	1	
+93	20	3.5	velarized alveolar	flap +	613	6095	2237	U+E59F	1	
+93	20	3.6	uvularized alveolar	flap +	614	6096	2238	U+F08BE	1	
+93	20	4.1	apico-postalveolar	flap +	365	6027	1051	U+0285	1	
+93	20	4.5	apico-palatal	flap +	368	6029	2094	U+E5A5	1	
+93	21	3.1	alveolar	lateral +	188	5876	287	U+F011F	1	
+93	21	3.2	alveolar rounded	lateral +	237	5992	2110	U+E5DF	1	
+93	21	3.5	velarized alveolar	lateral +	288	6002	481	U+F01E1	1	
+93	21	3.6	uvularized alveolar	lateral +	316	6007	2227	U+F08B3	1	
+93	21	4.1	apico-postalveolar	lateral +	372	6032	938	U+026D	1	
+93	21	4.2	apico-postalveolar rounded	lateral +	411	6044	2116	U+F0844	1	
+93	21	4.3	velarized apico-postalveolar	lateral +	453	6052	2111	U+F083F	1	
+93	21	4.5	apico-palatal	lateral +	529	6063	2112	U+E5F3	1	
+93	21	4.6	apico-palatal rounded	lateral +	555	6069	2117	U+F0845	1	
+93	21	5.1	postalveo-palatal	lateral +	904	6128	2113	U+F0841	1	
+93	21	6.1	prepalatal	lateral +	920	6138	1003	U+F03EB	1	
+93	21	7.1	palatal	lateral +	947	6156	652	U+028E	1	1014
+93	22	3.1	alveolar	lateral constrictive −	189	5909	931	U+026C	1	
+93	22	3.5	velarized alveolar	lateral constrictive −	192	5976	2148	U+F0864	1	
+93	22	4.1	apico-postalveolar	lateral constrictive −	373	6033	1864	U+F0748	1	
+93	22	5.1	postalveo-palatal	lateral constrictive −	966	6168	1868	U+F074C	1	
+93	22	6.1	prepalatal	lateral constrictive −	962	6166	1866	U+F074A	1	
+93	22	7.1	palatal	lateral constrictive −	956	6163	1870	U+E630	1	1024
+93	23	3.1	alveolar	lateral constrictive +	190	5910	1000	U+E623	1	
+93	23	3.5	velarized alveolar	lateral constrictive +	193	5977	2220	U+F08AC	1	
+93	23	4.1	apico-postalveolar	lateral constrictive +	375	6034	1865	U+F0749	1	
+93	23	5.1	postalveo-palatal	lateral constrictive +	968	6169	1869	U+F074D	1	
+93	23	6.1	prepalatal	lateral constrictive +	964	6167	1867	U+F074B	1	
+93	23	7.1	palatal	lateral constrictive +	958	6164	1871	U+E631	1	1026
+93	24	3.1	alveolar	unilateral +	194	5911	602	U+03BB	1	
+93	24	3.4	alveo-prevelar	unilateral +	260	5993	2120	U+019B	1	
+93	24	3.5	velarized alveolar	unilateral +	290	6003	2121	U+E60D	1	
+93	24	3.6	uvularized alveolar	unilateral +	592	6080	2235	U+F08BB	1	
+93	24	5.1	postalveo-palatal	unilateral +	196	5978	2221	U+F08AD	1	
+93	24	6.1	prepalatal	unilateral +	197	5979	2222	U+F08AE	1	
+93	24	7.1	palatal	unilateral +	970	6170	2242	U+F08C2	1	
+93	25	3.1	alveolar	semilateral +	198	5960	2126	U+F084E	1	
+93	25	3.5	velarized alveolar	semilateral +	199	5980	680	U+E649	1	
+93	25	4.1	apico-postalveolar	semilateral +	200	5981	2223	U+F08AF	1	
+93	25	6.1	prepalatal	semilateral +	972	6172	2244	U+F08C4	1	
+93	25	7.1	palatal	semilateral +	971	6171	2243	U+F08C3	1	
+93	26	3.1	alveolar	lateral tap +	186	5908	601	U+F0259	1	
+93	26	4.1	apico-postalveolar	lateral tap +	370	6031	1024	U+F0400	1	
+93	26	4.5	apico-palatal	lateral tap +	527	6062	2092	U+F082C	1	
+94	1	7.2	palatal rounded	semi-nasal +	334	5968	2216	U+F08A8	1	
+94	1	7.3	uvularized palatal	semi-nasal +	335	6228	2271	U+F08DF	1	
+94	1	7.4	postpalatal	semi-nasal +	336	6229	2272	U+F08E0	1	
+94	1	8.1	prevelar	semi-nasal +	337	6230	2273	U+F08E1	1	
+94	1	8.4	provelar	semi-nasal +	332	6226	2269	U+F08DD	1	
+94	1	8.5	provelar rounded	semi-nasal +	333	6227	2270	U+F08DE	1	
+94	1	9.1	velar	semi-nasal +	338	6231	1674	U+AB3C	1	
+94	1	9.2	velar rounded	semi-nasal +	340	6232	2274	U+F08E2	1	
+94	1	9.3	velar–bilabial	semi-nasal +	341	6233	2275	U+F08E3	1	
+94	1	9.4	labiodentalized velar	semi-nasal +	342	6234	2276	U+F08E4	1	
+94	1	9.5	velar–dental/alveolar	semi-nasal +	343	6235	2277	U+F08E5	1	
+94	1	10.1	uvular	semi-nasal +	344	6236	2278	U+F08E6	1	
+94	1	10.2	uvular rounded	semi-nasal +	345	6237	2279	U+F08E7	1	
+94	1	10.3	pharyngealized uvular	semi-nasal +	346	6238	2280	U+F08E8	1	
+94	1	10.4	pharyngealized uvular rounded	semi-nasal +	347	6239	2281	U+F08E9	1	
+94	2	7.2	palatal rounded	nasal +	287	6175	1664	U+E231	1	
+94	2	7.3	uvularized palatal	nasal +	325	6219	2263	U+F08D7	1	
+94	2	7.4	postpalatal	nasal +	276	6191	1666	U+E235	1	
+94	2	8.1	prevelar	nasal +	304	6207	1667	U+F0683	1	
+94	2	8.4	provelar	nasal +	306	6208	2259	U+F08D3	1	
+94	2	8.5	provelar rounded	nasal +	307	6209	2260	U+F08D4	1	
+94	2	9.1	velar	nasal +	735	6290	388	U+F0184	1	
+94	2	9.2	velar rounded	nasal +	758	6307	1669	U+E23B	1	
+94	2	9.3	velar–bilabial	nasal +	374	6244	781	U+E23D	1	
+94	2	9.4	labiodentalized velar	nasal +	737	6291	1673	U+F0689	1	
+94	2	9.5	velar–dental/alveolar	nasal +	348	6240	2282	U+F08EA	1	
+94	2	10.1	uvular	nasal +	772	6318	659	U+F0293	1	
+94	2	10.2	uvular rounded	nasal +	792	6331	1670	U+E24B	1	
+94	2	10.3	pharyngealized uvular	nasal +	809	6343	2291	U+F08F3	1	
+94	2	10.4	pharyngealized uvular rounded	nasal +	819	6350	2292	U+F08F4	1	
+94	3	7.2	palatal rounded	stop −	130	6173	1734	U+F06C6	1	
+94	3	7.3	uvularized palatal	stop −	298	6201	2253	U+F08CD	1	
+94	3	7.4	postpalatal	stop −	277	6192	1738	U+E2C6	1	
+94	3	8.1	prevelar	stop −	308	6210	1424	U+A741	1	
+94	3	9.1	velar	stop −	738	6292	183	U+006B	1	
+94	3	9.2	velar rounded	stop −	760	6308	1742	U+E2CC	1	
+94	3	9.3	velar–bilabial	stop −	375	6245	782	U+F030E	1	
+94	3	9.5	velar–dental/alveolar	stop −	349	6241	2283	U+F08EB	1	
+94	3	10.1	uvular	stop −	773	6319	698	U+0071	1	
+94	3	10.2	uvular rounded	stop −	793	6332	1746	U+F06D2	1	
+94	3	10.3	pharyngealized uvular	stop −	810	6344	1744	U+F06D0	1	
+94	3	10.4	pharyngealized uvular rounded	stop −	821	6351	1748	U+F06D4	1	
+94	3	11.2	pharyngeal	stop −	627	6266	956	U+02A1	1	
+94	4	7.2	palatal rounded	stop +	132	6174	1735	U+F06C7	1	
+94	4	7.3	uvularized palatal	stop +	299	6202	2254	U+F08CE	1	
+94	4	7.4	postpalatal	stop +	278	6193	1739	U+F06CB	1	
+94	4	8.1	prevelar	stop +	310	6211	632	U+F0278	1	
+94	4	9.1	velar	stop +	739	6293	276	U+0261	1	
+94	4	9.2	velar rounded	stop +	761	6309	1743	U+E2CD	1	
+94	4	9.3	velar–bilabial	stop +	376	6246	783	U+E2CF	1	
+94	4	9.5	velar–dental/alveolar	stop +	351	6242	2284	U+F08EC	1	
+94	4	10.1	uvular	stop +	775	6320	657	U+0262	1	
+94	4	10.2	uvular rounded	stop +	795	6333	1747	U+E2D9	1	
+94	4	10.3	pharyngealized uvular	stop +	812	6345	1745	U+F06D1	1	
+94	4	10.4	pharyngealized uvular rounded	stop +	823	6352	1749	U+F06D5	1	
+94	4	11.2	pharyngeal	stop +	629	6267	1075	U+F0433	1	
+94	4	12.1	laryngeal	stop (spans −/+)	732	6288	480	U+0294	1	
+94	4	12.2	laryngeal rounded	stop (spans −/+)	734	6289	1750	U+E2E1	1	
+94	5	7.2	palatal rounded	stop-strictive −	289	6176	1959	U+F07A7	1	
+94	5	7.3	uvularized palatal	stop-strictive −	328	6222	2265	U+F08D9	1	
+94	5	7.4	postpalatal	stop-strictive −	279	6194	2249	U+F08C9	1	
+94	5	8.1	prevelar	stop-strictive −	312	6212	1963	U+F07AB	1	
+94	5	9.1	velar	stop-strictive −	740	6294	1898	U+E322	1	
+94	5	9.2	velar rounded	stop-strictive −	762	6310	1965	U+E324	1	
+94	5	10.1	uvular	stop-strictive −	776	6321	1908	U+F0774	1	
+94	5	10.2	uvular rounded	stop-strictive −	796	6334	1967	U+F07AF	1	
+94	5	10.3	pharyngealized uvular	stop-strictive −	538	6256	1969	U+E32A	1	
+94	5	10.4	pharyngealized uvular rounded	stop-strictive −	569	6260	1971	U+E32C	1	
+94	6	7.2	palatal rounded	stop-strictive +	290	6177	1960	U+F07A8	1	
+94	6	7.3	uvularized palatal	stop-strictive +	329	6223	2266	U+F08DA	1	
+94	6	7.4	postpalatal	stop-strictive +	330	6224	2267	U+F08DB	1	
+94	6	8.1	prevelar	stop-strictive +	314	6213	1964	U+F07AC	1	
+94	6	9.1	velar	stop-strictive +	741	6295	1899	U+E323	1	
+94	6	9.2	velar rounded	stop-strictive +	763	6311	1966	U+E325	1	
+94	6	10.1	uvular	stop-strictive +	778	6322	1909	U+E327	1	
+94	6	10.2	uvular rounded	stop-strictive +	798	6335	1968	U+E329	1	
+94	6	10.3	pharyngealized uvular	stop-strictive +	539	6257	1970	U+F07B2	1	
+94	6	10.4	pharyngealized uvular rounded	stop-strictive +	570	6261	1972	U+F07B4	1	
+94	9	7.2	palatal rounded	constrictive −	292	6178	1819	U+E41A	1	
+94	9	7.3	uvularized palatal	constrictive −	300	6203	2255	U+F08CF	1	
+94	9	7.4	postpalatal	constrictive −	280	6195	1823	U+F071F	1	
+94	9	8.1	prevelar	constrictive −	316	6214	1825	U+F0721	1	
+94	9	9.1	velar	constrictive −	743	6296	199	U+0078	1	
+94	9	9.2	velar rounded	constrictive −	765	6312	1786	U+E424	1	
+94	9	10.1	uvular	constrictive −	779	6323	939	U+03C7	1	
+94	9	10.2	uvular rounded	constrictive −	800	6336	1827	U+E42C	1	
+94	9	10.3	pharyngealized uvular	constrictive −	813	6346	1828	U+029E	1	
+94	9	10.4	pharyngealized uvular rounded	constrictive −	825	6353	1830	U+E430	1	
+94	9	11.1	prepharyngeal	constrictive −	603	6262	954	U+029C	1	
+94	9	11.2	pharyngeal	constrictive −	631	6268	940	U+0127	1	
+94	9	11.3	pharyngeal rounded	constrictive −	653	6276	1832	U+F0728	1	
+94	9	12.1	laryngeal	constrictive −	683	6280	707	U+E438	1	
+94	9	12.2	laryngeal rounded	constrictive −	703	6284	1834	U+F072A	1	
+94	10	7.2	palatal rounded	constrictive +	293	6179	1820	U+E41B	1	
+94	10	7.3	uvularized palatal	constrictive +	301	6204	2256	U+F08D0	1	
+94	10	7.4	postpalatal	constrictive +	746	6298	1824	U+E41F	1	
+94	10	8.1	prevelar	constrictive +	318	6215	1826	U+E421	1	
+94	10	9.1	velar	constrictive +	744	6297	653	U+0263	1	
+94	10	9.2	velar rounded	constrictive +	766	6313	1430	U+F0596	1	
+94	10	10.1	uvular	constrictive +	780	6324	664	U+0281	1	
+94	10	10.2	uvular rounded	constrictive +	801	6337	1431	U+F0597	1	
+94	10	10.3	pharyngealized uvular	constrictive +	815	6347	1829	U+E42F	1	
+94	10	10.4	pharyngealized uvular rounded	constrictive +	827	6354	1831	U+E431	1	
+94	10	11.1	prepharyngeal	constrictive +	605	6263	1080	U+E433	1	
+94	10	11.2	pharyngeal	constrictive +	632	6269	1076	U+F0434	1	
+94	10	11.3	pharyngeal rounded	constrictive +	655	6277	1833	U+F0729	1	
+94	10	12.1	laryngeal	constrictive +	685	6281	708	U+F02C4	1	
+94	10	12.2	laryngeal rounded	constrictive +	705	6285	1835	U+F072B	1	
+94	13	7.2	palatal rounded	approximant −	294	6180	1049	U+E502	1	
+94	13	7.3	uvularized palatal	approximant −	302	6205	2257	U+F08D1	1	
+94	13	7.4	postpalatal	approximant −	323	6217	2261	U+F08D5	1	
+94	13	7.5	postpalatal rounded	approximant −	322	6180	1049	U+E502	1	
+94	13	8.1	prevelar	approximant −	320	6216	2054	U+F0806	1	
+94	13	8.2	prevelar rounded	approximant −	207	6189	2056	U+F0808	1	
+94	13	8.4	provelar	approximant −	750	6301	2289	U+F08F1	1	
+94	13	8.5	provelar rounded	approximant −	749	6300	2288	U+F08F0	1	
+94	13	9.1	velar	approximant −	747	6299	1050	U+F041A	1	
+94	13	9.2	velar rounded	approximant −	767	6314	1002	U+0195	1	
+94	13	10.1	uvular	approximant −	782	6325	1073	U+1DF10	1	
+94	13	10.2	uvular rounded	approximant −	802	6338	2060	U+E51C	1	
+94	13	10.3	pharyngealized uvular	approximant −	816	6348	2062	U+E51E	1	
+94	13	10.4	pharyngealized uvular rounded	approximant −	828	6355	2063	U+E520	1	
+94	13	11.1	prepharyngeal	approximant −	607	6264	669	U+E522	1	
+94	13	11.2	pharyngeal	approximant −	633	6270	1077	U+F0435	1	
+94	13	11.3	pharyngeal rounded	approximant −	657	6278	2065	U+F0811	1	
+94	13	12.1	laryngeal	approximant −	687	6282	153	U+0068	1	
+94	13	12.2	laryngeal rounded	approximant −	707	6286	2067	U+E52A	1	
+94	14	7.2	palatal rounded	approximant +	295 297	6181 6184	496 2247	U+E503 U+F08C7	1	
+94	14	7.3	uvularized palatal	approximant +	303	6206	2258	U+F08D2	1	
+94	14	7.4	postpalatal	approximant +	296 283	6200 6197	671 2250	U+F029F U+F08CA	1	
+94	14	7.5	postpalatal rounded	approximant +	281 856	6196 6362	495 2297	U+0265 U+F08F9	1	
+94	14	8.1	prevelar	approximant +	324 284	6218 6198	2262 2251	U+F08D6 U+F08CB	1	
+94	14	8.2	prevelar rounded	approximant +	209 285	6190 6199	2057 2252	U+F0809 U+F08CC	1	
+94	14	8.4	provelar	approximant +	770 857	6317 6363	493 2298	U+0270 U+F08FA	1	
+94	14	8.5	provelar rounded	approximant +	769 858	6316 6364	2059 2299	U+E511 U+F08FB	1	
+94	14	9.1	velar	approximant +	751 859	6302 6365	1583 2300	U+E513 U+F08FC	1	
+94	14	9.2	velar rounded	approximant +	768 860	6315 6366	171 2301	U+0077 U+F08FD	1	
+94	14	10.1	uvular	approximant +	784	6326	665	U+1D1A	1	
+94	14	10.2	uvular rounded	approximant +	803	6339	2061	U+E51D	1	
+94	14	10.3	pharyngealized uvular	approximant +	817	6349	666	U+1D19	1	
+94	14	10.4	pharyngealized uvular rounded	approximant +	830	6356	2064	U+E521	1	
+94	14	11.1	prepharyngeal	approximant +	608	6265	941	U+0295	1	
+94	14	11.2	pharyngeal	approximant +	635	6271	955	U+02A2	1	
+94	14	11.3	pharyngeal rounded	approximant +	659	6279	2066	U+F0812	1	
+94	14	12.1	laryngeal	approximant +	688	6283	437	U+0266	1	
+94	14	12.2	laryngeal rounded	approximant +	709	6287	2068	U+E52B	1	
+94	15	8.3	postalveolar prevelar rounded	lateralized approximant +	326	6220	634	U+0279	1	
+94	15	9.6	uvulo-postalveolarized velar rounded	lateralized approximant +	832	6357	1016	U+F03F8	1	
+94	16	10.1	uvular	trill +	786	6327	614	U+F0266	1	
+94	16	10.2	uvular rounded	trill +	805	6340	2085	U+F0825	1	
+94	17	8.1	prevelar	constrictive trill −	854	6360	2295	U+F08F7	1	
+94	17	9.1	velar	constrictive trill −	852	6358	2293	U+F08F5	1	
+94	17	10.1	uvular	constrictive trill −	787	6328	1854	U+E5B4	1	
+94	17	10.2	uvular rounded	constrictive trill −	806	6341	1856	U+E5B6	1	
+94	17	10.3	pharyngealized uvular	constrictive trill −	540	6258	1858	U+F0742	1	
+94	17	11.2	pharyngeal	constrictive trill −	636	6272	1860	U+E5BA	1	
+94	18	8.1	prevelar	constrictive trill +	855	6361	2296	U+F08F8	1	
+94	18	9.1	velar	constrictive trill +	853	6359	2294	U+F08F6	1	
+94	18	10.1	uvular	constrictive trill +	789	6329	1855	U+E5B5	1	
+94	18	10.2	uvular rounded	constrictive trill +	808	6342	1857	U+E5B7	1	
+94	18	10.3	pharyngealized uvular	constrictive trill +	542	6259	1859	U+F0743	1	
+94	18	11.2	pharyngeal	constrictive trill +	637	6273	1861	U+E5BB	1	
+94	19	10.1	uvular	tap +	791	6330	1014	U+E599	1	
+94	21	8.1	prevelar	lateral +	327	6221	2264	U+F08D8	1	
+94	21	9.1	velar	lateral +	752	6303	1001	U+F03E9	1	
+94	21	9.2	velar rounded	lateral +	454	6251	2119	U+E601	1	
+94	21	9.5	velar–dental/alveolar	lateral +	754	6304	2290	U+F08F2	1	
+94	21	10.1	uvular	lateral +	507	6252	658	U+029F	1	
+94	22	9.1	velar	lateral constrictive −	755	6305	1872	U+E632	1	
+94	22	10.1	uvular	lateral constrictive −	508	6253	1874	U+E634	1	
+94	23	9.1	velar	lateral constrictive +	756	6306	1873	U+E633	1	
+94	23	10.1	uvular	lateral constrictive +	509	6254	1875	U+E635	1	
+94	25	8.1	prevelar	semilateral +	197	6188	2124	U+F084C	1	
+94	25	9.1	velar	semilateral +	442	6248	2285	U+F08ED	1	
+94	25	9.2	velar rounded	semilateral +	331	6225	2268	U+F08DC	1	
+94	25	10.1	uvular	semilateral +	444	6250	2287	U+F08EF	1	
+94	25	10.2	uvular rounded	semilateral +	443	6249	2286	U+F08EE	1	

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@@TITLE@@ · SimonCani NPT</title>
+<style>
+@font-face{font-family:NPT;src:url(data:font/otf;base64,@@FONT@@) format("opentype")}
+*{box-sizing:border-box}body{--ink:#193b36;--g:#006353;--dim:#506761;--rust:#9c401e;--rule:#d5dfd9;
+background:#f4f5ef;color:var(--ink);margin:0;font:15px/1.65 'Microsoft YaHei',sans-serif}
+header{background:#133f38;color:white;padding:22px max(4vw,calc((100vw - 1240px)/2))}
+nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap;font-size:14px}nav b{letter-spacing:1px;color:#bee6d9}
+nav a{color:white;text-underline-offset:4px}h1{font:700 29px/1.3 'Microsoft YaHei',sans-serif;margin:18px 0 10px}
+p{margin:5px 0;max-width:85ch}header p{color:#dfefe8}main{width:min(92%,1240px);margin:auto;padding-bottom:3em}
+button,input,select{font:inherit;color:var(--ink);border:1px solid #b9cbc4;border-radius:5px;background:white;padding:6px 11px}
+button,select,summary{cursor:pointer}button:hover,button:focus{background:#e4f4ef}button:disabled{opacity:.5;cursor:default}
+input{min-width:160px;flex:1}#tools{position:sticky;top:0;z-index:5;background:#f4f5ef;padding:14px 0 10px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#tips button{font-size:13px;color:var(--g);padding:3px 9px}
+#tips{margin-top:9px}#stat{margin:0 auto 0 0;font-weight:700}
+.paging{padding:6px 0 13px}small,.muted,summary{color:var(--dim);font-size:13px}code{font:14px/1.6 Consolas,monospace}
+a{color:var(--g);text-underline-offset:3px}article{background:white;margin-bottom:9px;border:1px solid var(--rule);border-radius:7px;
+ padding:16px 19px;display:grid;align-items:center;gap:15px;grid-template-columns:1fr 1.15fr .8fr 1fr}
+article b{font-size:17px}article .tag{color:var(--g);font-size:13px;font-weight:700}
+.tag.pending,.raw{color:var(--rust)}.clip{position:relative;max-width:400px}.clip img{display:block;width:100%}
+.clip:before,.clip:after{content:"";position:absolute;left:calc(50% - 6px);border:6px solid transparent}
+.clip:before{top:-5px;border-top:9px solid var(--rust)}.clip:after{bottom:-5px;border-bottom:9px solid var(--rust)}
+.sample{font:48px/1.2 NPT;color:var(--g)}.sub{font:28px/1.3 NPT;color:var(--g);font-feature-settings:"ss04" 1}
+.center{text-align:center}.meta{font-size:14px;overflow-wrap:anywhere}.meta button{margin:3px 0}
+.mini{font-size:13px;padding:3px 8px}#demo{background:white;border-bottom:1px solid var(--rule);padding:9px 16px;
+display:flex;gap:24px;align-items:center;flex-wrap:wrap}.plate{display:block}.platehead{display:flex;align-items:baseline;gap:15px;flex-wrap:wrap}
+.pair{display:grid;grid-template-columns:115px 1fr 1fr;align-items:center;column-gap:24px;margin:9px 0}
+.pair img{display:block;width:100%;max-width:620px}.chips{display:flex;flex-wrap:wrap;gap:5px;padding:7px 0}
+.chip{display:grid;gap:3px;min-width:64px;padding:4px 8px;font-size:13px}.chip .sample{font-size:31px;line-height:1.65}
+.chip .raw{font-size:12px}.chip.ipa{background:#f1f8f7}.chip.tail{background:#fcf5e9}
+.plate details{border-top:1px solid var(--rule);padding-top:7px}.plate summary{overflow-wrap:anywhere}
+#message{position:fixed;bottom:15px;right:5vw;background:#173f38;color:white;padding:9px 16px;border-radius:5px;z-index:9}
+#message:empty{display:none}
+@media(max-width:860px){article{grid-template-columns:1fr 1fr}#tools{position:static}.pair{grid-template-columns:1fr 1fr}.pair>small{grid-column:1/-1}}
+@media(max-width:580px){article,.pair{grid-template-columns:1fr}.pair img{margin-bottom:12px}.clip{margin:auto}nav{gap:11px}#demo{gap:6px}.bar button{padding:5px 8px}}
+</style>
+<header><nav><b>SimonCani NPT　/　0.180</b><a href="scope.html">799 形核查</a><a href="romance.html">§7.32 双向对照</a>
+<a href="scope-highlights.png">本版校样</a><a href="contrasts-740.png">§7.40 十八组辨形</a><a href="review.html">全书索引</a><a href="reading.html">逐处核对</a></nav>
+<h1>@@TITLE@@</h1><p id="intro"></p></header>
+<main>
+<div id="tools">
+<div class="bar"><select id="mode" aria-label="筛选范围"></select><input id="q" type="search" aria-label="检索"><button id="reset">全部</button></div>
+<div class="bar" id="tips"></div></div>
+<div class="bar paging"><span id="stat" aria-live="polite"></span><button id="prev">上一页</button><span id="pag"></span><button id="next">下一页</button></div>
+<div id="demo"></div><div id="list"></div><div id="message" role="status"></div></main>
+<script>
+'use strict';
+const DB=@@DATA@@;
+const $=id=>document.getElementById(id), book=DB.mode==='romance', fmt=n=>n.toLocaleString('en-US');
+const cp=n=>'U+'+n.toString(16).toUpperCase().padStart(4,'0');
+const chr=String.fromCodePoint, hex=v=>'0x'+v.toString(16).toUpperCase().padStart(2,'0');
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const link=(d,p)=>'<a target="_blank" rel="noopener" href="'+DB.urls[d]+'#page='+p+'">'+DB.files[d]+' · PDF '+p+'</a>';
+const list=$('list'),query=$('q'),mode=$('mode'),size=16;
+let matches=[],page=0,timer;
+$('intro').textContent=book?'书页 103 由斜体查 IPA，104 由 IPA 查斜体。两表的选例和详略不同。左图取自原页，右图按同一坐标用主版重排。展开编号可逐字复制。星号和省略号随原行保留。':
+'上一版有 799 种印形未收录，本版补入 365 种。橙色三角指向原页样字，绿色由主版排印。提取值仅供检索。分类依据典型用例，同形在别处可能另有含义。';
+query.placeholder=book?'输入 #编号、U+码位、条目号或绘制序号':'输入 #编号、U+码位、提取字符、字节或分类';
+const options=book?{'':'两个方向','23':'斜体到 IPA','24':'IPA 到斜体',carry:'有续行',cross:'跨栏',tail:'带星号或省略'}:
+{'':'全部 799 形',add:'本版补入',outside:'暂未收录',examples:'字母辨形与专用字样',table:'§7.32 专表',public:'标准码位',italic:'斜体小写',...DB.groups};
+for(const [key,label] of Object.entries(options)) mode.add(new Option(label,key));
+mode.value='';
+const shortcuts=book?[['跨栏例','cross',''],['6 条续行','carry',''],['上置斜线','','#815'],['多层附标','','#1154'],['含星号或省略','tail','']]:
+[['补入 365 形','add',''],['提取 ì 的原例','','#321'],['图 4.4','','图 4.4'],['§7.39 连字','','§7.39'],['斜体小写','italic',''],['§7.40 辨形','','§7.40'],['40 种专门字样','examples','']];
+for(const [label,key,value] of shortcuts){
+ const b=document.createElement('button');b.textContent=label;b.onclick=()=>{select(key,value)};$('tips').appendChild(b)
+}
+if(!book)$('demo').innerHTML='<b>可选斜体 <code>ss04</code></b><span class="sub">abcdefghijklmnopqrstuvwxyz</span><small>此处保留字母文本，按钮复制的是原形码。</small>';
+else $('demo').innerHTML='<small>行号按本栏非空行计。原页断行和跨栏照录。右图保留原坐标，连续键入时字间距可能不同。</small>';
+function allMarks(r){return r[2].flatMap(line=>line[4])}
+function found(r,k,q){
+ const id=/^#\d+$/.test(q)?Number(q.slice(1)):null;
+ if(book){
+  if((k==='23'||k==='24')&&+k!==r[1]||k==='carry'&&r[2].length<2||k==='cross'&&r[2][0][0]===r[2].at(-1)[0])return false;
+  const marks=allMarks(r);
+  if(k==='tail'&&!marks.some(m=>m[5]==='tail'))return false;
+  if(id!==null)return marks.some(m=>m[0]===id);
+  return !q||q===r[0]||marks.some(([s,c,n])=>q===cp(c).toLowerCase()||String(n)===q||chr(c)===query.value.trim())
+ }
+ if(k==='outside'?r.cp!==null:k==='table'?!r.entry:k==='public'?!(r.cp&&r.cp<0xf0000):k==='italic'?r.feat!=='ss04':k==='examples'?!r.example:k&&r.action!==k)return false;
+ if(id!==null)return r.id===id;
+ if(!q)return true;
+ if(/^u\+/.test(q))return !!r.cp&&cp(r.cp).toLowerCase()===q;
+ if(Array.from(q).length===1)return r.raw===query.value.trim()||r.ch===query.value.trim()||r.cp===query.value.trim().codePointAt(0);
+ return [r.font,r.byte,r.src,r.role,r.feat,DB.groups[r.action],DB.files[r.doc],r.entry].join(' ').toLowerCase().includes(q)
+}
+function card(r){
+ const letter=r.ch?'<div>输入 <code>'+r.ch+(r.feat?' + '+r.feat:'')+'</code></div>':'';
+ const trial=r.cp?'<span class="sample">'+esc(chr(r.cp))+'</span><br><code>'+cp(r.cp)+'</code><br><button data-copy="'+r.cp+'" class="mini">复制原形码</button>':
+ '<span class="muted">未分配原形码</span>';
+ const compare=r.pairs.map(([s,c,q1,q2])=>'<div>左例 <span class="sample" style="font-size:28px">'+esc(chr(c))+'</span> <code>#'+s+'</code> <small>序号 '+q1+' / '+q2+'</small></div>').join('');
+ const jump=r.entry?'<div><a href="romance.html#'+r.entry+'">对照表 '+r.entry+'</a></div>':'';
+ return '<article><div><span class="tag '+(r.cp?'':'pending')+'">'+DB.groups[r.action]+'</span><br><b>#'+r.id+'　'+esc(r.role)+'</b><br>'+
+ link(r.doc,r.page)+' · 序号 '+r.seq+'<br><small>'+r.slots+' 个来源 · '+fmt(r.n)+' 次绘制</small></div>'+
+ '<div class="center"><div class="clip"><img alt="原页样字 #'+r.id+'" src="data:image/webp;base64,'+r.clip+'"></div>'+
+ '<small>提取 <strong class="raw">'+esc(r.raw||'空')+'</strong>　'+Array.from(r.raw,ch=>cp(ch.codePointAt(0))).join(' ')+'</small></div>'+
+ '<div class="center">'+trial+'</div><div class="meta">'+esc(r.font)+'<br><small>对象 '+r.obj+' · '+r.byte+'</small>'+
+ (r.cp?'<br><small>'+esc(r.src)+'　Dice '+r.score+'</small>':'')+letter+compare+jump+'</div></article>'
+}
+function plate([id,pg,lines]){
+ const cross=lines[0][0]!==lines.at(-1)[0];
+ const cells=lines.map(([col,no,a,b,marks],i)=>{
+  const codes=marks.map(([s,c,seq,obj,byte,side])=>'<button class="chip '+side+'" data-copy="'+c+'" title="复制 '+cp(c)+' · 序号 '+seq+' · 对象 '+obj+' · '+hex(byte)+'"><span class="sample">'+esc(chr(c))+'</span>#'+s+'<small>'+cp(c)+'</small><small>'+seq+' · '+hex(byte)+'</small></button>').join('');
+  return '<div class="pair"><small>第 '+col+' 栏 · '+no+' 行'+(i?'<br>续上行':'')+'</small><img alt="原页" src="data:image/png;base64,'+a+'"><img alt="主版" src="data:image/png;base64,'+b+'"></div>'+
+   '<details><summary>'+marks.map(m=>'#'+m[0]).join('　')+'</summary><div class="chips">'+codes+'</div><small>绿色底纹为方括号及其中的记音，浅黄为附注符号。末行标出绘制序号和字节，悬停可查字体对象号。</small></details>'
+ }).join('');
+ return '<article class="plate"><div class="platehead"><b>'+id+'</b>'+link(1,pg)+'<small>书页 '+(80+pg)+'　·　'+(pg===23?'斜体到 IPA':'IPA 到斜体')+'</small>'+
+ (lines.length>1?'<strong class="raw">'+(cross?'跨栏接续':'续行')+'</strong>':'')+'</div>'+cells+'</article>'
+}
+function draw(){
+ const n=matches.length,pages=Math.max(1,Math.ceil(n/size));
+ const total=matches.reduce((sum,r)=>sum+(book?allMarks(r).length:r.n),0);
+ $('stat').textContent=n+(book?' 条对照':' 种印形')+'　·　'+fmt(total)+' 次绘制';
+ $('pag').textContent=(page+1)+' / '+pages;
+ $('prev').disabled=page===0;$('next').disabled=page+1>=pages;
+ list.innerHTML=matches.slice(page*size,page*size+size).map(book?plate:card).join('')||'<p>没有匹配项。请检查当前范围或清空检索词。</p>'
+}
+function filter(){
+ const q=query.value.trim().toLowerCase();
+ matches=DB.rows.filter(r=>found(r,mode.value,q));
+ if(!book)matches.sort((a,b)=>(+!a.cp- +!b.cp)||a.id-b.id);
+ page=0;draw()
+}
+function select(k,q){mode.value=k;query.value=q;filter()}
+function turn(delta){page+=delta;draw();$('tools').scrollIntoView()}
+$('prev').onclick=()=>turn(-1);$('next').onclick=()=>turn(1);
+mode.onchange=query.oninput=filter;$('reset').onclick=()=>select('','');
+list.onclick=async e=>{
+ const btn=e.target.closest('button[data-copy]');if(!btn)return;
+ const c=Number(btn.dataset.copy);
+ try{await navigator.clipboard.writeText(chr(c));$('message').textContent='已复制 '+cp(c);
+ clearTimeout(timer);timer=setTimeout(()=>$('message').textContent='',1900)}
+ catch{prompt('请复制 '+cp(c),chr(c))}
+};
+select('',book&&/^#(23|24)-\d{3}$/.test(location.hash)?location.hash.slice(1):'');
+</script></html>

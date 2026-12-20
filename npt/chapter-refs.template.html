@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SimonCani NPT　章号与后续数字</title>
+<style>
+@font-face{font-family:NPT;src:url(data:font/otf;base64,@@FONT@@) format('opentype')}
+*{box-sizing:border-box}body{max-width:1220px;margin:auto;padding:28px;background:#f4f5ef;color:#193733;font:16px/1.7 "Microsoft YaHei",sans-serif}
+header p{margin:4px 0 14px}header a{margin-right:22px}a{color:#006354;text-underline-offset:.2em}
+h1{font-size:clamp(24px,3vw,34px);line-height:1.35;margin:20px 0 10px}
+.key{display:flex;align-items:center;flex-wrap:wrap;background:white;padding:10px 24px;gap:12px 24px;color:#4d6460}
+.key b{font:38px/1.35 NPT;color:#006354;margin-right:16px}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:14px 0;position:sticky;top:0;background:#f4f5ef;border-bottom:1px solid #cad9d3}
+button,select{padding:6px 12px;border:1px solid #aec8bd;border-radius:5px;font:inherit;color:#193733;background:white;cursor:pointer}
+button:hover{border-color:#006354}#breaks{color:white;background:#006354}
+output{margin-left:auto;color:#006354}article{padding:17px 24px;display:grid;grid-template-columns:185px minmax(220px,1fr) 340px;gap:18px;align-items:center;background:white;margin:9px 0;scroll-margin-top:100px;color:#4d6460}
+article[hidden]{display:none}article:target{outline:2px solid #a84120}
+.sample{font:34px/1.45 NPT;color:#006354;user-select:all;white-space:nowrap}
+.sample span,.key .lig{font-feature-settings:"dlig" 1}
+body.plain .sample span{font-feature-settings:"dlig" 0}
+img{max-width:100%;display:block;height:auto}.pics img+img{border-top:1px dashed #c5d7d2;margin-top:4px}
+small{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}
+@media(max-width:960px){article{grid-template-columns:170px 1fr}article>div:last-child{grid-column:1/-1}nav{position:static}body{padding:14px}}
+@media(max-width:580px){article{display:block;padding:14px}.pics{margin:8px 0}}
+</style>
+<header>
+<a href="review.html">全书索引</a><a href="finished.html">新增字形</a><a href="chapter-signs.png">章号与 Ç 对照</a>
+<h1>章号 Ch 与后续数字</h1>
+<p>已核对 59 页上的 90 处章号。橙色三角指向章号或续行数字，右侧链接给出 PDF 页序和绘制序号。<br>
+绿色文字可复制。每条都保留字母 C 和 h，仅对这两个字母启用可选连字。数字按原页记录，部分章号引用其他著作。</p>
+<div class="key">普通输入 <b>Ch</b> 开启 dlig <b class="lig">Ch</b> 原形码 U+F014D <b>&#xF014D;</b> 后两种显示应相同。</div>
+</header>
+<nav>
+<select id="book" aria-label="文件"><option value="">全部文件</option><option value="0">FIRST　0–6 章</option><option value="1">MAIN　7–14 章</option><option value="2">22A　第 22 章第一份</option></select>
+<select id="flow" aria-label="衔接方式"><option value="">全部位置</option><option>同行</option><option>换行</option><option>跨页</option><option value="split">换行或跨页</option></select>
+<button id="breaks">查看 7 处换行或跨页</button>
+<label><input id="plain" type="checkbox"> 分写 Ch</label><button id="reset">重置</button><output id="count" aria-live="polite">90 处</output>
+</nav>
+<main>@@ROWS@@</main>
+<p id="none" hidden>此文件没有对应的章号位置。</p>
+<script>
+const el=id=>document.getElementById(id),rows=Array.from(document.querySelectorAll('article'));
+const book=el('book'),flow=el('flow'),plain=el('plain');
+function filter(){
+  let n=0;
+  for (const r of rows) {
+    const d=r.dataset, f=flow.value;
+    r.hidden=!!(book.value&&d.doc!==book.value)||(f==='split'?d.flow==='同行':!!f&&f!==d.flow);
+    if(!r.hidden)n++;
+  }
+  el('count').textContent=n+' 处';
+  el('none').hidden=n!==0;
+  document.body.classList.toggle('plain',plain.checked);
+}
+book.onchange=flow.onchange=plain.onchange=filter;
+el('breaks').onclick=()=>{book.value='';flow.value='split';filter()};
+el('reset').onclick=()=>{book.value=flow.value='';plain.checked=false;filter()};
+filter();
+</script></html>

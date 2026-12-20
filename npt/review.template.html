@@ -1,0 +1,130 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SimonCani · NPT 原页校对</title>
+<style>
+@font-face{font-family:NPT;src:url(data:font/otf;base64,@@FONT@@) format('opentype')}
+@font-face{font-family:Study;src:url(data:font/otf;base64,@@STUDY@@) format('opentype')}
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#183333;font:15px/1.6 system-ui,'Microsoft YaHei',sans-serif}
+main{max-width:1304px;margin:auto;padding:30px 4% 48px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{margin:0;font-size:28px;font-weight:600;letter-spacing:.04em}h1 i{font:italic 35px Georgia;color:#126660}
+.kicker{letter-spacing:.12em;font:600 12px/1.4 monospace;color:#5a6f6b}p{margin:6px 0 15px}
+.toolbar{display:flex;flex-wrap:wrap;gap:9px;align-items:center}input,select,button{font:inherit;border:1px solid #b5c5c0;color:inherit;background:#fff;border-radius:6px;padding:6px 10px;max-width:100%}
+input{flex:1;min-width:min(305px,100%);padding:9px 12px}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}
+button:hover:not(:disabled),button.active{color:white;background:#14665c;border-color:#14665c}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #dd962b}
+#quick{margin:10px 0 18px;font-size:14px}#quick button{border-radius:24px;padding:5px 13px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin:16px 0 12px}
+nav small{font-size:14px;margin:0 10px}nav b{font-variant-numeric:tabular-nums}nav button,.mini{padding:3px 9px;font-size:13px}
+article{margin:10px 0;padding:15px 18px;background:white;border-radius:9px;border:1px solid #dbe1da;display:grid;grid-template-columns:minmax(280px,1.4fr) minmax(230px,1fr) minmax(300px,1.35fr);align-items:center;gap:22px}
+h2{font-size:14px;font-weight:600;margin:0 0 4px}a{color:#136563;text-underline-offset:3px}code{font:13px/1.55 Consolas,monospace;overflow-wrap:anywhere}
+small,.hint{color:#57706c;font-size:13px}.clip{position:relative;border-bottom:1px solid #dde3dd;margin-bottom:6px}
+.clip img{width:100%;aspect-ratio:4;display:block;object-fit:contain}.clip:after,.clip:before{position:absolute;left:50%;transform:translateX(-50%);color:#c3481c;line-height:1;font-size:15px;text-shadow:0 0 3px white}
+.clip:before{content:"▼";top:-4px}.clip:after{content:"▲";bottom:-4px}.triptych{display:flex;align-items:center;justify-content:space-around;text-align:center;gap:6px}
+.triptych>div{flex:1;min-width:0}.symbol{height:76px;display:flex;justify-content:center;align-items:center;font:50px/1 Georgia,serif;color:#203637}
+.symbol svg{height:70px;width:100%;fill:#142c2b}.symbol.test{font:56px/1 NPT;color:#076b60}.symbol.study{font:56px/1 Study;color:#875224}
+.symbol.na{font:14px system-ui}.sample{text-align:center;font-size:13px;margin:6px 0 0}.sample code{font-weight:bold}
+.meta{overflow-wrap:anywhere;font-size:14px}.meta select{font:13px/1.3 monospace;width:100%;padding:5px;margin:5px 0}
+.tag{background:#e4f1e8;color:#176055;border-radius:5px;font-size:13px;font-weight:500;padding:3px 7px;margin-right:6px;display:inline-block}.warn{background:#fcf0db;color:#814a17}
+.detail{font-size:13px;margin-top:6px}summary{cursor:pointer;color:#17665c}details code{display:block}#notice{font-size:13px;color:#7c4a19}
+footer{border-top:1px solid #ccd7cf;margin:26px 0;padding-top:14px;font-size:13px;color:#57706c}.empty{padding:35px 0}
+@media(max-width:970px){article{grid-template-columns:1.3fr 1fr}.meta{grid-column:1/-1}.meta select{width:auto;display:block}}
+@media(max-width:640px){article{display:block}.triptych{margin:15px auto;max-width:320px}main{padding:18px 4%}.meta{margin-top:14px}h1{font-size:22px}h1 i{font-size:27px}}
+</style>
+<main>
+<header><h1><i>SimonCani</i>　NPT 原页校对</h1><div class="kicker"><a href="scope.html" style="color:inherit">799 形核查</a>　 <a href="romance.html" style="color:inherit">§7.32 双向对照</a>　 <a href="reading.html" style="color:inherit">第 7 至 14 章 逐处核对</a>　 <a href="chapter-refs.html" style="color:inherit">90 处章号</a>　 <a href="finished.html" style="color:inherit">新增 93 形</a>　/　0.180</div></header>
+<p>红色箭头指向该字体子集内首次出现的位置。左图来自 PDF 渲染，中间比较提取字符、内嵌轮廓和测试字体。点击页码回到原文。</p>
+<div class="toolbar"><input id="q" type="search" aria-label="检索" placeholder="键入单个提取字符、U+203A、#333、0xC7 或字体名">
+<select id="ch" aria-label="章节"><option value="">所有章节</option></select>
+<select id="mode" aria-label="范围"><option value="">所有条目</option><option value="main">主测试版</option><option value="scope">本次补入 365 形</option><option value="finish">原校样专有 93 形</option><option value="temp">临时私有码</option><option value="outside">未纳入</option></select>
+<button id="clear">重置</button></div>
+<div class="toolbar" id="quick"></div>
+<div id="notice">仅对照显示。字形相同的标点、音标或缩写在不同位置可能有不同读法。复制私用字符时请保留所用字体及版本。</div>
+<nav id="top"></nav><div id="cards"></div><nav id="bottom"></nav>
+<footer>以 PDF 自身页序为准，坐标单位为点，原点在左下。旋转字样按原页方向截取。章节筛选只统计该章内出现的次数，样图始终取所选字节在该子集首次出现的页面。<br>
+相似度仅供挑选轮廓。图 10.1 按表下方数字和上标识别列，图 12.3 以行、列定位。图 7.1 的部分等价输入只适用于该图。<br>
+书源为本地四份 Natural Phonetics &amp; Tonetics。SimonCani 原作 Giancarlo Antonino Antonucci，校样含第三方书页片段，仅供本地核对。</footer>
+</main>
+<script>
+const DB=@@DATA@@;
+const crops=@@CROPS@@;
+const $=s=>document.getElementById(s), names=['FIRST','MAIN','22a','22b'], count=12;
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const code=c=>'U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');
+const chapter=(d,p)=>d===0?'00–06':d!==1?'22':String(7+[31,68,91,146,168,194,218].filter(a=>p>=a).length);
+for(let ch of ['00–06','7','8','9','10','11','12','13','14','22'])$('ch').add(new Option('第 '+ch+' 章',ch));
+const labels={'space':'空白','standard':'标准码位','legacy-tone':'旧版调号候选','legacy-candidate':'旧码候选','editorial':'编辑缩写','upstream-shape':'原字体近形','visual-only':'只认字形','outside':'未纳入'};
+const demo=[333,201,1122,1147,2960];
+let batch='demo',matches=[],page=0;
+const presets=[['demo','章号与 Ç'],['Ç','提取为 Ç'],['#333','章号 Ch'],['7.1','图 7.1　IPA'],['8.3','图 8.3　元音'],['10.1','图 10.1　辅音'],['12.3','图 12.3　主调'],['','全部']];
+for(let [key,name] of presets){
+ const btn=document.createElement('button');btn.innerText=name;btn.dataset.key=key;
+ btn.onclick=()=>{$('q').value=['Ç','#333'].includes(key)?key:'';$('ch').value='';$('mode').value='';batch=key;filter()};
+ $('quick').appendChild(btn)
+}
+function filter(){
+ let query=$('q').value,one=Array.from(query).length===1,low=query.toLowerCase(),ch=$('ch').value,mode=$('mode').value;
+ page=0;matches=[];
+ for(let el of $('quick').children)el.classList.toggle('active',el.dataset.key===batch);
+ for(const r of DB.rows){
+   if(batch==='demo'&&!demo.includes(r.i))continue;
+   if(batch.includes('.')&&!r.refs.some(s=>s.split(' / ')[0]===batch))continue;
+   if(mode==='scope'&&!(r.f||'').includes('scope')||mode==='finish'&&!['001-finish','002-finish','finish-drawn'].includes(r.f)||mode==='temp'&&!(r.c>=0xf0000)||mode==='main'&&(!r.f||r.f==='PDF')||mode==='outside'&&r.f)continue;
+   const hit=!one&&(!query||query==='#'+r.i||r.code.toLowerCase()===low||r.t.toLowerCase()===low||r.refs.some(k=>k.toLowerCase().includes(low))||r.match.some(m=>m[0].toLowerCase()===low));
+   let n=0,ids=[];
+   for(const id of r.ids){
+     const [d,obj,font,b,name,raw,total,pg,seq,x,y,rot,places]=DB.slots[id];
+     if(batch==='demo'&&r.i!==333&&raw!=='Ç')continue;
+     if(one?raw!==query:!hit&&!(b.toLowerCase()===low||font.toLowerCase().includes(low)))continue;
+     const k=!ch?total:places.reduce((v,[p,t])=>v+(chapter(d,p)===ch?t:0),0);
+     if(k){n+=k;ids.push(id)}
+   }
+   if(n)matches.push({r,n,ids});
+ }
+ if(batch==='demo')matches.sort((a,b)=>demo.indexOf(a.r.i)-demo.indexOf(b.r.i));
+ if(batch==='12.3'||batch==='8.3')matches.sort((a,b)=>a.r.refs[0].localeCompare(b.r.refs[0],'en',{numeric:true}));
+ draw()
+}
+function link(d,p){return '<a href="'+DB.urls[d]+'#page='+p+'" target="_blank" rel="noopener">'+names[d]+' 第 '+p+' 页</a>'}
+function card(entry,uid){
+ const {r,n,ids}=entry;
+ const [d,obj,font,b,name,raw,total,pg,seq,x,y,rot,places]=DB.slots[uid];
+ const rawShow=raw===' '?'␠':raw||'∅',test=r.c===null?'':String.fromCodePoint(r.c),study=r.f==='PDF',avail=test&&(!study||DB.study);
+ const svg='<svg viewBox="'+r.box+'" aria-label="PDF 轮廓"><path transform="scale(1,-1)" d="'+r.path+'"/></svg>';
+ let curr=document.createElement('article');
+ let refs=r.refs.map(t=>'<div>'+esc(t)+'</div>').join('');
+ const mlabel=['原 OTF','001','002','Sophonetica'];
+ const ms=r.match.map(([name,s,w],i)=>'<code>'+mlabel[i]+'　'+esc(name)+'　'+(+s).toFixed(4)+'</code>').join('');
+ const choices=ids.map(k=>{const a=DB.slots[k];return '<option value="'+k+'" '+(uid===k?'selected':'')+'>'+names[a[0]]+' · '+a[1]+' · '+esc(a[2])+' · '+a[3]+'</option>'}).join('');
+ const label=labels[r.s]||'元音表 '+r.s.slice(4);
+ const override=r.t?'<div class="detail">'+(r.s==='editorial'?'保留缩写，dlig 可选':'图 7.1 文字候选')+'　<b>'+esc(r.t)+'</b> <button class="mini alt">复制文字</button></div>':'';
+ curr.innerHTML='<div><h2>'+link(d,pg)+'　<small>对象 '+obj+' · '+b+(rot?' · 旋转':'')+'</small></h2><div class="clip"><img src="data:image/webp;base64,'+crops[uid]+'" alt="PDF 原页样图"></div><small>绘字序号 '+seq+'　坐标 '+x.toFixed(1)+'，'+y.toFixed(1)+'</small></div>'+
+ '<div><div class="triptych"><div><small>提取</small><div class="symbol">'+esc(rawShow)+'</div><code>'+(raw?code(raw):'—')+'</code></div>'+
+ '<div><small>内嵌</small><div class="symbol">'+svg+'</div><code>#'+r.i+'</code></div>'+
+ '<div><small>'+(study?'校样版':'主测试版')+'</small><div class="symbol '+(avail?study?'study':'test':'na')+'">'+(avail?esc(test):'—')+'</div><code>'+(r.code||'—')+'</code></div></div>'+
+ '<div class="sample">'+(avail?'<button class="mini copy">复制字形码</button> ':'')+(study?'仅校样版':r.f?'来源 '+esc(r.f):'保留原页')+'</div></div>'+
+ '<div class="meta"><span class="tag '+(study||r.c>=0xf0000||r.s.includes("candidate")?'warn':'')+'">'+esc(label)+'</span><small>'+ids.length+' 个来源 · '+n.toLocaleString()+' 次</small>'+
+ '<select aria-label="切换字体子集">'+choices+'</select>'+refs+override+
+ '<details class="detail"><summary>原字名、候选与所在页</summary><code>PDF /'+esc(name)+'　slot '+uid+'</code>'+ms+
+ '<div>'+places.map(([page,k])=>link(d,page)+' × '+k).join('　')+'</div></details></div>';
+ curr.querySelector('select').onchange=e=>curr.replaceWith(card(entry,+e.target.value));
+ for(const [s,t] of [['.copy',test],['.alt',r.t]]){
+   const b=curr.querySelector(s);if(!b)continue;
+   b.onclick=async()=>{let old=b.innerText;try{await navigator.clipboard.writeText(t);b.innerText='已复制'}catch{prompt('请复制此字符',t)}setTimeout(()=>b.innerText=old,1200)}
+ }
+ return curr
+}
+function draw(){
+ const total=matches.reduce((k,m)=>k+m.n,0),pages=Math.max(1,Math.ceil(matches.length/count));
+ for(let key of ['top','bottom']){
+ const el=$(key);el.innerHTML='<b>'+matches.length.toLocaleString()+' 种轮廓与字宽组合　·　'+total.toLocaleString()+' 次绘字</b><div><button '+(!page?'disabled':'')+'>上一页</button><small>'+(page+1)+' / '+pages+'</small><button '+(page+1>=pages?'disabled':'')+'>下一页</button></div>';
+ el.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{page+=i?1:-1;draw();$('top').scrollIntoView()})
+ }
+ $('cards').replaceChildren();
+ for(const e of matches.slice(page*count,page*count+count))$('cards').appendChild(card(e,e.ids[0]));
+ if(!matches.length)$('cards').innerHTML='<div class="empty">没有相符的记录。单个字符按 PDF 提取值精确查找，可改用字节编号或字体名。</div>';
+}
+$('clear').onclick=()=>$('quick').firstChild.click();
+$('q').oninput=()=>{batch=['Ç','#333',''].includes($('q').value)?$('q').value:'query';filter()};
+$('ch').onchange=$('mode').onchange=()=>{if(batch==='demo')batch='';filter()};
+filter()
+</script></html>
