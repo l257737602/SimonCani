@@ -122,6 +122,8 @@ def layout(f,cm,plan):
     feature(sub,'ss05',[b.buildLookup([b.buildSingleSubstSubtable(right)])])
     from input_plan import install_features
     install_features(plan,cm,sub,feature)
+    from print_map import install_features as install_print_features
+    install_print_features(plan,cm,sub,feature)
     # 40 adjacent length marks on FIRST 64 and MAIN 89/161/176/186.
     # The median distance between origins is 246 units, versus 180 plain.
     pairs={seq(pair):(b.buildValue({'XAdvance':delta}),None) for pair,delta in

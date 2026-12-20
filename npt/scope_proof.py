@@ -7,6 +7,7 @@ import pypdfium2 as pdfium
 from fontTools.ttLib import TTFont
 from plan import OUT,WORK,ROOT,Plan,PDFS,pool,u,read,sha
 from snippets import firsts
+import print_map as pm
 from catalog import tsv,packed
 from scope_draw import LIGATURES
 from contrast_draw import PAIRS,RIGHT,ALTERNATES
@@ -34,7 +35,7 @@ SPECIAL={
 }
 TYPE_LIG={139,293,334,415,569,299,324,3154,3156,320,674,1501,2923,389,432,435,484,561,609}
 PUNCT={148,260,291,433,434,1373,1375,1429}
-GROUPS={'add':'本版补入','body':'正文字样','title':'标题与书名',
+GROUPS={'add':'0.170 补入','body':'正文字样','title':'标题与书名',
         'language':'文字例词','history':'字体示例','cover':'封面','ornament':'装饰'}
 
 
@@ -182,7 +183,8 @@ def outside(p,db,index,scores):
     pairs=example_view(db,p)
     data=[];cards=[];totals=Counter()
     assert len(ORIGINAL_OUTSIDE)==799 and len(SLICES)==365
-    assert ORIGINAL_OUTSIDE-SLICES.keys()=={r['id'] for r in p.rows if r['status']=='outside'}
+    assert ORIGINAL_OUTSIDE-SLICES.keys()==pm.TEXT.keys()
+    assert set(pm.COVER)=={r['id'] for r in p.rows if r['status']=='outside'}
     assert set(LETTERS)-TABLE=={98,304} and len(TABLE)==258
     for s in sorted(ORIGINAL_OUTSIDE):
         freq=Counter()
@@ -206,6 +208,14 @@ def outside(p,db,index,scores):
         code=f"0x{slot['code']:02X}"
         letter=LETTERS.get(s,RIGHT.get(s,''))
         feature='ss04' if s in LETTERS else 'ss05' if s in ALTERNATES else ''
+        if s in pm.TEXT:
+            letter=pm.TEXT[s]
+            feature=pm.tag_for(s)
+            if s in pm.ALL:
+                role=pm.ROLE[s]+' · '+('原形码' if not feature and s not in pm.PUBLIC else '连写' if len(letter)>1 else '字母或标点')
+                if s==1587:role='装饰花饰，仅按图形保存'
+                if s in range(2138,2145):role='§9.27 · 原页存疑，参看例词校样'
+            else:role='封面 · 按 Arial 文字样式处理'
         data.append([s,action,role,u(cp),src,p.shapes[s]['width'],score,count,slots,doc,page,seq,
                      slot['uid'],slot['obj'],slot['font'],code,encoded(raw),letter,
                      feature+'=1' if feature else '',entry])
@@ -213,7 +223,7 @@ def outside(p,db,index,scores):
                           doc=doc,page=page,seq=seq,obj=slot['obj'],font=pool(slot),byte=code,raw=raw,
                           ch=letter,feat=feature,example=s in EXAMPLES,entry=entry,clip=clip,pairs=pairs.get(s,[])))
     assert sum(c['n'] for c in cards)==243604 and sum(c['slots'] for c in cards)==3394
-    assert sum(c['n'] for c in cards if c['cp'])==43053
+    assert sum(c['n'] for c in cards if c['cp'])==243400
     assert sum(totals.values())==799 and totals['add']==365
     tsv('scope','shape_id decision role shape_code source width dice_500 occurrences slots doc page seq slot_id font_object subset byte extracted_as input_letter feature table_entry',data)
     print('Scope',dict(totals))
@@ -241,6 +251,8 @@ def scope_proof(p):
         db.row_factory=sqlite3.Row
         entries=plates(db,p,font.getBestCmap())
         table,index=table_views(entries,p)
+        from print_proof import print_proof
+        scores.update(print_proof(p,db))
         cards=outside(p,db,index,scores)
     html('scope',cards)
     html('romance',table)

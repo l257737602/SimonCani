@@ -1,6 +1,7 @@
 """Binding decisions for these four byte-identical editions. IDs are NOT Unicode."""
 from scope_parts import SLICES as SCOPE, PUBLIC, ORIGINAL_OUTSIDE
 from scope_draw import source as scope_source
+import print_map,print_draw
 from finish_draw import WIDTHS as FINISH_WIDTHS, origin as finish_origin
 from components import RECIPES, VOWEL_RECIPES
 from appendix_draw import WIDTHS as APPENDIX_WIDTHS
@@ -236,6 +237,13 @@ class Plan:
                 assert cp not in self.used
                 label='standard' if sid in PUBLIC else 'visual-only'
                 source=scope_source(sid)
+            if sid in print_map.ALL:
+                assert sid in ORIGINAL_OUTSIDE and sh['width']==print_draw.WIDTHS[sid]
+                cp=print_map.slot(sid)
+                assert cp not in self.used
+                source=print_draw.origin(sid)
+                label='standard' if sid in print_map.PUBLIC else 'print-variant'
+            if sid in print_map.TEXT:text=print_map.TEXT[sid]
             if sid in IPA_TEXT:text=IPA_TEXT[sid]
             if cp is not None:self.used.add(cp)
             self.rows.append(dict(id=sid,cp=cp,status=label,source=source,text=text))

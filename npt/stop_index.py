@@ -86,7 +86,7 @@ def index(items,pics,by,p):
 <div><a href="{link('figure')}">配图 {m:02}　·　PDF {fp}</a>
 <img alt="配图 {m:02}" src="data:image/png;base64,{pics[key,'figure']}">{block('figure','图中')}</div>
 </article>''')
-    header='''<header><small>SIMONCANI NPT　/　0.180　　　 <a href="reading.html">逐处核对</a>　　 <a href="stop-forms.png">新增字形校样</a></small>
+    header='''<header><small>SIMONCANI NPT　/　0.190　　　 <a href="reading.html">逐处核对</a>　　 <a href="stop-forms.png">新增字形校样</a></small>
 <h1>塞音与塞擦音的 192 组图文对照</h1>
 <p>黑色为正文与发音图的原页局部。绿色用内嵌字体试排，点击标签可查完整上下文。字形间的空格用来分隔清浊两项。私用码只适用于本项目。</p>
 <p>按小节和原编号配对。180 组主符号相同，6 组配图与正文另写相同，另有 6 组待复核。§10.4.3 起两边编号不同，保留印出的数字。</p></header>

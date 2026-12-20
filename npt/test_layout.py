@@ -42,6 +42,85 @@ def run(f,s,features=()):
         out.append((gid,pos.ax,left,top+e.height,left+e.width,top))
         x+=pos.ax
     done(b);return out
+def check_print(check):
+    import csv,unicodedata
+    from collections import Counter,defaultdict
+
+    def read(name):
+        with (OUT/(name+'.tsv')).open(encoding='utf-8-sig') as fp:
+            return list(csv.DictReader(fp,delimiter='\t'))
+    def codes(s):
+        return ' '.join('U+%04X'%ord(c) for c in s)
+
+    # Check both the raw PDF identities and the independently assigned inputs.
+    forms=read('print-forms')
+    slots=read('print-slots')
+    assert len(forms)==len({r['shape_id'] for r in forms})==434
+    assert len(slots)==len({(r['doc'],r['font_object'],r['byte']) for r in slots})==2188
+    counts=Counter()
+    different=Counter()
+    for r in slots:
+        counts[r['shape_id']]+=int(r['paints'])
+        if r['extracted_as']!=r['text_codes']:
+            different[r['shape_id']]+=int(r['paints'])
+    assert sum(counts.values())==200551
+    tagged=0
+    gids=set()
+    for r in forms:
+        sid=r['shape_id']
+        assert counts[sid]==int(r['paints']) and different[sid]==int(r['different_paints'])
+        assert codes(r['text'])==r['text_codes']
+        if not r['display_code']:
+            assert r['style']=='封面' and len(r['text'])==1 and not r['feature']
+            continue
+        cp=int(r['display_code'][2:],16)
+        direct=check(chr(cp))
+        (gid,width,x0,y0,x1,y1),=direct
+        assert int(r['width'])==width and x1>x0 and y1>y0 and float(r['dice_500'])>.93,sid
+        gids.add(gid)
+        if r['feature']:
+            tagged+=1
+            assert check(r['text'],r['feature'])==direct!=check(r['text']),sid
+        elif cp<0xe000:
+            assert r['text']==chr(cp),sid
+    assert gids==set(range(3004,3350)) and tagged==272
+    assert {check(c)[0][0] for c in 'ἎἆἰῶὠὢἈ'}==set(range(3350,3357))
+    assert check('β')!=check('β','ss09=1')
+    for word in ['fall','dog','play','tomorrow']:
+        styles=[check(word,'ss%d=1'%i) for i in range(11,15)]
+        assert len({tuple(run) for run in styles+[check(word)]})==5
+
+    parts=read('script-parts')
+    grouped=defaultdict(list)
+    for r in parts:grouped[r['example_id']].append(r)
+    assert len(parts)==len({(r['doc'],r['page'],r['seq']) for r in parts})==445
+    assert [(r['example_id'],r['seq'],r['shape_id']) for r in parts if r['role']=='line-end']==[('22A-21-659','665','3115')]
+    examples=read('script-examples')
+    assert len(examples)==len(grouped)==180
+    assert Counter(r['kind'] for r in examples)=={'文字':162,'独立附标':10,'混排':4,'待核':2,'合写':1,'跨行':1}
+    spellings={}
+    for r in examples:
+        key=r['example_id']
+        source=grouped[key]
+        assert ' '.join(v['seq'] for v in source)==r['paint_seq']
+        assert ' '.join(v['shape_id'] for v in source)==r['shape_ids']
+        text,direct=r['text'],r['word_text']
+        spellings[key]=text
+        assert codes(text)==r['text_codes'] and codes(direct)==r['word_codes']
+        shaped=check(direct)
+        assert len(shaped)==len(direct)>0
+        if r['kind'] in ('混排','独立附标'):
+            assert not r['features'] and codes(direct)==' '.join(v['display_code'] for v in source)
+            continue
+        for form in ['NFC','NFD']:
+            assert check(unicodedata.normalize(form,text),*r['features'].split())==shaped,(key,form)
+    assert len(spellings)==180
+    for key,value in [('22A-21-659','δίφθογγος'),('22A-20-160','σ/-ς'),('22A-20-358','γν-'),
+                      ('22A-20-1517','Ἆι'),('22A-21-128','βιός'),('22A-21-169','βίος'),
+                      ('MAIN-172-660','Петр'),('FIRST-59-1886','нет')]:
+        assert spellings[key]==value,key
+    print('346 print forms, 88 cover styles, ss09-20, 445 paints and 166 NFC/NFD comparisons OK')
+
 def proof(path):
     dat=path.read_bytes();bl=blob(dat,len(dat),0,None,None)
     fc=face(bl,0);f=font(fc);configure(f)
@@ -296,6 +375,7 @@ def proof(path):
     basic='pbt̪d̪tdʈɖcɟkɡqɢʔ'
     assert check(basic)==check(basic,'ss03=1')
     print(len(seen),'unique inputs and feature settings')
+    check_print(check)
     for row in chart['entries']:
         assert len(check(row['target']))==1
     for t in ['p͡f','ɡ͡ɣ','ɡ͡ʁ','t͡ʃ']:

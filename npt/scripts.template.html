@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SimonCani NPT / 原书例词与字体比较</title>
+<style>
+@font-face{font-family:NPT;src:url(data:font/otf;base64,@@FONT@@) format('opentype')}
+*{box-sizing:border-box}body{background:#f5f4ec;margin:0;color:#153e38;font:15px/1.65 "Microsoft YaHei",sans-serif}
+header{background:#123e38;color:#f7f6ed}main,.mast{max-width:1340px;margin:auto;padding:0 34px 50px}.mast{padding:24px 34px}
+aside,nav,.actions,.pills{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+nav{justify-content:space-between;font-size:14px}nav strong{letter-spacing:.12em}a{color:#006653;text-underline-offset:4px}header a{color:#b2e4ce}
+h1{font-size:30px;letter-spacing:.03em;margin:24px 0 4px}p{margin:5px 0}header p{color:#cde6da;max-width:980px}
+button,select,input{border:1px solid #aec3b9;border-radius:5px;color:inherit;font:inherit;background:white;padding:6px 11px;cursor:pointer}
+button:hover,button:focus,button.active{background:#d8ebe1;border-color:#427964}input{flex:1;min-width:230px;cursor:text}
+button.warn,.alert .kind{color:#873615;background:#fae4d3}button.copy{background:#056657;color:white;border-color:#056657}
+#tools{position:sticky;top:0;background:#f5f4ec;z-index:3;padding:16px 0 12px;border-bottom:1px solid #cad6cb}
+.pills{margin-top:10px;font-size:13px}#status{font-weight:bold;margin-left:auto}
+article{display:grid;grid-template-columns:15% 34% 24% 27%;background:white;border:1px solid #dfe6df;margin:12px 0;border-radius:6px;scroll-margin:150px}
+article>section{padding:16px 18px;align-self:center;min-width:0;overflow-wrap:anywhere}
+article.alert{border-left:4px solid #af5224}article:target{border-color:#427766}
+small,code,summary{font:13px/1.6 Consolas,"Microsoft YaHei",monospace;color:#4d6460}summary{cursor:pointer}code{display:block;overflow-wrap:anywhere}
+.kind{border-radius:3px;background:#e5f2ea;display:inline-block;font-size:13px;padding:2px 7px;margin-bottom:7px}
+.original,.preview{text-align:center}.source{position:relative;margin:8px auto 12px}
+.source img{display:block;width:100%}.source:before,.source:after{content:"";position:absolute;left:calc(50% - 6px);border:6px solid transparent;border-top-color:#b4501f;top:-5px}
+.source:after{top:auto;bottom:-5px;border-color:transparent transparent #b4501f}.source b{position:absolute;bottom:-3px;height:2px;background:#b4501f}
+.font{font:36px/1.58 NPT;color:#006653;font-synthesis:none;white-space:pre-wrap}.plain{font:23px/1.45 Georgia,"Times New Roman",serif;color:#2b3442;white-space:pre-wrap}
+.tt{font-size:13px;color:#486562}.actions{margin-top:10px;font-size:13px}.raw{color:#8e3c19}
+#feedback{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#193f37;color:white;padding:12px 24px;border-radius:6px;z-index:5}
+#feedback:empty{display:none}#empty{text-align:center;padding:50px}
+@media(max-width:950px){article{grid-template-columns:34% 66%}#tools{position:static}.mast,main{padding:18px}.font{font-size:29px}}
+@media(max-width:560px){article{display:block}article>section{padding:13px}.actions{justify-content:center}.plain{text-align:center}h1{font-size:24px}}
+</style>
+<header><div class="mast">
+<nav><strong>SIMONCANI NPT　/　0.190</strong><aside>
+<a href="scope.html">799 种印形</a>　<a href="review.html">全书索引</a>　<a href="chapter-refs.html">章号 Ch</a>　<a href="SimonCani-Scripts.docx">Word 校样</a>　<a href="SimonCani-Cover.docx">可编辑封面</a></aside></nav>
+<h1>原书例词与字体比较</h1>
+<p>橙色标记指向原页上的字样。先核对原页，再比较纸面与提取结果。绿色文字用 SimonCani NPT 实排。含有疑问的两项保留逐形候选和原书转写。</p>
+<p>「复制文字」保留字母，按标注启用样式集。「复制到 Word」使用直接字形码，粘贴后选用 SimonCani NPT。附标和混排示范另有说明。</p>
+</div></header>
+<main><div id="tools"><aside>
+<select id="group" aria-label="文字类别"><option value="">全部类别</option><option>希腊文</option><option>西里尔文</option><option>字体比较</option></select>
+<input id="q" type="search" placeholder="查例词、记录号、#形号、U+码位、原始字节或样式集" aria-label="搜索例词">
+<button id="reset">重置</button></aside>
+<div class="pills"><button data-mode="accent">古希腊文与附标</button><button data-mode="break">跨行词</button>
+<button data-mode="pair">βιός 与 βίος</button><button data-mode="mixed">四种字体与混排</button>
+<button class="warn" data-mode="check">两处待核</button><span id="status"></span></div></div>
+<div id="rows"></div><div id="empty" hidden>没有符合条件的记录。</div></main><div id="feedback" role="status"></div>
+<script>
+const db=@@DATA@@;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const codes=v=>Array.from(v,c=>'U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')).join(' ');
+const clean=v=>v.normalize('NFC').toLowerCase();
+const byId=new Map(db.rows.map(r=>[r.id,r]));
+let mode='',timer;
+function hit(r,q){
+ if(mode==='accent'&&!(r.doc===2&&r.page>=19))return false;
+ if(mode==='break'&&r.case!=='跨行')return false;
+ if(mode==='check'&&r.case!=='待核')return false;
+ if(mode==='mixed'&&r.script!=='字体比较')return false;
+ if(mode==='pair'&&!['βιός','βίος'].includes(r.text))return false;
+ if($('group').value&&$('group').value!==r.script)return false;
+ if(/^#\d+$/.test(q))return r.ids.split(' ').includes(q.slice(1));
+ if(byId.has(q.toUpperCase()))return r.id===q.toUpperCase();
+ return clean([r.id,r.seq,r.script,r.case,r.title,r.text,r.feature,r.word,r.note,r.raw,
+               codes(r.text),codes(r.word),...r.source.map(v=>v[3])].join(' ')).includes(q);
+}
+function card(r){
+ const alert=r.case==='待核';
+ const pics=r.clips.map(([im,w])=>'<div class="source"><img loading="lazy" alt="原页局部 '+r.id+'" src="data:image/png;base64,'+im+'"><b style="width:'+w+'%;left:'+(50-w/2)+'%"></b></div>').join('');
+ const details=r.source.map(([s,q,obj,b,v])=>'<code>'+q+'　#'+s+'　'+obj+' / '+b+'　'+esc(v)+'</code>').join('');
+ const rule=r.feature?'font-feature-settings:&quot;'+r.feature.slice(0,4)+'&quot; 1':'';
+ const label=r.feature||'直接字形';
+ const text=r.text?'<div class="plain">'+esc(r.text)+'</div><code>'+codes(r.text)+'</code>':'';
+ const button=(field,name)=>'<button data-id="'+r.id+'" data-field="'+field+'" class="'+(field==='word'?'copy':'')+'">'+name+'</button>';
+ return '<article id="'+r.id+'" class="'+(alert?'alert':'')+'"><section><div class="kind">'+r.script+' / '+r.case+'</div><br><b>'+esc(r.title)+'</b><br>'+
+ '<a href="'+db.urls[r.doc]+'#page='+r.page+'" target="_blank" rel="noopener">'+db.files[r.doc]+'　PDF '+r.page+'</a><br><a href="#'+r.id+'"><small>'+r.id+'</small></a></section>'+
+ '<section class="original">'+pics+'<small>提取值　<span class="raw">'+esc(r.raw)+'</span></small><details><summary>绘制序号、形号、对象与字节</summary>'+details+'</details></section>'+
+ '<section class="preview"><div class="font" style="'+rule+'">'+esc(r.feature?r.text:r.word)+'</div><small>'+label+'</small><code>'+codes(r.word)+'</code></section>'+
+ '<section><div class="tt">'+(alert?'逐形候选':r.text?'保留文字':'单独对形')+'</div>'+text+(r.note?'<p>'+esc(r.note)+'</p>':'')+
+ '<div class="actions">'+(r.text?button('text',alert?'复制候选':'复制文字'):'')+button('word','复制到 Word')+'</div></section></article>';
+}
+let visible=[];
+function update(){
+ visible=db.rows.filter(r=>hit(r,clean($('q').value.trim())));
+ $('rows').innerHTML=visible.map(card).join('');
+ $('status').textContent=visible.length+' / '+db.rows.length+' 条';
+ $('empty').hidden=visible.length>0;
+ document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode));
+}
+function choose(m=''){mode=m;$('group').value='';$('q').value='';update()}
+$('q').oninput=$('group').onchange=update;
+$('reset').onclick=()=>choose();
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>choose(mode===b.dataset.mode?'':b.dataset.mode));
+$('rows').onclick=async e=>{
+ const b=e.target.closest('button[data-field]');if(!b)return;
+ const row=byId.get(b.dataset.id),field=b.dataset.field;
+ const value=row[field];
+ try{
+  await navigator.clipboard.writeText(value);
+  $('feedback').textContent=field==='word'?'已复制，请选用 SimonCani NPT':'已复制'+(row.case==='待核'?'逐形候选':'文字');
+  clearTimeout(timer);timer=setTimeout(()=>$('feedback').textContent='',2200)
+ }catch{prompt('请复制下方字样',value)}
+};
+if(byId.has(location.hash.slice(1)))$('q').value=location.hash.slice(1);
+update();
+</script></html>

@@ -47,7 +47,7 @@ def stop_proof(doc,p,parts):
     print('Stop additions',len(ids),'minimum silhouette score',round(min(scores.values()),5))
     forms,pen,label=sheet(1540,1600)
     label(37,51,'塞音和塞擦音    /    主版新增的 63 个字形',34,INK,True)
-    label(1267,51,'SimonCani   0.180',23,GREEN,True)
+    label(1267,51,'SimonCani   0.190',23,GREEN,True)
     label(38,111,'左侧是 PDF 原页，右侧是主测试版。下方为 PDF 页序、绘制序号和项目字形码。',21,GREY)
     label(1114,111,'橙点表示局部补画或改接笔画。',21,RUST)
     comp,line,text=sheet(1340,1690)

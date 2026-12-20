@@ -52,7 +52,7 @@ def phone_sheet(doc,p,parts):
     def text(x,y,t,n=20,color=ink,b=False):
         pen.text((x,y),t,font=font(n,b),fill=color,anchor='lm')
     text(37,52,'第 9 章与图 10.1    /    新增辅音字形',35,ink,True)
-    text(1114,54,'SimonCani  0.180',23,green,True)
+    text(1114,54,'SimonCani  0.190',23,green,True)
     text(37,113,'每格左侧是原页局部，右侧是主测试版。下方标出 PDF 页序和绘制序号。',21,grey)
     text(969,113,'橙点标出局部重绘的 13 项。',20,rust)
     size=73;k=7

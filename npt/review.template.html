@@ -31,11 +31,11 @@ footer{border-top:1px solid #ccd7cf;margin:26px 0;padding-top:14px;font-size:13p
 @media(max-width:640px){article{display:block}.triptych{margin:15px auto;max-width:320px}main{padding:18px 4%}.meta{margin-top:14px}h1{font-size:22px}h1 i{font-size:27px}}
 </style>
 <main>
-<header><h1><i>SimonCani</i>　NPT 原页校对</h1><div class="kicker"><a href="scope.html" style="color:inherit">799 形核查</a>　 <a href="romance.html" style="color:inherit">§7.32 双向对照</a>　 <a href="reading.html" style="color:inherit">第 7 至 14 章 逐处核对</a>　 <a href="chapter-refs.html" style="color:inherit">90 处章号</a>　 <a href="finished.html" style="color:inherit">新增 93 形</a>　/　0.180</div></header>
+<header><h1><i>SimonCani</i>　NPT 原页校对</h1><div class="kicker"><a href="scripts.html" style="color:inherit">多文字例词</a>　 <a href="scope.html" style="color:inherit">799 形核查</a>　 <a href="romance.html" style="color:inherit">§7.32 双向对照</a>　 <a href="reading.html" style="color:inherit">第 7 至 14 章 逐处核对</a>　 <a href="chapter-refs.html" style="color:inherit">90 处章号</a>　 <a href="finished.html" style="color:inherit">新增 93 形</a>　/　0.190</div></header>
 <p>红色箭头指向该字体子集内首次出现的位置。左图来自 PDF 渲染，中间比较提取字符、内嵌轮廓和测试字体。点击页码回到原文。</p>
 <div class="toolbar"><input id="q" type="search" aria-label="检索" placeholder="键入单个提取字符、U+203A、#333、0xC7 或字体名">
 <select id="ch" aria-label="章节"><option value="">所有章节</option></select>
-<select id="mode" aria-label="范围"><option value="">所有条目</option><option value="main">主测试版</option><option value="scope">本次补入 365 形</option><option value="finish">原校样专有 93 形</option><option value="temp">临时私有码</option><option value="outside">未纳入</option></select>
+<select id="mode" aria-label="范围"><option value="">所有条目</option><option value="main">主测试版</option><option value="print">本版补入 346 形</option><option value="scope">0.170 补入 365 形</option><option value="finish">原校样专有 93 形</option><option value="temp">临时私有码</option><option value="outside">封面样式</option></select>
 <button id="clear">重置</button></div>
 <div class="toolbar" id="quick"></div>
 <div id="notice">仅对照显示。字形相同的标点、音标或缩写在不同位置可能有不同读法。复制私用字符时请保留所用字体及版本。</div>
@@ -52,7 +52,7 @@ const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const code=c=>'U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');
 const chapter=(d,p)=>d===0?'00–06':d!==1?'22':String(7+[31,68,91,146,168,194,218].filter(a=>p>=a).length);
 for(let ch of ['00–06','7','8','9','10','11','12','13','14','22'])$('ch').add(new Option('第 '+ch+' 章',ch));
-const labels={'space':'空白','standard':'标准码位','legacy-tone':'旧版调号候选','legacy-candidate':'旧码候选','editorial':'编辑缩写','upstream-shape':'原字体近形','visual-only':'只认字形','outside':'未纳入'};
+const labels={'space':'空白','standard':'标准码位','legacy-tone':'旧版调号候选','legacy-candidate':'旧码候选','editorial':'编辑缩写','upstream-shape':'原字体近形','visual-only':'只认字形','outside':'封面样式','print-variant':'原书字样'};
 const demo=[333,201,1122,1147,2960];
 let batch='demo',matches=[],page=0;
 const presets=[['demo','章号与 Ç'],['Ç','提取为 Ç'],['#333','章号 Ch'],['7.1','图 7.1　IPA'],['8.3','图 8.3　元音'],['10.1','图 10.1　辅音'],['12.3','图 12.3　主调'],['','全部']];
@@ -68,7 +68,7 @@ function filter(){
  for(const r of DB.rows){
    if(batch==='demo'&&!demo.includes(r.i))continue;
    if(batch.includes('.')&&!r.refs.some(s=>s.split(' / ')[0]===batch))continue;
-   if(mode==='scope'&&!(r.f||'').includes('scope')||mode==='finish'&&!['001-finish','002-finish','finish-drawn'].includes(r.f)||mode==='temp'&&!(r.c>=0xf0000)||mode==='main'&&(!r.f||r.f==='PDF')||mode==='outside'&&r.f)continue;
+   if(mode==='print'&&!(r.f||'').includes('print')||mode==='scope'&&!(r.f||'').includes('scope')||mode==='finish'&&!['001-finish','002-finish','finish-drawn'].includes(r.f)||mode==='temp'&&!(r.c>=0xf0000)||mode==='main'&&(!r.f||r.f==='PDF')||mode==='outside'&&r.f)continue;
    const hit=!one&&(!query||query==='#'+r.i||r.code.toLowerCase()===low||r.t.toLowerCase()===low||r.refs.some(k=>k.toLowerCase().includes(low))||r.match.some(m=>m[0].toLowerCase()===low));
    let n=0,ids=[];
    for(const id of r.ids){
@@ -96,14 +96,18 @@ function card(entry,uid){
  const ms=r.match.map(([name,s,w],i)=>'<code>'+mlabel[i]+'　'+esc(name)+'　'+(+s).toFixed(4)+'</code>').join('');
  const choices=ids.map(k=>{const a=DB.slots[k];return '<option value="'+k+'" '+(uid===k?'selected':'')+'>'+names[a[0]]+' · '+a[1]+' · '+esc(a[2])+' · '+a[3]+'</option>'}).join('');
  const label=labels[r.s]||'元音表 '+r.s.slice(4);
- const override=r.t?'<div class="detail">'+(r.s==='editorial'?'保留缩写，dlig 可选':'图 7.1 文字候选')+'　<b>'+esc(r.t)+'</b> <button class="mini alt">复制文字</button></div>':'';
+ const uncertain=r.i>=2138&&r.i<=2144;
+ const more=r.s==='outside'?'<div><a href="SimonCani-Cover.docx">可编辑封面</a></div>':
+   uncertain?'<div><a href="scripts.html#MAIN-86-'+(r.i<2142?'3072':'3094')+'">原例与拉丁转写</a></div>':
+   (r.f||'').includes('print')?'<div><a href="scope.html#'+r.i+'">印形与排法</a></div>':'';
+ const override=r.t?'<div class="detail">'+(r.s==='outside'?'封面文字':uncertain?'待核候选':(r.f||'').includes('print')?'原书文字候选':r.s==='editorial'?'保留缩写，dlig 可选':'图 7.1 文字候选')+'　<b>'+esc(r.t)+'</b> <button class="mini alt">'+(uncertain?'复制候选':'复制文字')+'</button></div>':'';
  curr.innerHTML='<div><h2>'+link(d,pg)+'　<small>对象 '+obj+' · '+b+(rot?' · 旋转':'')+'</small></h2><div class="clip"><img src="data:image/webp;base64,'+crops[uid]+'" alt="PDF 原页样图"></div><small>绘字序号 '+seq+'　坐标 '+x.toFixed(1)+'，'+y.toFixed(1)+'</small></div>'+
  '<div><div class="triptych"><div><small>提取</small><div class="symbol">'+esc(rawShow)+'</div><code>'+(raw?code(raw):'—')+'</code></div>'+
  '<div><small>内嵌</small><div class="symbol">'+svg+'</div><code>#'+r.i+'</code></div>'+
  '<div><small>'+(study?'校样版':'主测试版')+'</small><div class="symbol '+(avail?study?'study':'test':'na')+'">'+(avail?esc(test):'—')+'</div><code>'+(r.code||'—')+'</code></div></div>'+
  '<div class="sample">'+(avail?'<button class="mini copy">复制字形码</button> ':'')+(study?'仅校样版':r.f?'来源 '+esc(r.f):'保留原页')+'</div></div>'+
  '<div class="meta"><span class="tag '+(study||r.c>=0xf0000||r.s.includes("candidate")?'warn':'')+'">'+esc(label)+'</span><small>'+ids.length+' 个来源 · '+n.toLocaleString()+' 次</small>'+
- '<select aria-label="切换字体子集">'+choices+'</select>'+refs+override+
+ '<select aria-label="切换字体子集">'+choices+'</select>'+refs+override+more+
  '<details class="detail"><summary>原字名、候选与所在页</summary><code>PDF /'+esc(name)+'　slot '+uid+'</code>'+ms+
  '<div>'+places.map(([page,k])=>link(d,page)+' × '+k).join('　')+'</div></details></div>';
  curr.querySelector('select').onchange=e=>curr.replaceWith(card(entry,+e.target.value));

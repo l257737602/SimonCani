@@ -22,7 +22,7 @@ def sheet(p,cards,table,VOICE):
         d.text((x,y),t,fill=c,font=f(n,bold),anchor=anchor)
     d.rectangle((0,0,1520,115),fill=ink)
     txt(48,55,'SimonCani   /   从原页核对输入',39,'white',True)
-    txt(1468,56,'NPT    0.180     ·     复核上版新增的 365 形',23,'#bdeada',True,'rm')
+    txt(1468,56,'NPT    0.190     ·     复核 0.170 新增的 365 形',23,'#bdeada',True,'rm')
     txt(50,158,'01    提取值和纸面字形',26,teal,True)
     for x,t in [(553,'FIRST 原页局部'),(839,'提取'),(994,'主版'),(1152,'排印建议')]:
         txt(x,158,t,20,grey,False,'mm' if x<1100 else 'lm')
@@ -98,7 +98,7 @@ def contrast_sheet(p):
         d.text((x,y),t,font=f(n,b),fill=c,anchor=align)
     d.rectangle((0,0,1540,117),fill=ink)
     txt(43,56,'§7.40    /    音标与近形字母',38,'white',True)
-    txt(1497,58,'SimonCani NPT     0.180     ·     MAIN   28    /    书页 108',21,'#d0ebe3',True,'rm')
+    txt(1497,58,'SimonCani NPT     0.190     ·     MAIN   28    /    书页 108',21,'#d0ebe3',True,'rm')
     txt(43,157,'每组左侧为音标，右侧为希腊字母（1–12）或西里尔字母（13–18）。绿色样字直接使用对应的字形地址。',22)
     for x in (36,782):
         for dx,label in ((27,'组'),(147,'原页'),(324,'主版'),(465,'右侧提取值'),(619,'右侧输入')):

@@ -2,7 +2,6 @@
 No lookup uses the extracted character, a font name or an Adobe glyph name.
 """
 from scope_parts import ORIGINAL_OUTSIDE,SLICES,ITALIC
-import unicodedata as ud
 
 def ordered(ids,text):
     assert len(ids)==len(text)
@@ -70,3 +69,55 @@ ROLE={s:key for key,members in STYLES for s in members}
 ALL=set(TEXT)-set(COVER)
 assert set(TEXT)==ORIGINAL_OUTSIDE-SLICES.keys(),(ORIGINAL_OUTSIDE-SLICES.keys()-TEXT.keys(),TEXT.keys()-ORIGINAL_OUTSIDE)
 assert sum(len(g) for n,g in STYLES)==len(TEXT)==434 and len(ALL)==346
+
+# Only add a standard spelling if the previous font does not already
+# provide it. The alternate drawing of a shared letter is always opt-in.
+UPRIGHT={2138,2139,2140,2141,2142,2143,2144,3133}
+PREVIOUS=set('αβγδηθιλμσφχк/-')
+PUBLIC={s:c for s,c in (GREEK|CYR).items()
+        if c not in PREVIOUS and (s not in UPRIGHT or s==2139)}
+PUBLIC.update({795:'Ö',1492:'î'})
+assert len(PUBLIC)==len(set(PUBLIC.values()))
+EXTRA_CAPITAL='Ἆ'
+ALIAS={1006:'ы',3151:'ἵ'}
+# The ordinal of the stylistic set is a document-level convention.
+# Provide a no-feature spelling whenever the same character occurs twice.
+STYLES_BY_TAG={
+    'ss09': {s:c for s,c in (GREEK|CYR).items() if s not in UPRIGHT}|{695:'η',996:'χ'},
+    'ss10': {s:GREEK[s] for s in UPRIGHT}|{1503:'σ'},
+    **{f'ss{i}':group for i,group in enumerate(DEMO,11)},
+    'ss15': {s:c for s,c in ROMAN.items() if s!=322},
+    'ss16': {s:c for s,c in SLANTED.items() if s not in (329,575,636,362,647,1429)}|
+            {s:c for c,s in ITALIC.items()},
+    'ss17': SMALLCAPS, 'ss18': BOLD,
+    'ss19': {s:c for s,c in BOOK.items() if s not in (254,826)},
+    'ss20': HEADING|{322:'Fl'},
+}
+# A variant without a second standard spelling is safe only by address.
+def slot(s):
+    if s in COVER:return None
+    return ord(PUBLIC[s]) if s in PUBLIC else 0xf0000+s
+
+def tag_for(s):
+    if s in COVER or s in PUBLIC or s==1587:return ''
+    return next((tag for tag,d in STYLES_BY_TAG.items() if s in d),'')
+
+def install_features(p,cm,sub,feature):
+    from fontTools.otlLib import builder as b
+    for tag,mapping in STYLES_BY_TAG.items():
+        singles={};joins={}
+        for sid,word in mapping.items():
+            output=cm[p.rows[sid]['cp']]
+            names=tuple(cm[ord(c)] for c in word)
+            if len(names)==1:
+                if names[0]==output:continue
+                assert names[0] not in singles,(tag,sid,word)
+                singles[names[0]]=output
+            else:
+                assert names not in joins
+                joins[names]=output
+        lookups=[]
+        if joins:lookups.append(b.buildLookup([b.buildLigatureSubstSubtable(joins)]))
+        if singles:lookups.append(b.buildLookup([b.buildSingleSubstSubtable(singles)]))
+        assert lookups
+        feature(sub,tag,lookups)

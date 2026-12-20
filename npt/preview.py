@@ -15,7 +15,7 @@ def make():
     def text(x,y,s,font,color=ink,anchor='lm'):
         d.text((x,y),s,font=font,anchor=anchor,fill=color)
     text(48,60,'SimonCani    /    NPT 原页校样',f(36,True))
-    text(1280,61,'五个来源   ·   主测试版 0.180',f(21),green,'rm')
+    text(1280,61,'五个来源   ·   主测试版 0.190',f(21),green,'rm')
     text(49,115,'红色三角指向原页上的目标。最右列由新字体实际渲染，私用码只供本版校对。',f(21),grey)
     for x,s in [(49,'PDF 原页与字体子集'),(487,'原页局部'),(796,'提取值'),(945,'字形编号'),(1086,'排印码'),(1230,'实排')]:
         text(x,174,s,f(20,True),grey,'lm' if x==49 else 'mm')

@@ -2,9 +2,9 @@
 11	89	upstream-shape	OTF	U+0070	1	978	0	146	279	CLNOKA+AbileAbile	1431	0x70
 11	90	upstream-shape	OTF	U+002E	1	464	1	146	57	CLNOKA+AbileAbile	1431	0x2E
 11	91	space	OTF	U+0020	1	8200	0	146	72	CLNOKA+AbileAbile	1431	0x20
-11	92	outside			0	4	0	153	2352	CLNPHF+AlibiItalic	1391	0x76
-11	93	outside			0	74	0	147	773	CLNPHF+AlibiItalic	1391	0x69
-11	94	outside			0	1	0	154	1680	CLNOLC+AbileItalic	1426	0x46
+11	92	print-variant	001-print	U+F005C	1	4	0	153	2352	CLNPHF+AlibiItalic	1391	0x76
+11	93	print-variant	001-print	U+F005D	1	74	0	147	773	CLNPHF+AlibiItalic	1391	0x69
+11	94	print-variant	002-print	U+F005E	1	1	0	154	1680	CLNOLC+AbileItalic	1426	0x46
 11	95	visual-only	002-scope	U+F005F	1	161	0	146	1089	CLNOLC+AbileItalic	1426	0x6F
 11	96	visual-only	002-scope	U+F0060	1	123	0	146	1092	CLNOLC+AbileItalic	1426	0x72
 11	97	visual-only	002-scope	U+F0061	1	222	0	146	147	CLNOLC+AbileItalic	1426	0x65
@@ -13,31 +13,31 @@
 11	106	space	OTF	U+0020	1	69	0	146	9	CLNOIO+AlibiAlibi	1467	0x20
 11	122	upstream-shape	OTF	U+0031	1	210	0	146	55	CLNOKA+AbileAbile	1431	0x31
 11	123	standard	001	U+0050	1	13	0	146	60	CLNOKA+AbileAbile	1431	0x50
-11	124	outside			0	2296	0	146	62	CLNOKA+AbileAbile	1431	0x72
+11	124	print-variant	001-print	U+F007C	1	2296	0	146	62	CLNOKA+AbileAbile	1431	0x72
 11	125	upstream-shape	OTF	U+0065	1	4752	0	146	83	CLNOKA+AbileAbile	1431	0x65
-11	126	outside			0	1845	0	146	67	CLNOKA+AbileAbile	1431	0x6C
+11	126	print-variant	002-print	U+F007E	1	1845	0	146	67	CLNOKA+AbileAbile	1431	0x6C
 11	127	8.3-A9	OTF	U+0075	1	1031	1	146	66	CLNOKA+AbileAbile	1431	0x75
 11	128	upstream-shape	OTF	U+0064	1	1279	2	146	91	CLNOKA+AbileAbile	1431	0x64
 11	129	upstream-shape	OTF	U+0032	1	44	0	146	1942	CLNOKA+AbileAbile	1431	0x32
 11	130	standard	001	U+0054	1	6	0	146	750	CLNOKA+AbileAbile	1431	0x54
-11	131	outside			0	3078	0	146	61	CLNOKA+AbileAbile	1431	0x61
+11	131	print-variant	001-print	U+F0083	1	3078	0	146	61	CLNOKA+AbileAbile	1431	0x61
 11	132	upstream-shape	OTF	U+006E	1	3015	0	146	73	CLNOKA+AbileAbile	1431	0x6E
 11	133	upstream-shape	OTF	U+0073	1	2783	2	146	75	CLNOKA+AbileAbile	1431	0x73
-11	134	outside			0	1615	0	146	65	CLNOKA+AbileAbile	1431	0x63
-11	135	outside			0	3056	0	146	64	CLNOKA+AbileAbile	1431	0x69
+11	134	print-variant	001-print	U+F0086	1	1615	0	146	65	CLNOKA+AbileAbile	1431	0x63
+11	135	print-variant	001-print	U+F0087	1	3056	0	146	64	CLNOKA+AbileAbile	1431	0x69
 11	136	upstream-shape	OTF	U+0074	1	3428	0	146	63	CLNOKA+AbileAbile	1431	0x74
 11	137	upstream-shape	OTF	U+006F	1	3074	0	146	100	CLNOKA+AbileAbile	1431	0x6F
 11	138	upstream-shape	OTF	U+0036	1	16	0	150	643	CLNOKA+AbileAbile	1431	0x36
-11	139	outside			0	92	0	146	189	CLNOLD+AiutoItalic	1421	0x1D
-11	140	outside			0	587	0	146	131	CLNOKA+AbileAbile	1431	0x66
-11	141	outside			0	1	0	158	1282	CLNOLC+AbileItalic	1426	0x4E
-11	142	outside			0	11	0	153	2772	CLNOLC+AbileItalic	1426	0x50
-11	143	outside			0	1	0	158	1284	CLNOLC+AbileItalic	1426	0x54
+11	139	print-variant	print-drawn	U+F008B	1	92	0	146	189	CLNOLD+AiutoItalic	1421	0x1D
+11	140	print-variant	001-print	U+F008C	1	587	0	146	131	CLNOKA+AbileAbile	1431	0x66
+11	141	print-variant	002-print	U+F008D	1	1	0	158	1282	CLNOLC+AbileItalic	1426	0x4E
+11	142	print-variant	002-print	U+F008E	1	11	0	153	2772	CLNOLC+AbileItalic	1426	0x50
+11	143	print-variant	002-print	U+F008F	1	1	0	158	1284	CLNOLC+AbileItalic	1426	0x54
 11	144	visual-only	002-scope	U+F0090	1	1	0	146	1601	CLNOLC+AbileItalic	1426	0x2F
-11	145	outside			0	7	0	153	2771	CLNOLC+AbileItalic	1426	0x48
+11	145	print-variant	002-print	U+F0091	1	7	0	153	2771	CLNOLC+AbileItalic	1426	0x48
 11	146	visual-only	002-scope	U+F0092	1	69	0	146	1130	CLNOLC+AbileItalic	1426	0x68
 11	147	upstream-shape	OTF	U+0028	1	323	3	146	108	CLNOKA+AbileAbile	1431	0x28
-11	148	outside			0	20	0	146	1031	CLNOKA+AbileAbile	1431	0x8D
+11	148	print-variant	001-print	U+F0094	1	20	0	146	1031	CLNOKA+AbileAbile	1431	0x8D
 11	149	upstream-shape	OTF	U+0029	1	311	3	146	124	CLNOKA+AbileAbile	1431	0x29
 11	150	standard	001	U+004F	1	9	0	149	959	CLNOKA+AbileAbile	1431	0x4F
 11	151	upstream-shape	OTF	U+0062	1	560	4	146	109	CLNOKA+AbileAbile	1431	0x62
@@ -46,7 +46,7 @@
 11	154	upstream-shape	OTF	U+006D	1	786	0	146	141	CLNOKA+AbileAbile	1431	0x6D
 11	155	standard	001	U+0067	1	628	0	146	184	CLNOKA+AbileAbile	1431	0x67
 11	156	8.3-A6	OTF	U+0079	1	573	0	146	71	CLNOKA+AbileAbile	1431	0x79
-11	157	outside			0	14	0	147	3299	CLNOKA+AbileAbile	1431	0x37
+11	157	print-variant	002-print	U+F009D	1	14	0	147	3299	CLNOKA+AbileAbile	1431	0x37
 11	158	standard	001	U+0044	1	7	0	146	1553	CLNOKA+AbileAbile	1431	0x44
 11	159	standard	001	U+0047	1	12	0	146	1418	CLNOKA+AbileAbile	1431	0x47
 11	160	standard	scope-composed	U+FB01	1	41	0	146	836	CLNOKA+AbileAbile	1431	0x93
@@ -56,30 +56,30 @@
 11	164	upstream-shape	OTF	U+0035	1	18	0	148	485	CLNOKA+AbileAbile	1431	0x35
 11	165	upstream-shape	OTF	U+0038	1	13	0	148	2	CLNOKA+AbileAbile	1431	0x38
 11	166	upstream-shape	OTF	U+002D	1	281	2	146	138	CLNOKA+AbileAbile	1431	0x2D
-11	167	outside			0	3	0	154	1673	CLNOKA+AbileAbile	1431	0x52
+11	167	print-variant	002-print	U+F00A7	1	3	0	154	1673	CLNOKA+AbileAbile	1431	0x52
 11	168	upstream-shape	OTF	U+0039	1	12	0	147	3298	CLNOKA+AbileAbile	1431	0x39
 11	169	standard	001	U+0041	1	45	0	146	597	CLNOKA+AbileAbile	1431	0x41
-11	170	outside			0	2	0	161	2777	CLNOKA+AbileAbile	1431	0x56
+11	170	print-variant	001-print	U+F00AA	1	2	0	161	2777	CLNOKA+AbileAbile	1431	0x56
 11	171	upstream-shape	OTF	U+0077	1	607	0	146	152	CLNOKA+AbileAbile	1431	0x77
-11	172	outside			0	16	0	146	1505	CLNOKA+AbileAbile	1431	0x43
+11	172	print-variant	002-print	U+F00AC	1	16	0	146	1505	CLNOKA+AbileAbile	1431	0x43
 11	173	upstream-shape	OTF	U+0030	1	28	0	150	1	CLNOKA+AbileAbile	1431	0x30
 11	174	standard	001	U+004D	1	13	0	146	1581	CLNOKA+AbileAbile	1431	0x4D
-11	175	outside			0	20	0	146	424	CLNOKA+AbileAbile	1431	0x53
+11	175	print-variant	001-print	U+F00AF	1	20	0	146	424	CLNOKA+AbileAbile	1431	0x53
 11	176	standard	001	U+0049	1	96	0	146	1019	CLNOKA+AbileAbile	1431	0x49
 11	177	standard	scope-composed	U+FB03	1	5	0	149	1456	CLNOKA+AbileAbile	1431	0x91
-11	178	outside			0	5	0	146	1181	CLNOLC+AbileItalic	1426	0x49
-11	179	outside			0	4	0	148	1023	CLNOLC+AbileItalic	1426	0x41
+11	178	print-variant	002-print	U+F00B2	1	5	0	146	1181	CLNOLC+AbileItalic	1426	0x49
+11	179	print-variant	002-print	U+F00B3	1	4	0	148	1023	CLNOLC+AbileItalic	1426	0x41
 11	180	standard	001	U+0048	1	17	0	147	2109	CLNOKA+AbileAbile	1431	0x48
 11	181	visual-only	001	U+F00B5	1	1	1	167	985	CLNONF+AbileBold	1416	0x3F
 11	182	standard	001	U+0051	1	1	0	156	854	CLNOKA+AbileAbile	1431	0x51
 11	183	upstream-shape	OTF	U+006B	1	227	3	146	301	CLNOKA+AbileAbile	1431	0x6B
 11	187	upstream-shape	OTF	U+1D43	1	7	0	148	1020	CLNOLD+AiutoItalic	1421	0x61
-11	189	outside			0	2	0	146	1925	CLNOIO+AlibiAlibi	1467	0x43
-11	190	outside			0	47	0	146	5	CLNOIO+AlibiAlibi	1467	0x6F
-11	191	outside			0	39	0	146	6	CLNOIO+AlibiAlibi	1467	0x6E
-11	192	outside			0	29	0	146	19	CLNOIO+AlibiAlibi	1467	0x74
-11	193	outside			0	26	0	146	11	CLNOIO+AlibiAlibi	1467	0x65
-11	194	outside			0	34	0	146	22	CLNOIO+AlibiAlibi	1467	0x73
+11	189	print-variant	002-print	U+F00BD	1	2	0	146	1925	CLNOIO+AlibiAlibi	1467	0x43
+11	190	print-variant	002-print	U+F00BE	1	47	0	146	5	CLNOIO+AlibiAlibi	1467	0x6F
+11	191	print-variant	002-print	U+F00BF	1	39	0	146	6	CLNOIO+AlibiAlibi	1467	0x6E
+11	192	print-variant	002-print	U+F00C0	1	29	0	146	19	CLNOIO+AlibiAlibi	1467	0x74
+11	193	print-variant	001-print	U+F00C1	1	26	0	146	11	CLNOIO+AlibiAlibi	1467	0x65
+11	194	print-variant	002-print	U+F00C2	1	34	0	146	22	CLNOIO+AlibiAlibi	1467	0x73
 11	195	upstream-shape	OTF	U+003A	1	101	0	146	1058	CLNOKA+AbileAbile	1431	0x3A
 11	196	standard	001	U+0046	1	20	0	149	2253	CLNOKA+AbileAbile	1431	0x46
 11	197	upstream-shape	OTF	U+2019	1	86	0	146	185	CLNOKA+AbileAbile	1431	0x27
@@ -89,28 +89,28 @@
 11	204	visual-only	002-scope	U+F00CC	1	99	0	146	1158	CLNOLC+AbileItalic	1426	0x70
 11	205	visual-only	002-scope	U+F00CD	1	255	0	146	1091	CLNOLC+AbileItalic	1426	0x61
 11	206	upstream-shape	OTF	U+002C	1	1379	1	146	78	CLNOKA+AbileAbile	1431	0x2C
-11	208	outside			0	5	0	154	1664	CLNOKA+AbileAbile	1431	0x4E
+11	208	print-variant	001-print	U+F00D0	1	5	0	154	1664	CLNOKA+AbileAbile	1431	0x4E
 11	209	standard	scope-composed	U+FB02	1	11	0	147	986	CLNOKA+AbileAbile	1431	0x94
-11	210	outside			0	12	0	150	417	CLNOKA+AbileAbile	1431	0x4C
+11	210	print-variant	001-print	U+F00D2	1	12	0	150	417	CLNOKA+AbileAbile	1431	0x4C
 11	211	visual-only	002-scope	U+F00D3	1	99	0	146	1086	CLNOLC+AbileItalic	1426	0x63
 11	212	visual-only	002-scope	U+F00D4	1	189	0	146	145	CLNOLC+AbileItalic	1426	0x6E
 11	213	visual-only	002-scope	U+F00D5	1	168	0	146	146	CLNOLC+AbileItalic	1426	0x74
 11	214	visual-only	002-scope	U+F00D6	1	149	0	146	149	CLNOLC+AbileItalic	1426	0x73
 11	215	standard	001	U+0045	1	25	0	146	1051	CLNOKA+AbileAbile	1431	0x45
-11	216	outside			0	52	0	146	897	CLNOKA+AbileAbile	1431	0x6A
-11	217	outside			0	53	0	147	781	CLNPHF+AlibiItalic	1391	0x6E
-11	218	outside			0	41	0	147	770	CLNPHF+AlibiItalic	1391	0x61
-11	219	outside			0	59	0	147	772	CLNPHF+AlibiItalic	1391	0x74
-11	220	outside			0	25	0	147	775	CLNPHF+AlibiItalic	1391	0x75
-11	221	outside			0	24	0	147	771	CLNPHF+AlibiItalic	1391	0x72
-11	222	outside			0	30	0	147	776	CLNPHF+AlibiItalic	1391	0x6C
-11	223	outside			0	36	0	147	3277	CLNPHF+AlibiItalic	1391	0x70
-11	224	outside			0	22	0	147	3278	CLNPHF+AlibiItalic	1391	0x68
-11	225	outside			0	43	0	147	769	CLNPHF+AlibiItalic	1391	0x6F
-11	226	outside			0	54	0	147	3285	CLNPHF+AlibiItalic	1391	0x65
-11	227	outside			0	49	0	147	768	CLNPHF+AlibiItalic	1391	0x63
-11	228	outside			0	37	0	147	3296	CLNPHF+AlibiItalic	1391	0x73
-11	229	outside			0	42	0	146	1619	CLNOKA+AbileAbile	1431	0x71
+11	216	print-variant	001-print	U+F00D8	1	52	0	146	897	CLNOKA+AbileAbile	1431	0x6A
+11	217	print-variant	001-print	U+F00D9	1	53	0	147	781	CLNPHF+AlibiItalic	1391	0x6E
+11	218	print-variant	001-print	U+F00DA	1	41	0	147	770	CLNPHF+AlibiItalic	1391	0x61
+11	219	print-variant	001-print	U+F00DB	1	59	0	147	772	CLNPHF+AlibiItalic	1391	0x74
+11	220	print-variant	001-print	U+F00DC	1	25	0	147	775	CLNPHF+AlibiItalic	1391	0x75
+11	221	print-variant	002-print	U+F00DD	1	24	0	147	771	CLNPHF+AlibiItalic	1391	0x72
+11	222	print-variant	001-print	U+F00DE	1	30	0	147	776	CLNPHF+AlibiItalic	1391	0x6C
+11	223	print-variant	002-print	U+F00DF	1	36	0	147	3277	CLNPHF+AlibiItalic	1391	0x70
+11	224	print-variant	001-print	U+F00E0	1	22	0	147	3278	CLNPHF+AlibiItalic	1391	0x68
+11	225	print-variant	001-print	U+F00E1	1	43	0	147	769	CLNPHF+AlibiItalic	1391	0x6F
+11	226	print-variant	001-print	U+F00E2	1	54	0	147	3285	CLNPHF+AlibiItalic	1391	0x65
+11	227	print-variant	002-print	U+F00E3	1	49	0	147	768	CLNPHF+AlibiItalic	1391	0x63
+11	228	print-variant	001-print	U+F00E4	1	37	0	147	3296	CLNPHF+AlibiItalic	1391	0x73
+11	229	print-variant	001-print	U+F00E5	1	42	0	146	1619	CLNOKA+AbileAbile	1431	0x71
 11	231	visual-only	002-scope	U+F00E7	1	141	0	146	1065	CLNOLC+AbileItalic	1426	0x6C
 11	232	visual-only	002-scope	U+F00E8	1	16	0	146	1560	CLNOLC+AbileItalic	1426	0x7A
 11	233	visual-only	002-scope	U+F00E9	1	60	0	147	1390	CLNOLC+AbileItalic	1426	0x62
@@ -118,31 +118,31 @@
 11	235	visual-only	002-scope	U+F00EB	1	24	0	146	1066	CLNOLC+AbileItalic	1426	0x79
 11	236	visual-only	002-scope	U+F00EC	1	11	0	146	2555	CLNOLC+AbileItalic	1426	0x78
 11	237	visual-only	002-scope	U+F00ED	1	66	0	146	1060	CLNOLC+AbileItalic	1426	0x75
-11	239	outside			0	1	0	146	2	CLNOIO+AlibiAlibi	1467	0x2E
-11	241	outside			0	16	0	146	17	CLNOIO+AlibiAlibi	1467	0x72
-11	242	outside			0	1	0	150	618	CLNOIO+AlibiAlibi	1467	0x77
-11	243	outside			0	9	0	146	53	CLNOIO+AlibiAlibi	1467	0x64
+11	239	print-variant	002-print	U+F00EF	1	1	0	146	2	CLNOIO+AlibiAlibi	1467	0x2E
+11	241	print-variant	002-print	U+F00F1	1	16	0	146	17	CLNOIO+AlibiAlibi	1467	0x72
+11	242	print-variant	002-print	U+F00F2	1	1	0	150	618	CLNOIO+AlibiAlibi	1467	0x77
+11	243	print-variant	002-print	U+F00F3	1	9	0	146	53	CLNOIO+AlibiAlibi	1467	0x64
 11	244	standard	001	U+2013	1	46	0	146	500	CLNOKA+AbileAbile	1431	0x85
 11	245	upstream-shape	OTF	U+0021	1	1	0	161	1313	CLNOKA+AbileAbile	1431	0x21
 11	246	standard	001	U+0042	1	13	0	146	1023	CLNOKA+AbileAbile	1431	0x42
 11	247	visual-only	002-scope	U+F00F7	1	14	0	146	1124	CLNOLC+AbileItalic	1426	0x66
 11	248	visual-only	002-scope	U+F00F8	1	53	0	146	1127	CLNOLC+AbileItalic	1426	0x6D
 11	249	upstream-shape	OTF	U+003B	1	105	1	146	1416	CLNOKA+AbileAbile	1431	0x3B
-11	250	outside			0	15	0	148	1291	CLNOLC+AbileItalic	1426	0x5D
+11	250	print-variant	002-print	U+F00FA	1	15	0	148	1291	CLNOLC+AbileItalic	1426	0x5D
 11	251	visual-only	002-scope	U+F00FB	1	21	0	146	1916	CLNOLC+AbileItalic	1426	0x1E
 11	252	visual-only	002-scope	U+F00FC	1	35	0	146	1426	CLNOLC+AbileItalic	1426	0x6B
-11	253	outside			0	2	0	146	1476	CLNOLC+AbileItalic	1426	0x45
+11	253	print-variant	002-print	U+F00FD	1	2	0	146	1476	CLNOLC+AbileItalic	1426	0x45
 11	255	standard	001	U+0057	1	13	0	146	980	CLNOKA+AbileAbile	1431	0x57
-11	256	outside			0	2	0	150	1192	CLNPHF+AlibiItalic	1391	0x64
-11	257	outside			0	3	0	154	2108	CLNOKA+AbileAbile	1431	0xB5
+11	256	print-variant	002-print	U+F0100	1	2	0	150	1192	CLNPHF+AlibiItalic	1391	0x64
+11	257	print-variant	002-print	U+F0101	1	3	0	154	2108	CLNOKA+AbileAbile	1431	0xB5
 11	258	editorial	001	U+F0102	1	33	0	149	71	CLNOLD+AiutoItalic	1421	0xD4
 11	259	upstream-shape	OTF	U+00A7	1	14	0	150	3057	CLNOKA+AbileAbile	1431	0xA7
-11	260	outside			0	5	0	154	731	CLNOKA+AbileAbile	1431	0x7B
+11	260	print-variant	001-print	U+F0104	1	5	0	154	731	CLNOKA+AbileAbile	1431	0x7B
 11	261	upstream-shape	OTF	U+005D	1	5	0	154	750	CLNOKA+AbileAbile	1431	0x7D
 11	262	upstream-shape	OTF	U+002F	1	30	0	146	2301	CLNOKA+AbileAbile	1431	0x2F
 11	263	upstream-shape	OTF	U+2026	1	3	0	148	780	CLNOKA+AbileAbile	1431	0x83
-11	264	outside			0	2	0	150	1102	CLNPHF+AlibiItalic	1391	0x66
-11	266	outside			0	2	0	151	1556	CLNPHF+AlibiItalic	1391	0x78
+11	264	print-variant	001-print	U+F0108	1	2	0	150	1102	CLNPHF+AlibiItalic	1391	0x66
+11	266	print-variant	001-print	U+F010A	1	2	0	151	1556	CLNPHF+AlibiItalic	1391	0x78
 11	267	visual-only	001	U+F010B	1	127	6	146	1863	CLNONF+AbileBold	1416	0x2F
 11	268	upstream-shape	OTF	U+02C8	1	344	2	146	1068	CLNONF+AbileBold	1416	0x27
 11	269	8.3-C2	OTF	U+0259	1	25	0	146	1106	CLNONF+AbileBold	1416	0xC8
@@ -164,11 +164,11 @@
 11	286	visual-only	002-scope	U+F011E	1	26	0	146	1529	CLNOLC+AbileItalic	1426	0x76
 11	287	visual-only	001	U+F011F	1	93	2	146	1073	CLNONF+AbileBold	1416	0x6C
 11	288	8.3-B9	OTF	U+028A	1	11	0	146	1499	CLNONF+AbileBold	1416	0x55
-11	293	outside			0	5	0	146	2327	CLNOLD+AiutoItalic	1421	0x88
+11	293	print-variant	print-drawn	U+F0125	1	5	0	146	2327	CLNOLD+AiutoItalic	1421	0x88
 11	294	visual-only	002-scope	U+F0126	1	9	0	146	1661	CLNOLC+AbileItalic	1426	0x27
 11	295	editorial	001	U+F0127	1	20	0	146	1997	CLNPHF+AlibiItalic	1391	0xA4
-11	298	outside			0	2	0	146	1490	CLNOLC+AbileItalic	1426	0x4D
-11	299	outside			0	4	0	151	238	CLOFGG+AxyzAxyz	1526	0xA9
+11	298	print-variant	002-print	U+F012A	1	2	0	146	1490	CLNOLC+AbileItalic	1426	0x4D
+11	299	print-variant	print-drawn	U+F012B	1	4	0	151	238	CLOFGG+AxyzAxyz	1526	0xA9
 11	303	upstream-shape	OTF	U+003D	1	4	0	148	1021	CLNOKA+AbileAbile	1431	0x3D
 11	304	visual-only	002-scope	U+F0130	1	11	0	149	638	CLNOLC+AbileItalic	1426	0x71
 11	305	visual-only	002-scope	U+F0131	1	5	0	151	93	CLNOLC+AbileItalic	1426	0x6A
@@ -180,19 +180,19 @@
 11	313	8.3-E1	OTF	U+A79B	1	4	0	160	782	CLNONF+AbileBold	1416	0xC4
 11	314	upstream-shape	OTF	U+005D	1	523	3	146	1081	CLNONF+AbileBold	1416	0x29
 11	315	upstream-shape	OTF	U+002B	1	5	0	153	2069	CLNOKA+AbileAbile	1431	0x2B
-11	316	outside			0	4	0	146	41	CLNOIO+AlibiAlibi	1467	0x62
-11	317	outside			0	14	0	146	14	CLNOIO+AlibiAlibi	1467	0x6C
+11	316	print-variant	002-print	U+F013C	1	4	0	146	41	CLNOIO+AlibiAlibi	1467	0x62
+11	317	print-variant	002-print	U+F013D	1	14	0	146	14	CLNOIO+AlibiAlibi	1467	0x6C
 11	319	standard	001	U+0055	1	2	0	151	1211	CLNOKA+AbileAbile	1431	0x55
-11	320	outside			0	3	0	157	1961	CLOPFB+AzzurroAzzurro	1487	0x01
-11	324	outside			0	2	0	151	1091	CLOFGG+AxyzAxyz	1526	0x63
-11	325	outside			0	5	0	146	1648	CLNOKA+AbileAbile	1431	0x4A
-11	330	outside			0	2	0	150	2930	CLNOLC+AbileItalic	1426	0x44
+11	320	print-variant	print-drawn	U+F0140	1	3	0	157	1961	CLOPFB+AzzurroAzzurro	1487	0x01
+11	324	print-variant	print-drawn	U+F0144	1	2	0	151	1091	CLOFGG+AxyzAxyz	1526	0x63
+11	325	print-variant	002-print	U+F0145	1	5	0	146	1648	CLNOKA+AbileAbile	1431	0x4A
+11	330	print-variant	002-print	U+F014A	1	2	0	150	2930	CLNOLC+AbileItalic	1426	0x44
 11	332	visual-only	002-scope	U+F014C	1	17	0	154	1057	CLNOLC+AbileItalic	1426	0xE0
 11	333	editorial	001	U+F014D	1	3	3	153	2776	CLNOLD+AiutoItalic	1421	0xE9
 11	335	visual-only	001	U+F014F	1	2	0	151	1151	CLNPCM+AlibiBoldItalic	1401	0xC2
-11	338	outside			0	2	0	146	0	CLNOIO+AlibiAlibi	1467	0x31
-11	339	outside			0	2	0	146	3	CLNOIO+AlibiAlibi	1467	0x50
-11	340	outside			0	5	0	146	13	CLNOIO+AlibiAlibi	1467	0x75
+11	338	print-variant	002-print	U+F0152	1	2	0	146	0	CLNOIO+AlibiAlibi	1467	0x31
+11	339	print-variant	002-print	U+F0153	1	2	0	146	3	CLNOIO+AlibiAlibi	1467	0x50
+11	340	print-variant	002-print	U+F0154	1	5	0	146	13	CLNOIO+AlibiAlibi	1467	0x75
 11	341	upstream-shape	OTF	U+02D1	1	79	0	146	1141	CLNONF+AbileBold	1416	0x3B
 11	342	visual-only	001	U+F0156	1	8	0	150	468	CLNONF+AbileBold	1416	0x94
 11	343	8.3-D0	OTF	U+1D07	1	40	0	146	1109	CLNONF+AbileBold	1416	0x92
@@ -205,11 +205,11 @@
 11	352	upstream-shape	OTF	U+02A6	1	22	5	152	247	CLNONF+AbileBold	1416	0x71
 11	353	upstream-shape	OTF	U+02A3	1	5	2	150	3048	CLNONF+AbileBold	1416	0x51
 11	356	upstream-shape	OTF	U+0283	1	8	0	146	1099	CLNONF+AbileBold	1416	0x53
-11	358	outside			0	23	0	146	16	CLNOIO+AlibiAlibi	1467	0x61
-11	359	outside			0	28	0	146	8	CLNOIO+AlibiAlibi	1467	0x63
-11	360	outside			0	42	0	146	7	CLNOIO+AlibiAlibi	1467	0x69
-11	361	outside			0	6	0	146	10	CLNOIO+AlibiAlibi	1467	0x70
-11	362	outside			0	3	0	146	1924	CLNOLC+AbileItalic	1426	0x18
+11	358	print-variant	002-print	U+F0166	1	23	0	146	16	CLNOIO+AlibiAlibi	1467	0x61
+11	359	print-variant	002-print	U+F0167	1	28	0	146	8	CLNOIO+AlibiAlibi	1467	0x63
+11	360	print-variant	002-print	U+F0168	1	42	0	146	7	CLNOIO+AlibiAlibi	1467	0x69
+11	361	print-variant	002-print	U+F0169	1	6	0	146	10	CLNOIO+AlibiAlibi	1467	0x70
+11	362	print-variant	001-print	U+F016A	1	3	0	146	1924	CLNOLC+AbileItalic	1426	0x18
 11	364	upstream-shape	OTF	U+006A	1	22	0	147	1565	CLNONF+AbileBold	1416	0x6A
 11	366	8.3-D9	OTF	U+03C3	1	43	0	146	1202	CLNONF+AbileBold	1416	0xF8
 11	367	8.3-D8	OTF	U+E030	1	6	0	148	1080	CLNONF+AbileBold	1416	0xD6
@@ -230,7 +230,7 @@
 11	386	visual-only	002	U+F0182	1	4	0	151	931	CLNOLC+AbileItalic	1426	0x2C
 11	387	upstream-shape	OTF	U+03B8	1	4	0	150	490	CLNONF+AbileBold	1416	0x81
 11	388	visual-only	001	U+F0184	1	10	0	150	550	CLNONF+AbileBold	1416	0x1B
-11	389	outside			0	2	0	150	596	CLNOLC+AbileItalic	1426	0x93
+11	389	print-variant	002-print	U+F0185	1	2	0	150	596	CLNOLC+AbileItalic	1426	0x93
 11	395	visual-only	001	U+F018B	1	10	1	153	1683	CLNONF+AbileBold	1416	0x35
 11	396	visual-only	001	U+F018C	1	31	1	154	1063	CLNONF+AbileBold	1416	0x33
 11	397	visual-only	001	U+F018D	1	6	1	161	2428	CLNOPH+AbileBoldItalic	1411	0xA7
@@ -242,13 +242,13 @@
 11	409	visual-only	001	U+F0199	1	1	1	167	1375	CLNONF+AbileBold	1416	0x36
 11	410	visual-only	001	U+F019A	1	1	1	167	1411	CLNONF+AbileBold	1416	0xB6
 11	413	visual-only	001	U+F019D	1	15	1	154	1094	CLNONF+AbileBold	1416	0xE7
-11	416	outside			0	4	0	160	827	CLNOIO+AlibiAlibi	1467	0x66
+11	416	print-variant	002-print	U+F01A0	1	4	0	160	827	CLNOIO+AlibiAlibi	1467	0x66
 11	423	visual-only	002	U+F01A7	1	4	0	146	31	CLNOIO+AlibiAlibi	1467	0x28
 11	426	visual-only	002	U+F01AA	1	4	0	146	45	CLNOIO+AlibiAlibi	1467	0x29
-11	427	outside			0	3	0	159	621	CLNOLC+AbileItalic	1426	0x85
-11	428	outside			0	35	0	148	1532	CLNOLC+AbileItalic	1426	0x56
-11	429	outside			0	78	0	154	1734	CLNOLC+AbileItalic	1426	0x43
-11	435	outside			0	4	0	150	1015	CLNOLC+AbileItalic	1426	0x82
+11	427	print-variant	002-print	U+F01AB	1	3	0	159	621	CLNOLC+AbileItalic	1426	0x85
+11	428	print-variant	002-print	U+F01AC	1	35	0	148	1532	CLNOLC+AbileItalic	1426	0x56
+11	429	print-variant	002-print	U+F01AD	1	78	0	154	1734	CLNOLC+AbileItalic	1426	0x43
+11	435	print-variant	002-print	U+F01B3	1	4	0	150	1015	CLNOLC+AbileItalic	1426	0x82
 11	436	upstream-shape	OTF	U+0043	1	33	12	152	46	CLNOPH+AbileBoldItalic	1411	0x30
 11	437	upstream-shape	OTF	U+0266	1	8	0	153	1522	CLNONF+AbileBold	1416	0x48
 11	438	visual-only	001	U+F01B6	1	3	0	154	1892	CLNPBL+AgensBoldItalic	1477	0x64
@@ -257,11 +257,11 @@
 11	443	visual-only	001	U+F01BB	1	4	0	160	2640	CLNOPH+AbileBoldItalic	1411	0x03
 11	447	visual-only	001	U+F01BF	1	2	0	160	2838	CLNOPH+AbileBoldItalic	1411	0x41
 11	449	upstream-shape	OTF	U+004E	1	2	2	166	31	CLNOPH+AbileBoldItalic	1411	0xF6
-11	451	outside			0	6	0	155	850	CLNOIO+AlibiAlibi	1467	0x76
-11	452	outside			0	4	0	146	4	CLNOIO+AlibiAlibi	1467	0x68
-11	453	outside			0	3	0	155	412	CLNOIO+AlibiAlibi	1467	0x6D
-11	454	outside			0	4	0	162	38	CLNOIO+AlibiAlibi	1467	0x67
-11	455	outside			0	3	0	146	37	CLNOIO+AlibiAlibi	1467	0x79
+11	451	print-variant	002-print	U+F01C3	1	6	0	155	850	CLNOIO+AlibiAlibi	1467	0x76
+11	452	print-variant	002-print	U+F01C4	1	4	0	146	4	CLNOIO+AlibiAlibi	1467	0x68
+11	453	print-variant	002-print	U+F01C5	1	3	0	155	412	CLNOIO+AlibiAlibi	1467	0x6D
+11	454	print-variant	002-print	U+F01C6	1	4	0	162	38	CLNOIO+AlibiAlibi	1467	0x67
+11	455	print-variant	002-print	U+F01C7	1	3	0	146	37	CLNOIO+AlibiAlibi	1467	0x79
 11	456	upstream-shape	OTF	U+0072	1	12	0	147	1533	CLNONF+AbileBold	1416	0x72
 11	460	upstream-shape	OTF	U+0056	1	31	17	147	3264	CLNOPH+AbileBoldItalic	1411	0xE9
 11	461	upstream-shape	OTF	U+02CC	1	39	2	146	1107	CLNONF+AbileBold	1416	0x26
@@ -272,10 +272,10 @@
 11	480	upstream-shape	OTF	U+0294	1	15	0	146	1482	CLNONF+AbileBold	1416	0xF6
 11	481	visual-only	001	U+F01E1	1	6	0	146	1170	CLNONF+AbileBold	1416	0x9A
 11	483	visual-only	001-scope	U+F01E3	1	4	0	158	1651	CLNOLD+AiutoItalic	1421	0x84
-11	484	outside			0	5	0	146	1210	CLNOLC+AbileItalic	1426	0x94
+11	484	print-variant	002-print	U+F01E4	1	5	0	146	1210	CLNOLC+AbileItalic	1426	0x94
 11	489	visual-only	002-scope	U+F01E9	1	1	0	154	1117	CLNOLC+AbileItalic	1426	0xE9
 11	490	editorial	001	U+F01EA	1	36	0	147	1819	CLNPCM+AlibiBoldItalic	1401	0xFB
-11	498	outside			0	2	0	157	599	CLNOIO+AlibiAlibi	1467	0x44
+11	498	print-variant	002-print	U+F01F2	1	2	0	157	599	CLNOIO+AlibiAlibi	1467	0x44
 11	546	visual-only	001	U+F0222	1	2	0	164	1168	CLNPBK+AdhocBold	1406	0x65
 11	548	visual-only	001	U+F0224	1	2	1	160	1371	CLNOPH+AbileBoldItalic	1411	0x69
 11	549	visual-only	001	U+F0225	1	2	0	160	2801	CLNOPH+AbileBoldItalic	1411	0x65
@@ -289,7 +289,7 @@
 11	557	visual-only	001	U+F022D	1	5	0	160	2101	CLNONF+AbileBold	1416	0xD5
 11	558	visual-only	001	U+F022E	1	4	0	160	2098	CLNONF+AbileBold	1416	0x5E
 11	560	visual-only	002	U+F0230	1	1	0	165	1706	CLNOIO+AlibiAlibi	1467	0x47
-11	561	outside			0	1	0	147	1351	CLNOIO+AlibiAlibi	1467	0x93
+11	561	print-variant	print-drawn	U+F0231	1	1	0	147	1351	CLNOIO+AlibiAlibi	1467	0x93
 11	563	visual-only	001	U+F0233	1	5	0	151	81	CLNONF+AbileBold	1416	0x06
 11	566	8.3-A7	OTF	U+0289	1	1	0	149	2424	CLNONF+AbileBold	1416	0x25
 11	572	8.3-D6	OTF	U+1D13	1	1	0	164	1512	CLNONF+AbileBold	1416	0x23
@@ -298,11 +298,11 @@
 11	597	visual-only	001	U+F0255	1	14	0	147	1537	CLNONF+AbileBold	1416	0x52
 11	598	upstream-shape	OTF	U+E59D	1	2	0	146	1337	CLNONF+AbileBold	1416	0x5B
 11	603	upstream-shape	OTF	U+2190	1	3	0	148	2349	CLNPBK+AdhocBold	1406	0x2B
-11	604	outside			0	1	0	154	1715	CLNOLC+AbileItalic	1426	0x47
+11	604	print-variant	002-print	U+F025C	1	1	0	154	1715	CLNOLC+AbileItalic	1426	0x47
 11	605	upstream-shape	OTF	U+E308	1	12	2	157	2830	CLNOPH+AbileBoldItalic	1411	0x82
 11	606	visual-only	001	U+F025E	1	1	1	167	582	CLNONF+AbileBold	1416	0xBB
 11	608	visual-only	001	U+F0260	1	1	1	167	113	CLNOPH+AbileBoldItalic	1411	0xE0
-11	609	outside			0	1	0	150	635	CLNOIO+AlibiAlibi	1467	0x82
+11	609	print-variant	print-drawn	U+F0261	1	1	0	150	635	CLNOIO+AlibiAlibi	1467	0x82
 11	610	visual-only	001	U+F0262	1	15	0	146	1101	CLNONF+AbileBold	1416	0x3E
 11	611	legacy-tone	001	U+E90C	1	2	0	154	1017	CLNPDP+AxyzBold	1396	0x37
 11	612	visual-only	001	U+F0264	1	1	0	154	1088	CLNPGC+AgensBold	1505	0x45
@@ -310,9 +310,9 @@
 11	616	legacy-candidate	001	U+E66C	1	11	1	146	1072	CLNONF+AbileBold	1416	0xF3
 11	617	visual-only	001	U+F0269	1	2	0	146	1501	CLNPBK+AdhocBold	1406	0x83
 11	618	legacy-candidate	001	U+E660	1	7	0	146	1137	CLNONF+AbileBold	1416	0xF5
-11	624	outside			0	5	0	148	1041	CLNOLC+AbileItalic	1426	0x42
+11	624	print-variant	002-print	U+F0270	1	5	0	148	1041	CLNOLC+AbileItalic	1426	0x42
 11	625	visual-only	001	U+F0271	1	2	1	154	1467	CLNONF+AbileBold	1416	0x31
-11	628	outside			0	1	0	154	1475	CLNOLC+AbileItalic	1426	0x3F
+11	628	print-variant	002-print	U+F0274	1	1	0	154	1475	CLNOLC+AbileItalic	1426	0x3F
 11	629	visual-only	001	U+F0275	1	11	2	146	1071	CLNONF+AbileBold	1416	0x44
 11	630	upstream-shape	OTF	U+00BF	1	2	1	154	1460	CLNONF+AbileBold	1416	0xBF
 11	631	visual-only	001	U+F0277	1	1	0	146	1535	CLNPBL+AgensBoldItalic	1477	0x85
@@ -329,12 +329,12 @@
 11	670	upstream-shape	OTF	U+025F	1	1	0	157	516	CLNONF+AbileBold	1416	0xE1
 11	672	upstream-shape	OTF	U+E531	1	2	0	148	452	CLNONF+AbileBold	1416	0xE3
 11	680	upstream-shape	OTF	U+E649	1	1	0	165	627	CLOJOF+AiutoBoldItalic	1444	0xF9
-11	683	outside			0	2	0	151	714	CLNOKA+AbileAbile	1431	0x4B
+11	683	print-variant	002-print	U+F02AB	1	2	0	151	714	CLNOKA+AbileAbile	1431	0x4B
 11	690	upstream-shape	OTF	U+E362	1	1	0	151	1148	CLNONF+AbileBold	1416	0x43
 11	691	visual-only	001	U+F02B3	1	3	3	158	2754	CLNONF+AbileBold	1416	0x87
 11	694	visual-only	002-scope	U+F02B6	1	2	0	146	1600	CLNOLC+AbileItalic	1426	0xEC
 11	698	upstream-shape	OTF	U+0071	1	8	0	149	1132	CLNOPH+AbileBoldItalic	1411	0x89
-11	699	outside			0	2	0	151	99	CLNOLC+AbileItalic	1426	0x4A
+11	699	print-variant	002-print	U+F02BB	1	2	0	151	99	CLNOLC+AbileItalic	1426	0x4A
 11	707	upstream-shape	OTF	U+E438	1	7	0	153	1101	CLOAFP+AdhocAdhoc	1386	0xB7
 11	708	visual-only	001	U+F02C4	1	2	0	154	81	CLOAFP+AdhocAdhoc	1386	0xE2
 11	709	visual-only	001	U+F02C5	1	1	0	154	168	CLNPBK+AdhocBold	1406	0xC9
@@ -352,7 +352,7 @@
 11	728	visual-only	001	U+F02D8	1	1	0	155	293	CLNPGC+AgensBold	1505	0x43
 11	729	visual-only	001	U+F02D9	1	4	0	154	1020	CLNPGC+AgensBold	1505	0x61
 11	730	visual-only	001	U+F02DA	1	2	0	154	1461	CLOLNK+AgensAgens	1381	0xDA
-11	731	outside			0	3	0	155	870	CLNPHF+AlibiItalic	1391	0x6A
+11	731	print-variant	002-print	U+F02DB	1	3	0	155	870	CLNPHF+AlibiItalic	1391	0x6A
 11	738	visual-only	001	U+F02E2	1	4	0	154	269	CLNONF+AbileBold	1416	0xD1
 11	739	visual-only	001	U+F02E3	1	1	0	154	278	CLNONF+AbileBold	1416	0x08
 11	740	visual-only	001	U+F02E4	1	2	0	154	281	CLNOPH+AbileBoldItalic	1411	0xD8
@@ -373,18 +373,18 @@
 11	780	visual-only	001	U+F030C	1	2	0	152	152	CLNONF+AbileBold	1416	0x46
 11	785	visual-only	001	U+F0311	1	2	0	154	1222	CLOAFP+AdhocAdhoc	1386	0x70
 11	787	upstream-shape	OTF	U+E53B	1	4	0	148	455	CLOAFP+AdhocAdhoc	1386	0x6A
-11	790	outside			0	2	0	153	151	CLNOIO+AlibiAlibi	1467	0x41
-11	791	outside			0	3	0	149	2451	CLNOIO+AlibiAlibi	1467	0x56
+11	790	print-variant	002-print	U+F0316	1	2	0	153	151	CLNOIO+AlibiAlibi	1467	0x41
+11	791	print-variant	002-print	U+F0317	1	3	0	149	2451	CLNOIO+AlibiAlibi	1467	0x56
 11	797	standard	001	U+2198	1	12	0	152	2253	CLNPBK+AdhocBold	1406	0x02
 11	799	visual-only	001	U+F031F	1	1	0	153	117	CLNONF+AbileBold	1416	0x4E
 11	800	visual-only	002-scope	U+F0320	1	2	0	154	1124	CLNOLC+AbileItalic	1426	0xE8
 11	804	upstream-shape	OTF	U+E460	1	4	0	153	2860	CLNONF+AbileBold	1416	0xDF
 11	805	visual-only	002-scope	U+F0325	1	2	0	154	1051	CLNOLC+AbileItalic	1426	0xE1
-11	806	outside			0	1	0	147	1347	CLNOIO+AlibiAlibi	1467	0x4D
+11	806	print-variant	002-print	U+F0326	1	1	0	147	1347	CLNOIO+AlibiAlibi	1467	0x4D
 11	809	upstream-shape	OTF	U+02FB	1	1	1	167	912	CLOAFP+AdhocAdhoc	1386	0xEC
 11	810	upstream-shape	OTF	U+02FC	1	1	1	167	913	CLOAFP+AdhocAdhoc	1386	0x9C
 11	812	visual-only	scope-composed	U+F032C	1	4	0	153	1681	CLODLD+AdhocItalic	1457	0x61
-11	814	outside			0	2	0	146	23	CLNOIO+AlibiAlibi	1467	0x49
+11	814	print-variant	002-print	U+F032E	1	2	0	146	23	CLNOIO+AlibiAlibi	1467	0x49
 11	818	legacy-tone	001	U+E917	1	3	0	146	1606	CLNPDP+AxyzBold	1396	0x34
 11	820	visual-only	002	U+F0334	1	1	0	165	3034	CLNOLC+AbileItalic	1426	0x83
 11	827	upstream-shape	OTF	U+2261	1	2	0	166	149	CLOLNK+AgensAgens	1381	0x3D
@@ -432,7 +432,7 @@
 11	1033	upstream-shape	OTF	U+E8DF	1	1	1	167	1513	CLNPBK+AdhocBold	1406	0xED
 11	1034	upstream-shape	OTF	U+E8DE	1	1	1	167	1517	CLNPBK+AdhocBold	1406	0xF7
 11	1035	upstream-shape	OTF	U+E8E0	1	1	1	167	1519	CLNPBK+AdhocBold	1406	0x2F
-11	1038	outside			0	1	0	157	629	CLNOIO+AlibiAlibi	1467	0x6B
+11	1038	print-variant	002-print	U+F040E	1	1	0	157	629	CLNOIO+AlibiAlibi	1467	0x6B
 11	1048	upstream-shape	OTF	U+1E29	1	2	1	148	2454	CLNOPH+AbileBoldItalic	1411	0xE2
 11	1050	visual-only	001	U+F041A	1	3	0	152	148	CLNONF+AbileBold	1416	0x07
 11	1053	visual-only	001	U+F041D	1	2	2	159	382	CLNONF+AbileBold	1416	0x09
@@ -466,12 +466,12 @@
 11	1228	visual-only	scope-composed	U+F04CC	1	2	0	154	1041	CLODLD+AdhocItalic	1457	0x69
 11	1262	visual-only	002-scope	U+F04EE	1	1	0	160	640	CLNOLC+AbileItalic	1426	0xFB
 11	1271	visual-only	scope-composed	U+F04F7	1	1	0	153	2494	CLODLD+AdhocItalic	1457	0x19
-11	1358	outside			0	4	0	146	44	CLNOIO+AlibiAlibi	1467	0x27
+11	1358	print-variant	002-print	U+F054E	1	4	0	146	44	CLNOIO+AlibiAlibi	1467	0x27
 11	1378	visual-only	001	U+F0562	1	2	0	165	1098	CLOOFG+ApizzapizzApizzapizz	1372	0x43
 11	1392	visual-only	001-scope	U+F0570	1	1	0	158	1204	CLNOKA+AbileAbile	1431	0x58
 11	1393	upstream-shape	OTF	U+2018	1	81	0	146	172	CLNOKA+AbileAbile	1431	0x8F
 11	1424	upstream-shape	OTF	U+A741	1	3	1	148	2409	CLNPBK+AdhocBold	1406	0xB4
-11	1425	outside			0	2	0	152	1194	CLNOIO+AlibiAlibi	1467	0x7A
+11	1425	print-variant	002-print	U+F0591	1	2	0	152	1194	CLNOIO+AlibiAlibi	1467	0x7A
 11	1455	visual-only	001	U+F05AF	1	2	0	164	1421	CLNPCM+AlibiBoldItalic	1401	0xA8
 11	1457	visual-only	OTF-composed	U+F05B1	1	2	0	164	1424	CLPJDJ+AlibiBold	1362	0xD9
 11	1465	visual-only	OTF-composed	U+F05B9	1	2	0	164	1436	CLPJDJ+AlibiBold	1362	0x01
@@ -489,7 +489,7 @@
 11	1577	visual-only	001-phonic	U+F0629	1	1	1	166	247	CLNPBK+AdhocBold	1406	0x98
 11	1578	visual-only	001	U+F062A	1	1	1	166	237	CLNOPH+AbileBoldItalic	1411	0x05
 11	1583	upstream-shape	OTF	U+E513	1	1	0	159	1938	CLOJOF+AiutoBoldItalic	1444	0x56
-11	1587	outside			0	2	0	155	404	CLOMKE+AxyzItalic	1377	0x19
+11	1587	print-variant	print-drawn	U+F0633	1	2	0	155	404	CLOMKE+AxyzItalic	1377	0x19
 11	1607	visual-only	001	U+F0647	1	1	0	146	1643	CLNPFB+AcinaBold	1609	0x52
 11	1634	visual-only	001	U+F0662	1	11	1	150	569	CLNONF+AbileBold	1416	0x63
 11	1635	visual-only	001	U+F0663	1	2	0	149	45	CLNPGC+AgensBold	1505	0x5B
@@ -648,8 +648,8 @@
 11	2816	visual-only	001	U+F0B00	1	1	0	154	2051	CLNPBL+AgensBoldItalic	1477	0xC8
 11	2817	visual-only	001	U+F0B01	1	1	0	154	2072	CLOJOF+AiutoBoldItalic	1444	0xC8
 11	2818	visual-only	001	U+F0B02	1	1	0	155	156	CLOAFP+AdhocAdhoc	1386	0xB8
-11	2819	outside			0	1	0	155	844	CLNOIO+AlibiAlibi	1467	0x45
-11	2820	outside			0	3	0	155	845	CLNOIO+AlibiAlibi	1467	0x6A
+11	2819	print-variant	002-print	U+F0B03	1	1	0	155	844	CLNOIO+AlibiAlibi	1467	0x45
+11	2820	print-variant	002-print	U+F0B04	1	3	0	155	845	CLNOIO+AlibiAlibi	1467	0x6A
 11	2821	visual-only	scope-composed	U+F0B05	1	1	0	156	628	CLODLD+AdhocItalic	1457	0x6B
 11	2822	visual-only	scope-composed	U+F0B06	1	1	0	157	530	CLODLD+AdhocItalic	1457	0x62
 11	2823	visual-only	scope-composed	U+F0B07	1	1	0	157	548	CLODLD+AdhocItalic	1457	0xC3
@@ -751,55 +751,55 @@
 12	89	upstream-shape	OTF	U+0070	1	966	0	168	164	OAPOPP+AbileAbile	1627	0x70
 12	90	upstream-shape	OTF	U+002E	1	532	0	169	67	OAPOPP+AbileAbile	1627	0x2E
 12	91	space	OTF	U+0020	1	10331	0	168	31	OAPOOM+AngloItalic	1645	0x20
-12	92	outside			0	4	0	171	1837	OAPOPP+AbileAbile	1627	0x02
-12	93	outside			0	54	0	169	1643	OAPPGH+AlibiItalic	1622	0x69
-12	94	outside			0	1	0	171	2221	OAPPBA+AbileItalic	1681	0x46
+12	92	print-variant	001-print	U+F005C	1	4	0	171	1837	OAPOPP+AbileAbile	1627	0x02
+12	93	print-variant	001-print	U+F005D	1	54	0	169	1643	OAPPGH+AlibiItalic	1622	0x69
+12	94	print-variant	002-print	U+F005E	1	1	0	171	2221	OAPPBA+AbileItalic	1681	0x46
 12	95	visual-only	002-scope	U+F005F	1	353	0	168	20	OAPOOM+AngloItalic	1645	0x6F
 12	96	visual-only	002-scope	U+F0060	1	306	0	168	19	OAPOOM+AngloItalic	1645	0x72
 12	97	visual-only	002-scope	U+F0061	1	509	0	168	29	OAPOOM+AngloItalic	1645	0x65
 12	98	visual-only	002-scope	U+F0062	1	53	0	168	121	OAPOOM+AngloItalic	1645	0x77
 12	99	visual-only	002-scope	U+F0063	1	123	0	168	61	OAPOOM+AngloItalic	1645	0x64
-12	100	outside			0	1	0	168	241	OAPPCD+AddeItalic	1898	0x4E
-12	101	outside			0	2	0	168	242	OAPPCD+AddeItalic	1898	0x61
-12	102	outside			0	3	0	168	243	OAPPCD+AddeItalic	1898	0x74
-12	103	outside			0	1	0	168	244	OAPPCD+AddeItalic	1898	0x75
-12	104	outside			0	1	0	168	245	OAPPCD+AddeItalic	1898	0x72
+12	100	print-variant	002-print	U+F0064	1	1	0	168	241	OAPPCD+AddeItalic	1898	0x4E
+12	101	print-variant	002-print	U+F0065	1	2	0	168	242	OAPPCD+AddeItalic	1898	0x61
+12	102	print-variant	002-print	U+F0066	1	3	0	168	243	OAPPCD+AddeItalic	1898	0x74
+12	103	print-variant	002-print	U+F0067	1	1	0	168	244	OAPPCD+AddeItalic	1898	0x75
+12	104	print-variant	002-print	U+F0068	1	1	0	168	245	OAPPCD+AddeItalic	1898	0x72
 12	106	space	OTF	U+0020	1	67	0	168	7	OAPONK+AlibiAlibi	1686	0x20
-12	107	outside			0	1	0	168	249	OAPPCD+AddeItalic	1898	0x50
-12	108	outside			0	1	0	168	250	OAPPCD+AddeItalic	1898	0x68
-12	109	outside			0	2	0	168	251	OAPPCD+AddeItalic	1898	0x6F
-12	110	outside			0	2	0	168	252	OAPPCD+AddeItalic	1898	0x6E
-12	111	outside			0	2	0	168	253	OAPPCD+AddeItalic	1898	0x65
-12	113	outside			0	2	0	168	256	OAPPCD+AddeItalic	1898	0x63
-12	114	outside			0	2	0	168	257	OAPPCD+AddeItalic	1898	0x73
-12	115	outside			0	1	0	168	259	OAPPCD+AddeItalic	1898	0x8D
-12	116	outside			0	1	0	168	261	OAPPCD+AddeItalic	1898	0x54
+12	107	print-variant	002-print	U+F006B	1	1	0	168	249	OAPPCD+AddeItalic	1898	0x50
+12	108	print-variant	002-print	U+F006C	1	1	0	168	250	OAPPCD+AddeItalic	1898	0x68
+12	109	print-variant	002-print	U+F006D	1	2	0	168	251	OAPPCD+AddeItalic	1898	0x6F
+12	110	print-variant	002-print	U+F006E	1	2	0	168	252	OAPPCD+AddeItalic	1898	0x6E
+12	111	print-variant	002-print	U+F006F	1	2	0	168	253	OAPPCD+AddeItalic	1898	0x65
+12	113	print-variant	002-print	U+F0071	1	2	0	168	256	OAPPCD+AddeItalic	1898	0x63
+12	114	print-variant	002-print	U+F0072	1	2	0	168	257	OAPPCD+AddeItalic	1898	0x73
+12	115	print-variant	002-print	U+F0073	1	1	0	168	259	OAPPCD+AddeItalic	1898	0x8D
+12	116	print-variant	002-print	U+F0074	1	1	0	168	261	OAPPCD+AddeItalic	1898	0x54
 12	122	upstream-shape	OTF	U+0031	1	129	0	168	160	OAPOPP+AbileAbile	1627	0x31
 12	123	standard	001	U+0050	1	11	0	175	1390	OAPOPP+AbileAbile	1627	0x50
-12	124	outside			0	2775	0	168	204	OAPOPP+AbileAbile	1627	0x72
+12	124	print-variant	001-print	U+F007C	1	2775	0	168	204	OAPOPP+AbileAbile	1627	0x72
 12	125	upstream-shape	OTF	U+0065	1	5831	0	168	211	OAPOPP+AbileAbile	1627	0x65
-12	126	outside			0	2312	0	168	206	OAPOPP+AbileAbile	1627	0x6C
+12	126	print-variant	002-print	U+F007E	1	2312	0	168	206	OAPOPP+AbileAbile	1627	0x6C
 12	127	8.3-A9	OTF	U+0075	1	1164	1	168	163	OAPOPP+AbileAbile	1627	0x75
 12	128	upstream-shape	OTF	U+0064	1	1435	1	168	165	OAPOPP+AbileAbile	1627	0x64
 12	129	upstream-shape	OTF	U+0032	1	110	0	168	158	OAPOPP+AbileAbile	1627	0x32
 12	130	standard	001	U+0054	1	6	0	168	208	OAPOPP+AbileAbile	1627	0x54
-12	131	outside			0	3422	0	168	166	OAPOPP+AbileAbile	1627	0x61
+12	131	print-variant	001-print	U+F0083	1	3422	0	168	166	OAPOPP+AbileAbile	1627	0x61
 12	132	upstream-shape	OTF	U+006E	1	3544	0	168	169	OAPOPP+AbileAbile	1627	0x6E
 12	133	upstream-shape	OTF	U+0073	1	3553	1	168	193	OAPOPP+AbileAbile	1627	0x73
-12	134	outside			0	1699	0	168	214	OAPOPP+AbileAbile	1627	0x63
-12	135	outside			0	3304	0	168	168	OAPOPP+AbileAbile	1627	0x69
+12	134	print-variant	001-print	U+F0086	1	1699	0	168	214	OAPOPP+AbileAbile	1627	0x63
+12	135	print-variant	001-print	U+F0087	1	3304	0	168	168	OAPOPP+AbileAbile	1627	0x69
 12	136	upstream-shape	OTF	U+0074	1	3790	0	168	167	OAPOPP+AbileAbile	1627	0x74
 12	137	upstream-shape	OTF	U+006F	1	3419	0	168	172	OAPOPP+AbileAbile	1627	0x6F
 12	138	upstream-shape	OTF	U+0036	1	26	0	169	1889	OAPOPP+AbileAbile	1627	0x36
-12	139	outside			0	90	0	169	70	OAPPCC+AiutoItalic	1699	0x1D
-12	140	outside			0	715	0	168	173	OAPOPP+AbileAbile	1627	0x66
-12	141	outside			0	4	0	184	492	OAPPBA+AbileItalic	1681	0x4E
-12	142	outside			0	27	0	168	198	OAPPBA+AbileItalic	1681	0x50
-12	143	outside			0	1	0	190	2835	OAPPBA+AbileItalic	1681	0x54
-12	145	outside			0	21	0	169	432	OAPPBA+AbileItalic	1681	0x48
+12	139	print-variant	print-drawn	U+F008B	1	90	0	169	70	OAPPCC+AiutoItalic	1699	0x1D
+12	140	print-variant	001-print	U+F008C	1	715	0	168	173	OAPOPP+AbileAbile	1627	0x66
+12	141	print-variant	002-print	U+F008D	1	4	0	184	492	OAPPBA+AbileItalic	1681	0x4E
+12	142	print-variant	002-print	U+F008E	1	27	0	168	198	OAPPBA+AbileItalic	1681	0x50
+12	143	print-variant	002-print	U+F008F	1	1	0	190	2835	OAPPBA+AbileItalic	1681	0x54
+12	145	print-variant	002-print	U+F0091	1	21	0	169	432	OAPPBA+AbileItalic	1681	0x48
 12	146	visual-only	002-scope	U+F0092	1	152	0	168	124	OAPOOM+AngloItalic	1645	0x68
 12	147	upstream-shape	OTF	U+0028	1	317	0	169	103	OAPOPP+AbileAbile	1627	0x28
-12	148	outside			0	20	0	171	19	OAPOPP+AbileAbile	1627	0x8D
+12	148	print-variant	001-print	U+F0094	1	20	0	171	19	OAPOPP+AbileAbile	1627	0x8D
 12	149	upstream-shape	OTF	U+0029	1	309	0	169	150	OAPOPP+AbileAbile	1627	0x29
 12	150	standard	001	U+004F	1	17	0	175	2366	OAPOPP+AbileAbile	1627	0x4F
 12	151	upstream-shape	OTF	U+0062	1	786	1	168	236	OAPOPP+AbileAbile	1627	0x62
@@ -808,7 +808,7 @@
 12	154	upstream-shape	OTF	U+006D	1	962	0	168	220	OAPOPP+AbileAbile	1627	0x6D
 12	155	standard	001	U+0067	1	793	0	168	170	OAPOPP+AbileAbile	1627	0x67
 12	156	8.3-A6	OTF	U+0079	1	782	0	169	101	OAPOPP+AbileAbile	1627	0x79
-12	157	outside			0	11	0	173	858	OAPOPP+AbileAbile	1627	0x37
+12	157	print-variant	002-print	U+F009D	1	11	0	173	858	OAPOPP+AbileAbile	1627	0x37
 12	158	standard	001	U+0044	1	7	0	173	1074	OAPOPP+AbileAbile	1627	0x44
 12	159	standard	001	U+0047	1	19	0	170	518	OAPOPP+AbileAbile	1627	0x47
 12	160	standard	scope-composed	U+FB01	1	47	0	169	770	OAPOPP+AbileAbile	1627	0x93
@@ -818,19 +818,19 @@
 12	164	upstream-shape	OTF	U+0035	1	20	0	168	161	OAPOPP+AbileAbile	1627	0x35
 12	165	upstream-shape	OTF	U+0038	1	5	0	173	3017	OAPOPP+AbileAbile	1627	0x38
 12	166	upstream-shape	OTF	U+002D	1	456	0	168	225	OAPOPP+AbileAbile	1627	0x2D
-12	167	outside			0	8	0	172	646	OAPOPP+AbileAbile	1627	0x52
+12	167	print-variant	002-print	U+F00A7	1	8	0	172	646	OAPOPP+AbileAbile	1627	0x52
 12	168	upstream-shape	OTF	U+0039	1	6	0	174	895	OAPOPP+AbileAbile	1627	0x39
 12	169	standard	001	U+0041	1	56	0	169	440	OAPOPP+AbileAbile	1627	0x41
-12	170	outside			0	1	0	190	593	OAPOPP+AbileAbile	1627	0x56
+12	170	print-variant	001-print	U+F00AA	1	1	0	190	593	OAPOPP+AbileAbile	1627	0x56
 12	171	upstream-shape	OTF	U+0077	1	773	1	169	153	OAPOPP+AbileAbile	1627	0x77
-12	172	outside			0	16	0	170	1680	OAPOPP+AbileAbile	1627	0x43
+12	172	print-variant	002-print	U+F00AC	1	16	0	170	1680	OAPOPP+AbileAbile	1627	0x43
 12	173	upstream-shape	OTF	U+0030	1	11	0	168	159	OAPOPP+AbileAbile	1627	0x30
 12	174	standard	001	U+004D	1	18	0	172	2820	OAPOPP+AbileAbile	1627	0x4D
-12	175	outside			0	39	0	169	566	OAPOPP+AbileAbile	1627	0x53
+12	175	print-variant	001-print	U+F00AF	1	39	0	169	566	OAPOPP+AbileAbile	1627	0x53
 12	176	standard	001	U+0049	1	161	0	169	301	OAPOPP+AbileAbile	1627	0x49
 12	177	standard	scope-composed	U+FB03	1	11	0	170	430	OAPOPP+AbileAbile	1627	0x91
-12	178	outside			0	13	0	168	197	OAPPBA+AbileItalic	1681	0x49
-12	179	outside			0	4	0	168	199	OAPPBA+AbileItalic	1681	0x41
+12	178	print-variant	002-print	U+F00B2	1	13	0	168	197	OAPPBA+AbileItalic	1681	0x49
+12	179	print-variant	002-print	U+F00B3	1	4	0	168	199	OAPPBA+AbileItalic	1681	0x41
 12	180	standard	001	U+0048	1	35	0	169	1020	OAPOPP+AbileAbile	1627	0x48
 12	181	visual-only	001	U+F00B5	1	2	0	183	1651	OAPOPP+AbileAbile	1627	0x3F
 12	182	standard	001	U+0051	1	1	0	185	3441	OAPOPP+AbileAbile	1627	0x51
@@ -838,15 +838,15 @@
 12	186	upstream-shape	OTF	U+1D9C	1	1	0	168	194	OAPPCC+AiutoItalic	1699	0x63
 12	187	upstream-shape	OTF	U+1D43	1	1	0	168	195	OAPPCC+AiutoItalic	1699	0x61
 12	188	upstream-shape	OTF	U+207F	1	1	0	168	196	OAPPCC+AiutoItalic	1699	0x6E
-12	190	outside			0	18	0	168	9	OAPONK+AlibiAlibi	1686	0x6F
-12	191	outside			0	16	0	168	10	OAPONK+AlibiAlibi	1686	0x6E
-12	192	outside			0	26	0	168	2	OAPONK+AlibiAlibi	1686	0x74
-12	193	outside			0	27	0	168	11	OAPONK+AlibiAlibi	1686	0x65
-12	194	outside			0	35	0	168	15	OAPONK+AlibiAlibi	1686	0x73
+12	190	print-variant	002-print	U+F00BE	1	18	0	168	9	OAPONK+AlibiAlibi	1686	0x6F
+12	191	print-variant	002-print	U+F00BF	1	16	0	168	10	OAPONK+AlibiAlibi	1686	0x6E
+12	192	print-variant	002-print	U+F00C0	1	26	0	168	2	OAPONK+AlibiAlibi	1686	0x74
+12	193	print-variant	001-print	U+F00C1	1	27	0	168	11	OAPONK+AlibiAlibi	1686	0x65
+12	194	print-variant	002-print	U+F00C2	1	35	0	168	15	OAPONK+AlibiAlibi	1686	0x73
 12	195	upstream-shape	OTF	U+003A	1	166	0	168	240	OAPOPP+AbileAbile	1627	0x3A
 12	196	standard	001	U+0046	1	26	0	169	747	OAPOPP+AbileAbile	1627	0x46
 12	197	upstream-shape	OTF	U+2019	1	84	0	168	192	OAPOPP+AbileAbile	1627	0x27
-12	198	outside			0	3	0	168	176	OAPPBA+AbileItalic	1681	0x4C
+12	198	print-variant	002-print	U+F00C6	1	3	0	168	176	OAPPBA+AbileItalic	1681	0x4C
 12	199	upstream-shape	OTF	U+0078	1	137	1	169	2096	OAPOPP+AbileAbile	1627	0x78
 12	200	standard	001	U+2039	1	1	0	171	1932	OBAADC+AxyzAxyz	1802	0xE7
 12	201	standard	001	U+203A	1	1	1	171	1941	OBAADC+AxyzAxyz	1802	0xC7
@@ -855,28 +855,28 @@
 12	204	visual-only	002-scope	U+F00CC	1	137	0	168	106	OAPOOM+AngloItalic	1645	0x70
 12	205	visual-only	002-scope	U+F00CD	1	425	0	168	44	OAPOOM+AngloItalic	1645	0x61
 12	206	upstream-shape	OTF	U+002C	1	1621	0	169	151	OAPOPP+AbileAbile	1627	0x2C
-12	208	outside			0	9	0	168	200	OAPOPP+AbileAbile	1627	0x4E
+12	208	print-variant	001-print	U+F00D0	1	9	0	168	200	OAPOPP+AbileAbile	1627	0x4E
 12	209	standard	scope-composed	U+FB02	1	7	0	171	2050	OAPOPP+AbileAbile	1627	0x94
-12	210	outside			0	11	0	172	1407	OAPOPP+AbileAbile	1627	0x4C
+12	210	print-variant	001-print	U+F00D2	1	11	0	172	1407	OAPOPP+AbileAbile	1627	0x4C
 12	211	visual-only	002-scope	U+F00D3	1	162	0	168	18	OAPOOM+AngloItalic	1645	0x63
 12	212	visual-only	002-scope	U+F00D4	1	320	0	168	60	OAPOOM+AngloItalic	1645	0x6E
 12	213	visual-only	002-scope	U+F00D5	1	351	0	168	22	OAPOOM+AngloItalic	1645	0x74
 12	214	visual-only	002-scope	U+F00D6	1	303	0	168	21	OAPOOM+AngloItalic	1645	0x73
 12	215	standard	001	U+0045	1	38	0	169	1268	OAPOPP+AbileAbile	1627	0x45
-12	216	outside			0	27	0	170	2210	OAPOPP+AbileAbile	1627	0x6A
-12	217	outside			0	64	0	169	1644	OAPPGH+AlibiItalic	1622	0x6E
-12	218	outside			0	43	0	169	77	OAPPGH+AlibiItalic	1622	0x61
-12	219	outside			0	93	0	169	1567	OAPPGH+AlibiItalic	1622	0x74
-12	220	outside			0	46	0	169	1573	OAPPGH+AlibiItalic	1622	0x75
-12	221	outside			0	65	0	169	1564	OAPPGH+AlibiItalic	1622	0x72
-12	222	outside			0	30	0	169	75	OAPPGH+AlibiItalic	1622	0x6C
-12	223	outside			0	19	0	169	1574	OAPPGH+AlibiItalic	1622	0x70
-12	224	outside			0	20	0	169	1565	OAPPGH+AlibiItalic	1622	0x68
-12	225	outside			0	57	0	169	1572	OAPPGH+AlibiItalic	1622	0x6F
-12	226	outside			0	69	0	169	80	OAPPGH+AlibiItalic	1622	0x65
-12	227	outside			0	65	0	169	1647	OAPPGH+AlibiItalic	1622	0x63
-12	228	outside			0	72	0	169	73	OAPPGH+AlibiItalic	1622	0x73
-12	229	outside			0	51	0	169	1478	OAPOPP+AbileAbile	1627	0x71
+12	216	print-variant	001-print	U+F00D8	1	27	0	170	2210	OAPOPP+AbileAbile	1627	0x6A
+12	217	print-variant	001-print	U+F00D9	1	64	0	169	1644	OAPPGH+AlibiItalic	1622	0x6E
+12	218	print-variant	001-print	U+F00DA	1	43	0	169	77	OAPPGH+AlibiItalic	1622	0x61
+12	219	print-variant	001-print	U+F00DB	1	93	0	169	1567	OAPPGH+AlibiItalic	1622	0x74
+12	220	print-variant	001-print	U+F00DC	1	46	0	169	1573	OAPPGH+AlibiItalic	1622	0x75
+12	221	print-variant	002-print	U+F00DD	1	65	0	169	1564	OAPPGH+AlibiItalic	1622	0x72
+12	222	print-variant	001-print	U+F00DE	1	30	0	169	75	OAPPGH+AlibiItalic	1622	0x6C
+12	223	print-variant	002-print	U+F00DF	1	19	0	169	1574	OAPPGH+AlibiItalic	1622	0x70
+12	224	print-variant	001-print	U+F00E0	1	20	0	169	1565	OAPPGH+AlibiItalic	1622	0x68
+12	225	print-variant	001-print	U+F00E1	1	57	0	169	1572	OAPPGH+AlibiItalic	1622	0x6F
+12	226	print-variant	001-print	U+F00E2	1	69	0	169	80	OAPPGH+AlibiItalic	1622	0x65
+12	227	print-variant	002-print	U+F00E3	1	65	0	169	1647	OAPPGH+AlibiItalic	1622	0x63
+12	228	print-variant	001-print	U+F00E4	1	72	0	169	73	OAPPGH+AlibiItalic	1622	0x73
+12	229	print-variant	001-print	U+F00E5	1	51	0	169	1478	OAPOPP+AbileAbile	1627	0x71
 12	231	visual-only	002-scope	U+F00E7	1	201	0	168	37	OAPOOM+AngloItalic	1645	0x6C
 12	232	visual-only	002-scope	U+F00E8	1	6	0	185	3098	OAPPBA+AbileItalic	1681	0x7A
 12	233	visual-only	002-scope	U+F00E9	1	72	0	168	45	OAPOOM+AngloItalic	1645	0x62
@@ -884,30 +884,30 @@
 12	235	visual-only	002-scope	U+F00EB	1	55	0	168	38	OAPOOM+AngloItalic	1645	0x79
 12	236	visual-only	002-scope	U+F00EC	1	13	0	171	1381	OAPPBA+AbileItalic	1681	0x78
 12	237	visual-only	002-scope	U+F00ED	1	119	0	168	24	OAPOOM+AngloItalic	1645	0x75
-12	239	outside			0	1	0	169	2	OAPONK+AlibiAlibi	1686	0x2E
-12	241	outside			0	13	0	168	4	OAPONK+AlibiAlibi	1686	0x72
-12	242	outside			0	3	0	188	1552	OAPONK+AlibiAlibi	1686	0x77
-12	243	outside			0	3	0	169	47	OAPONK+AlibiAlibi	1686	0x64
+12	239	print-variant	002-print	U+F00EF	1	1	0	169	2	OAPONK+AlibiAlibi	1686	0x2E
+12	241	print-variant	002-print	U+F00F1	1	13	0	168	4	OAPONK+AlibiAlibi	1686	0x72
+12	242	print-variant	002-print	U+F00F2	1	3	0	188	1552	OAPONK+AlibiAlibi	1686	0x77
+12	243	print-variant	002-print	U+F00F3	1	3	0	169	47	OAPONK+AlibiAlibi	1686	0x64
 12	244	standard	001	U+2013	1	55	0	169	350	OAPOPP+AbileAbile	1627	0x85
 12	245	upstream-shape	OTF	U+0021	1	7	0	169	2673	OAPOPP+AbileAbile	1627	0x21
 12	246	standard	001	U+0042	1	16	0	172	1794	OAPOPP+AbileAbile	1627	0x42
 12	247	visual-only	002-scope	U+F00F7	1	58	0	169	974	OAPPBA+AbileItalic	1681	0x66
 12	248	visual-only	002-scope	U+F00F8	1	146	0	168	33	OAPOOM+AngloItalic	1645	0x6D
 12	249	upstream-shape	OTF	U+003B	1	91	0	169	2343	OAPOPP+AbileAbile	1627	0x3B
-12	250	outside			0	8	0	174	2625	OAPPBA+AbileItalic	1681	0x5D
+12	250	print-variant	002-print	U+F00FA	1	8	0	174	2625	OAPPBA+AbileItalic	1681	0x5D
 12	251	visual-only	002-scope	U+F00FB	1	74	0	172	2664	OAPPBA+AbileItalic	1681	0x1E
 12	252	visual-only	002-scope	U+F00FC	1	44	0	172	180	OAPPBA+AbileItalic	1681	0x6B
-12	253	outside			0	5	0	172	324	OAPPBA+AbileItalic	1681	0x45
+12	253	print-variant	002-print	U+F00FD	1	5	0	172	324	OAPPBA+AbileItalic	1681	0x45
 12	255	standard	001	U+0057	1	9	0	171	1413	OAPOPP+AbileAbile	1627	0x57
-12	256	outside			0	13	0	173	1342	OAPPGH+AlibiItalic	1622	0x64
-12	257	outside			0	25	0	169	1569	OAPPGH+AlibiItalic	1622	0x6D
+12	256	print-variant	002-print	U+F0100	1	13	0	173	1342	OAPPGH+AlibiItalic	1622	0x64
+12	257	print-variant	002-print	U+F0101	1	25	0	169	1569	OAPPGH+AlibiItalic	1622	0x6D
 12	258	editorial	001	U+F0102	1	14	0	171	1498	OAPPCC+AiutoItalic	1699	0xD4
 12	259	upstream-shape	OTF	U+00A7	1	20	0	173	96	OAPOPP+AbileAbile	1627	0xA7
-12	260	outside			0	10	0	173	2607	OAPOPP+AbileAbile	1627	0x7B
+12	260	print-variant	001-print	U+F0104	1	10	0	173	2607	OAPOPP+AbileAbile	1627	0x7B
 12	261	upstream-shape	OTF	U+005D	1	10	0	173	2641	OAPOPP+AbileAbile	1627	0x7D
 12	262	upstream-shape	OTF	U+002F	1	3	0	169	1197	OAPOPP+AbileAbile	1627	0x2F
 12	263	upstream-shape	OTF	U+2026	1	1	0	190	149	OAPOPP+AbileAbile	1627	0x83
-12	264	outside			0	2	0	174	2230	OAPPGH+AlibiItalic	1622	0x66
+12	264	print-variant	001-print	U+F0108	1	2	0	174	2230	OAPPGH+AlibiItalic	1622	0x66
 12	267	visual-only	001	U+F010B	1	168	0	170	221	OAPPJL+AbileBold	1653	0x2F
 12	268	upstream-shape	OTF	U+02C8	1	556	2	169	1353	OAPPJL+AbileBold	1653	0x27
 12	269	8.3-C2	OTF	U+0259	1	118	1	169	1408	OAPPJL+AbileBold	1653	0xC8
@@ -925,24 +925,24 @@
 12	281	8.3-E9	OTF	U+0254	1	34	1	171	2410	OAPPJL+AbileBold	1653	0x4F
 12	282	upstream-shape	OTF	U+02D0	1	136	2	169	1370	OAPPJL+AbileBold	1653	0x3A
 12	283	visual-only	001	U+F011B	1	1	0	172	1819	OAPPJL+AbileBold	1653	0x07
-12	284	outside			0	1	0	191	393	OAPOOM+AngloItalic	1645	0x2E
+12	284	print-variant	002-print	U+F011C	1	1	0	191	393	OAPOOM+AngloItalic	1645	0x2E
 12	285	upstream-shape	OTF	U+0066	1	59	1	170	223	OAPPJL+AbileBold	1653	0x66
 12	286	visual-only	002-scope	U+F011E	1	49	0	170	2847	OAPPBA+AbileItalic	1681	0x76
 12	287	visual-only	001	U+F011F	1	107	1	171	2538	OAPPJL+AbileBold	1653	0x6C
 12	288	8.3-B9	OTF	U+028A	1	6	1	171	2457	OAPPJL+AbileBold	1653	0x55
 12	289	8.3-B2	OTF	U+1D7B	1	2	1	171	2454	OAPPJL+AbileBold	1653	0xA2
-12	292	outside			0	4	0	174	2621	OAPPBA+AbileItalic	1681	0x5B
-12	293	outside			0	4	0	172	675	OAPPCC+AiutoItalic	1699	0x88
+12	292	print-variant	001-print	U+F0124	1	4	0	174	2621	OAPPBA+AbileItalic	1681	0x5B
+12	293	print-variant	print-drawn	U+F0125	1	4	0	172	675	OAPPCC+AiutoItalic	1699	0x88
 12	294	visual-only	002-scope	U+F0126	1	13	0	173	730	OAPPBA+AbileItalic	1681	0x27
 12	295	editorial	001	U+F0127	1	31	0	169	842	OAPPGH+AlibiItalic	1622	0xA4
-12	296	outside			0	3	0	169	78	OAPPGH+AlibiItalic	1622	0x62
-12	297	outside			0	7	0	173	1340	OAPPGH+AlibiItalic	1622	0x6B
-12	298	outside			0	7	0	168	16	OAPOOM+AngloItalic	1645	0x4D
-12	299	outside			0	4	0	170	1234	OBAADC+AxyzAxyz	1802	0xA9
+12	296	print-variant	001-print	U+F0128	1	3	0	169	78	OAPPGH+AlibiItalic	1622	0x62
+12	297	print-variant	001-print	U+F0129	1	7	0	173	1340	OAPPGH+AlibiItalic	1622	0x6B
+12	298	print-variant	002-print	U+F012A	1	7	0	168	16	OAPOOM+AngloItalic	1645	0x4D
+12	299	print-variant	print-drawn	U+F012B	1	4	0	170	1234	OBAADC+AxyzAxyz	1802	0xA9
 12	303	upstream-shape	OTF	U+003D	1	1	0	172	1453	OAPOPP+AbileAbile	1627	0x3D
 12	304	visual-only	002-scope	U+F0130	1	6	0	170	1503	OAPPBA+AbileItalic	1681	0x71
 12	305	visual-only	002-scope	U+F0131	1	4	0	177	950	OAPPBA+AbileItalic	1681	0x6A
-12	307	outside			0	11	0	168	104	OAPOOM+AngloItalic	1645	0x53
+12	307	print-variant	002-print	U+F0133	1	11	0	168	104	OAPOOM+AngloItalic	1645	0x53
 12	309	visual-only	001	U+F0135	1	571	0	169	1175	OAPPJL+AbileBold	1653	0x28
 12	310	8.3-F3	OTF	U+0251	1	57	0	169	1374	OAPPJL+AbileBold	1653	0x41
 12	311	8.3-E2	OTF	U+0250	1	44	1	171	2408	OAPPJL+AbileBold	1653	0xE5
@@ -950,22 +950,22 @@
 12	313	8.3-E1	OTF	U+A79B	1	3	0	174	224	OAPPJL+AbileBold	1653	0xC4
 12	314	upstream-shape	OTF	U+005D	1	569	0	169	1183	OAPPJL+AbileBold	1653	0x29
 12	315	upstream-shape	OTF	U+002B	1	2	0	191	3223	OBAJGD+AngloAnglo	1640	0x2B
-12	316	outside			0	7	0	169	32	OAPONK+AlibiAlibi	1686	0x62
-12	317	outside			0	27	0	168	6	OAPONK+AlibiAlibi	1686	0x6C
+12	316	print-variant	002-print	U+F013C	1	7	0	169	32	OAPONK+AlibiAlibi	1686	0x62
+12	317	print-variant	002-print	U+F013D	1	27	0	168	6	OAPONK+AlibiAlibi	1686	0x6C
 12	319	standard	001	U+0055	1	1	0	170	2945	OAPOPP+AbileAbile	1627	0x55
-12	320	outside			0	5	0	173	2783	OBABJC+AzzurroAzzurro	1826	0x01
-12	324	outside			0	1	0	180	20	OBAADC+AxyzAxyz	1802	0x63
-12	325	outside			0	10	0	172	3291	OAPOPP+AbileAbile	1627	0x4A
+12	320	print-variant	print-drawn	U+F0140	1	5	0	173	2783	OBABJC+AzzurroAzzurro	1826	0x01
+12	324	print-variant	print-drawn	U+F0144	1	1	0	180	20	OBAADC+AxyzAxyz	1802	0x63
+12	325	print-variant	002-print	U+F0145	1	10	0	172	3291	OAPOPP+AbileAbile	1627	0x4A
 12	327	standard	001	U+0059	1	2	0	170	860	OAPOPP+AbileAbile	1627	0x59
-12	329	outside			0	17	0	168	32	OAPOOM+AngloItalic	1645	0x28
-12	330	outside			0	1	0	186	810	OAPPBA+AbileItalic	1681	0x44
+12	329	print-variant	002-print	U+F0149	1	17	0	168	32	OAPOOM+AngloItalic	1645	0x28
+12	330	print-variant	002-print	U+F014A	1	1	0	186	810	OAPPBA+AbileItalic	1681	0x44
 12	332	visual-only	002-scope	U+F014C	1	5	0	175	1329	OAPPBA+AbileItalic	1681	0xE0
 12	333	editorial	001	U+F014D	1	11	11	168	222	OAPPCC+AiutoItalic	1699	0xE9
-12	334	outside			0	4	0	171	2094	OAPPCC+AiutoItalic	1699	0x81
+12	334	print-variant	002-print	U+F014E	1	4	0	171	2094	OAPPCC+AiutoItalic	1699	0x81
 12	335	visual-only	001	U+F014F	1	13	0	169	438	OAPPHI+AlibiBoldItalic	1676	0xC2
-12	338	outside			0	1	0	169	0	OAPONK+AlibiAlibi	1686	0x31
-12	339	outside			0	1	0	178	1361	OAPONK+AlibiAlibi	1686	0x50
-12	340	outside			0	3	0	168	3	OAPONK+AlibiAlibi	1686	0x75
+12	338	print-variant	002-print	U+F0152	1	1	0	169	0	OAPONK+AlibiAlibi	1686	0x31
+12	339	print-variant	002-print	U+F0153	1	1	0	178	1361	OAPONK+AlibiAlibi	1686	0x50
+12	340	print-variant	002-print	U+F0154	1	3	0	168	3	OAPONK+AlibiAlibi	1686	0x75
 12	341	upstream-shape	OTF	U+02D1	1	163	2	170	767	OAPPJL+AbileBold	1653	0x3B
 12	342	visual-only	001	U+F0156	1	13	0	172	221	OAPPJL+AbileBold	1653	0x94
 12	343	8.3-D0	OTF	U+1D07	1	94	1	169	1354	OAPPJL+AbileBold	1653	0x92
@@ -976,13 +976,13 @@
 12	352	upstream-shape	OTF	U+02A6	1	2	1	171	2734	OAPPJL+AbileBold	1653	0x71
 12	353	upstream-shape	OTF	U+02A3	1	2	1	171	2616	OAPPJL+AbileBold	1653	0x51
 12	356	upstream-shape	OTF	U+0283	1	32	1	170	1862	OAPPJL+AbileBold	1653	0x53
-12	357	outside			0	2	0	168	8	OAPONK+AlibiAlibi	1686	0x54
-12	358	outside			0	17	0	168	1	OAPONK+AlibiAlibi	1686	0x61
-12	359	outside			0	14	0	168	14	OAPONK+AlibiAlibi	1686	0x63
-12	360	outside			0	20	0	168	13	OAPONK+AlibiAlibi	1686	0x69
-12	361	outside			0	5	0	173	840	OAPONK+AlibiAlibi	1686	0x70
-12	362	outside			0	11	0	173	790	OAPPBA+AbileItalic	1681	0x18
-12	363	outside			0	7	0	169	1570	OAPPGH+AlibiItalic	1622	0x67
+12	357	print-variant	002-print	U+F0165	1	2	0	168	8	OAPONK+AlibiAlibi	1686	0x54
+12	358	print-variant	002-print	U+F0166	1	17	0	168	1	OAPONK+AlibiAlibi	1686	0x61
+12	359	print-variant	002-print	U+F0167	1	14	0	168	14	OAPONK+AlibiAlibi	1686	0x63
+12	360	print-variant	002-print	U+F0168	1	20	0	168	13	OAPONK+AlibiAlibi	1686	0x69
+12	361	print-variant	002-print	U+F0169	1	5	0	173	840	OAPONK+AlibiAlibi	1686	0x70
+12	362	print-variant	001-print	U+F016A	1	11	0	173	790	OAPPBA+AbileItalic	1681	0x18
+12	363	print-variant	002-print	U+F016B	1	7	0	169	1570	OAPPGH+AlibiItalic	1622	0x67
 12	364	upstream-shape	OTF	U+006A	1	51	1	170	1174	OAPPJL+AbileBold	1653	0x6A
 12	366	8.3-D9	OTF	U+03C3	1	36	1	169	1369	OAPPJL+AbileBold	1653	0xF8
 12	367	8.3-D8	OTF	U+E030	1	14	0	172	219	OAPPJL+AbileBold	1653	0xD6
@@ -1002,7 +1002,7 @@
 12	386	visual-only	002	U+F0182	1	8	0	168	49	OAPOOM+AngloItalic	1645	0x2C
 12	387	upstream-shape	OTF	U+03B8	1	4	0	172	2447	OAPPJL+AbileBold	1653	0x81
 12	388	visual-only	001	U+F0184	1	17	1	171	2572	OAPPJL+AbileBold	1653	0x1B
-12	389	outside			0	14	0	172	231	OAPPBA+AbileItalic	1681	0x93
+12	389	print-variant	002-print	U+F0185	1	14	0	172	231	OAPPBA+AbileItalic	1681	0x93
 12	390	8.3-D3	OTF	U+1D25	1	1	0	187	1867	OBAAFE+AbileBoldItalic	1671	0x78
 12	395	visual-only	001	U+F018B	1	25	5	176	351	OAPPJL+AbileBold	1653	0x35
 12	396	visual-only	001	U+F018C	1	50	4	173	44	OAPPJL+AbileBold	1653	0x33
@@ -1016,55 +1016,55 @@
 12	409	visual-only	001	U+F0199	1	15	5	179	2189	OAPPJL+AbileBold	1653	0x36
 12	410	visual-only	001	U+F019A	1	7	2	179	2124	OAPPJL+AbileBold	1653	0xB6
 12	413	visual-only	001	U+F019D	1	23	4	179	534	OAPPJL+AbileBold	1653	0xE7
-12	416	outside			0	1	0	170	1216	OAPONK+AlibiAlibi	1686	0x66
+12	416	print-variant	002-print	U+F01A0	1	1	0	170	1216	OAPONK+AlibiAlibi	1686	0x66
 12	423	visual-only	002	U+F01A7	1	4	0	169	18	OAPONK+AlibiAlibi	1686	0x28
-12	424	outside			0	2	0	174	3022	OAPONK+AlibiAlibi	1686	0x8D
+12	424	print-variant	002-print	U+F01A8	1	2	0	174	3022	OAPONK+AlibiAlibi	1686	0x8D
 12	426	visual-only	002	U+F01AA	1	4	0	169	54	OAPONK+AlibiAlibi	1686	0x29
-12	427	outside			0	5	0	173	740	OAPPBA+AbileItalic	1681	0x85
-12	428	outside			0	1	0	187	1826	OAPPBA+AbileItalic	1681	0x56
-12	429	outside			0	10	0	168	184	OAPPBA+AbileItalic	1681	0x43
-12	430	outside			0	1	0	173	742	OAPPBA+AbileItalic	1681	0x4F
+12	427	print-variant	002-print	U+F01AB	1	5	0	173	740	OAPPBA+AbileItalic	1681	0x85
+12	428	print-variant	002-print	U+F01AC	1	1	0	187	1826	OAPPBA+AbileItalic	1681	0x56
+12	429	print-variant	002-print	U+F01AD	1	10	0	168	184	OAPPBA+AbileItalic	1681	0x43
+12	430	print-variant	002-print	U+F01AE	1	1	0	173	742	OAPPBA+AbileItalic	1681	0x4F
 12	436	upstream-shape	OTF	U+0043	1	2	0	172	681	OBAAFE+AbileBoldItalic	1671	0x30
 12	437	upstream-shape	OTF	U+0266	1	2	1	171	2593	OAPPJL+AbileBold	1653	0x48
 12	439	visual-only	001	U+F01B7	1	4	0	183	1119	OAPPJL+AbileBold	1653	0xE2
-12	451	outside			0	1	0	173	828	OAPONK+AlibiAlibi	1686	0x76
-12	452	outside			0	10	0	173	841	OAPONK+AlibiAlibi	1686	0x68
-12	453	outside			0	5	0	169	19	OAPONK+AlibiAlibi	1686	0x6D
-12	454	outside			0	3	0	176	1646	OAPONK+AlibiAlibi	1686	0x67
-12	455	outside			0	11	0	169	24	OAPONK+AlibiAlibi	1686	0x79
+12	451	print-variant	002-print	U+F01C3	1	1	0	173	828	OAPONK+AlibiAlibi	1686	0x76
+12	452	print-variant	002-print	U+F01C4	1	10	0	173	841	OAPONK+AlibiAlibi	1686	0x68
+12	453	print-variant	002-print	U+F01C5	1	5	0	169	19	OAPONK+AlibiAlibi	1686	0x6D
+12	454	print-variant	002-print	U+F01C6	1	3	0	176	1646	OAPONK+AlibiAlibi	1686	0x67
+12	455	print-variant	002-print	U+F01C7	1	11	0	169	24	OAPONK+AlibiAlibi	1686	0x79
 12	456	upstream-shape	OTF	U+0072	1	24	1	171	2519	OAPPJL+AbileBold	1653	0x72
 12	460	upstream-shape	OTF	U+0056	1	10	0	172	704	OBAAFE+AbileBoldItalic	1671	0xE9
 12	461	upstream-shape	OTF	U+02CC	1	132	2	172	839	OAPPJL+AbileBold	1653	0x26
-12	462	outside			0	1	0	187	2525	OBAGPF+DianaItalic	1729	0x6E
-12	463	outside			0	1	0	177	2797	OBAGPF+DianaItalic	1729	0xD2
-12	464	outside			0	2	0	177	2796	OBAGPF+DianaItalic	1729	0x6D
-12	466	outside			0	1	0	187	2529	OBAGPF+DianaItalic	1729	0x77
+12	462	standard	print-drawn	U+03BD	1	1	0	187	2525	OBAGPF+DianaItalic	1729	0x6E
+12	463	standard	print-composed	U+03CC	1	1	0	177	2797	OBAGPF+DianaItalic	1729	0xD2
+12	464	print-variant	print-drawn	U+F01D0	1	2	0	177	2796	OBAGPF+DianaItalic	1729	0x6D
+12	466	standard	print-drawn	U+03C2	1	1	0	187	2529	OBAGPF+DianaItalic	1729	0x77
 12	467	visual-only	002-scope	U+F01D3	1	1	0	186	2744	OAPPBA+AbileItalic	1681	0xF3
-12	469	outside			0	2	0	177	2799	OBAGPF+DianaItalic	1729	0x61
-12	472	outside			0	1	0	187	2523	OBAGPF+DianaItalic	1729	0x64
+12	469	print-variant	print-drawn	U+F01D5	1	2	0	177	2799	OBAGPF+DianaItalic	1729	0x61
+12	472	print-variant	print-drawn	U+F01D8	1	1	0	187	2523	OBAGPF+DianaItalic	1729	0x64
 12	476	upstream-shape	OTF	U+0288	1	12	1	171	2749	OAPPJL+AbileBold	1653	0x1D
 12	479	8.3-C8	OTF	U+E02B	1	2	0	174	135	OAPPJL+AbileBold	1653	0x50
 12	480	upstream-shape	OTF	U+0294	1	4	0	172	330	OAPPJL+AbileBold	1653	0xF6
 12	481	visual-only	001	U+F01E1	1	20	1	171	2547	OAPPJL+AbileBold	1653	0x9A
-12	482	outside			0	5	0	189	261	OAPPBA+AbileItalic	1681	0xF7
+12	482	print-variant	002-print	U+F01E2	1	5	0	189	261	OAPPBA+AbileItalic	1681	0xF7
 12	483	visual-only	001-scope	U+F01E3	1	4	0	170	1661	OAPPCC+AiutoItalic	1699	0x84
 12	489	visual-only	002-scope	U+F01E9	1	8	0	174	155	OAPPBA+AbileItalic	1681	0xE9
 12	490	editorial	001	U+F01EA	1	25	0	171	1499	OAPPHI+AlibiBoldItalic	1676	0xFB
 12	493	upstream-shape	OTF	U+0270	1	1	1	171	2506	OAPPJL+AbileBold	1653	0xB5
 12	495	upstream-shape	OTF	U+0265	1	1	1	171	2503	OAPPJL+AbileBold	1653	0xA5
-12	497	outside			0	1	0	169	1	OAPONK+AlibiAlibi	1686	0x32
-12	499	outside			0	7	0	169	74	OAPPGH+AlibiItalic	1622	0x79
+12	497	print-variant	002-print	U+F01F1	1	1	0	169	1	OAPONK+AlibiAlibi	1686	0x32
+12	499	print-variant	002-print	U+F01F3	1	7	0	169	74	OAPPGH+AlibiItalic	1622	0x79
 12	547	8.3-A2	OTF	U+0268	1	1	1	171	2463	OAPPJL+AbileBold	1653	0x83
 12	548	visual-only	001	U+F0224	1	1	1	171	2472	OBAAFE+AbileBoldItalic	1671	0x69
 12	550	visual-only	001	U+F0226	1	1	1	171	2441	OBAAFE+AbileBoldItalic	1671	0x92
 12	552	visual-only	001	U+F0228	1	3	1	171	2447	OAPPJL+AbileBold	1653	0xDA
 12	553	visual-only	001	U+F0229	1	1	1	171	2475	OBAAFE+AbileBoldItalic	1671	0x75
 12	555	8.3-E6	OTF	U+0153	1	5	0	172	2682	OAPPJL+AbileBold	1653	0xA7
-12	561	outside			0	1	0	173	816	OAPONK+AlibiAlibi	1686	0x93
-12	562	outside			0	5	0	175	2162	OAPPBA+AbileItalic	1681	0x52
+12	561	print-variant	print-drawn	U+F0231	1	1	0	173	816	OAPONK+AlibiAlibi	1686	0x93
+12	562	print-variant	002-print	U+F0232	1	5	0	175	2162	OAPPBA+AbileItalic	1681	0x52
 12	563	visual-only	001	U+F0233	1	19	0	172	979	OAPPJL+AbileBold	1653	0x06
 12	572	8.3-D6	OTF	U+1D13	1	3	0	172	3074	OAPPJL+AbileBold	1653	0x23
-12	575	outside			0	17	0	168	68	OAPOOM+AngloItalic	1645	0x29
+12	575	print-variant	002-print	U+F023F	1	17	0	168	68	OAPOOM+AngloItalic	1645	0x29
 12	585	visual-only	002-scope	U+F0249	1	3	0	174	411	OAPPBA+AbileItalic	1681	0xE4
 12	596	upstream-shape	OTF	U+E4B5	1	1	0	175	1364	OBACFM+AiutoBoldItalic	1850	0x2C
 12	597	visual-only	001	U+F0255	1	41	1	171	2525	OAPPJL+AbileBold	1653	0x52
@@ -1078,9 +1078,9 @@
 12	616	legacy-candidate	001	U+E66C	1	16	1	171	2482	OAPPJL+AbileBold	1653	0xF3
 12	617	visual-only	001	U+F0269	1	4	1	171	2491	OBACBI+AdhocBold	1869	0x83
 12	618	legacy-candidate	001	U+E660	1	6	1	171	2479	OAPPJL+AbileBold	1653	0xF5
-12	624	outside			0	2	0	174	840	OAPPBA+AbileItalic	1681	0x42
+12	624	print-variant	002-print	U+F0270	1	2	0	174	840	OAPPBA+AbileItalic	1681	0x42
 12	625	visual-only	001	U+F0271	1	24	2	179	498	OAPPJL+AbileBold	1653	0x31
-12	628	outside			0	1	0	183	1638	OAPPBA+AbileItalic	1681	0x3F
+12	628	print-variant	002-print	U+F0274	1	1	0	183	1638	OAPPBA+AbileItalic	1681	0x3F
 12	629	visual-only	001	U+F0275	1	16	1	171	2641	OAPPJL+AbileBold	1653	0x44
 12	630	upstream-shape	OTF	U+00BF	1	2	0	183	1655	OAPPJL+AbileBold	1653	0xBF
 12	631	visual-only	001	U+F0277	1	1	0	172	393	OBACOE+AgensBoldItalic	1845	0x85
@@ -1094,15 +1094,15 @@
 12	667	upstream-shape	OTF	U+0063	1	3	0	173	45	OAPPJL+AbileBold	1653	0xA9
 12	670	upstream-shape	OTF	U+025F	1	1	1	171	2647	OAPPJL+AbileBold	1653	0xE1
 12	672	upstream-shape	OTF	U+E531	1	1	0	174	275	OAPPJL+AbileBold	1653	0xE3
-12	677	outside			0	1	0	177	2798	OBAGPF+DianaItalic	1729	0x72
+12	677	standard	print-drawn	U+03C1	1	1	0	177	2798	OBAGPF+DianaItalic	1729	0x72
 12	684	visual-only	001-scope	U+F02AC	1	1	0	171	1841	OAPOPP+AbileAbile	1627	0xAC
-12	688	outside			0	2	0	172	661	OBACPG+CirilItalic	1840	0x65
-12	689	outside			0	4	0	172	662	OBACPG+CirilItalic	1840	0x74
+12	688	standard	print-drawn	U+0435	1	2	0	172	661	OBACPG+CirilItalic	1840	0x65
+12	689	standard	print-drawn	U+0442	1	4	0	172	662	OBACPG+CirilItalic	1840	0x74
 12	691	visual-only	001	U+F02B3	1	2	0	177	1402	OAPPJL+AbileBold	1653	0x87
 12	692	visual-only	001	U+F02B4	1	1	1	171	2628	OAPPJL+AbileBold	1653	0x89
 12	693	visual-only	scope-composed	U+F02B5	1	1	0	190	1003	OBAFNH+AdhocItalic	1666	0x65
 12	694	visual-only	002-scope	U+F02B6	1	3	0	173	762	OAPPBA+AbileItalic	1681	0xEC
-12	697	outside			0	1	0	187	2528	OBAGPF+DianaItalic	1729	0x69
+12	697	print-variant	print-drawn	U+F02B9	1	1	0	187	2528	OBAGPF+DianaItalic	1729	0x69
 12	702	upstream-shape	OTF	U+2215	1	5	0	176	1838	OBAGBL+AgensAgens	1661	0x19
 12	711	upstream-shape	OTF	U+E1E0	1	1	1	171	2693	OBACGN+AdhocAdhoc	1738	0x29
 12	712	visual-only	001	U+F02C8	1	1	1	171	2677	OBACFM+AiutoBoldItalic	1850	0x41
@@ -1121,11 +1121,11 @@
 12	800	visual-only	002-scope	U+F0320	1	2	0	175	2123	OAPPBA+AbileItalic	1681	0xE8
 12	804	upstream-shape	OTF	U+E460	1	7	0	174	420	OAPPJL+AbileBold	1653	0xDF
 12	805	visual-only	002-scope	U+F0325	1	1	0	177	1339	OAPPBA+AbileItalic	1681	0xE1
-12	806	outside			0	1	0	169	3	OAPONK+AlibiAlibi	1686	0x4D
-12	807	outside			0	7	0	169	55	OAPONK+AlibiAlibi	1686	0x53
+12	806	print-variant	002-print	U+F0326	1	1	0	169	3	OAPONK+AlibiAlibi	1686	0x4D
+12	807	print-variant	002-print	U+F0327	1	7	0	169	55	OAPONK+AlibiAlibi	1686	0x53
 12	809	upstream-shape	OTF	U+02FB	1	2	0	191	1346	OBAJJH+AngloBold	1635	0x89
 12	810	upstream-shape	OTF	U+02FC	1	2	0	191	1364	OBAJJH+AngloBold	1635	0xEB
-12	811	outside			0	1	0	182	3085	OAPPBA+AbileItalic	1681	0x51
+12	811	print-variant	print-drawn	U+F032B	1	1	0	182	3085	OAPPBA+AbileItalic	1681	0x51
 12	818	legacy-tone	001	U+E917	1	3	3	179	3120	OBAINN+AxyzBold	1749	0x34
 12	829	upstream-shape	OTF	U+2193	1	3	0	186	603	OAPPJL+AbileBold	1653	0x09
 12	835	visual-only	001-scope	U+F0343	1	2	0	179	2719	OAPPGH+AlibiItalic	1622	0x92
@@ -1138,8 +1138,8 @@
 12	939	standard	001	U+03C7	1	2	0	172	2713	OAPPJL+AbileBold	1653	0x58
 12	955	upstream-shape	OTF	U+02A2	1	1	1	171	2590	OBAAFE+AbileBoldItalic	1671	0x48
 12	971	visual-only	scope-composed	U+F03CB	1	1	0	187	2532	OBAFNH+AdhocItalic	1666	0x01
-12	972	outside			0	1	0	187	2524	OBAGPF+DianaItalic	1729	0xCA
-12	978	outside			0	1	0	190	127	OAPPBA+AbileItalic	1681	0x5A
+12	972	standard	print-composed	U+03CD	1	1	0	187	2524	OBAGPF+DianaItalic	1729	0xCA
+12	978	print-variant	002-print	U+F03D2	1	1	0	190	127	OAPPBA+AbileItalic	1681	0x5A
 12	989	upstream-shape	OTF	U+2C6C	1	1	0	187	2057	OAPPJL+AbileBold	1653	0x93
 12	1001	visual-only	001	U+F03E9	1	1	1	171	2544	OBACBI+AdhocBold	1869	0x9A
 12	1007	legacy-candidate	001	U+E535	1	2	0	177	1400	OBACFM+AiutoBoldItalic	1850	0x46
@@ -1165,19 +1165,19 @@
 12	1220	visual-only	002-scope	U+F04C4	1	2	0	177	1386	OAPPBA+AbileItalic	1681	0x60
 12	1228	visual-only	scope-composed	U+F04CC	1	2	0	176	345	OBAFNH+AdhocItalic	1666	0x69
 12	1234	visual-only	002-scope	U+F04D2	1	1	0	190	896	OAPPBA+AbileItalic	1681	0xE6
-12	1374	outside			0	1	0	176	1643	OAPONK+AlibiAlibi	1686	0x4C
-12	1376	outside			0	2	0	188	1587	OAPONK+AlibiAlibi	1686	0x78
+12	1374	print-variant	002-print	U+F055E	1	1	0	176	1643	OAPONK+AlibiAlibi	1686	0x4C
+12	1376	print-variant	002-print	U+F0560	1	2	0	188	1587	OAPONK+AlibiAlibi	1686	0x78
 12	1393	upstream-shape	OTF	U+2018	1	75	0	169	1185	OAPOPP+AbileAbile	1627	0x8F
 12	1472	upstream-shape	OTF	U+2081	1	5	0	176	1839	OBAGBL+AgensAgens	1661	0xBB
 12	1479	visual-only	001	U+F05C7	1	7	0	189	1419	OBAAFE+AbileBoldItalic	1671	0x5B
 12	1480	visual-only	001	U+F05C8	1	7	0	189	1421	OBAAFE+AbileBoldItalic	1671	0x5D
-12	1490	outside			0	3	0	170	1937	OAPPBA+AbileItalic	1681	0x21
-12	1497	outside			0	2	0	177	1392	OBACPG+CirilItalic	1840	0x61
+12	1490	print-variant	002-print	U+F05D2	1	3	0	170	1937	OAPPBA+AbileItalic	1681	0x21
+12	1497	standard	print-drawn	U+0430	1	2	0	177	1392	OBACPG+CirilItalic	1840	0x61
 12	1498	upstream-shape	OTF	U+00DF	1	1	0	174	270	OBAEJJ+AgensBold	1864	0x36
 12	1569	upstream-shape	OTF	U+2260	1	5	0	190	2751	OBAGBL+AgensAgens	1661	0x85
-12	1587	outside			0	3	0	168	157	OAPOPO+AxyzItalic	1618	0x19
+12	1587	print-variant	print-drawn	U+F0633	1	3	0	168	157	OAPOPO+AxyzItalic	1618	0x19
 12	1624	upstream-shape	OTF	U+0032	1	3	0	180	2074	OBAJGD+AngloAnglo	1640	0x32
-12	1625	outside			0	1	0	169	36	OAPONK+AlibiAlibi	1686	0x2C
+12	1625	print-variant	002-print	U+F0659	1	1	0	169	36	OAPONK+AlibiAlibi	1686	0x2C
 12	1634	visual-only	001	U+F0662	1	11	1	171	2737	OAPPJL+AbileBold	1653	0x63
 12	1639	visual-only	002	U+F0667	1	1	0	168	0	OAPONK+AlibiAlibi	1686	0x4E
 12	1699	upstream-shape	OTF	U+E20C	1	1	1	171	2696	OBACGN+AdhocAdhoc	1738	0xA3
@@ -1212,7 +1212,7 @@
 12	2802	visual-only	001	U+F0AF2	1	1	1	179	494	OAPPHI+AlibiBoldItalic	1676	0x5E
 12	2805	visual-only	001	U+F0AF5	1	1	1	179	2114	OAPPJL+AbileBold	1653	0xD2
 12	2808	legacy-tone	draw	U+E914	1	3	3	179	2935	OBAINN+AxyzBold	1749	0x33
-12	2819	outside			0	2	0	188	1578	OAPONK+AlibiAlibi	1686	0x45
+12	2819	print-variant	002-print	U+F0B03	1	2	0	188	1578	OAPONK+AlibiAlibi	1686	0x45
 12	2828	visual-only	001	U+F0B0C	1	13	3	174	394	OAPPJL+AbileBold	1653	0xE8
 12	2879	visual-only	001	U+F0B3F	1	1	0	180	849	OBACHP+AiutoBold	1797	0x4D
 12	2893	upstream-shape	OTF	U+E8BF	1	89	75	178	2620	OBACGN+AdhocAdhoc	1738	0xE0
@@ -1228,11 +1228,11 @@
 12	2915	legacy-tone	001	U+E904	1	1	1	179	2107	OAPPJL+AbileBold	1653	0xD4
 12	2916	legacy-tone	001	U+E905	1	1	1	179	2120	OAPPJL+AbileBold	1653	0x60
 12	2917	legacy-tone	001	U+E909	1	1	1	179	2128	OAPPJL+AbileBold	1653	0xB4
-12	2919	outside			0	1	0	168	247	OAPPCD+AddeItalic	1898	0x6C
-12	2920	outside			0	2	0	168	255	OAPPCD+AddeItalic	1898	0x69
-12	2921	outside			0	3	0	169	426	OAPPBA+AbileItalic	1681	0x59
+12	2919	print-variant	002-print	U+F0B67	1	1	0	168	247	OAPPCD+AddeItalic	1898	0x6C
+12	2920	print-variant	002-print	U+F0B68	1	2	0	168	255	OAPPCD+AddeItalic	1898	0x69
+12	2921	print-variant	002-print	U+F0B69	1	3	0	169	426	OAPPBA+AbileItalic	1681	0x59
 12	2922	visual-only	001	U+F0B6A	1	1	0	170	2161	OBAAFE+AbileBoldItalic	1671	0xB0
-12	2923	outside			0	1	0	171	1825	OBABJC+AzzurroAzzurro	1826	0x8C
+12	2923	print-variant	print-drawn	U+F0B6B	1	1	0	171	1825	OBABJC+AzzurroAzzurro	1826	0x8C
 12	2924	visual-only	001	U+F0B6C	1	1	1	171	2444	OBAAFE+AbileBoldItalic	1671	0x27
 12	2925	visual-only	001	U+F0B6D	1	1	1	171	2469	OBAAFE+AbileBoldItalic	1671	0x49
 12	2926	visual-only	001	U+F0B6E	1	2	1	171	2659	OBACFM+AiutoBoldItalic	1850	0xA8
@@ -1240,8 +1240,8 @@
 12	2928	visual-only	001	U+F0B70	1	1	1	171	2668	OBACFM+AiutoBoldItalic	1850	0x65
 12	2929	visual-only	001-phonic	U+F0B71	1	1	1	171	2671	OBACFM+AiutoBoldItalic	1850	0x92
 12	2930	visual-only	001	U+F0B72	1	1	1	171	2674	OBACFM+AiutoBoldItalic	1850	0x4F
-12	2931	outside			0	2	0	172	660	OBACPG+CirilItalic	1840	0x01
-12	2932	outside			0	2	0	172	663	OBACPG+CirilItalic	1840	0x70
+12	2931	standard	print-drawn	U+041F	1	2	0	172	660	OBACPG+CirilItalic	1840	0x01
+12	2932	standard	print-drawn	U+0440	1	2	0	172	663	OBACPG+CirilItalic	1840	0x70
 12	2933	visual-only	001	U+F0B75	1	1	0	172	3128	OBAAFE+AbileBoldItalic	1671	0x31
 12	2934	visual-only	001	U+F0B76	1	1	0	172	3239	OBACGN+AdhocAdhoc	1738	0x8E
 12	2935	visual-only	001	U+F0B77	1	9	1	173	47	OBADMA+AjapBold	1792	0x27
@@ -1254,9 +1254,9 @@
 12	2942	visual-only	001	U+F0B7E	1	10	0	175	1278	OBAAFE+AbileBoldItalic	1671	0x01
 12	2943	visual-only	002	U+F0B7F	1	5	0	176	1837	OAPPCC+AiutoItalic	1699	0x53
 12	2944	upstream-shape	OTF	U+2080	1	11	0	176	1840	OBAGBL+AgensAgens	1661	0xD2
-12	2945	outside			0	2	0	177	1391	OBACPG+CirilItalic	1840	0xB5
-12	2946	outside			0	2	0	177	1394	OBACPG+CirilItalic	1840	0xEC
-12	2947	outside			0	1	0	177	1413	OBACPG+CirilItalic	1840	0x63
+12	2945	standard	print-drawn	U+0436	1	2	0	177	1391	OBACPG+CirilItalic	1840	0xB5
+12	2946	standard	print-drawn	U+044C	1	2	0	177	1394	OBACPG+CirilItalic	1840	0xEC
+12	2947	standard	print-drawn	U+0441	1	1	0	177	1413	OBACPG+CirilItalic	1840	0x63
 12	2948	visual-only	001	U+F0B84	1	1	0	178	953	OBACGN+AdhocAdhoc	1738	0x62
 12	2949	visual-only	001	U+F0B85	1	2	0	178	2635	OAPPJL+AbileBold	1653	0x8E
 12	2950	visual-only	001	U+F0B86	1	3	2	179	502	OAPPJL+AbileBold	1653	0xBB
@@ -1359,9 +1359,9 @@
 13	89	upstream-shape	OTF	U+0070	1	925	0	194	222	HNJPHG+AbileAbile	1935	0x70
 13	90	upstream-shape	OTF	U+002E	1	481	4	194	49	HNJPHG+AbileAbile	1935	0x2E
 13	91	space	OTF	U+0020	1	9250	0	194	54	HNJPHG+AbileAbile	1935	0x20
-13	92	outside			0	4	0	211	2832	HNJPIJ+AlibiItalic	1930	0x76
-13	93	outside			0	51	0	194	148	HNJPIJ+AlibiItalic	1930	0x69
-13	94	outside			0	2	0	212	2281	HNJPJK+AbileItalic	1951	0x46
+13	92	print-variant	001-print	U+F005C	1	4	0	211	2832	HNJPIJ+AlibiItalic	1930	0x76
+13	93	print-variant	001-print	U+F005D	1	51	0	194	148	HNJPIJ+AlibiItalic	1930	0x69
+13	94	print-variant	002-print	U+F005E	1	2	0	212	2281	HNJPJK+AbileItalic	1951	0x46
 13	95	visual-only	002-scope	U+F005F	1	474	0	194	495	HNJPJK+AbileItalic	1951	0x6F
 13	96	visual-only	002-scope	U+F0060	1	306	0	194	365	HNJPJK+AbileItalic	1951	0x72
 13	97	visual-only	002-scope	U+F0061	1	590	0	194	364	HNJPJK+AbileItalic	1951	0x65
@@ -1370,30 +1370,30 @@
 13	106	space	OTF	U+0020	1	54	0	194	25	HNJPGE+AlibiAlibi	1964	0x20
 13	122	upstream-shape	OTF	U+0031	1	151	0	194	47	HNJPHG+AbileAbile	1935	0x31
 13	123	standard	001	U+0050	1	9	0	195	169	HNJPHG+AbileAbile	1935	0x50
-13	124	outside			0	2440	0	194	58	HNJPHG+AbileAbile	1935	0x72
+13	124	print-variant	001-print	U+F007C	1	2440	0	194	58	HNJPHG+AbileAbile	1935	0x72
 13	125	upstream-shape	OTF	U+0065	1	5212	0	194	53	HNJPHG+AbileAbile	1935	0x65
-13	126	outside			0	1711	0	194	75	HNJPHG+AbileAbile	1935	0x6C
+13	126	print-variant	002-print	U+F007E	1	1711	0	194	75	HNJPHG+AbileAbile	1935	0x6C
 13	127	8.3-A9	OTF	U+0075	1	1328	0	194	90	HNJPHG+AbileAbile	1935	0x75
 13	128	upstream-shape	OTF	U+0064	1	1219	0	194	55	HNJPHG+AbileAbile	1935	0x64
 13	129	upstream-shape	OTF	U+0032	1	57	0	194	580	HNJPHG+AbileAbile	1935	0x32
 13	130	standard	001	U+0054	1	7	0	194	1025	HNJPHG+AbileAbile	1935	0x54
-13	131	outside			0	3266	0	194	71	HNJPHG+AbileAbile	1935	0x61
+13	131	print-variant	001-print	U+F0083	1	3266	0	194	71	HNJPHG+AbileAbile	1935	0x61
 13	132	upstream-shape	OTF	U+006E	1	3458	0	194	63	HNJPHG+AbileAbile	1935	0x6E
 13	133	upstream-shape	OTF	U+0073	1	3141	0	194	73	HNJPHG+AbileAbile	1935	0x73
-13	134	outside			0	1499	0	194	68	HNJPHG+AbileAbile	1935	0x63
-13	135	outside			0	3168	0	194	62	HNJPHG+AbileAbile	1935	0x69
+13	134	print-variant	001-print	U+F0086	1	1499	0	194	68	HNJPHG+AbileAbile	1935	0x63
+13	135	print-variant	001-print	U+F0087	1	3168	0	194	62	HNJPHG+AbileAbile	1935	0x69
 13	136	upstream-shape	OTF	U+0074	1	3939	0	194	83	HNJPHG+AbileAbile	1935	0x74
 13	137	upstream-shape	OTF	U+006F	1	3088	0	194	89	HNJPHG+AbileAbile	1935	0x6F
 13	138	upstream-shape	OTF	U+0036	1	15	0	195	1551	HNJPHG+AbileAbile	1935	0x36
-13	139	outside			0	73	0	194	52	HNJPII+AiutoItalic	1956	0x1D
-13	140	outside			0	665	0	194	195	HNJPHG+AbileAbile	1935	0x66
-13	141	outside			0	8	0	197	1327	HNJPJK+AbileItalic	1951	0x4E
-13	142	outside			0	17	0	198	1451	HNJPJK+AbileItalic	1951	0x50
-13	143	outside			0	10	0	202	2384	HNJPJK+AbileItalic	1951	0x54
-13	145	outside			0	22	0	196	516	HNJPJK+AbileItalic	1951	0x48
+13	139	print-variant	print-drawn	U+F008B	1	73	0	194	52	HNJPII+AiutoItalic	1956	0x1D
+13	140	print-variant	001-print	U+F008C	1	665	0	194	195	HNJPHG+AbileAbile	1935	0x66
+13	141	print-variant	002-print	U+F008D	1	8	0	197	1327	HNJPJK+AbileItalic	1951	0x4E
+13	142	print-variant	002-print	U+F008E	1	17	0	198	1451	HNJPJK+AbileItalic	1951	0x50
+13	143	print-variant	002-print	U+F008F	1	10	0	202	2384	HNJPJK+AbileItalic	1951	0x54
+13	145	print-variant	002-print	U+F0091	1	22	0	196	516	HNJPJK+AbileItalic	1951	0x48
 13	146	visual-only	002-scope	U+F0092	1	190	0	194	443	HNJPJK+AbileItalic	1951	0x68
 13	147	upstream-shape	OTF	U+0028	1	270	0	194	336	HNJPHG+AbileAbile	1935	0x28
-13	148	outside			0	17	0	195	20	HNJPHG+AbileAbile	1935	0x8D
+13	148	print-variant	001-print	U+F0094	1	17	0	195	20	HNJPHG+AbileAbile	1935	0x8D
 13	149	upstream-shape	OTF	U+0029	1	269	0	194	422	HNJPHG+AbileAbile	1935	0x29
 13	150	standard	001	U+004F	1	25	0	194	2109	HNJPHG+AbileAbile	1935	0x4F
 13	151	upstream-shape	OTF	U+0062	1	593	0	194	78	HNJPHG+AbileAbile	1935	0x62
@@ -1402,7 +1402,7 @@
 13	154	upstream-shape	OTF	U+006D	1	907	0	194	94	HNJPHG+AbileAbile	1935	0x6D
 13	155	standard	001	U+0067	1	734	0	194	57	HNJPHG+AbileAbile	1935	0x67
 13	156	8.3-A6	OTF	U+0079	1	708	0	194	74	HNJPHG+AbileAbile	1935	0x79
-13	157	outside			0	14	0	195	1610	HNJPHG+AbileAbile	1935	0x37
+13	157	print-variant	002-print	U+F009D	1	14	0	195	1610	HNJPHG+AbileAbile	1935	0x37
 13	158	standard	001	U+0044	1	4	0	205	2451	HNJPHG+AbileAbile	1935	0x44
 13	159	standard	001	U+0047	1	10	0	194	807	HNJPHG+AbileAbile	1935	0x47
 13	160	standard	scope-composed	U+FB01	1	48	0	194	139	HNJPHG+AbileAbile	1935	0x93
@@ -1412,61 +1412,61 @@
 13	164	upstream-shape	OTF	U+0035	1	16	0	195	1608	HNJPHG+AbileAbile	1935	0x35
 13	165	upstream-shape	OTF	U+0038	1	9	0	195	1	HNJPHG+AbileAbile	1935	0x38
 13	166	upstream-shape	OTF	U+002D	1	365	0	194	252	HNJPHG+AbileAbile	1935	0x2D
-13	167	outside			0	5	0	195	387	HNJPHG+AbileAbile	1935	0x52
+13	167	print-variant	002-print	U+F00A7	1	5	0	195	387	HNJPHG+AbileAbile	1935	0x52
 13	168	upstream-shape	OTF	U+0039	1	13	0	195	1558	HNJPHG+AbileAbile	1935	0x39
 13	169	standard	001	U+0041	1	47	0	194	2269	HNJPHG+AbileAbile	1935	0x41
-13	170	outside			0	2	0	195	232	HNJPHG+AbileAbile	1935	0x56
+13	170	print-variant	001-print	U+F00AA	1	2	0	195	232	HNJPHG+AbileAbile	1935	0x56
 13	171	upstream-shape	OTF	U+0077	1	651	0	194	65	HNJPHG+AbileAbile	1935	0x77
-13	172	outside			0	12	0	195	189	HNJPHG+AbileAbile	1935	0x43
+13	172	print-variant	002-print	U+F00AC	1	12	0	195	189	HNJPHG+AbileAbile	1935	0x43
 13	173	upstream-shape	OTF	U+0030	1	19	0	195	1616	HNJPHG+AbileAbile	1935	0x30
 13	174	standard	001	U+004D	1	4	0	197	29	HNJPHG+AbileAbile	1935	0x4D
-13	175	outside			0	10	0	195	142	HNJPHG+AbileAbile	1935	0x53
+13	175	print-variant	001-print	U+F00AF	1	10	0	195	142	HNJPHG+AbileAbile	1935	0x53
 13	176	standard	001	U+0049	1	75	0	194	177	HNJPHG+AbileAbile	1935	0x49
 13	177	standard	scope-composed	U+FB03	1	13	0	198	1939	HNJPHG+AbileAbile	1935	0x91
-13	178	outside			0	48	0	195	566	HNJPJK+AbileItalic	1951	0x49
-13	179	outside			0	11	0	195	463	HNJPJK+AbileItalic	1951	0x41
+13	178	print-variant	002-print	U+F00B2	1	48	0	195	566	HNJPJK+AbileItalic	1951	0x49
+13	179	print-variant	002-print	U+F00B3	1	11	0	195	463	HNJPJK+AbileItalic	1951	0x41
 13	180	standard	001	U+0048	1	22	0	195	195	HNJPHG+AbileAbile	1935	0x48
 13	181	visual-only	001	U+F00B5	1	22	4	199	1363	HNKADB+AbileBold	1920	0x3F
 13	182	standard	001	U+0051	1	1	0	208	274	HNJPHG+AbileAbile	1935	0x51
 13	183	upstream-shape	OTF	U+006B	1	334	0	194	251	HNJPHG+AbileAbile	1935	0x6B
-13	189	outside			0	2	0	210	1639	HNJPGE+AlibiAlibi	1964	0x43
-13	190	outside			0	33	0	194	7	HNJPGE+AlibiAlibi	1964	0x6F
-13	191	outside			0	37	0	194	27	HNJPGE+AlibiAlibi	1964	0x6E
-13	192	outside			0	32	0	194	9	HNJPGE+AlibiAlibi	1964	0x74
-13	193	outside			0	20	0	194	16	HNJPGE+AlibiAlibi	1964	0x65
-13	194	outside			0	25	0	194	8	HNJPGE+AlibiAlibi	1964	0x73
+13	189	print-variant	002-print	U+F00BD	1	2	0	210	1639	HNJPGE+AlibiAlibi	1964	0x43
+13	190	print-variant	002-print	U+F00BE	1	33	0	194	7	HNJPGE+AlibiAlibi	1964	0x6F
+13	191	print-variant	002-print	U+F00BF	1	37	0	194	27	HNJPGE+AlibiAlibi	1964	0x6E
+13	192	print-variant	002-print	U+F00C0	1	32	0	194	9	HNJPGE+AlibiAlibi	1964	0x74
+13	193	print-variant	001-print	U+F00C1	1	20	0	194	16	HNJPGE+AlibiAlibi	1964	0x65
+13	194	print-variant	002-print	U+F00C2	1	25	0	194	8	HNJPGE+AlibiAlibi	1964	0x73
 13	195	upstream-shape	OTF	U+003A	1	117	0	194	286	HNJPHG+AbileAbile	1935	0x3A
 13	196	standard	001	U+0046	1	22	0	194	499	HNJPHG+AbileAbile	1935	0x46
 13	197	upstream-shape	OTF	U+2019	1	96	0	195	1974	HNJPHG+AbileAbile	1935	0x27
-13	198	outside			0	7	0	195	983	HNJPJK+AbileItalic	1951	0x4C
+13	198	print-variant	002-print	U+F00C6	1	7	0	195	983	HNJPJK+AbileItalic	1951	0x4C
 13	199	upstream-shape	OTF	U+0078	1	96	0	195	454	HNJPHG+AbileAbile	1935	0x78
 13	202	upstream-shape	OTF	U+007A	1	32	0	194	452	HNJPHG+AbileAbile	1935	0x7A
 13	203	visual-only	002-scope	U+F00CB	1	352	0	194	370	HNJPJK+AbileItalic	1951	0x69
 13	204	visual-only	002-scope	U+F00CC	1	131	0	194	363	HNJPJK+AbileItalic	1951	0x70
 13	205	visual-only	002-scope	U+F00CD	1	437	0	194	492	HNJPJK+AbileItalic	1951	0x61
 13	206	upstream-shape	OTF	U+002C	1	903	2	194	154	HNJPHG+AbileAbile	1935	0x2C
-13	208	outside			0	11	0	198	118	HNJPHG+AbileAbile	1935	0x4E
+13	208	print-variant	001-print	U+F00D0	1	11	0	198	118	HNJPHG+AbileAbile	1935	0x4E
 13	209	standard	scope-composed	U+FB02	1	8	0	201	785	HNJPHG+AbileAbile	1935	0x94
-13	210	outside			0	9	0	195	354	HNJPHG+AbileAbile	1935	0x4C
+13	210	print-variant	001-print	U+F00D2	1	9	0	195	354	HNJPHG+AbileAbile	1935	0x4C
 13	211	visual-only	002-scope	U+F00D3	1	173	0	194	366	HNJPJK+AbileItalic	1951	0x63
 13	212	visual-only	002-scope	U+F00D4	1	377	0	194	440	HNJPJK+AbileItalic	1951	0x6E
 13	213	visual-only	002-scope	U+F00D5	1	476	0	194	369	HNJPJK+AbileItalic	1951	0x74
 13	214	visual-only	002-scope	U+F00D6	1	335	0	194	436	HNJPJK+AbileItalic	1951	0x73
 13	215	standard	001	U+0045	1	21	0	194	610	HNJPHG+AbileAbile	1935	0x45
-13	216	outside			0	25	0	194	101	HNJPHG+AbileAbile	1935	0x6A
-13	217	outside			0	65	0	194	149	HNJPIJ+AlibiItalic	1930	0x6E
-13	218	outside			0	54	0	195	3	HNJPIJ+AlibiItalic	1930	0x61
-13	219	outside			0	101	0	194	292	HNJPIJ+AlibiItalic	1930	0x74
-13	220	outside			0	44	0	194	1625	HNJPIJ+AlibiItalic	1930	0x75
-13	221	outside			0	61	0	194	145	HNJPIJ+AlibiItalic	1930	0x72
-13	222	outside			0	16	0	194	479	HNJPIJ+AlibiItalic	1930	0x6C
-13	223	outside			0	23	0	194	144	HNJPIJ+AlibiItalic	1930	0x70
-13	224	outside			0	21	0	194	473	HNJPIJ+AlibiItalic	1930	0x68
-13	225	outside			0	57	0	194	146	HNJPIJ+AlibiItalic	1930	0x6F
-13	226	outside			0	58	0	194	150	HNJPIJ+AlibiItalic	1930	0x65
-13	227	outside			0	63	0	194	152	HNJPIJ+AlibiItalic	1930	0x63
-13	228	outside			0	60	0	194	425	HNJPIJ+AlibiItalic	1930	0x73
-13	229	outside			0	99	0	194	1248	HNJPHG+AbileAbile	1935	0x71
+13	216	print-variant	001-print	U+F00D8	1	25	0	194	101	HNJPHG+AbileAbile	1935	0x6A
+13	217	print-variant	001-print	U+F00D9	1	65	0	194	149	HNJPIJ+AlibiItalic	1930	0x6E
+13	218	print-variant	001-print	U+F00DA	1	54	0	195	3	HNJPIJ+AlibiItalic	1930	0x61
+13	219	print-variant	001-print	U+F00DB	1	101	0	194	292	HNJPIJ+AlibiItalic	1930	0x74
+13	220	print-variant	001-print	U+F00DC	1	44	0	194	1625	HNJPIJ+AlibiItalic	1930	0x75
+13	221	print-variant	002-print	U+F00DD	1	61	0	194	145	HNJPIJ+AlibiItalic	1930	0x72
+13	222	print-variant	001-print	U+F00DE	1	16	0	194	479	HNJPIJ+AlibiItalic	1930	0x6C
+13	223	print-variant	002-print	U+F00DF	1	23	0	194	144	HNJPIJ+AlibiItalic	1930	0x70
+13	224	print-variant	001-print	U+F00E0	1	21	0	194	473	HNJPIJ+AlibiItalic	1930	0x68
+13	225	print-variant	001-print	U+F00E1	1	57	0	194	146	HNJPIJ+AlibiItalic	1930	0x6F
+13	226	print-variant	001-print	U+F00E2	1	58	0	194	150	HNJPIJ+AlibiItalic	1930	0x65
+13	227	print-variant	002-print	U+F00E3	1	63	0	194	152	HNJPIJ+AlibiItalic	1930	0x63
+13	228	print-variant	001-print	U+F00E4	1	60	0	194	425	HNJPIJ+AlibiItalic	1930	0x73
+13	229	print-variant	001-print	U+F00E5	1	99	0	194	1248	HNJPHG+AbileAbile	1935	0x71
 13	231	visual-only	002-scope	U+F00E7	1	194	0	194	373	HNJPJK+AbileItalic	1951	0x6C
 13	232	visual-only	002-scope	U+F00E8	1	8	0	207	3357	HNJPJK+AbileItalic	1951	0x7A
 13	233	visual-only	002-scope	U+F00E9	1	54	0	194	371	HNJPJK+AbileItalic	1951	0x62
@@ -1474,30 +1474,30 @@
 13	235	visual-only	002-scope	U+F00EB	1	126	0	194	376	HNJPJK+AbileItalic	1951	0x79
 13	236	visual-only	002-scope	U+F00EC	1	14	0	196	938	HNJPJK+AbileItalic	1951	0x78
 13	237	visual-only	002-scope	U+F00ED	1	210	0	194	490	HNJPJK+AbileItalic	1951	0x75
-13	239	outside			0	1	0	194	2	HNJPGE+AlibiAlibi	1964	0x2E
-13	241	outside			0	20	0	194	6	HNJPGE+AlibiAlibi	1964	0x72
-13	243	outside			0	3	0	206	1692	HNJPGE+AlibiAlibi	1964	0x64
+13	239	print-variant	002-print	U+F00EF	1	1	0	194	2	HNJPGE+AlibiAlibi	1964	0x2E
+13	241	print-variant	002-print	U+F00F1	1	20	0	194	6	HNJPGE+AlibiAlibi	1964	0x72
+13	243	print-variant	002-print	U+F00F3	1	3	0	206	1692	HNJPGE+AlibiAlibi	1964	0x64
 13	244	standard	001	U+2013	1	94	0	194	219	HNJPHG+AbileAbile	1935	0x85
 13	245	upstream-shape	OTF	U+0021	1	8	0	203	2008	HNJPHG+AbileAbile	1935	0x21
 13	246	standard	001	U+0042	1	21	0	194	2288	HNJPHG+AbileAbile	1935	0x42
 13	247	visual-only	002-scope	U+F00F7	1	47	0	195	492	HNJPJK+AbileItalic	1951	0x66
 13	248	visual-only	002-scope	U+F00F8	1	131	0	194	1785	HNJPJK+AbileItalic	1951	0x6D
 13	249	upstream-shape	OTF	U+003B	1	62	3	194	1323	HNJPHG+AbileAbile	1935	0x3B
-13	250	outside			0	19	0	194	1788	HNJPJK+AbileItalic	1951	0x5D
+13	250	print-variant	002-print	U+F00FA	1	19	0	194	1788	HNJPJK+AbileItalic	1951	0x5D
 13	251	visual-only	002-scope	U+F00FB	1	63	0	194	1789	HNJPJK+AbileItalic	1951	0x1E
 13	252	visual-only	002-scope	U+F00FC	1	57	0	194	1794	HNJPJK+AbileItalic	1951	0x6B
-13	253	outside			0	1	0	195	873	HNJPJK+AbileItalic	1951	0x45
+13	253	print-variant	002-print	U+F00FD	1	1	0	195	873	HNJPJK+AbileItalic	1951	0x45
 13	255	standard	001	U+0057	1	10	0	198	2040	HNJPHG+AbileAbile	1935	0x57
-13	256	outside			0	9	0	198	2219	HNJPHG+AbileAbile	1935	0x02
-13	257	outside			0	19	0	194	147	HNJPIJ+AlibiItalic	1930	0x6D
+13	256	print-variant	002-print	U+F0100	1	9	0	198	2219	HNJPHG+AbileAbile	1935	0x02
+13	257	print-variant	002-print	U+F0101	1	19	0	194	147	HNJPIJ+AlibiItalic	1930	0x6D
 13	258	editorial	001	U+F0102	1	11	0	194	577	HNJPII+AiutoItalic	1956	0xD4
 13	259	upstream-shape	OTF	U+00A7	1	18	0	195	2910	HNJPHG+AbileAbile	1935	0xA7
-13	260	outside			0	5	0	203	2636	HNJPHG+AbileAbile	1935	0x7B
+13	260	print-variant	001-print	U+F0104	1	5	0	203	2636	HNJPHG+AbileAbile	1935	0x7B
 13	261	upstream-shape	OTF	U+005D	1	4	0	203	2662	HNJPHG+AbileAbile	1935	0x7D
 13	262	upstream-shape	OTF	U+002F	1	4	0	196	113	HNJPHG+AbileAbile	1935	0x2F
 13	263	upstream-shape	OTF	U+2026	1	6	0	201	2025	HNJPHG+AbileAbile	1935	0x83
-13	264	outside			0	2	0	195	2716	HNJPHG+AbileAbile	1935	0x86
-13	266	outside			0	4	0	196	1373	HNJPIJ+AlibiItalic	1930	0x78
+13	264	print-variant	001-print	U+F0108	1	2	0	195	2716	HNJPHG+AbileAbile	1935	0x86
+13	266	print-variant	001-print	U+F010A	1	4	0	196	1373	HNJPIJ+AlibiItalic	1930	0x78
 13	267	visual-only	001	U+F010B	1	174	0	198	1055	HNKADB+AbileBold	1920	0x2F
 13	268	upstream-shape	OTF	U+02C8	1	299	9	195	531	HNKADB+AbileBold	1920	0x27
 13	269	8.3-C2	OTF	U+0259	1	197	0	195	524	HNKADB+AbileBold	1920	0xC8
@@ -1514,43 +1514,43 @@
 13	280	upstream-shape	OTF	U+0070	1	64	0	195	541	HNKADB+AbileBold	1920	0x70
 13	281	8.3-E9	OTF	U+0254	1	3	0	195	1034	HNKADB+AbileBold	1920	0x4F
 13	282	upstream-shape	OTF	U+02D0	1	36	0	195	528	HNKADB+AbileBold	1920	0x3A
-13	284	outside			0	16	0	195	2527	HNJPJK+AbileItalic	1951	0x2E
+13	284	print-variant	002-print	U+F011C	1	16	0	195	2527	HNJPJK+AbileItalic	1951	0x2E
 13	285	upstream-shape	OTF	U+0066	1	38	0	195	557	HNKADB+AbileBold	1920	0x66
 13	286	visual-only	002-scope	U+F011E	1	62	0	195	2828	HNJPJK+AbileItalic	1951	0x76
 13	287	visual-only	001	U+F011F	1	50	0	195	526	HNKADB+AbileBold	1920	0x6C
 13	288	8.3-B9	OTF	U+028A	1	1	0	212	576	HNKADB+AbileBold	1920	0x55
-13	292	outside			0	16	0	194	1782	HNJPJK+AbileItalic	1951	0x5B
-13	293	outside			0	10	0	196	186	HNJPII+AiutoItalic	1956	0x88
+13	292	print-variant	001-print	U+F0124	1	16	0	194	1782	HNJPJK+AbileItalic	1951	0x5B
+13	293	print-variant	print-drawn	U+F0125	1	10	0	196	186	HNJPII+AiutoItalic	1956	0x88
 13	294	visual-only	002-scope	U+F0126	1	56	0	195	567	HNJPJK+AbileItalic	1951	0x27
 13	295	editorial	001	U+F0127	1	41	0	194	337	HNJPIJ+AlibiItalic	1930	0xA4
-13	296	outside			0	6	0	194	295	HNJPIJ+AlibiItalic	1930	0x62
-13	297	outside			0	2	0	211	3098	HNJPIJ+AlibiItalic	1930	0x6B
-13	298	outside			0	1	0	208	26	HNJPJK+AbileItalic	1951	0x4D
-13	299	outside			0	3	0	204	1205	HNKHDB+AxyzAxyz	1943	0xA9
-13	300	outside			0	2	0	197	2141	HNJPJK+AbileItalic	1951	0x57
+13	296	print-variant	001-print	U+F0128	1	6	0	194	295	HNJPIJ+AlibiItalic	1930	0x62
+13	297	print-variant	001-print	U+F0129	1	2	0	211	3098	HNJPIJ+AlibiItalic	1930	0x6B
+13	298	print-variant	002-print	U+F012A	1	1	0	208	26	HNJPJK+AbileItalic	1951	0x4D
+13	299	print-variant	print-drawn	U+F012B	1	3	0	204	1205	HNKHDB+AxyzAxyz	1943	0xA9
+13	300	print-variant	002-print	U+F012C	1	2	0	197	2141	HNJPJK+AbileItalic	1951	0x57
 13	304	visual-only	002-scope	U+F0130	1	17	0	195	890	HNJPJK+AbileItalic	1951	0x71
 13	305	visual-only	002-scope	U+F0131	1	2	0	202	924	HNJPJK+AbileItalic	1951	0x6A
 13	306	visual-only	002-scope	U+F0132	1	1	0	198	1755	HNJPJK+AbileItalic	1951	0xFA
-13	307	outside			0	18	0	197	2102	HNJPJK+AbileItalic	1951	0x53
+13	307	print-variant	002-print	U+F0133	1	18	0	197	2102	HNJPJK+AbileItalic	1951	0x53
 13	309	visual-only	001	U+F0135	1	236	0	195	518	HNKADB+AbileBold	1920	0x28
 13	310	8.3-F3	OTF	U+0251	1	19	0	195	527	HNKADB+AbileBold	1920	0x41
 13	311	8.3-E2	OTF	U+0250	1	53	0	202	1101	HNKADB+AbileBold	1920	0xE5
 13	314	upstream-shape	OTF	U+005D	1	236	0	195	563	HNKADB+AbileBold	1920	0x29
 13	315	upstream-shape	OTF	U+002B	1	10	0	198	2222	HNJPHG+AbileAbile	1935	0x2B
-13	317	outside			0	3	0	194	23	HNJPGE+AlibiAlibi	1964	0x6C
+13	317	print-variant	002-print	U+F013D	1	3	0	194	23	HNJPGE+AlibiAlibi	1964	0x6C
 13	319	standard	001	U+0055	1	7	0	194	1704	HNJPHG+AbileAbile	1935	0x55
-13	320	outside			0	2	0	199	1864	HNKDML+AzzurroAzzurro	1947	0x01
-13	325	outside			0	3	0	195	222	HNJPHG+AbileAbile	1935	0x4A
-13	329	outside			0	5	0	199	1499	HNJPJK+AbileItalic	1951	0x28
-13	330	outside			0	5	0	203	2410	HNJPJK+AbileItalic	1951	0x44
+13	320	print-variant	print-drawn	U+F0140	1	2	0	199	1864	HNKDML+AzzurroAzzurro	1947	0x01
+13	325	print-variant	002-print	U+F0145	1	3	0	195	222	HNJPHG+AbileAbile	1935	0x4A
+13	329	print-variant	002-print	U+F0149	1	5	0	199	1499	HNJPJK+AbileItalic	1951	0x28
+13	330	print-variant	002-print	U+F014A	1	5	0	203	2410	HNJPJK+AbileItalic	1951	0x44
 13	332	visual-only	002-scope	U+F014C	1	1	0	195	897	HNJPJK+AbileItalic	1951	0xE0
 13	333	editorial	001	U+F014D	1	5	5	194	578	HNJPII+AiutoItalic	1956	0xE9
-13	334	outside			0	2	0	211	2726	HNJPII+AiutoItalic	1956	0x81
+13	334	print-variant	002-print	U+F014E	1	2	0	211	2726	HNJPII+AiutoItalic	1956	0x81
 13	335	visual-only	001	U+F014F	1	6	0	196	1498	HNKAJI+AlibiBoldItalic	1925	0xC2
 13	337	visual-only	002-scope	U+F0151	1	2	0	195	2464	HNJPJK+AbileItalic	1951	0x3A
-13	338	outside			0	1	0	194	0	HNJPGE+AlibiAlibi	1964	0x31
-13	339	outside			0	6	0	194	37	HNJPGE+AlibiAlibi	1964	0x50
-13	340	outside			0	16	0	194	11	HNJPGE+AlibiAlibi	1964	0x75
+13	338	print-variant	002-print	U+F0152	1	1	0	194	0	HNJPGE+AlibiAlibi	1964	0x31
+13	339	print-variant	002-print	U+F0153	1	6	0	194	37	HNJPGE+AlibiAlibi	1964	0x50
+13	340	print-variant	002-print	U+F0154	1	16	0	194	11	HNJPGE+AlibiAlibi	1964	0x75
 13	341	upstream-shape	OTF	U+02D1	1	165	0	195	632	HNKADB+AbileBold	1920	0x3B
 13	342	visual-only	001	U+F0156	1	15	0	202	1065	HNKADB+AbileBold	1920	0x94
 13	343	8.3-D0	OTF	U+1D07	1	137	0	195	552	HNKADB+AbileBold	1920	0x92
@@ -1559,13 +1559,13 @@
 13	346	8.3-C0	OTF	U+0065	1	5	0	195	923	HNKADB+AbileBold	1920	0x65
 13	351	8.3-C9	OTF	U+006F	1	16	0	195	1028	HNKADB+AbileBold	1920	0x6F
 13	356	upstream-shape	OTF	U+0283	1	15	0	200	2532	HNKADB+AbileBold	1920	0x53
-13	357	outside			0	3	0	200	733	HNJPGE+AlibiAlibi	1964	0x54
-13	358	outside			0	19	0	194	4	HNJPGE+AlibiAlibi	1964	0x61
-13	359	outside			0	8	0	194	5	HNJPGE+AlibiAlibi	1964	0x63
-13	360	outside			0	25	0	194	26	HNJPGE+AlibiAlibi	1964	0x69
-13	361	outside			0	4	0	194	603	HNJPGE+AlibiAlibi	1964	0x70
-13	362	outside			0	12	0	194	1828	HNJPJK+AbileItalic	1951	0x18
-13	363	outside			0	8	0	194	482	HNJPIJ+AlibiItalic	1930	0x67
+13	357	print-variant	002-print	U+F0165	1	3	0	200	733	HNJPGE+AlibiAlibi	1964	0x54
+13	358	print-variant	002-print	U+F0166	1	19	0	194	4	HNJPGE+AlibiAlibi	1964	0x61
+13	359	print-variant	002-print	U+F0167	1	8	0	194	5	HNJPGE+AlibiAlibi	1964	0x63
+13	360	print-variant	002-print	U+F0168	1	25	0	194	26	HNJPGE+AlibiAlibi	1964	0x69
+13	361	print-variant	002-print	U+F0169	1	4	0	194	603	HNJPGE+AlibiAlibi	1964	0x70
+13	362	print-variant	001-print	U+F016A	1	12	0	194	1828	HNJPJK+AbileItalic	1951	0x18
+13	363	print-variant	002-print	U+F016B	1	8	0	194	482	HNJPIJ+AlibiItalic	1930	0x67
 13	364	upstream-shape	OTF	U+006A	1	52	0	195	2411	HNKADB+AbileBold	1920	0x6A
 13	366	8.3-D9	OTF	U+03C3	1	31	0	195	631	HNKADB+AbileBold	1920	0xF8
 13	367	8.3-D8	OTF	U+E030	1	15	0	195	536	HNKADB+AbileBold	1920	0xD6
@@ -1583,7 +1583,7 @@
 13	386	visual-only	002	U+F0182	1	28	0	195	2531	HNJPJK+AbileItalic	1951	0x2C
 13	387	upstream-shape	OTF	U+03B8	1	4	0	200	2629	HNKADB+AbileBold	1920	0x81
 13	388	visual-only	001	U+F0184	1	41	0	195	556	HNKADB+AbileBold	1920	0x1B
-13	389	outside			0	3	0	206	2530	HNJPJK+AbileItalic	1951	0x93
+13	389	print-variant	002-print	U+F0185	1	3	0	206	2530	HNJPJK+AbileItalic	1951	0x93
 13	395	visual-only	001	U+F018B	1	113	0	195	525	HNKADB+AbileBold	1920	0x35
 13	396	visual-only	001	U+F018C	1	305	16	195	561	HNKADB+AbileBold	1920	0x33
 13	397	visual-only	001	U+F018D	1	10	0	213	313	HNKAED+AbileBoldItalic	1915	0xA7
@@ -1594,76 +1594,76 @@
 13	408	visual-only	001	U+F0198	1	1	0	208	3245	HNKADB+AbileBold	1920	0x80
 13	409	visual-only	001	U+F0199	1	2	0	208	3300	HNKADB+AbileBold	1920	0x36
 13	423	visual-only	002	U+F01A7	1	3	0	194	18	HNJPGE+AlibiAlibi	1964	0x28
-13	424	outside			0	5	0	194	590	HNJPGE+AlibiAlibi	1964	0x8D
+13	424	print-variant	002-print	U+F01A8	1	5	0	194	590	HNJPGE+AlibiAlibi	1964	0x8D
 13	426	visual-only	002	U+F01AA	1	3	0	194	36	HNJPGE+AlibiAlibi	1964	0x29
-13	427	outside			0	13	0	196	1753	HNJPJK+AbileItalic	1951	0x85
-13	428	outside			0	5	0	200	646	HNJPJK+AbileItalic	1951	0x56
-13	429	outside			0	8	0	197	115	HNJPJK+AbileItalic	1951	0x43
-13	430	outside			0	4	0	199	1424	HNJPJK+AbileItalic	1951	0x4F
-13	435	outside			0	1	0	212	2009	HNJPJK+AbileItalic	1951	0x82
-13	451	outside			0	1	0	210	1668	HNJPGE+AlibiAlibi	1964	0x76
-13	452	outside			0	7	0	194	584	HNJPGE+AlibiAlibi	1964	0x68
-13	453	outside			0	7	0	194	19	HNJPGE+AlibiAlibi	1964	0x6D
-13	454	outside			0	7	0	194	599	HNJPGE+AlibiAlibi	1964	0x67
-13	455	outside			0	3	0	194	24	HNJPGE+AlibiAlibi	1964	0x79
+13	427	print-variant	002-print	U+F01AB	1	13	0	196	1753	HNJPJK+AbileItalic	1951	0x85
+13	428	print-variant	002-print	U+F01AC	1	5	0	200	646	HNJPJK+AbileItalic	1951	0x56
+13	429	print-variant	002-print	U+F01AD	1	8	0	197	115	HNJPJK+AbileItalic	1951	0x43
+13	430	print-variant	002-print	U+F01AE	1	4	0	199	1424	HNJPJK+AbileItalic	1951	0x4F
+13	435	print-variant	002-print	U+F01B3	1	1	0	212	2009	HNJPJK+AbileItalic	1951	0x82
+13	451	print-variant	002-print	U+F01C3	1	1	0	210	1668	HNJPGE+AlibiAlibi	1964	0x76
+13	452	print-variant	002-print	U+F01C4	1	7	0	194	584	HNJPGE+AlibiAlibi	1964	0x68
+13	453	print-variant	002-print	U+F01C5	1	7	0	194	19	HNJPGE+AlibiAlibi	1964	0x6D
+13	454	print-variant	002-print	U+F01C6	1	7	0	194	599	HNJPGE+AlibiAlibi	1964	0x67
+13	455	print-variant	002-print	U+F01C7	1	3	0	194	24	HNJPGE+AlibiAlibi	1964	0x79
 13	456	upstream-shape	OTF	U+0072	1	6	0	195	936	HNKADB+AbileBold	1920	0x72
 13	461	upstream-shape	OTF	U+02CC	1	65	0	195	925	HNKADB+AbileBold	1920	0x26
 13	476	upstream-shape	OTF	U+0288	1	13	0	200	896	HNKADB+AbileBold	1920	0x1D
 13	480	upstream-shape	OTF	U+0294	1	4	0	204	1156	HNKADB+AbileBold	1920	0xF6
 13	481	visual-only	001	U+F01E1	1	8	0	203	89	HNKADB+AbileBold	1920	0x9A
-13	482	outside			0	4	0	212	2002	HNJPJK+AbileItalic	1951	0xF7
+13	482	print-variant	002-print	U+F01E2	1	4	0	212	2002	HNJPJK+AbileItalic	1951	0xF7
 13	483	visual-only	001-scope	U+F01E3	1	4	0	194	947	HNJPII+AiutoItalic	1956	0x84
-13	484	outside			0	2	0	212	3173	HNJPJK+AbileItalic	1951	0x94
+13	484	print-variant	002-print	U+F01E4	1	2	0	212	3173	HNJPJK+AbileItalic	1951	0x94
 13	490	editorial	001	U+F01EA	1	34	0	195	2609	HNKAJI+AlibiBoldItalic	1925	0xFB
-13	499	outside			0	3	0	194	723	HNJPIJ+AlibiItalic	1930	0x79
-13	500	outside			0	1	0	211	1034	HNJPIJ+AlibiItalic	1930	0x7A
-13	561	outside			0	1	0	206	1694	HNJPGE+AlibiAlibi	1964	0x93
-13	562	outside			0	2	0	200	295	HNJPJK+AbileItalic	1951	0x52
+13	499	print-variant	002-print	U+F01F3	1	3	0	194	723	HNJPIJ+AlibiItalic	1930	0x79
+13	500	print-variant	001-print	U+F01F4	1	1	0	211	1034	HNJPIJ+AlibiItalic	1930	0x7A
+13	561	print-variant	print-drawn	U+F0231	1	1	0	206	1694	HNJPGE+AlibiAlibi	1964	0x93
+13	562	print-variant	002-print	U+F0232	1	2	0	200	295	HNJPJK+AbileItalic	1951	0x52
 13	563	visual-only	001	U+F0233	1	19	0	195	655	HNKADB+AbileBold	1920	0x02
-13	569	outside			0	19	0	196	1286	HNJPII+AiutoItalic	1956	0x01
-13	575	outside			0	5	0	199	1506	HNJPJK+AbileItalic	1951	0x29
+13	569	print-variant	002-print	U+F0239	1	19	0	196	1286	HNJPII+AiutoItalic	1956	0x01
+13	575	print-variant	002-print	U+F023F	1	5	0	199	1506	HNJPJK+AbileItalic	1951	0x29
 13	597	visual-only	001	U+F0255	1	8	0	195	928	HNKADB+AbileBold	1920	0x52
-13	604	outside			0	3	0	195	2529	HNJPJK+AbileItalic	1951	0x47
+13	604	print-variant	002-print	U+F025C	1	3	0	195	2529	HNJPJK+AbileItalic	1951	0x47
 13	610	visual-only	001	U+F0262	1	83	0	195	534	HNKADB+AbileBold	1920	0x3E
 13	616	legacy-candidate	001	U+E66C	1	12	0	195	519	HNKADB+AbileBold	1920	0xF3
 13	618	legacy-candidate	001	U+E660	1	4	0	195	560	HNKADB+AbileBold	1920	0xF5
-13	624	outside			0	2	0	208	85	HNJPJK+AbileItalic	1951	0x42
+13	624	print-variant	002-print	U+F0270	1	2	0	208	85	HNJPJK+AbileItalic	1951	0x42
 13	625	visual-only	001	U+F0271	1	48	10	199	1084	HNKADB+AbileBold	1920	0x31
-13	628	outside			0	55	0	196	512	HNJPJK+AbileItalic	1951	0x3F
+13	628	print-variant	002-print	U+F0274	1	55	0	196	512	HNJPJK+AbileItalic	1951	0x3F
 13	629	visual-only	001	U+F0275	1	57	0	195	537	HNKADB+AbileBold	1920	0x44
 13	630	upstream-shape	OTF	U+00BF	1	93	6	198	1112	HNKADB+AbileBold	1920	0xBF
 13	640	visual-only	002-scope	U+F0280	1	1	0	204	1153	HNKHBP+AdhocItalic	2025	0xAA
 13	652	upstream-shape	OTF	U+028E	1	2	0	195	1054	HNKADB+AbileBold	1920	0x4C
 13	673	visual-only	002	U+F02A1	1	1	0	194	1	HNJPGE+AlibiAlibi	1964	0x33
-13	699	outside			0	5	0	203	2614	HNJPJK+AbileItalic	1951	0x4A
+13	699	print-variant	002-print	U+F02BB	1	5	0	203	2614	HNJPJK+AbileItalic	1951	0x4A
 13	738	visual-only	001	U+F02E2	1	2	0	200	2610	HNKADB+AbileBold	1920	0xD1
 13	761	visual-only	002	U+F02F9	1	2	0	194	583	HNJPGE+AlibiAlibi	1964	0x52
 13	784	visual-only	002-scope	U+F0310	1	1	0	195	992	HNJPJK+AbileItalic	1951	0xF2
-13	806	outside			0	1	0	194	3	HNJPGE+AlibiAlibi	1964	0x4D
-13	807	outside			0	1	0	215	2305	HNJPGE+AlibiAlibi	1964	0x53
+13	806	print-variant	002-print	U+F0326	1	1	0	194	3	HNJPGE+AlibiAlibi	1964	0x4D
+13	807	print-variant	002-print	U+F0327	1	1	0	215	2305	HNJPGE+AlibiAlibi	1964	0x53
 13	809	upstream-shape	OTF	U+02FB	1	19	2	195	2425	HNKAIH+AdhocAdhoc	1992	0xEC
 13	810	upstream-shape	OTF	U+02FC	1	19	2	195	2433	HNKAIH+AdhocAdhoc	1992	0x9C
-13	811	outside			0	4	0	204	2932	HNJPJK+AbileItalic	1951	0x51
-13	814	outside			0	1	0	197	968	HNJPGE+AlibiAlibi	1964	0x49
+13	811	print-variant	print-drawn	U+F032B	1	4	0	204	2932	HNJPJK+AbileItalic	1951	0x51
+13	814	print-variant	002-print	U+F032E	1	1	0	197	968	HNJPGE+AlibiAlibi	1964	0x49
 13	820	visual-only	002	U+F0334	1	26	0	197	1347	HNJPJK+AbileItalic	1951	0x83
 13	835	visual-only	001-scope	U+F0343	1	2	0	207	2319	HNJPIJ+AlibiItalic	1930	0x92
 13	927	upstream-shape	OTF	U+0273	1	1	0	203	2464	HNKAED+AbileBoldItalic	1915	0x4E
 13	999	visual-only	002	U+F03E7	1	4	0	210	550	HNJPJK+AbileItalic	1951	0x8F
 13	1009	visual-only	001	U+F03F1	1	1	0	204	1173	HNKAJI+AlibiBoldItalic	1925	0x9C
-13	1037	outside			0	1	0	203	1836	HNJPGE+AlibiAlibi	1964	0x51
+13	1037	print-variant	print-drawn	U+F040D	1	1	0	203	1836	HNJPGE+AlibiAlibi	1964	0x51
 13	1054	upstream-shape	OTF	U+E22B	1	3	0	203	2496	HNKADB+AbileBold	1920	0x7E
 13	1114	visual-only	001	U+F045A	1	21	6	195	1642	HNKADB+AbileBold	1920	0x7C
 13	1158	visual-only	001	U+F0486	1	2	0	199	2444	HNKADB+AbileBold	1920	0x19
 13	1170	visual-only	001-scope	U+F0492	1	4	0	205	2257	HNJPHG+AbileAbile	1935	0x2A
-13	1358	outside			0	1	0	210	1677	HNJPGE+AlibiAlibi	1964	0x27
-13	1376	outside			0	1	0	196	594	HNJPGE+AlibiAlibi	1964	0x78
+13	1358	print-variant	002-print	U+F054E	1	1	0	210	1677	HNJPGE+AlibiAlibi	1964	0x27
+13	1376	print-variant	002-print	U+F0560	1	1	0	196	594	HNJPGE+AlibiAlibi	1964	0x78
 13	1393	upstream-shape	OTF	U+2018	1	82	0	195	1967	HNJPHG+AbileAbile	1935	0x8F
-13	1425	outside			0	1	0	215	2326	HNJPGE+AlibiAlibi	1964	0x7A
-13	1429	outside			0	1	0	215	1594	HNJPJK+AbileItalic	1951	0x8D
+13	1425	print-variant	002-print	U+F0591	1	1	0	215	2326	HNJPGE+AlibiAlibi	1964	0x7A
+13	1429	print-variant	002-print	U+F0595	1	1	0	215	1594	HNJPJK+AbileItalic	1951	0x8D
 13	1479	visual-only	001	U+F05C7	1	4	0	203	2992	HNKGLK+AngloBold	2033	0xFA
 13	1480	visual-only	001	U+F05C8	1	4	0	203	2994	HNKGLK+AngloBold	2033	0xFB
-13	1490	outside			0	15	0	197	1341	HNJPJK+AbileItalic	1951	0x21
-13	1587	outside			0	1	0	217	0	HNLAGD+AxyzItalic	1911	0x19
+13	1490	print-variant	002-print	U+F05D2	1	15	0	197	1341	HNJPJK+AbileItalic	1951	0x21
+13	1587	print-variant	print-drawn	U+F0633	1	1	0	217	0	HNLAGD+AxyzItalic	1911	0x19
 13	1634	visual-only	001	U+F0662	1	17	0	195	924	HNKADB+AbileBold	1920	0x63
 13	1674	upstream-shape	OTF	U+AB3C	1	2	0	213	948	HNKADB+AbileBold	1920	0xAB
 13	2132	visual-only	001	U+F0854	1	1	0	200	2648	HNKADB+AbileBold	1920	0xCD
@@ -1681,8 +1681,8 @@
 13	2905	upstream-shape	OTF	U+00A1	1	11	4	198	1129	HNKADB+AbileBold	1920	0xA1
 13	2906	visual-only	001	U+F0B5A	1	2	0	198	1358	HNKCJO+AiutoBold	2054	0x26
 13	2907	legacy-tone	001	U+E8F6	1	5	0	206	198	HNKADB+AbileBold	1920	0x38
-13	2921	outside			0	15	0	195	2396	HNJPJK+AbileItalic	1951	0x59
-13	2923	outside			0	4	0	210	514	HNKDML+AzzurroAzzurro	1947	0x8C
+13	2921	print-variant	002-print	U+F0B69	1	15	0	195	2396	HNJPJK+AbileItalic	1951	0x59
+13	2923	print-variant	print-drawn	U+F0B6B	1	4	0	210	514	HNKDML+AzzurroAzzurro	1947	0x8C
 13	2949	visual-only	001	U+F0B85	1	69	7	203	503	HNKADB+AbileBold	1920	0x8E
 13	2950	visual-only	001	U+F0B86	1	38	5	196	1132	HNKADB+AbileBold	1920	0xBB
 13	2954	upstream-shape	OTF	U+02F3	1	47	4	196	1048	HNKADB+AbileBold	1920	0x90
@@ -1704,9 +1704,9 @@
 14	89	upstream-shape	OTF	U+0070	1	288	0	218	70	HMJNEC+AbileAbile	2130	0x70
 14	90	upstream-shape	OTF	U+002E	1	180	0	218	59	HMJNEC+AbileAbile	2130	0x2E
 14	91	space	OTF	U+0020	1	2967	0	218	84	HMJNEC+AbileAbile	2130	0x20
-14	92	outside			0	2	0	218	894	HMJNII+AlibiItalic	2120	0x76
-14	93	outside			0	19	0	218	896	HMJNII+AlibiItalic	2120	0x69
-14	94	outside			0	1	0	218	1165	HMJNJJ+AbileItalic	2115	0x46
+14	92	print-variant	001-print	U+F005C	1	2	0	218	894	HMJNII+AlibiItalic	2120	0x76
+14	93	print-variant	001-print	U+F005D	1	19	0	218	896	HMJNII+AlibiItalic	2120	0x69
+14	94	print-variant	002-print	U+F005E	1	1	0	218	1165	HMJNJJ+AbileItalic	2115	0x46
 14	95	visual-only	002-scope	U+F005F	1	123	0	218	1147	HMJNJJ+AbileItalic	2115	0x6F
 14	96	visual-only	002-scope	U+F0060	1	98	0	218	1153	HMJNJJ+AbileItalic	2115	0x72
 14	97	visual-only	002-scope	U+F0061	1	161	0	218	1144	HMJNJJ+AbileItalic	2115	0x65
@@ -1715,30 +1715,30 @@
 14	106	space	OTF	U+0020	1	31	0	218	23	HMJNDA+AlibiAlibi	2162	0x20
 14	122	upstream-shape	OTF	U+0031	1	74	0	218	57	HMJNEC+AbileAbile	2130	0x31
 14	123	standard	001	U+0050	1	9	0	219	2213	HMJNEC+AbileAbile	2130	0x50
-14	124	outside			0	808	0	218	72	HMJNEC+AbileAbile	2130	0x72
+14	124	print-variant	001-print	U+F007C	1	808	0	218	72	HMJNEC+AbileAbile	2130	0x72
 14	125	upstream-shape	OTF	U+0065	1	1510	0	218	66	HMJNEC+AbileAbile	2130	0x65
-14	126	outside			0	544	0	218	65	HMJNEC+AbileAbile	2130	0x6C
+14	126	print-variant	002-print	U+F007E	1	544	0	218	65	HMJNEC+AbileAbile	2130	0x6C
 14	127	8.3-A9	OTF	U+0075	1	335	0	218	69	HMJNEC+AbileAbile	2130	0x75
 14	128	upstream-shape	OTF	U+0064	1	422	0	218	125	HMJNEC+AbileAbile	2130	0x64
 14	129	upstream-shape	OTF	U+0032	1	17	0	218	270	HMJNEC+AbileAbile	2130	0x32
 14	130	standard	001	U+0054	1	3	0	218	2559	HMJNEC+AbileAbile	2130	0x54
-14	131	outside			0	1093	0	218	89	HMJNEC+AbileAbile	2130	0x61
+14	131	print-variant	001-print	U+F0083	1	1093	0	218	89	HMJNEC+AbileAbile	2130	0x61
 14	132	upstream-shape	OTF	U+006E	1	977	0	218	118	HMJNEC+AbileAbile	2130	0x6E
 14	133	upstream-shape	OTF	U+0073	1	870	0	218	68	HMJNEC+AbileAbile	2130	0x73
-14	134	outside			0	564	0	218	77	HMJNEC+AbileAbile	2130	0x63
-14	135	outside			0	1010	0	218	120	HMJNEC+AbileAbile	2130	0x69
+14	134	print-variant	001-print	U+F0086	1	564	0	218	77	HMJNEC+AbileAbile	2130	0x63
+14	135	print-variant	001-print	U+F0087	1	1010	0	218	120	HMJNEC+AbileAbile	2130	0x69
 14	136	upstream-shape	OTF	U+0074	1	1032	0	218	74	HMJNEC+AbileAbile	2130	0x74
 14	137	upstream-shape	OTF	U+006F	1	974	0	218	64	HMJNEC+AbileAbile	2130	0x6F
 14	138	upstream-shape	OTF	U+0036	1	18	0	220	1534	HMJNEC+AbileAbile	2130	0x36
-14	139	outside			0	21	0	218	526	HMJNGE+AiutoItalic	2125	0x1D
-14	140	outside			0	221	0	218	454	HMJNEC+AbileAbile	2130	0x66
-14	141	outside			0	3	0	221	573	HMJNJJ+AbileItalic	2115	0x4E
-14	142	outside			0	3	0	221	665	HMJNJJ+AbileItalic	2115	0x50
-14	143	outside			0	1	0	225	1008	HMKHCL+AngloItalic	2080	0x54
-14	145	outside			0	3	0	220	806	HMJNJJ+AbileItalic	2115	0x48
+14	139	print-variant	print-drawn	U+F008B	1	21	0	218	526	HMJNGE+AiutoItalic	2125	0x1D
+14	140	print-variant	001-print	U+F008C	1	221	0	218	454	HMJNEC+AbileAbile	2130	0x66
+14	141	print-variant	002-print	U+F008D	1	3	0	221	573	HMJNJJ+AbileItalic	2115	0x4E
+14	142	print-variant	002-print	U+F008E	1	3	0	221	665	HMJNJJ+AbileItalic	2115	0x50
+14	143	print-variant	002-print	U+F008F	1	1	0	225	1008	HMKHCL+AngloItalic	2080	0x54
+14	145	print-variant	002-print	U+F0091	1	3	0	220	806	HMJNJJ+AbileItalic	2115	0x48
 14	146	visual-only	002-scope	U+F0092	1	55	0	218	2643	HMJNJJ+AbileItalic	2115	0x68
 14	147	upstream-shape	OTF	U+0028	1	64	0	218	264	HMJNEC+AbileAbile	2130	0x28
-14	148	outside			0	5	0	219	2950	HMJNEC+AbileAbile	2130	0x8D
+14	148	print-variant	001-print	U+F0094	1	5	0	219	2950	HMJNEC+AbileAbile	2130	0x8D
 14	149	upstream-shape	OTF	U+0029	1	62	0	218	275	HMJNEC+AbileAbile	2130	0x29
 14	150	standard	001	U+004F	1	9	0	218	2484	HMJNEC+AbileAbile	2130	0x4F
 14	151	upstream-shape	OTF	U+0062	1	157	0	218	115	HMJNEC+AbileAbile	2130	0x62
@@ -1747,7 +1747,7 @@
 14	154	upstream-shape	OTF	U+006D	1	252	0	218	138	HMJNEC+AbileAbile	2130	0x6D
 14	155	standard	001	U+0067	1	233	0	218	298	HMJNEC+AbileAbile	2130	0x67
 14	156	8.3-A6	OTF	U+0079	1	200	0	218	213	HMJNEC+AbileAbile	2130	0x79
-14	157	outside			0	6	0	220	1570	HMJNEC+AbileAbile	2130	0x37
+14	157	print-variant	002-print	U+F009D	1	6	0	220	1570	HMJNEC+AbileAbile	2130	0x37
 14	158	standard	001	U+0044	1	11	0	225	1226	HMKFDF+AngloAnglo	2090	0x44
 14	159	standard	001	U+0047	1	6	0	219	484	HMJNEC+AbileAbile	2130	0x47
 14	160	standard	scope-composed	U+FB01	1	27	0	218	160	HMJNEC+AbileAbile	2130	0x93
@@ -1757,26 +1757,26 @@
 14	164	upstream-shape	OTF	U+0035	1	31	0	218	271	HMJNEC+AbileAbile	2130	0x35
 14	165	upstream-shape	OTF	U+0038	1	17	0	220	1761	HMJNEC+AbileAbile	2130	0x38
 14	166	upstream-shape	OTF	U+002D	1	85	0	218	272	HMJNEC+AbileAbile	2130	0x2D
-14	167	outside			0	9	0	218	63	HMJNEC+AbileAbile	2130	0x52
+14	167	print-variant	002-print	U+F00A7	1	9	0	218	63	HMJNEC+AbileAbile	2130	0x52
 14	168	upstream-shape	OTF	U+0039	1	11	0	221	440	HMJNEC+AbileAbile	2130	0x39
 14	169	standard	001	U+0041	1	20	0	218	2490	HMJNEC+AbileAbile	2130	0x41
-14	170	outside			0	1	0	224	287	HMJNEC+AbileAbile	2130	0x56
+14	170	print-variant	001-print	U+F00AA	1	1	0	224	287	HMJNEC+AbileAbile	2130	0x56
 14	171	upstream-shape	OTF	U+0077	1	175	0	218	132	HMJNEC+AbileAbile	2130	0x77
-14	172	outside			0	15	0	218	2317	HMJNEC+AbileAbile	2130	0x43
+14	172	print-variant	002-print	U+F00AC	1	15	0	218	2317	HMJNEC+AbileAbile	2130	0x43
 14	173	upstream-shape	OTF	U+0030	1	11	0	218	60	HMJNEC+AbileAbile	2130	0x30
 14	174	standard	001	U+004D	1	15	0	218	278	HMJNEC+AbileAbile	2130	0x4D
-14	175	outside			0	7	0	221	6	HMJNEC+AbileAbile	2130	0x53
+14	175	print-variant	001-print	U+F00AF	1	7	0	221	6	HMJNEC+AbileAbile	2130	0x53
 14	176	standard	001	U+0049	1	23	0	218	1726	HMJNEC+AbileAbile	2130	0x49
 14	177	standard	scope-composed	U+FB03	1	2	0	220	83	HMJNEC+AbileAbile	2130	0x91
-14	178	outside			0	12	0	220	1273	HMJNJJ+AbileItalic	2115	0x49
-14	179	outside			0	2	0	220	634	HMJNJJ+AbileItalic	2115	0x41
+14	178	print-variant	002-print	U+F00B2	1	12	0	220	1273	HMJNJJ+AbileItalic	2115	0x49
+14	179	print-variant	002-print	U+F00B3	1	2	0	220	634	HMJNJJ+AbileItalic	2115	0x41
 14	180	standard	001	U+0048	1	8	0	218	1729	HMJNEC+AbileAbile	2130	0x48
 14	183	upstream-shape	OTF	U+006B	1	55	0	218	91	HMJNEC+AbileAbile	2130	0x6B
-14	190	outside			0	11	0	218	31	HMJNDA+AlibiAlibi	2162	0x6F
-14	191	outside			0	12	0	218	32	HMJNDA+AlibiAlibi	2162	0x6E
-14	192	outside			0	14	0	218	9	HMJNDA+AlibiAlibi	2162	0x74
-14	193	outside			0	10	0	218	6	HMJNDA+AlibiAlibi	2162	0x65
-14	194	outside			0	10	0	218	8	HMJNDA+AlibiAlibi	2162	0x73
+14	190	print-variant	002-print	U+F00BE	1	11	0	218	31	HMJNDA+AlibiAlibi	2162	0x6F
+14	191	print-variant	002-print	U+F00BF	1	12	0	218	32	HMJNDA+AlibiAlibi	2162	0x6E
+14	192	print-variant	002-print	U+F00C0	1	14	0	218	9	HMJNDA+AlibiAlibi	2162	0x74
+14	193	print-variant	001-print	U+F00C1	1	10	0	218	6	HMJNDA+AlibiAlibi	2162	0x65
+14	194	print-variant	002-print	U+F00C2	1	10	0	218	8	HMJNDA+AlibiAlibi	2162	0x73
 14	195	upstream-shape	OTF	U+003A	1	39	0	218	1118	HMJNEC+AbileAbile	2130	0x3A
 14	196	standard	001	U+0046	1	13	0	218	1806	HMJNEC+AbileAbile	2130	0x46
 14	197	upstream-shape	OTF	U+2019	1	33	0	218	67	HMJNEC+AbileAbile	2130	0x27
@@ -1786,28 +1786,28 @@
 14	204	visual-only	002-scope	U+F00CC	1	23	0	219	1739	HMJNJJ+AbileItalic	2115	0x70
 14	205	visual-only	002-scope	U+F00CD	1	127	0	218	1141	HMJNJJ+AbileItalic	2115	0x61
 14	206	upstream-shape	OTF	U+002C	1	303	0	218	83	HMJNEC+AbileAbile	2130	0x2C
-14	208	outside			0	10	0	220	521	HMJNEC+AbileAbile	2130	0x4E
+14	208	print-variant	001-print	U+F00D0	1	10	0	220	521	HMJNEC+AbileAbile	2130	0x4E
 14	209	standard	scope-composed	U+FB02	1	1	0	222	1407	HMJNEC+AbileAbile	2130	0x94
-14	210	outside			0	6	0	220	1464	HMJNEC+AbileAbile	2130	0x4C
+14	210	print-variant	001-print	U+F00D2	1	6	0	220	1464	HMJNEC+AbileAbile	2130	0x4C
 14	211	visual-only	002-scope	U+F00D3	1	57	0	218	1152	HMJNJJ+AbileItalic	2115	0x63
 14	212	visual-only	002-scope	U+F00D4	1	92	0	218	1831	HMJNJJ+AbileItalic	2115	0x6E
 14	213	visual-only	002-scope	U+F00D5	1	104	0	218	1145	HMJNJJ+AbileItalic	2115	0x74
 14	214	visual-only	002-scope	U+F00D6	1	95	0	218	1143	HMJNJJ+AbileItalic	2115	0x73
 14	215	standard	001	U+0045	1	10	0	218	660	HMJNEC+AbileAbile	2130	0x45
-14	216	outside			0	14	0	218	448	HMJNEC+AbileAbile	2130	0x6A
-14	217	outside			0	28	0	219	24	HMJNII+AlibiItalic	2120	0x6E
-14	218	outside			0	22	0	218	963	HMJNII+AlibiItalic	2120	0x61
-14	219	outside			0	35	0	218	892	HMJNII+AlibiItalic	2120	0x74
-14	220	outside			0	17	0	219	2935	HMJNII+AlibiItalic	2120	0x75
-14	221	outside			0	36	0	219	19	HMJNII+AlibiItalic	2120	0x72
-14	222	outside			0	5	0	219	2938	HMJNII+AlibiItalic	2120	0x6C
-14	223	outside			0	11	0	219	17	HMJNII+AlibiItalic	2120	0x70
-14	224	outside			0	8	0	218	889	HMJNII+AlibiItalic	2120	0x68
-14	225	outside			0	19	0	218	895	HMJNII+AlibiItalic	2120	0x6F
-14	226	outside			0	46	0	218	890	HMJNII+AlibiItalic	2120	0x65
-14	227	outside			0	28	0	218	888	HMJNII+AlibiItalic	2120	0x63
-14	228	outside			0	36	0	218	891	HMJNII+AlibiItalic	2120	0x73
-14	229	outside			0	21	0	218	661	HMJNEC+AbileAbile	2130	0x71
+14	216	print-variant	001-print	U+F00D8	1	14	0	218	448	HMJNEC+AbileAbile	2130	0x6A
+14	217	print-variant	001-print	U+F00D9	1	28	0	219	24	HMJNII+AlibiItalic	2120	0x6E
+14	218	print-variant	001-print	U+F00DA	1	22	0	218	963	HMJNII+AlibiItalic	2120	0x61
+14	219	print-variant	001-print	U+F00DB	1	35	0	218	892	HMJNII+AlibiItalic	2120	0x74
+14	220	print-variant	001-print	U+F00DC	1	17	0	219	2935	HMJNII+AlibiItalic	2120	0x75
+14	221	print-variant	002-print	U+F00DD	1	36	0	219	19	HMJNII+AlibiItalic	2120	0x72
+14	222	print-variant	001-print	U+F00DE	1	5	0	219	2938	HMJNII+AlibiItalic	2120	0x6C
+14	223	print-variant	002-print	U+F00DF	1	11	0	219	17	HMJNII+AlibiItalic	2120	0x70
+14	224	print-variant	001-print	U+F00E0	1	8	0	218	889	HMJNII+AlibiItalic	2120	0x68
+14	225	print-variant	001-print	U+F00E1	1	19	0	218	895	HMJNII+AlibiItalic	2120	0x6F
+14	226	print-variant	001-print	U+F00E2	1	46	0	218	890	HMJNII+AlibiItalic	2120	0x65
+14	227	print-variant	002-print	U+F00E3	1	28	0	218	888	HMJNII+AlibiItalic	2120	0x63
+14	228	print-variant	001-print	U+F00E4	1	36	0	218	891	HMJNII+AlibiItalic	2120	0x73
+14	229	print-variant	001-print	U+F00E5	1	21	0	218	661	HMJNEC+AbileAbile	2130	0x71
 14	231	visual-only	002-scope	U+F00E7	1	95	0	218	1142	HMJNJJ+AbileItalic	2115	0x6C
 14	232	visual-only	002-scope	U+F00E8	1	7	0	218	1837	HMJNJJ+AbileItalic	2115	0x7A
 14	233	visual-only	002-scope	U+F00E9	1	19	0	220	682	HMJNJJ+AbileItalic	2115	0x62
@@ -1815,21 +1815,21 @@
 14	235	visual-only	002-scope	U+F00EB	1	46	0	218	1157	HMJNJJ+AbileItalic	2115	0x79
 14	236	visual-only	002-scope	U+F00EC	1	6	0	220	1047	HMJNJJ+AbileItalic	2115	0x78
 14	237	visual-only	002-scope	U+F00ED	1	40	0	219	272	HMJNJJ+AbileItalic	2115	0x75
-14	239	outside			0	1	0	218	2	HMJNDA+AlibiAlibi	2162	0x2E
-14	241	outside			0	10	0	218	7	HMJNDA+AlibiAlibi	2162	0x72
-14	242	outside			0	2	0	218	19	HMJNDA+AlibiAlibi	2162	0x77
-14	243	outside			0	2	0	224	824	HMJNDA+AlibiAlibi	2162	0x64
+14	239	print-variant	002-print	U+F00EF	1	1	0	218	2	HMJNDA+AlibiAlibi	2162	0x2E
+14	241	print-variant	002-print	U+F00F1	1	10	0	218	7	HMJNDA+AlibiAlibi	2162	0x72
+14	242	print-variant	002-print	U+F00F2	1	2	0	218	19	HMJNDA+AlibiAlibi	2162	0x77
+14	243	print-variant	002-print	U+F00F3	1	2	0	224	824	HMJNDA+AlibiAlibi	2162	0x64
 14	244	standard	001	U+2013	1	22	0	218	336	HMJNEC+AbileAbile	2130	0x85
 14	246	standard	001	U+0042	1	23	0	218	2374	HMJNEC+AbileAbile	2130	0x42
 14	247	visual-only	002-scope	U+F00F7	1	12	0	218	1140	HMJNJJ+AbileItalic	2115	0x66
 14	248	visual-only	002-scope	U+F00F8	1	34	0	219	308	HMJNJJ+AbileItalic	2115	0x6D
 14	249	upstream-shape	OTF	U+003B	1	14	0	218	330	HMJNEC+AbileAbile	2130	0x3B
-14	250	outside			0	1	0	223	2027	HMJNJJ+AbileItalic	2115	0x5D
+14	250	print-variant	002-print	U+F00FA	1	1	0	223	2027	HMJNJJ+AbileItalic	2115	0x5D
 14	251	visual-only	002-scope	U+F00FB	1	11	0	219	358	HMJNJJ+AbileItalic	2115	0x1E
 14	252	visual-only	002-scope	U+F00FC	1	16	0	218	1156	HMJNJJ+AbileItalic	2115	0x6B
-14	253	outside			0	1	0	222	1695	HMJNJJ+AbileItalic	2115	0x45
+14	253	print-variant	002-print	U+F00FD	1	1	0	222	1695	HMJNJJ+AbileItalic	2115	0x45
 14	255	standard	001	U+0057	1	11	0	218	2163	HMJNEC+AbileAbile	2130	0x57
-14	256	outside			0	1	0	218	964	HMJNII+AlibiItalic	2120	0x64
+14	256	print-variant	002-print	U+F0100	1	1	0	218	964	HMJNII+AlibiItalic	2120	0x64
 14	258	editorial	001	U+F0102	1	6	0	218	812	HMJNGE+AiutoItalic	2125	0xD4
 14	259	upstream-shape	OTF	U+00A7	1	3	0	218	265	HMJNEC+AbileAbile	2130	0xA7
 14	262	upstream-shape	OTF	U+002F	1	1	0	219	395	HMJNEC+AbileAbile	2130	0x2F
@@ -1841,35 +1841,35 @@
 14	275	8.3-A0	OTF	U+0069	1	10	0	221	549	HMJNMM+AbileBold	2179	0x69
 14	276	upstream-shape	OTF	U+0261	1	2	0	222	1765	HMJNMM+AbileBold	2179	0x67
 14	279	upstream-shape	OTF	U+006D	1	4	0	220	1752	HMJNMM+AbileBold	2179	0x6D
-14	284	outside			0	1	0	223	141	HMJNJJ+AbileItalic	2115	0x2E
+14	284	print-variant	002-print	U+F011C	1	1	0	223	141	HMJNJJ+AbileItalic	2115	0x2E
 14	285	upstream-shape	OTF	U+0066	1	1	0	220	1708	HMJNMM+AbileBold	2179	0x66
 14	286	visual-only	002-scope	U+F011E	1	16	0	218	1159	HMJNJJ+AbileItalic	2115	0x76
 14	287	visual-only	001	U+F011F	1	2	0	223	494	HMJNMM+AbileBold	2179	0x6C
-14	293	outside			0	2	0	218	791	HMJNGE+AiutoItalic	2125	0x88
+14	293	print-variant	print-drawn	U+F0125	1	2	0	218	791	HMJNGE+AiutoItalic	2125	0x88
 14	294	visual-only	002-scope	U+F0126	1	19	0	220	642	HMJNJJ+AbileItalic	2115	0x27
 14	295	editorial	001	U+F0127	1	7	0	219	77	HMJNII+AlibiItalic	2120	0xA4
-14	296	outside			0	4	0	222	2584	HMJNEC+AbileAbile	2130	0x01
-14	298	outside			0	1	0	221	690	HMJNJJ+AbileItalic	2115	0x4D
-14	299	outside			0	3	0	219	2853	HMJOIG+AxyzAxyz	2175	0xA9
-14	300	outside			0	1	0	223	1672	HMJNJJ+AbileItalic	2115	0x57
+14	296	print-variant	001-print	U+F0128	1	4	0	222	2584	HMJNEC+AbileAbile	2130	0x01
+14	298	print-variant	002-print	U+F012A	1	1	0	221	690	HMJNJJ+AbileItalic	2115	0x4D
+14	299	print-variant	print-drawn	U+F012B	1	3	0	219	2853	HMJOIG+AxyzAxyz	2175	0xA9
+14	300	print-variant	002-print	U+F012C	1	1	0	223	1672	HMJNJJ+AbileItalic	2115	0x57
 14	304	visual-only	002-scope	U+F0130	1	3	0	222	533	HMJNJJ+AbileItalic	2115	0x71
 14	305	visual-only	002-scope	U+F0131	1	1	0	222	2340	HMJNJJ+AbileItalic	2115	0x6A
-14	307	outside			0	1	0	226	601	HMKHCL+AngloItalic	2080	0x53
+14	307	print-variant	002-print	U+F0133	1	1	0	226	601	HMKHCL+AngloItalic	2080	0x53
 14	309	visual-only	001	U+F0135	1	18	0	218	2466	HMJNMM+AbileBold	2179	0x28
 14	311	8.3-E2	OTF	U+0250	1	3	1	222	1680	HMJNMM+AbileBold	2179	0xE5
 14	313	8.3-E1	OTF	U+A79B	1	1	0	223	490	HMJNMM+AbileBold	2179	0xC4
 14	314	upstream-shape	OTF	U+005D	1	18	0	218	2482	HMJNMM+AbileBold	2179	0x29
 14	315	upstream-shape	OTF	U+002B	1	20	0	220	1440	HMJNEC+AbileAbile	2130	0x2B
-14	317	outside			0	6	0	218	54	HMJNDA+AlibiAlibi	2162	0x6C
+14	317	print-variant	002-print	U+F013D	1	6	0	218	54	HMJNDA+AlibiAlibi	2162	0x6C
 14	319	standard	001	U+0055	1	1	0	219	2383	HMJNEC+AbileAbile	2130	0x55
-14	325	outside			0	12	0	225	1159	HMKFDF+AngloAnglo	2090	0x4A
+14	325	print-variant	002-print	U+F0145	1	12	0	225	1159	HMKFDF+AngloAnglo	2090	0x4A
 14	327	standard	001	U+0059	1	2	0	225	1217	HMKFDF+AngloAnglo	2090	0x59
-14	330	outside			0	1	0	220	677	HMJNJJ+AbileItalic	2115	0x44
+14	330	print-variant	002-print	U+F014A	1	1	0	220	677	HMJNJJ+AbileItalic	2115	0x44
 14	333	editorial	001	U+F014D	1	1	1	219	2545	HMJNGE+AiutoItalic	2125	0xE9
-14	334	outside			0	2	0	222	2044	HMJNGE+AiutoItalic	2125	0x81
-14	338	outside			0	1	0	218	0	HMJNDA+AlibiAlibi	2162	0x31
-14	339	outside			0	3	0	218	775	HMJNDA+AlibiAlibi	2162	0x50
-14	340	outside			0	6	0	218	4	HMJNDA+AlibiAlibi	2162	0x75
+14	334	print-variant	002-print	U+F014E	1	2	0	222	2044	HMJNGE+AiutoItalic	2125	0x81
+14	338	print-variant	002-print	U+F0152	1	1	0	218	0	HMJNDA+AlibiAlibi	2162	0x31
+14	339	print-variant	002-print	U+F0153	1	3	0	218	775	HMJNDA+AlibiAlibi	2162	0x50
+14	340	print-variant	002-print	U+F0154	1	6	0	218	4	HMJNDA+AlibiAlibi	2162	0x75
 14	341	upstream-shape	OTF	U+02D1	1	1	0	218	2477	HMJNMM+AbileBold	2179	0x3B
 14	342	visual-only	001	U+F0156	1	1	0	218	2479	HMJNMM+AbileBold	2179	0x94
 14	343	8.3-D0	OTF	U+1D07	1	3	0	218	2469	HMJNMM+AbileBold	2179	0x92
@@ -1877,12 +1877,12 @@
 14	345	visual-only	001	U+F0159	1	5	0	222	1767	HMJNMM+AbileBold	2179	0x54
 14	347	visual-only	001	U+F015B	1	1	0	226	1409	HMKFDF+AngloAnglo	2090	0xE7
 14	351	8.3-C9	OTF	U+006F	1	1	0	223	486	HMJNMM+AbileBold	2179	0x6F
-14	358	outside			0	15	0	218	26	HMJNDA+AlibiAlibi	2162	0x61
-14	359	outside			0	10	0	218	12	HMJNDA+AlibiAlibi	2162	0x63
-14	360	outside			0	16	0	218	20	HMJNDA+AlibiAlibi	2162	0x69
-14	361	outside			0	7	0	218	5	HMJNDA+AlibiAlibi	2162	0x70
-14	362	outside			0	3	0	223	545	HMJNJJ+AbileItalic	2115	0x18
-14	363	outside			0	6	0	224	1309	HMJNEC+AbileAbile	2130	0x98
+14	358	print-variant	002-print	U+F0166	1	15	0	218	26	HMJNDA+AlibiAlibi	2162	0x61
+14	359	print-variant	002-print	U+F0167	1	10	0	218	12	HMJNDA+AlibiAlibi	2162	0x63
+14	360	print-variant	002-print	U+F0168	1	16	0	218	20	HMJNDA+AlibiAlibi	2162	0x69
+14	361	print-variant	002-print	U+F0169	1	7	0	218	5	HMJNDA+AlibiAlibi	2162	0x70
+14	362	print-variant	001-print	U+F016A	1	3	0	223	545	HMJNJJ+AbileItalic	2115	0x18
+14	363	print-variant	002-print	U+F016B	1	6	0	224	1309	HMJNEC+AbileAbile	2130	0x98
 14	364	upstream-shape	OTF	U+006A	1	1	0	218	2468	HMJNMM+AbileBold	2179	0x6A
 14	368	8.3-D2	OTF	U+025C	1	7	1	222	1677	HMJNMM+AbileBold	2179	0x8F
 14	369	8.3-B8	OTF	U+0277	1	2	0	223	258	HMJNMM+AbileBold	2179	0xA8
@@ -1900,41 +1900,41 @@
 14	401	visual-only	001	U+F0191	1	54	46	220	182	HMJOLJ+AbileBoldItalic	2110	0x40
 14	403	visual-only	002	U+F0193	1	13	13	219	1455	HMJNJJ+AbileItalic	2115	0x3E
 14	404	visual-only	002	U+F0194	1	13	13	219	1456	HMJNJJ+AbileItalic	2115	0x01
-14	416	outside			0	1	0	224	820	HMJNDA+AlibiAlibi	2162	0x66
+14	416	print-variant	002-print	U+F01A0	1	1	0	224	820	HMJNDA+AlibiAlibi	2162	0x66
 14	423	visual-only	002	U+F01A7	1	1	0	218	18	HMJNDA+AlibiAlibi	2162	0x28
 14	426	visual-only	002	U+F01AA	1	1	0	218	56	HMJNDA+AlibiAlibi	2162	0x29
-14	427	outside			0	1	0	222	1704	HMJNJJ+AbileItalic	2115	0x85
-14	429	outside			0	3	0	221	583	HMJNJJ+AbileItalic	2115	0x43
-14	430	outside			0	2	0	220	954	HMJNJJ+AbileItalic	2115	0x4F
-14	435	outside			0	3	0	222	2050	HMJNJJ+AbileItalic	2115	0x82
+14	427	print-variant	002-print	U+F01AB	1	1	0	222	1704	HMJNJJ+AbileItalic	2115	0x85
+14	429	print-variant	002-print	U+F01AD	1	3	0	221	583	HMJNJJ+AbileItalic	2115	0x43
+14	430	print-variant	002-print	U+F01AE	1	2	0	220	954	HMJNJJ+AbileItalic	2115	0x4F
+14	435	print-variant	002-print	U+F01B3	1	3	0	222	2050	HMJNJJ+AbileItalic	2115	0x82
 14	437	upstream-shape	OTF	U+0266	1	1	0	220	1558	HMJNMM+AbileBold	2179	0x48
-14	450	outside			0	1	0	222	276	HMJNDA+AlibiAlibi	2162	0x4F
-14	451	outside			0	2	0	224	826	HMJNDA+AlibiAlibi	2162	0x76
-14	452	outside			0	7	0	218	22	HMJNDA+AlibiAlibi	2162	0x68
-14	453	outside			0	1	0	222	296	HMJNDA+AlibiAlibi	2162	0x6D
-14	454	outside			0	2	0	221	82	HMJNDA+AlibiAlibi	2162	0x67
-14	455	outside			0	1	0	221	77	HMJNDA+AlibiAlibi	2162	0x79
+14	450	print-variant	002-print	U+F01C2	1	1	0	222	276	HMJNDA+AlibiAlibi	2162	0x4F
+14	451	print-variant	002-print	U+F01C3	1	2	0	224	826	HMJNDA+AlibiAlibi	2162	0x76
+14	452	print-variant	002-print	U+F01C4	1	7	0	218	22	HMJNDA+AlibiAlibi	2162	0x68
+14	453	print-variant	002-print	U+F01C5	1	1	0	222	296	HMJNDA+AlibiAlibi	2162	0x6D
+14	454	print-variant	002-print	U+F01C6	1	2	0	221	82	HMJNDA+AlibiAlibi	2162	0x67
+14	455	print-variant	002-print	U+F01C7	1	1	0	221	77	HMJNDA+AlibiAlibi	2162	0x79
 14	460	upstream-shape	OTF	U+0056	1	1	1	221	581	HMJOLJ+AbileBoldItalic	2110	0xE9
 14	461	upstream-shape	OTF	U+02CC	1	1	1	222	1282	HMJNMM+AbileBold	2179	0x26
 14	480	upstream-shape	OTF	U+0294	1	1	0	220	1682	HMJNMM+AbileBold	2179	0xF6
 14	481	visual-only	001	U+F01E1	1	1	0	222	1759	HMJNMM+AbileBold	2179	0x9A
-14	482	outside			0	1	0	226	671	HMKHCL+AngloItalic	2080	0xF7
+14	482	print-variant	002-print	U+F01E2	1	1	0	226	671	HMKHCL+AngloItalic	2080	0xF7
 14	483	visual-only	001-scope	U+F01E3	1	3	0	219	51	HMJNGE+AiutoItalic	2125	0x84
 14	490	editorial	001	U+F01EA	1	25	0	218	813	HMJNHG+AlibiBoldItalic	2157	0xFB
 14	552	visual-only	001	U+F0228	1	1	0	223	517	HMJNMM+AbileBold	2179	0xDA
-14	561	outside			0	1	0	224	811	HMJNDA+AlibiAlibi	2162	0x93
-14	562	outside			0	3	0	221	651	HMJNJJ+AbileItalic	2115	0x52
+14	561	print-variant	print-drawn	U+F0231	1	1	0	224	811	HMJNDA+AlibiAlibi	2162	0x93
+14	562	print-variant	002-print	U+F0232	1	3	0	221	651	HMJNJJ+AbileItalic	2115	0x52
 14	563	visual-only	001	U+F0233	1	1	0	220	1801	HMJNMM+AbileBold	2179	0x01
-14	569	outside			0	1	0	222	512	HMJNGE+AiutoItalic	2125	0x02
+14	569	print-variant	002-print	U+F0239	1	1	0	222	512	HMJNGE+AiutoItalic	2125	0x02
 14	570	8.3-F8	OTF	U+E03A	1	1	0	223	495	HMJOLJ+AbileBoldItalic	2110	0xF9
 14	572	8.3-D6	OTF	U+1D13	1	1	0	223	483	HMJNMM+AbileBold	2179	0x23
 14	618	legacy-candidate	001	U+E660	1	1	1	222	1555	HMJNMM+AbileBold	2179	0xF5
-14	628	outside			0	4	0	220	649	HMJNJJ+AbileItalic	2115	0x3F
+14	628	print-variant	002-print	U+F0274	1	4	0	220	649	HMJNJJ+AbileItalic	2115	0x3F
 14	629	visual-only	001	U+F0275	1	2	0	218	2475	HMJNMM+AbileBold	2179	0x44
 14	681	upstream-shape	OTF	U+2192	1	2	0	224	1290	HMKBGG+AdhocBold	2105	0x3D
-14	682	outside			0	1	0	218	1	HMJNDA+AlibiAlibi	2162	0x34
-14	683	outside			0	2	0	225	1026	HMKFDF+AngloAnglo	2090	0x4B
-14	699	outside			0	1	0	223	1761	HMJNJJ+AbileItalic	2115	0x4A
+14	682	print-variant	002-print	U+F02AA	1	1	0	218	1	HMJNDA+AlibiAlibi	2162	0x34
+14	683	print-variant	002-print	U+F02AB	1	2	0	225	1026	HMKFDF+AngloAnglo	2090	0x4B
+14	699	print-variant	002-print	U+F02BB	1	1	0	223	1761	HMJNJJ+AbileItalic	2115	0x4A
 14	701	upstream-shape	OTF	U+00B2	1	17	0	225	889	HMJNEC+AbileAbile	2130	0x8E
 14	704	upstream-shape	OTF	U+00B9	1	17	0	225	892	HMJNEC+AbileAbile	2130	0xBB
 14	707	upstream-shape	OTF	U+E438	1	1	0	220	1714	HMKBHI+AdhocAdhoc	2170	0xB7
@@ -1968,9 +1968,9 @@
 14	754	visual-only	001	U+F02F2	1	1	1	223	1728	HMKBHI+AdhocAdhoc	2170	0xF5
 14	756	visual-only	001	U+F02F4	1	1	1	223	1593	HMJOLJ+AbileBoldItalic	2110	0xFF
 14	757	visual-only	001	U+F02F5	1	2	2	223	1652	HMKBGG+AdhocBold	2105	0xD6
-14	790	outside			0	1	0	224	803	HMJNDA+AlibiAlibi	2162	0x41
-14	807	outside			0	1	0	218	3	HMJNDA+AlibiAlibi	2162	0x53
-14	811	outside			0	1	0	222	581	HMJNJJ+AbileItalic	2115	0x51
+14	790	print-variant	002-print	U+F0316	1	1	0	224	803	HMJNDA+AlibiAlibi	2162	0x41
+14	807	print-variant	002-print	U+F0327	1	1	0	218	3	HMJNDA+AlibiAlibi	2162	0x53
+14	811	print-variant	print-drawn	U+F032B	1	1	0	222	581	HMJNJJ+AbileItalic	2115	0x51
 14	820	visual-only	002	U+F0334	1	3	0	222	991	HMJNJJ+AbileItalic	2115	0x83
 14	828	upstream-shape	OTF	U+2191	1	2	0	223	2437	HMJNMM+AbileBold	2179	0xB1
 14	975	visual-only	001	U+F03CF	1	6	3	222	1910	HMKBGG+AdhocBold	2105	0xE8
@@ -1979,15 +1979,15 @@
 14	1035	upstream-shape	OTF	U+E8E0	1	1	1	222	2158	HMKBGG+AdhocBold	2105	0x2F
 14	1036	standard	001	U+2212	1	13	0	224	1292	HMKBNP+AgensAgens	2100	0x5F
 14	1114	visual-only	001	U+F045A	1	1	1	222	1526	HMJNMM+AbileBold	2179	0x7C
-14	1358	outside			0	1	0	218	46	HMJNDA+AlibiAlibi	2162	0x27
+14	1358	print-variant	002-print	U+F054E	1	1	0	218	46	HMJNDA+AlibiAlibi	2162	0x27
 14	1393	upstream-shape	OTF	U+2018	1	23	0	218	62	HMJNEC+AbileAbile	2130	0x8F
 14	1454	upstream-shape	OTF	U+00B3	1	17	0	225	897	HMJNEC+AbileAbile	2130	0x90
-14	1490	outside			0	21	0	220	703	HMJNJJ+AbileItalic	2115	0x21
+14	1490	print-variant	002-print	U+F05D2	1	21	0	220	703	HMJNJJ+AbileItalic	2115	0x21
 14	1500	visual-only	001	U+F05DC	1	1	0	223	526	HMJNMM+AbileBold	2179	0x96
-14	1587	outside			0	1	0	227	1502	HMKLFH+AxyzItalic	2076	0x19
-14	1623	outside			0	9	0	225	1134	HMKFDF+AngloAnglo	2090	0x4C
+14	1587	print-variant	print-drawn	U+F0633	1	1	0	227	1502	HMKLFH+AxyzItalic	2076	0x19
+14	1623	print-variant	002-print	U+F0657	1	9	0	225	1134	HMKFDF+AngloAnglo	2090	0x4C
 14	1624	upstream-shape	OTF	U+0032	1	18	0	225	1005	HMKFDF+AngloAnglo	2090	0x32
-14	1625	outside			0	1	0	218	47	HMJNDA+AlibiAlibi	2162	0x2C
+14	1625	print-variant	002-print	U+F0659	1	1	0	218	47	HMJNDA+AlibiAlibi	2162	0x2C
 14	2150	legacy-candidate	001	U+E051	1	1	0	223	521	HMJNMM+AbileBold	2179	0xEC
 14	2175	visual-only	001	U+F087F	1	17	0	225	901	HMJNEC+AbileAbile	2130	0x5B
 14	2176	visual-only	001	U+F0880	1	17	0	225	903	HMJNEC+AbileAbile	2130	0xCC
@@ -2002,7 +2002,7 @@
 14	2809	visual-only	001	U+F0AF9	1	1	0	218	2478	HMJNMN+AgensBold	2206	0x69
 14	2832	legacy-candidate	001	U+E06A	1	1	0	223	514	HMJOLJ+AbileBoldItalic	2110	0x7D
 14	2842	visual-only	001	U+F0B1A	1	1	1	227	1488	HMKBHJ+AiutoBoldItalic	2095	0x24
-14	2921	outside			0	4	0	218	2454	HMJNJJ+AbileItalic	2115	0x59
+14	2921	print-variant	002-print	U+F0B69	1	4	0	218	2454	HMJNJJ+AbileItalic	2115	0x59
 14	2949	visual-only	001	U+F0B85	1	2	1	220	1225	HMJNMM+AbileBold	2179	0x8E
 14	2950	visual-only	001	U+F0B86	1	3	1	220	181	HMJNMM+AbileBold	2179	0xBB
 14	2954	upstream-shape	OTF	U+02F3	1	2	1	220	923	HMJNMM+AbileBold	2179	0x90

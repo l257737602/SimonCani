@@ -1,180 +1,180 @@
 ﻿shape_id	decision	role	shape_code	source	width	dice_500	occurrences	slots	doc	page	seq	slot_id	font_object	subset	byte	extracted_as	input_letter	feature	table_entry
-0	cover	封面字样由封面样式处理			722		2	1	0	1	0	0	13	KDADKK+Arial-BoldMT	0x4E	U+004E			
-1	cover	封面字样由封面样式处理			556		3	1	0	1	1	1	13	KDADKK+Arial-BoldMT	0x61	U+0061			
-2	cover	封面字样由封面样式处理			333		4	1	0	1	2	2	13	KDADKK+Arial-BoldMT	0x74	U+0074			
-3	cover	封面字样由封面样式处理			611		2	1	0	1	3	3	13	KDADKK+Arial-BoldMT	0x75	U+0075			
-4	cover	封面字样由封面样式处理			389		1	1	0	1	4	4	13	KDADKK+Arial-BoldMT	0x72	U+0072			
-5	cover	封面字样由封面样式处理			278		1	1	0	1	6	5	13	KDADKK+Arial-BoldMT	0x6C	U+006C			
-6	cover	封面字样由封面样式处理			667		1	1	0	1	7	6	13	KDADKK+Arial-BoldMT	0x50	U+0050			
-7	cover	封面字样由封面样式处理			611		1	1	0	1	8	7	13	KDADKK+Arial-BoldMT	0x68	U+0068			
-8	cover	封面字样由封面样式处理			611		2	1	0	1	9	8	13	KDADKK+Arial-BoldMT	0x6F	U+006F			
-9	cover	封面字样由封面样式处理			611		2	1	0	1	10	9	13	KDADKK+Arial-BoldMT	0x6E	U+006E			
-10	cover	封面字样由封面样式处理			556		4	1	0	1	11	10	13	KDADKK+Arial-BoldMT	0x65	U+0065			
-11	cover	封面字样由封面样式处理			278		2	1	0	1	13	11	13	KDADKK+Arial-BoldMT	0x69	U+0069			
-12	cover	封面字样由封面样式处理			556		3	1	0	1	14	12	13	KDADKK+Arial-BoldMT	0x63	U+0063			
-13	cover	封面字样由封面样式处理			556		2	1	0	1	15	13	13	KDADKK+Arial-BoldMT	0x73	U+0073			
-14	cover	封面字样由封面样式处理			722		1	1	0	1	16	14	13	KDADKK+Arial-BoldMT	0x26	U+0026			
-16	cover	封面字样由封面样式处理			611		1	1	0	1	18	16	13	KDADKK+Arial-BoldMT	0x54	U+0054			
-17	cover	封面字样由封面样式处理			667		2	1	0	1	26	17	14	KDADLM+ArialMT	0x41	U+0041			
-18	cover	封面字样由封面样式处理			333		3	1	0	1	27	18	14	KDADLM+ArialMT	0x72	U+0072			
-19	cover	封面字样由封面样式处理			278		4	1	0	1	28	19	14	KDADLM+ArialMT	0x74	U+0074			
-20	cover	封面字样由封面样式处理			222		3	1	0	1	29	20	14	KDADLM+ArialMT	0x69	U+0069			
-21	cover	封面字样由封面样式处理			500		2	1	0	1	30	21	14	KDADLM+ArialMT	0x63	U+0063			
-22	cover	封面字样由封面样式处理			556		3	1	0	1	31	22	14	KDADLM+ArialMT	0x75	U+0075			
-23	cover	封面字样由封面样式处理			222		2	1	0	1	32	23	14	KDADLM+ArialMT	0x6C	U+006C			
-24	cover	封面字样由封面样式处理			556		2	1	0	1	33	24	14	KDADLM+ArialMT	0x61	U+0061			
-25	cover	封面字样由封面样式处理			556		3	1	0	1	35	25	14	KDADLM+ArialMT	0x6F	U+006F			
-26	cover	封面字样由封面样式处理			500		2	1	0	1	37	26	14	KDADLM+ArialMT	0x79	U+0079			
-27	cover	封面字样由封面样式处理			278		1	1	0	1	38	27	14	KDADLM+ArialMT	0x2C	U+002C			
-28	cover	封面字样由封面样式处理			556		1	1	0	1	42	29	14	KDADLM+ArialMT	0x64	U+0064			
-29	cover	封面字样由封面样式处理			667		1	1	0	1	49	30	14	KDADLM+ArialMT	0x26	U+0026			
-30	cover	封面字样由封面样式处理			611		1	1	0	1	51	31	14	KDADLM+ArialMT	0x46	U+0046			
-31	cover	封面字样由封面样式处理			556		2	1	0	1	53	32	14	KDADLM+ArialMT	0x6E	U+006E			
-32	cover	封面字样由封面样式处理			611		1	1	0	1	61	33	15	KDADMN+Arial-BoldItalicMT	0x4C	U+004C			
-33	cover	封面字样由封面样式处理			611		1	1	0	1	62	34	15	KDADMN+Arial-BoldItalicMT	0x75	U+0075			
-34	cover	封面字样由封面样式处理			556		2	1	0	1	63	35	15	KDADMN+Arial-BoldItalicMT	0x63	U+0063			
-35	cover	封面字样由封面样式处理			278		5	1	0	1	64	36	15	KDADMN+Arial-BoldItalicMT	0x69	U+0069			
-36	cover	封面字样由封面样式处理			556		4	1	0	1	65	37	15	KDADMN+Arial-BoldItalicMT	0x61	U+0061			
-37	cover	封面字样由封面样式处理			611		4	1	0	1	66	38	15	KDADMN+Arial-BoldItalicMT	0x6E	U+006E			
-38	cover	封面字样由封面样式处理			611		2	1	0	1	67	39	15	KDADMN+Arial-BoldItalicMT	0x6F	U+006F			
-39	cover	封面字样由封面样式处理			722		1	1	0	1	69	41	15	KDADMN+Arial-BoldItalicMT	0x43	U+0043			
-40	cover	封面字样由封面样式处理			556		4	1	0	1	72	42	15	KDADMN+Arial-BoldItalicMT	0x65	U+0065			
-41	cover	封面字样由封面样式处理			611		1	1	0	1	73	43	15	KDADMN+Arial-BoldItalicMT	0x70	U+0070			
-42	cover	封面字样由封面样式处理			389		2	1	0	1	75	44	15	KDADMN+Arial-BoldItalicMT	0x72	U+0072			
-43	cover	封面字样由封面样式处理			722		1	1	0	1	77	45	15	KDADMN+Arial-BoldItalicMT	0x55	U+0055			
-44	cover	封面字样由封面样式处理			556		1	1	0	1	80	46	15	KDADMN+Arial-BoldItalicMT	0x76	U+0076			
-45	cover	封面字样由封面样式处理			556		1	1	0	1	83	47	15	KDADMN+Arial-BoldItalicMT	0x73	U+0073			
-46	cover	封面字样由封面样式处理			333		2	1	0	1	85	48	15	KDADMN+Arial-BoldItalicMT	0x74	U+0074			
-47	cover	封面字样由封面样式处理			556		2	1	0	1	86	49	15	KDADMN+Arial-BoldItalicMT	0x79	U+0079			
-48	cover	封面字样由封面样式处理			333		1	1	0	1	89	50	15	KDADMN+Arial-BoldItalicMT	0x66	U+0066			
-49	cover	封面字样由封面样式处理			667		1	1	0	1	91	51	15	KDADMN+Arial-BoldItalicMT	0x56	U+0056			
-50	cover	封面字样由封面样式处理			278		1	1	0	1	97	52	15	KDADMN+Arial-BoldItalicMT	0x2C	U+002C			
-51	cover	封面字样由封面样式处理			278		1	1	0	1	99	53	15	KDADMN+Arial-BoldItalicMT	0x49	U+0049			
-52	cover	封面字样由封面样式处理			278		1	1	0	1	102	54	15	KDADMN+Arial-BoldItalicMT	0x6C	U+006C			
-53	cover	封面字样由封面样式处理			556		2	1	0	1	104	55	13	KDADKK+Arial-BoldMT	0x32	U+0032			
-54	cover	封面字样由封面样式处理			556		4	1	0	1	105	56	13	KDADKK+Arial-BoldMT	0x30	U+0030			
-55	cover	封面字样由封面样式处理			556		1	1	0	1	107	57	13	KDADKK+Arial-BoldMT	0x37	U+0037			
-56	cover	封面字样由封面样式处理			333		1	1	0	1	109	58	13	KDADKK+Arial-BoldMT	0x28	U+0028			
-57	cover	封面字样由封面样式处理			611		1	1	0	1	111	59	13	KDADKK+Arial-BoldMT	0x70	U+0070			
-58	cover	封面字样由封面样式处理			611		2	1	0	1	112	60	13	KDADKK+Arial-BoldMT	0x64	U+0064			
-59	cover	封面字样由封面样式处理			722		1	1	0	1	118	61	13	KDADKK+Arial-BoldMT	0x44	U+0044			
-60	cover	封面字样由封面样式处理			278		1	1	0	1	121	62	13	KDADKK+Arial-BoldMT	0x2E	U+002E			
-61	cover	封面字样由封面样式处理			556		1	1	0	1	126	63	13	KDADKK+Arial-BoldMT	0x38	U+0038			
-62	cover	封面字样由封面样式处理			333		1	1	0	1	127	64	13	KDADKK+Arial-BoldMT	0x29	U+0029			
-63	cover	封面字样由封面样式处理			611		1	1	0	1	128	65	13	KDADKK+Arial-BoldMT	0x4C	U+004C			
-64	cover	封面字样由封面样式处理			278		1	1	0	1	129	66	13	KDADKK+Arial-BoldMT	0x49	U+0049			
-65	cover	封面字样由封面样式处理			722		1	1	0	1	131	67	13	KDADKK+Arial-BoldMT	0x43	U+0043			
-66	cover	封面字样由封面样式处理			778		1	1	0	1	132	68	13	KDADKK+Arial-BoldMT	0x4F	U+004F			
-67	cover	封面字样由封面样式处理			833		1	1	0	1	133	69	13	KDADKK+Arial-BoldMT	0x4D	U+004D			
-68	cover	封面字样由封面样式处理			722		1	1	0	1	135	70	12	KDADNP+Arial-ItalicMT	0x4E	U+004E			
-69	cover	封面字样由封面样式处理			222		17	1	0	1	136	71	12	KDADNP+Arial-ItalicMT	0x69	U+0069			
-70	cover	封面字样由封面样式处理			556		7	1	0	1	137	72	12	KDADNP+Arial-ItalicMT	0x68	U+0068			
-71	cover	封面字样由封面样式处理			222		5	1	0	1	139	73	12	KDADNP+Arial-ItalicMT	0x6C	U+006C			
-72	cover	封面字样由封面样式处理			556		8	1	0	1	141	75	12	KDADNP+Arial-ItalicMT	0x6E	U+006E			
-73	cover	封面字样由封面样式处理			556		2	1	0	1	146	76	12	KDADNP+Arial-ItalicMT	0x6F	U+006F			
-74	cover	封面字样由封面样式处理			556		6	1	0	1	148	77	12	KDADNP+Arial-ItalicMT	0x85	U+2013			
-75	cover	封面字样由封面样式处理			556		1	1	0	1	149	78	12	KDADNP+Arial-ItalicMT	0x71	U+0071			
-76	cover	封面字样由封面样式处理			556		9	1	0	1	150	79	12	KDADNP+Arial-ItalicMT	0x75	U+0075			
-77	cover	封面字样由封面样式处理			556		3	1	0	1	152	80	12	KDADNP+Arial-ItalicMT	0x70	U+0070			
-78	cover	封面字样由封面样式处理			556		5	1	0	1	154	81	12	KDADNP+Arial-ItalicMT	0x65	U+0065			
-79	cover	封面字样由封面样式处理			500		5	1	0	1	163	82	12	KDADNP+Arial-ItalicMT	0x73	U+0073			
-80	cover	封面字样由封面样式处理			278		2	1	0	1	164	83	12	KDADNP+Arial-ItalicMT	0x2C	U+002C			
-81	cover	封面字样由封面样式处理			833		2	1	0	1	173	84	12	KDADNP+Arial-ItalicMT	0x6D	U+006D			
-82	cover	封面字样由封面样式处理			556		2	1	0	1	177	85	12	KDADNP+Arial-ItalicMT	0x62	U+0062			
-83	cover	封面字样由封面样式处理			500		1	1	0	1	186	86	12	KDADNP+Arial-ItalicMT	0x76	U+0076			
-84	cover	封面字样由封面样式处理			556		1	1	0	1	187	87	12	KDADNP+Arial-ItalicMT	0x61	U+0061			
-85	cover	封面字样由封面样式处理			556		1	1	0	1	215	88	12	KDADNP+Arial-ItalicMT	0x64	U+0064			
-86	cover	封面字样由封面样式处理			278		1	1	0	1	217	89	12	KDADNP+Arial-ItalicMT	0x74	U+0074			
-87	cover	封面字样由封面样式处理			333		1	1	0	1	219	90	12	KDADNP+Arial-ItalicMT	0x72	U+0072			
-88	cover	封面字样由封面样式处理			278		1	1	0	1	223	91	12	KDADNP+Arial-ItalicMT	0x2E	U+002E			
-92	title	由标题、书名或强调样式处理			499		188	20	0	2	3	95	70	BJKLEO+AlibiItalic	0x76	U+0076			
-93	title	由标题、书名或强调样式处理			301		1033	27	0	2	4	96	70	BJKLEO+AlibiItalic	0x69	U+0069			
-94	body	正文、数字及标点由正文样式处理			533		22	11	0	2	7	97	65	BJKLGA+AbileItalic	0x46	U+0046			
+0	cover	封面 · 按 Arial 文字样式处理			722		2	1	0	1	0	0	13	KDADKK+Arial-BoldMT	0x4E	U+004E	N		
+1	cover	封面 · 按 Arial 文字样式处理			556		3	1	0	1	1	1	13	KDADKK+Arial-BoldMT	0x61	U+0061	a		
+2	cover	封面 · 按 Arial 文字样式处理			333		4	1	0	1	2	2	13	KDADKK+Arial-BoldMT	0x74	U+0074	t		
+3	cover	封面 · 按 Arial 文字样式处理			611		2	1	0	1	3	3	13	KDADKK+Arial-BoldMT	0x75	U+0075	u		
+4	cover	封面 · 按 Arial 文字样式处理			389		1	1	0	1	4	4	13	KDADKK+Arial-BoldMT	0x72	U+0072	r		
+5	cover	封面 · 按 Arial 文字样式处理			278		1	1	0	1	6	5	13	KDADKK+Arial-BoldMT	0x6C	U+006C	l		
+6	cover	封面 · 按 Arial 文字样式处理			667		1	1	0	1	7	6	13	KDADKK+Arial-BoldMT	0x50	U+0050	P		
+7	cover	封面 · 按 Arial 文字样式处理			611		1	1	0	1	8	7	13	KDADKK+Arial-BoldMT	0x68	U+0068	h		
+8	cover	封面 · 按 Arial 文字样式处理			611		2	1	0	1	9	8	13	KDADKK+Arial-BoldMT	0x6F	U+006F	o		
+9	cover	封面 · 按 Arial 文字样式处理			611		2	1	0	1	10	9	13	KDADKK+Arial-BoldMT	0x6E	U+006E	n		
+10	cover	封面 · 按 Arial 文字样式处理			556		4	1	0	1	11	10	13	KDADKK+Arial-BoldMT	0x65	U+0065	e		
+11	cover	封面 · 按 Arial 文字样式处理			278		2	1	0	1	13	11	13	KDADKK+Arial-BoldMT	0x69	U+0069	i		
+12	cover	封面 · 按 Arial 文字样式处理			556		3	1	0	1	14	12	13	KDADKK+Arial-BoldMT	0x63	U+0063	c		
+13	cover	封面 · 按 Arial 文字样式处理			556		2	1	0	1	15	13	13	KDADKK+Arial-BoldMT	0x73	U+0073	s		
+14	cover	封面 · 按 Arial 文字样式处理			722		1	1	0	1	16	14	13	KDADKK+Arial-BoldMT	0x26	U+0026	&		
+16	cover	封面 · 按 Arial 文字样式处理			611		1	1	0	1	18	16	13	KDADKK+Arial-BoldMT	0x54	U+0054	T		
+17	cover	封面 · 按 Arial 文字样式处理			667		2	1	0	1	26	17	14	KDADLM+ArialMT	0x41	U+0041	A		
+18	cover	封面 · 按 Arial 文字样式处理			333		3	1	0	1	27	18	14	KDADLM+ArialMT	0x72	U+0072	r		
+19	cover	封面 · 按 Arial 文字样式处理			278		4	1	0	1	28	19	14	KDADLM+ArialMT	0x74	U+0074	t		
+20	cover	封面 · 按 Arial 文字样式处理			222		3	1	0	1	29	20	14	KDADLM+ArialMT	0x69	U+0069	i		
+21	cover	封面 · 按 Arial 文字样式处理			500		2	1	0	1	30	21	14	KDADLM+ArialMT	0x63	U+0063	c		
+22	cover	封面 · 按 Arial 文字样式处理			556		3	1	0	1	31	22	14	KDADLM+ArialMT	0x75	U+0075	u		
+23	cover	封面 · 按 Arial 文字样式处理			222		2	1	0	1	32	23	14	KDADLM+ArialMT	0x6C	U+006C	l		
+24	cover	封面 · 按 Arial 文字样式处理			556		2	1	0	1	33	24	14	KDADLM+ArialMT	0x61	U+0061	a		
+25	cover	封面 · 按 Arial 文字样式处理			556		3	1	0	1	35	25	14	KDADLM+ArialMT	0x6F	U+006F	o		
+26	cover	封面 · 按 Arial 文字样式处理			500		2	1	0	1	37	26	14	KDADLM+ArialMT	0x79	U+0079	y		
+27	cover	封面 · 按 Arial 文字样式处理			278		1	1	0	1	38	27	14	KDADLM+ArialMT	0x2C	U+002C	,		
+28	cover	封面 · 按 Arial 文字样式处理			556		1	1	0	1	42	29	14	KDADLM+ArialMT	0x64	U+0064	d		
+29	cover	封面 · 按 Arial 文字样式处理			667		1	1	0	1	49	30	14	KDADLM+ArialMT	0x26	U+0026	&		
+30	cover	封面 · 按 Arial 文字样式处理			611		1	1	0	1	51	31	14	KDADLM+ArialMT	0x46	U+0046	F		
+31	cover	封面 · 按 Arial 文字样式处理			556		2	1	0	1	53	32	14	KDADLM+ArialMT	0x6E	U+006E	n		
+32	cover	封面 · 按 Arial 文字样式处理			611		1	1	0	1	61	33	15	KDADMN+Arial-BoldItalicMT	0x4C	U+004C	L		
+33	cover	封面 · 按 Arial 文字样式处理			611		1	1	0	1	62	34	15	KDADMN+Arial-BoldItalicMT	0x75	U+0075	u		
+34	cover	封面 · 按 Arial 文字样式处理			556		2	1	0	1	63	35	15	KDADMN+Arial-BoldItalicMT	0x63	U+0063	c		
+35	cover	封面 · 按 Arial 文字样式处理			278		5	1	0	1	64	36	15	KDADMN+Arial-BoldItalicMT	0x69	U+0069	i		
+36	cover	封面 · 按 Arial 文字样式处理			556		4	1	0	1	65	37	15	KDADMN+Arial-BoldItalicMT	0x61	U+0061	a		
+37	cover	封面 · 按 Arial 文字样式处理			611		4	1	0	1	66	38	15	KDADMN+Arial-BoldItalicMT	0x6E	U+006E	n		
+38	cover	封面 · 按 Arial 文字样式处理			611		2	1	0	1	67	39	15	KDADMN+Arial-BoldItalicMT	0x6F	U+006F	o		
+39	cover	封面 · 按 Arial 文字样式处理			722		1	1	0	1	69	41	15	KDADMN+Arial-BoldItalicMT	0x43	U+0043	C		
+40	cover	封面 · 按 Arial 文字样式处理			556		4	1	0	1	72	42	15	KDADMN+Arial-BoldItalicMT	0x65	U+0065	e		
+41	cover	封面 · 按 Arial 文字样式处理			611		1	1	0	1	73	43	15	KDADMN+Arial-BoldItalicMT	0x70	U+0070	p		
+42	cover	封面 · 按 Arial 文字样式处理			389		2	1	0	1	75	44	15	KDADMN+Arial-BoldItalicMT	0x72	U+0072	r		
+43	cover	封面 · 按 Arial 文字样式处理			722		1	1	0	1	77	45	15	KDADMN+Arial-BoldItalicMT	0x55	U+0055	U		
+44	cover	封面 · 按 Arial 文字样式处理			556		1	1	0	1	80	46	15	KDADMN+Arial-BoldItalicMT	0x76	U+0076	v		
+45	cover	封面 · 按 Arial 文字样式处理			556		1	1	0	1	83	47	15	KDADMN+Arial-BoldItalicMT	0x73	U+0073	s		
+46	cover	封面 · 按 Arial 文字样式处理			333		2	1	0	1	85	48	15	KDADMN+Arial-BoldItalicMT	0x74	U+0074	t		
+47	cover	封面 · 按 Arial 文字样式处理			556		2	1	0	1	86	49	15	KDADMN+Arial-BoldItalicMT	0x79	U+0079	y		
+48	cover	封面 · 按 Arial 文字样式处理			333		1	1	0	1	89	50	15	KDADMN+Arial-BoldItalicMT	0x66	U+0066	f		
+49	cover	封面 · 按 Arial 文字样式处理			667		1	1	0	1	91	51	15	KDADMN+Arial-BoldItalicMT	0x56	U+0056	V		
+50	cover	封面 · 按 Arial 文字样式处理			278		1	1	0	1	97	52	15	KDADMN+Arial-BoldItalicMT	0x2C	U+002C	,		
+51	cover	封面 · 按 Arial 文字样式处理			278		1	1	0	1	99	53	15	KDADMN+Arial-BoldItalicMT	0x49	U+0049	I		
+52	cover	封面 · 按 Arial 文字样式处理			278		1	1	0	1	102	54	15	KDADMN+Arial-BoldItalicMT	0x6C	U+006C	l		
+53	cover	封面 · 按 Arial 文字样式处理			556		2	1	0	1	104	55	13	KDADKK+Arial-BoldMT	0x32	U+0032	2		
+54	cover	封面 · 按 Arial 文字样式处理			556		4	1	0	1	105	56	13	KDADKK+Arial-BoldMT	0x30	U+0030	0		
+55	cover	封面 · 按 Arial 文字样式处理			556		1	1	0	1	107	57	13	KDADKK+Arial-BoldMT	0x37	U+0037	7		
+56	cover	封面 · 按 Arial 文字样式处理			333		1	1	0	1	109	58	13	KDADKK+Arial-BoldMT	0x28	U+0028	(		
+57	cover	封面 · 按 Arial 文字样式处理			611		1	1	0	1	111	59	13	KDADKK+Arial-BoldMT	0x70	U+0070	p		
+58	cover	封面 · 按 Arial 文字样式处理			611		2	1	0	1	112	60	13	KDADKK+Arial-BoldMT	0x64	U+0064	d		
+59	cover	封面 · 按 Arial 文字样式处理			722		1	1	0	1	118	61	13	KDADKK+Arial-BoldMT	0x44	U+0044	D		
+60	cover	封面 · 按 Arial 文字样式处理			278		1	1	0	1	121	62	13	KDADKK+Arial-BoldMT	0x2E	U+002E	.		
+61	cover	封面 · 按 Arial 文字样式处理			556		1	1	0	1	126	63	13	KDADKK+Arial-BoldMT	0x38	U+0038	8		
+62	cover	封面 · 按 Arial 文字样式处理			333		1	1	0	1	127	64	13	KDADKK+Arial-BoldMT	0x29	U+0029	)		
+63	cover	封面 · 按 Arial 文字样式处理			611		1	1	0	1	128	65	13	KDADKK+Arial-BoldMT	0x4C	U+004C	L		
+64	cover	封面 · 按 Arial 文字样式处理			278		1	1	0	1	129	66	13	KDADKK+Arial-BoldMT	0x49	U+0049	I		
+65	cover	封面 · 按 Arial 文字样式处理			722		1	1	0	1	131	67	13	KDADKK+Arial-BoldMT	0x43	U+0043	C		
+66	cover	封面 · 按 Arial 文字样式处理			778		1	1	0	1	132	68	13	KDADKK+Arial-BoldMT	0x4F	U+004F	O		
+67	cover	封面 · 按 Arial 文字样式处理			833		1	1	0	1	133	69	13	KDADKK+Arial-BoldMT	0x4D	U+004D	M		
+68	cover	封面 · 按 Arial 文字样式处理			722		1	1	0	1	135	70	12	KDADNP+Arial-ItalicMT	0x4E	U+004E	N		
+69	cover	封面 · 按 Arial 文字样式处理			222		17	1	0	1	136	71	12	KDADNP+Arial-ItalicMT	0x69	U+0069	i		
+70	cover	封面 · 按 Arial 文字样式处理			556		7	1	0	1	137	72	12	KDADNP+Arial-ItalicMT	0x68	U+0068	h		
+71	cover	封面 · 按 Arial 文字样式处理			222		5	1	0	1	139	73	12	KDADNP+Arial-ItalicMT	0x6C	U+006C	l		
+72	cover	封面 · 按 Arial 文字样式处理			556		8	1	0	1	141	75	12	KDADNP+Arial-ItalicMT	0x6E	U+006E	n		
+73	cover	封面 · 按 Arial 文字样式处理			556		2	1	0	1	146	76	12	KDADNP+Arial-ItalicMT	0x6F	U+006F	o		
+74	cover	封面 · 按 Arial 文字样式处理			556		6	1	0	1	148	77	12	KDADNP+Arial-ItalicMT	0x85	U+2013	–		
+75	cover	封面 · 按 Arial 文字样式处理			556		1	1	0	1	149	78	12	KDADNP+Arial-ItalicMT	0x71	U+0071	q		
+76	cover	封面 · 按 Arial 文字样式处理			556		9	1	0	1	150	79	12	KDADNP+Arial-ItalicMT	0x75	U+0075	u		
+77	cover	封面 · 按 Arial 文字样式处理			556		3	1	0	1	152	80	12	KDADNP+Arial-ItalicMT	0x70	U+0070	p		
+78	cover	封面 · 按 Arial 文字样式处理			556		5	1	0	1	154	81	12	KDADNP+Arial-ItalicMT	0x65	U+0065	e		
+79	cover	封面 · 按 Arial 文字样式处理			500		5	1	0	1	163	82	12	KDADNP+Arial-ItalicMT	0x73	U+0073	s		
+80	cover	封面 · 按 Arial 文字样式处理			278		2	1	0	1	164	83	12	KDADNP+Arial-ItalicMT	0x2C	U+002C	,		
+81	cover	封面 · 按 Arial 文字样式处理			833		2	1	0	1	173	84	12	KDADNP+Arial-ItalicMT	0x6D	U+006D	m		
+82	cover	封面 · 按 Arial 文字样式处理			556		2	1	0	1	177	85	12	KDADNP+Arial-ItalicMT	0x62	U+0062	b		
+83	cover	封面 · 按 Arial 文字样式处理			500		1	1	0	1	186	86	12	KDADNP+Arial-ItalicMT	0x76	U+0076	v		
+84	cover	封面 · 按 Arial 文字样式处理			556		1	1	0	1	187	87	12	KDADNP+Arial-ItalicMT	0x61	U+0061	a		
+85	cover	封面 · 按 Arial 文字样式处理			556		1	1	0	1	215	88	12	KDADNP+Arial-ItalicMT	0x64	U+0064	d		
+86	cover	封面 · 按 Arial 文字样式处理			278		1	1	0	1	217	89	12	KDADNP+Arial-ItalicMT	0x74	U+0074	t		
+87	cover	封面 · 按 Arial 文字样式处理			333		1	1	0	1	219	90	12	KDADNP+Arial-ItalicMT	0x72	U+0072	r		
+88	cover	封面 · 按 Arial 文字样式处理			278		1	1	0	1	223	91	12	KDADNP+Arial-ItalicMT	0x2E	U+002E	.		
+92	title	小型大写 · 字母或标点	U+F005C	001-print	499	0.99841	188	20	0	2	3	95	70	BJKLEO+AlibiItalic	0x76	U+0076	V	ss17=1	
+93	title	小型大写 · 字母或标点	U+F005D	001-print	301	0.99861	1033	27	0	2	4	96	70	BJKLEO+AlibiItalic	0x69	U+0069	I	ss17=1	
+94	body	斜体 · 字母或标点	U+F005E	002-print	533	0.99838	22	11	0	2	7	97	65	BJKLGA+AbileItalic	0x46	U+0046	F	ss16=1	
 95	add	§7.32 · 双向对照表	U+F005F	002-scope	426	0.99634	3252	22	1	23	1500	2609	235	BFMJKC+AbileItalic	0x6F	U+006F	o	ss04=1	23-045
 96	add	§7.32 · 双向对照表	U+F0060	002-scope	358	0.99592	2681	22	1	23	1583	2616	235	BFMJKC+AbileItalic	0x72	U+0072	r	ss04=1	23-055
 97	add	§7.32 · 双向对照表	U+F0061	002-scope	363	0.99536	4117	22	1	23	1203	2623	235	BFMJKC+AbileItalic	0x65	U+0065	e	ss04=1	23-014
 98	add	斜体小写字母	U+F0062	002-scope	690	0.99539	359	19	0	2	11	101	65	BJKLGA+AbileItalic	0x77	U+0077	w	ss04=1	
 99	add	§7.32 · 双向对照表	U+F0063	002-scope	498	0.99492	1520	22	1	23	1170	2943	235	BFMJKC+AbileItalic	0x64	U+0064	d	ss04=1	23-011
-100	title	由标题、书名或强调样式处理			730		2	2	1	168	241	8327	1898	OAPPCD+AddeItalic	0x4E	U+004E			
-101	title	由标题、书名或强调样式处理			470		8	3	0	2	16	104	91	BJKLIC+AzzurroAzzurro	0x61	U+0061			
-102	title	由标题、书名或强调样式处理			304		11	3	0	2	17	105	91	BJKLIC+AzzurroAzzurro	0x74	U+0074			
-103	title	由标题、书名或强调样式处理			520		5	2	0	2	18	106	91	BJKLIC+AzzurroAzzurro	0x75	U+0075			
-104	title	由标题、书名或强调样式处理			372		5	2	0	2	19	107	91	BJKLIC+AzzurroAzzurro	0x72	U+0072			
-105	title	由标题、书名或强调样式处理			279		5	2	0	2	21	108	91	BJKLIC+AzzurroAzzurro	0x6C	U+006C			
-107	title	由标题、书名或强调样式处理			584		12	3	0	2	23	110	91	BJKLIC+AzzurroAzzurro	0x50	U+0050			
-108	title	由标题、书名或强调样式处理			535		2	2	1	168	250	8335	1898	OAPPCD+AddeItalic	0x68	U+0068			
-109	title	由标题、书名或强调样式处理			436		8	3	0	2	25	112	91	BJKLIC+AzzurroAzzurro	0x6F	U+006F			
-110	title	由标题、书名或强调样式处理			524		6	2	0	2	26	113	91	BJKLIC+AzzurroAzzurro	0x6E	U+006E			
-111	title	由标题、书名或强调样式处理			370		4	2	1	168	253	8338	1898	OAPPCD+AddeItalic	0x65	U+0065			
-112	title	由标题、书名或强调样式处理			296		7	2	0	2	29	115	91	BJKLIC+AzzurroAzzurro	0x69	U+0069			
-113	title	由标题、书名或强调样式处理			360		7	3	0	2	30	116	91	BJKLIC+AzzurroAzzurro	0x63	U+0063			
-114	title	由标题、书名或强调样式处理			290		5	3	0	2	31	117	91	BJKLIC+AzzurroAzzurro	0x73	U+0073			
-115	title	由标题、书名或强调样式处理			788		3	2	0	2	33	118	91	BJKLIC+AzzurroAzzurro	0x8D	U+201C			
-116	title	由标题、书名或强调样式处理			640		2	2	1	168	261	8343	1898	OAPPCD+AddeItalic	0x54	U+0054			
-117	title	由标题、书名或强调样式处理			608		11	2	0	2	43	120	91	BJKLIC+AzzurroAzzurro	0x41	U+0041			
-118	title	由标题、书名或强调样式处理			398		2	1	0	2	54	121	91	BJKLIC+AzzurroAzzurro	0x79	U+0079			
-119	title	由标题、书名或强调样式处理			255		2	1	0	2	55	122	91	BJKLIC+AzzurroAzzurro	0x2C	U+002C			
-120	title	由标题、书名或强调样式处理			499		2	2	0	2	59	123	91	BJKLIC+AzzurroAzzurro	0x64	U+0064			
-121	title	由标题、书名或强调样式处理			304		1	1	0	2	69	124	91	BJKLIC+AzzurroAzzurro	0x66	U+0066			
-124	body	正文、数字及标点由正文样式处理			361		33724	23	0	2	83	127	75	BJKKPK+AbileAbile	0x72	U+0072			
-126	body	正文、数字及标点由正文样式处理			262		26619	22	0	2	85	129	75	BJKKPK+AbileAbile	0x6C	U+006C			
-131	body	正文、数字及标点由正文样式处理			417		44856	23	0	2	92	134	75	BJKKPK+AbileAbile	0x61	U+0061			
-134	body	正文、数字及标点由正文样式处理			415		20231	23	0	2	95	137	75	BJKKPK+AbileAbile	0x63	U+0063			
-135	body	正文、数字及标点由正文样式处理			272		42192	23	0	2	97	138	75	BJKKPK+AbileAbile	0x69	U+0069			
-139	body	正文或标题的连写，保留分写字母			1076		1098	24	0	2	105	142	83	BJKLJE+AiutoItalic	0x1D	U+02DB			
-140	body	正文、数字及标点由正文样式处理			292		8636	23	0	2	118	143	75	BJKKPK+AbileAbile	0x66	U+0066			
-141	body	正文、数字及标点由正文样式处理			739		60	15	0	2	120	144	65	BJKLGA+AbileItalic	0x4E	U+004E			
-142	body	正文、数字及标点由正文样式处理			552		423	21	0	2	121	145	65	BJKLGA+AbileItalic	0x50	U+0050			
-143	body	正文、数字及标点由正文样式处理			634		50	14	0	2	122	146	65	BJKLGA+AbileItalic	0x54	U+0054			
+100	title	书名 · 字母或标点	U+F0064	002-print	730	0.99840	2	2	1	168	241	8327	1898	OAPPCD+AddeItalic	0x4E	U+004E	N	ss19=1	
+101	title	书名 · 字母或标点	U+F0065	002-print	470	0.99733	8	3	0	2	16	104	91	BJKLIC+AzzurroAzzurro	0x61	U+0061	a	ss19=1	
+102	title	书名 · 字母或标点	U+F0066	002-print	304	0.99833	11	3	0	2	17	105	91	BJKLIC+AzzurroAzzurro	0x74	U+0074	t	ss19=1	
+103	title	书名 · 字母或标点	U+F0067	002-print	520	0.99768	5	2	0	2	18	106	91	BJKLIC+AzzurroAzzurro	0x75	U+0075	u	ss19=1	
+104	title	书名 · 字母或标点	U+F0068	002-print	372	0.99682	5	2	0	2	19	107	91	BJKLIC+AzzurroAzzurro	0x72	U+0072	r	ss19=1	
+105	title	书名 · 字母或标点	U+F0069	002-print	279	0.99842	5	2	0	2	21	108	91	BJKLIC+AzzurroAzzurro	0x6C	U+006C	l	ss19=1	
+107	title	书名 · 字母或标点	U+F006B	002-print	584	0.99698	12	3	0	2	23	110	91	BJKLIC+AzzurroAzzurro	0x50	U+0050	P	ss19=1	
+108	title	书名 · 字母或标点	U+F006C	002-print	535	0.99757	2	2	1	168	250	8335	1898	OAPPCD+AddeItalic	0x68	U+0068	h	ss19=1	
+109	title	书名 · 字母或标点	U+F006D	002-print	436	0.99587	8	3	0	2	25	112	91	BJKLIC+AzzurroAzzurro	0x6F	U+006F	o	ss19=1	
+110	title	书名 · 字母或标点	U+F006E	002-print	524	0.99726	6	2	0	2	26	113	91	BJKLIC+AzzurroAzzurro	0x6E	U+006E	n	ss19=1	
+111	title	书名 · 字母或标点	U+F006F	002-print	370	0.99658	4	2	1	168	253	8338	1898	OAPPCD+AddeItalic	0x65	U+0065	e	ss19=1	
+112	title	书名 · 字母或标点	U+F0070	002-print	296	0.99791	7	2	0	2	29	115	91	BJKLIC+AzzurroAzzurro	0x69	U+0069	i	ss19=1	
+113	title	书名 · 字母或标点	U+F0071	002-print	360	0.99101	7	3	0	2	30	116	91	BJKLIC+AzzurroAzzurro	0x63	U+0063	c	ss19=1	
+114	title	书名 · 字母或标点	U+F0072	002-print	290	0.99624	5	3	0	2	31	117	91	BJKLIC+AzzurroAzzurro	0x73	U+0073	s	ss19=1	
+115	title	书名 · 字母或标点	U+F0073	002-print	788	0.99505	3	2	0	2	33	118	91	BJKLIC+AzzurroAzzurro	0x8D	U+201C	&	ss19=1	
+116	title	书名 · 字母或标点	U+F0074	002-print	640	0.99804	2	2	1	168	261	8343	1898	OAPPCD+AddeItalic	0x54	U+0054	T	ss19=1	
+117	title	书名 · 字母或标点	U+F0075	002-print	608	0.99849	11	2	0	2	43	120	91	BJKLIC+AzzurroAzzurro	0x41	U+0041	A	ss19=1	
+118	title	书名 · 字母或标点	U+F0076	002-print	398	0.99591	2	1	0	2	54	121	91	BJKLIC+AzzurroAzzurro	0x79	U+0079	y	ss19=1	
+119	title	书名 · 字母或标点	U+F0077	002-print	255	0.99660	2	1	0	2	55	122	91	BJKLIC+AzzurroAzzurro	0x2C	U+002C	,	ss19=1	
+120	title	书名 · 字母或标点	U+F0078	002-print	499	0.99594	2	2	0	2	59	123	91	BJKLIC+AzzurroAzzurro	0x64	U+0064	d	ss19=1	
+121	title	书名 · 字母或标点	U+F0079	002-print	304	0.99720	1	1	0	2	69	124	91	BJKLIC+AzzurroAzzurro	0x66	U+0066	f	ss19=1	
+124	body	正文 · 字母或标点	U+F007C	001-print	361	0.99735	33724	23	0	2	83	127	75	BJKKPK+AbileAbile	0x72	U+0072	r	ss15=1	
+126	body	正文 · 字母或标点	U+F007E	002-print	262	0.99877	26619	22	0	2	85	129	75	BJKKPK+AbileAbile	0x6C	U+006C	l	ss15=1	
+131	body	正文 · 字母或标点	U+F0083	001-print	417	0.99722	44856	23	0	2	92	134	75	BJKKPK+AbileAbile	0x61	U+0061	a	ss15=1	
+134	body	正文 · 字母或标点	U+F0086	001-print	415	0.99616	20231	23	0	2	95	137	75	BJKKPK+AbileAbile	0x63	U+0063	c	ss15=1	
+135	body	正文 · 字母或标点	U+F0087	001-print	272	0.99846	42192	23	0	2	97	138	75	BJKKPK+AbileAbile	0x69	U+0069	i	ss15=1	
+139	body	正文 · 连写	U+F008B	print-drawn	1076	0.98429	1098	24	0	2	105	142	83	BJKLJE+AiutoItalic	0x1D	U+02DB	Th	ss15=1	
+140	body	正文 · 字母或标点	U+F008C	001-print	292	0.99655	8636	23	0	2	118	143	75	BJKKPK+AbileAbile	0x66	U+0066	f	ss15=1	
+141	body	斜体 · 字母或标点	U+F008D	002-print	739	0.99634	60	15	0	2	120	144	65	BJKLGA+AbileItalic	0x4E	U+004E	N	ss16=1	
+142	body	斜体 · 字母或标点	U+F008E	002-print	552	0.99871	423	21	0	2	121	145	65	BJKLGA+AbileItalic	0x50	U+0050	P	ss16=1	
+143	body	斜体 · 字母或标点	U+F008F	002-print	634	0.99943	50	14	0	2	122	146	65	BJKLGA+AbileItalic	0x54	U+0054	T	ss16=1	
 144	add	§7.32 · 双向对照表	U+F0090	002-scope	243	1.00000	51	8	1	23	1111	3002	235	BFMJKC+AbileItalic	0x2F	U+002F			23-005
-145	body	正文、数字及标点由正文样式处理			761		158	18	0	2	124	148	65	BJKLGA+AbileItalic	0x48	U+0048			
+145	body	斜体 · 字母或标点	U+F0091	002-print	761	0.99885	158	18	0	2	124	148	65	BJKLGA+AbileItalic	0x48	U+0048	H	ss16=1	
 146	add	§7.32 · 双向对照表	U+F0092	002-scope	476	0.99730	1107	23	1	23	1340	3006	235	BFMJKC+AbileItalic	0x68	U+0068	h	ss04=1	23-027
-148	body	正文标点或 & 形，按原页核对			619		385	19	0	2	129	152	75	BJKKPK+AbileAbile	0x8D	U+201C			
-157	body	正文、数字及标点由正文样式处理			465		384	18	0	2	177	161	75	BJKKPK+AbileAbile	0x37	U+0037			
+148	body	正文 · 字母或标点	U+F0094	001-print	619	0.99672	385	19	0	2	129	152	75	BJKKPK+AbileAbile	0x8D	U+201C	&	ss15=1	
+157	body	正文 · 字母或标点	U+F009D	002-print	465	0.99712	384	18	0	2	177	161	75	BJKKPK+AbileAbile	0x37	U+0037	7	ss15=1	
 160	add	§7.39 · 连写反例	U+FB01	scope-composed	537	0.98874	856	22	0	2	210	164	75	BJKKPK+AbileAbile	0x93	U+FB01			
 162	add	§7.39 · 连写反例	U+FB00	scope-composed	556	0.98278	682	22	0	2	229	166	75	BJKKPK+AbileAbile	0x82	U+2021			
-167	body	正文、数字及标点由正文样式处理			660		93	17	0	2	383	171	75	BJKKPK+AbileAbile	0x52	U+0052			
-170	body	正文、数字及标点由正文样式处理			691		78	14	0	2	488	174	75	BJKKPK+AbileAbile	0x56	U+0056			
-172	body	正文、数字及标点由正文样式处理			711		220	22	0	2	505	176	75	BJKKPK+AbileAbile	0x43	U+0043			
-175	body	正文、数字及标点由正文样式处理			487		351	21	0	2	585	179	75	BJKKPK+AbileAbile	0x53	U+0053			
+167	body	正文 · 字母或标点	U+F00A7	002-print	660	0.99794	93	17	0	2	383	171	75	BJKKPK+AbileAbile	0x52	U+0052	R	ss15=1	
+170	body	正文 · 字母或标点	U+F00AA	001-print	691	0.99807	78	14	0	2	488	174	75	BJKKPK+AbileAbile	0x56	U+0056	V	ss15=1	
+172	body	正文 · 字母或标点	U+F00AC	002-print	711	0.99658	220	22	0	2	505	176	75	BJKKPK+AbileAbile	0x43	U+0043	C	ss15=1	
+175	body	正文 · 字母或标点	U+F00AF	001-print	487	0.99642	351	21	0	2	585	179	75	BJKKPK+AbileAbile	0x53	U+0053	S	ss15=1	
 177	add	§7.39 · 连写反例	U+FB03	scope-composed	805	0.98712	249	20	0	2	635	181	75	BJKKPK+AbileAbile	0x91	U+201A			
-178	body	正文、数字及标点由正文样式处理			341		312	19	0	2	641	182	65	BJKLGA+AbileItalic	0x49	U+0049			
-179	body	正文、数字及标点由正文样式处理			596		248	19	0	2	643	183	65	BJKLGA+AbileItalic	0x41	U+0041			
+178	body	斜体 · 字母或标点	U+F00B2	002-print	341	0.99812	312	19	0	2	641	182	65	BJKLGA+AbileItalic	0x49	U+0049	I	ss16=1	
+179	body	斜体 · 字母或标点	U+F00B3	002-print	596	0.99821	248	19	0	2	643	183	65	BJKLGA+AbileItalic	0x41	U+0041	A	ss16=1	
 184	add	IPA 缩写中的专用字样	U+F00B8	002-scope	340	0.99372	50	7	0	2	803	188	83	BJKLJE+AiutoItalic	0x6F	U+006F			
 185	add	IPA 缩写中的专用字样	U+F00B9	scope-drawn	445	0.96947	48	7	0	2	804	189	83	BJKLJE+AiutoItalic	0x86	U+0192			
-189	title	由标题、书名或强调样式处理			709		13	7	0	2	816	193	96	BJKLPJ+AlibiAlibi	0x43	U+0043			
-190	title	由标题、书名或强调样式处理			507		308	16	0	2	817	194	96	BJKLPJ+AlibiAlibi	0x6F	U+006F			
-191	title	由标题、书名或强调样式处理			518		238	16	0	2	818	195	96	BJKLPJ+AlibiAlibi	0x6E	U+006E			
-192	title	由标题、书名或强调样式处理			336		248	15	0	2	819	196	96	BJKLPJ+AlibiAlibi	0x74	U+0074			
-193	title	由标题、书名或强调样式处理			424		234	17	0	2	820	197	96	BJKLPJ+AlibiAlibi	0x65	U+0065			
-194	title	由标题、书名或强调样式处理			341		255	16	0	2	823	198	96	BJKLPJ+AlibiAlibi	0x73	U+0073			
-198	body	正文、数字及标点由正文样式处理			546		37	10	0	3	332	202	65	BJKLGA+AbileItalic	0x4C	U+004C			
+189	title	粗体 · 字母或标点	U+F00BD	002-print	709	0.99742	13	7	0	2	816	193	96	BJKLPJ+AlibiAlibi	0x43	U+0043	C	ss18=1	
+190	title	粗体 · 字母或标点	U+F00BE	002-print	507	0.99807	308	16	0	2	817	194	96	BJKLPJ+AlibiAlibi	0x6F	U+006F	o	ss18=1	
+191	title	粗体 · 字母或标点	U+F00BF	002-print	518	0.99845	238	16	0	2	818	195	96	BJKLPJ+AlibiAlibi	0x6E	U+006E	n	ss18=1	
+192	title	粗体 · 字母或标点	U+F00C0	002-print	336	0.99897	248	15	0	2	819	196	96	BJKLPJ+AlibiAlibi	0x74	U+0074	t	ss18=1	
+193	title	粗体 · 字母或标点	U+F00C1	001-print	424	0.99822	234	17	0	2	820	197	96	BJKLPJ+AlibiAlibi	0x65	U+0065	e	ss18=1	
+194	title	粗体 · 字母或标点	U+F00C2	002-print	341	0.99641	255	16	0	2	823	198	96	BJKLPJ+AlibiAlibi	0x73	U+0073	s	ss18=1	
+198	body	斜体 · 字母或标点	U+F00C6	002-print	546	0.99205	37	10	0	3	332	202	65	BJKLGA+AbileItalic	0x4C	U+004C	L	ss16=1	
 203	add	§7.32 · 双向对照表	U+F00CB	002-scope	321	0.99674	3042	22	1	23	1361	2617	235	BFMJKC+AbileItalic	0x69	U+0069	i	ss04=1	23-029
 204	add	§7.32 · 双向对照表	U+F00CC	002-scope	470	0.99798	1306	21	1	23	1566	2610	235	BFMJKC+AbileItalic	0x70	U+0070	p	ss04=1	23-053
 205	add	§7.32 · 双向对照表	U+F00CD	002-scope	466	0.99060	3947	22	1	23	1072	2614	235	BFMJKC+AbileItalic	0x61	U+0061	a	ss04=1	23-001
 207	add	IPA 缩写中的专用字样	U+F00CF	scope-drawn	471	0.97349	3	3	0	3	637	211	83	BJKLJE+AiutoItalic	0x82	U+2021			
-208	body	正文、数字及标点由正文样式处理			798		121	21	0	3	682	212	75	BJKKPK+AbileAbile	0x4E	U+004E			
+208	body	正文 · 字母或标点	U+F00D0	001-print	798	0.99814	121	21	0	3	682	212	75	BJKKPK+AbileAbile	0x4E	U+004E	N	ss15=1	
 209	add	§7.39 · 连写反例	U+FB02	scope-composed	537	0.98973	133	18	0	3	790	213	75	BJKKPK+AbileAbile	0x94	U+FB02			
-210	body	正文、数字及标点由正文样式处理			568		165	16	0	3	797	214	75	BJKKPK+AbileAbile	0x4C	U+004C			
+210	body	正文 · 字母或标点	U+F00D2	001-print	568	0.99887	165	16	0	3	797	214	75	BJKKPK+AbileAbile	0x4C	U+004C	L	ss15=1	
 211	add	§7.32 · 双向对照表	U+F00D3	002-scope	355	0.99400	1405	22	1	24	1688	2621	235	BFMJKC+AbileItalic	0x63	U+0063	c	ss04=1	24-061
 212	add	§7.32 · 双向对照表	U+F00D4	002-scope	526	0.99750	2746	22	1	23	1474	2613	235	BFMJKC+AbileItalic	0x6E	U+006E	n	ss04=1	23-042
 213	add	§7.32 · 双向对照表	U+F00D5	002-scope	318	0.99800	2889	22	1	23	1671	2608	235	BFMJKC+AbileItalic	0x74	U+0074	t	ss04=1	23-064
 214	add	§7.32 · 双向对照表	U+F00D6	002-scope	275	0.99518	2334	23	1	23	1614	2607	235	BFMJKC+AbileItalic	0x73	U+0073	s	ss04=1	23-058
-216	body	正文、数字及标点由正文样式处理			268		353	22	0	3	1338	220	75	BJKKPK+AbileAbile	0x6A	U+006A			
-217	title	由标题、书名或强调样式处理			594		1244	24	0	3	1439	221	70	BJKLEO+AlibiItalic	0x6E	U+006E			
-218	title	由标题、书名或强调样式处理			472		1196	30	0	3	1440	222	70	BJKLEO+AlibiItalic	0x61	U+0061			
-219	title	由标题、书名或强调样式处理			483		1399	26	0	3	1441	223	70	BJKLEO+AlibiItalic	0x74	U+0074			
-220	title	由标题、书名或强调样式处理			565		480	22	0	3	1442	224	70	BJKLEO+AlibiItalic	0x75	U+0075			
-221	title	由标题、书名或强调样式处理			501		753	23	0	3	1443	225	70	BJKLEO+AlibiItalic	0x72	U+0072			
-222	title	由标题、书名或强调样式处理			437		639	17	0	3	1445	226	70	BJKLEO+AlibiItalic	0x6C	U+006C			
-223	title	由标题、书名或强调样式处理			461		529	24	0	3	1447	228	70	BJKLEO+AlibiItalic	0x70	U+0070			
-224	title	由标题、书名或强调样式处理			625		341	22	0	3	1448	229	70	BJKLEO+AlibiItalic	0x68	U+0068			
-225	title	由标题、书名或强调样式处理			581		1273	24	0	3	1449	230	70	BJKLEO+AlibiItalic	0x6F	U+006F			
-226	title	由标题、书名或强调样式处理			463		1172	27	0	3	1451	231	70	BJKLEO+AlibiItalic	0x65	U+0065			
-227	title	由标题、书名或强调样式处理			516		879	29	0	3	1454	232	70	BJKLEO+AlibiItalic	0x63	U+0063			
-228	title	由标题、书名或强调样式处理			375		993	24	0	3	1455	233	70	BJKLEO+AlibiItalic	0x73	U+0073			
-229	body	正文、数字及标点由正文样式处理			512		631	22	0	4	568	234	75	BJKKPK+AbileAbile	0x71	U+0071			
-230	body	正文、数字及标点由正文样式处理			734		7	6	0	4	891	235	65	BJKLGA+AbileItalic	0x55	U+0055			
+216	body	正文 · 字母或标点	U+F00D8	001-print	268	0.99896	353	22	0	3	1338	220	75	BJKKPK+AbileAbile	0x6A	U+006A	j	ss15=1	
+217	title	小型大写 · 字母或标点	U+F00D9	001-print	594	0.99742	1244	24	0	3	1439	221	70	BJKLEO+AlibiItalic	0x6E	U+006E	N	ss17=1	
+218	title	小型大写 · 字母或标点	U+F00DA	001-print	472	0.99734	1196	30	0	3	1440	222	70	BJKLEO+AlibiItalic	0x61	U+0061	A	ss17=1	
+219	title	小型大写 · 字母或标点	U+F00DB	001-print	483	0.99858	1399	26	0	3	1441	223	70	BJKLEO+AlibiItalic	0x74	U+0074	T	ss17=1	
+220	title	小型大写 · 字母或标点	U+F00DC	001-print	565	0.99880	480	22	0	3	1442	224	70	BJKLEO+AlibiItalic	0x75	U+0075	U	ss17=1	
+221	title	小型大写 · 字母或标点	U+F00DD	002-print	501	0.99784	753	23	0	3	1443	225	70	BJKLEO+AlibiItalic	0x72	U+0072	R	ss17=1	
+222	title	小型大写 · 字母或标点	U+F00DE	001-print	437	0.99808	639	17	0	3	1445	226	70	BJKLEO+AlibiItalic	0x6C	U+006C	L	ss17=1	
+223	title	小型大写 · 字母或标点	U+F00DF	002-print	461	0.99782	529	24	0	3	1447	228	70	BJKLEO+AlibiItalic	0x70	U+0070	P	ss17=1	
+224	title	小型大写 · 字母或标点	U+F00E0	001-print	625	0.99843	341	22	0	3	1448	229	70	BJKLEO+AlibiItalic	0x68	U+0068	H	ss17=1	
+225	title	小型大写 · 字母或标点	U+F00E1	001-print	581	0.99705	1273	24	0	3	1449	230	70	BJKLEO+AlibiItalic	0x6F	U+006F	O	ss17=1	
+226	title	小型大写 · 字母或标点	U+F00E2	001-print	463	0.99851	1172	27	0	3	1451	231	70	BJKLEO+AlibiItalic	0x65	U+0065	E	ss17=1	
+227	title	小型大写 · 字母或标点	U+F00E3	002-print	516	0.99763	879	29	0	3	1454	232	70	BJKLEO+AlibiItalic	0x63	U+0063	C	ss17=1	
+228	title	小型大写 · 字母或标点	U+F00E4	001-print	375	0.99609	993	24	0	3	1455	233	70	BJKLEO+AlibiItalic	0x73	U+0073	S	ss17=1	
+229	body	正文 · 字母或标点	U+F00E5	001-print	512	0.99665	631	22	0	4	568	234	75	BJKKPK+AbileAbile	0x71	U+0071	q	ss15=1	
+230	body	斜体 · 字母或标点	U+F00E6	002-print	734	0.99762	7	6	0	4	891	235	65	BJKLGA+AbileItalic	0x55	U+0055	U	ss16=1	
 231	add	§7.32 · 双向对照表	U+F00E7	002-scope	258	0.99683	2455	22	1	23	1430	2615	235	BFMJKC+AbileItalic	0x6C	U+006C	l	ss04=1	23-036
 232	add	§7.32 · 双向对照表	U+F00E8	002-scope	389	0.99324	205	19	1	23	1785	2968	235	BFMJKC+AbileItalic	0x7A	U+007A	z	ss04=1	23-076
 233	add	§7.32 · 双向对照表	U+F00E9	002-scope	489	0.99649	554	22	1	23	1119	3034	235	BFMJKC+AbileItalic	0x62	U+0062	b	ss04=1	23-006
@@ -182,182 +182,182 @@
 235	add	§7.32 · 双向对照表	U+F00EB	002-scope	384	0.99484	562	22	1	24	1237	2944	235	BFMJKC+AbileItalic	0x79	U+0079	y	ss04=1	24-027
 236	add	§7.32 · 双向对照表	U+F00EC	002-scope	441	0.99496	119	20	1	24	1924	2624	235	BFMJKC+AbileItalic	0x78	U+0078	x	ss04=1	24-071
 237	add	§7.32 · 双向对照表	U+F00ED	002-scope	521	0.99649	1212	22	1	23	1711	2967	235	BFMJKC+AbileItalic	0x75	U+0075	u	ss04=1	23-068
-238	title	由标题、书名或强调样式处理			465		2	2	0	5	0	243	164	BMBLJG+AlibiAlibi	0x30	U+0030			
-239	title	由标题、书名或强调样式处理			270		16	16	0	5	1	244	164	BMBLJG+AlibiAlibi	0x2E	U+002E			
-240	title	由标题、书名或强调样式处理			548		2	2	0	5	2	245	164	BMBLJG+AlibiAlibi	0x46	U+0046			
-241	title	由标题、书名或强调样式处理			389		156	14	0	5	4	247	164	BMBLJG+AlibiAlibi	0x72	U+0072			
-242	title	由标题、书名或强调样式处理			719		20	8	0	5	6	249	164	BMBLJG+AlibiAlibi	0x77	U+0077			
-243	title	由标题、书名或强调样式处理			528		82	16	0	5	9	250	164	BMBLJG+AlibiAlibi	0x64	U+0064			
+238	title	粗体 · 字母或标点	U+F00EE	002-print	465	0.99786	2	2	0	5	0	243	164	BMBLJG+AlibiAlibi	0x30	U+0030	0	ss18=1	
+239	title	粗体 · 字母或标点	U+F00EF	002-print	270	0.99615	16	16	0	5	1	244	164	BMBLJG+AlibiAlibi	0x2E	U+002E	.	ss18=1	
+240	title	粗体 · 字母或标点	U+F00F0	002-print	548	0.99882	2	2	0	5	2	245	164	BMBLJG+AlibiAlibi	0x46	U+0046	F	ss18=1	
+241	title	粗体 · 字母或标点	U+F00F1	002-print	389	0.99816	156	14	0	5	4	247	164	BMBLJG+AlibiAlibi	0x72	U+0072	r	ss18=1	
+242	title	粗体 · 字母或标点	U+F00F2	002-print	719	0.99759	20	8	0	5	6	249	164	BMBLJG+AlibiAlibi	0x77	U+0077	w	ss18=1	
+243	title	粗体 · 字母或标点	U+F00F3	002-print	528	0.99826	82	16	0	5	9	250	164	BMBLJG+AlibiAlibi	0x64	U+0064	d	ss18=1	
 247	add	§7.32 · 双向对照表	U+F00F7	002-scope	274	0.99578	304	18	1	23	1269	2620	235	BFMJKC+AbileItalic	0x66	U+0066	f	ss04=1	23-021
 248	add	§7.32 · 双向对照表	U+F00F8	002-scope	765	0.99656	1020	21	1	23	1462	2625	235	BFMJKC+AbileItalic	0x6D	U+006D	m	ss04=1	23-040
-250	body	正文、数字及标点由正文样式处理			320		105	16	0	5	1462	316	128	BMBLPO+AbileItalic	0x5D	U+005D			
+250	body	斜体 · 字母或标点	U+F00FA	002-print	320	0.99147	105	16	0	5	1462	316	128	BMBLPO+AbileItalic	0x5D	U+005D	)	ss16=1	
 251	add	§7.32 · 双向对照表	U+F00FB	002-scope	273	0.98958	589	19	1	23	1098	2611	235	BFMJKC+AbileItalic	0x1E	U+02DA			23-004
 252	add	§7.32 · 双向对照表	U+F00FC	002-scope	470	0.99699	304	19	1	23	1424	2947	235	BFMJKC+AbileItalic	0x6B	U+006B	k	ss04=1	23-035
-253	body	正文、数字及标点由正文样式处理			566		30	10	0	5	1871	325	128	BMBLPO+AbileItalic	0x45	U+0045			
-254	title	由标题、书名或强调样式处理			328		1	1	0	5	1892	330	123	BMBMFC+AlibiItalic	0xD3	U+00D3			
-256	title	由标题、书名或强调样式处理			588		351	24	0	6	3232	361	123	BMBMFC+AlibiItalic	0x64	U+0064			
-257	title	由标题、书名或强调样式处理			690		187	18	0	12	2334	645	203	BDEOJP+AlibiItalic	0x6D	U+006D			
-260	body	正文标点或 & 形，按原页核对			335		93	15	0	6	1984	350	143	BMBLLI+AbileAbile	0x7B	U+007B			
-264	title	由标题、书名或强调样式处理			425		114	16	0	6	3225	356	123	BMBMFC+AlibiItalic	0x66	U+0066			
-265	title	由标题、书名或强调样式处理			723		46	8	0	6	3229	360	123	BMBMFC+AlibiItalic	0x77	U+0077			
-266	title	由标题、书名或强调样式处理			495		22	11	0	6	3234	363	123	BMBMFC+AlibiItalic	0x78	U+0078			
-284	body	正文、数字及标点由正文样式处理			232		60	14	0	7	1161	384	128	BMBLPO+AbileItalic	0x2E	U+002E			
+253	body	斜体 · 字母或标点	U+F00FD	002-print	566	0.99366	30	10	0	5	1871	325	128	BMBLPO+AbileItalic	0x45	U+0045	E	ss16=1	
+254	title	书名 · 原形码	U+F00FE	print-drawn	328	0.96129	1	1	0	5	1892	330	123	BMBMFC+AlibiItalic	0xD3	U+00D3	s		
+256	title	小型大写 · 字母或标点	U+F0100	002-print	588	0.99699	351	24	0	6	3232	361	123	BMBMFC+AlibiItalic	0x64	U+0064	D	ss17=1	
+257	title	小型大写 · 字母或标点	U+F0101	002-print	690	0.99759	187	18	0	12	2334	645	203	BDEOJP+AlibiItalic	0x6D	U+006D	M	ss17=1	
+260	body	正文 · 字母或标点	U+F0104	001-print	335	0.99975	93	15	0	6	1984	350	143	BMBLLI+AbileAbile	0x7B	U+007B	[	ss15=1	
+264	title	小型大写 · 字母或标点	U+F0108	001-print	425	0.99816	114	16	0	6	3225	356	123	BMBMFC+AlibiItalic	0x66	U+0066	F	ss17=1	
+265	title	小型大写 · 字母或标点	U+F0109	002-print	723	0.99719	46	8	0	6	3229	360	123	BMBMFC+AlibiItalic	0x77	U+0077	W	ss17=1	
+266	title	小型大写 · 字母或标点	U+F010A	001-print	495	0.99789	22	11	0	6	3234	363	123	BMBMFC+AlibiItalic	0x78	U+0078	X	ss17=1	
+284	body	斜体 · 字母或标点	U+F011C	002-print	232	0.99376	60	14	0	7	1161	384	128	BMBLPO+AbileItalic	0x2E	U+002E	.	ss16=1	
 286	add	§7.32 · 双向对照表	U+F011E	002-scope	447	0.99641	744	20	1	23	1779	2622	235	BFMJKC+AbileItalic	0x76	U+0076	v	ss04=1	23-075
-291	body	正文标点或 & 形，按原页核对			765		3	3	0	7	1550	397	128	BMBLPO+AbileItalic	0x24	U+0024			
-292	body	正文、数字及标点由正文样式处理			320		49	10	0	7	1561	399	128	BMBLPO+AbileItalic	0x5B	U+005B			
-293	body	正文或标题的连写，保留分写字母			1468		67	18	0	7	2230	402	138	BMBLMK+AiutoItalic	0x88	U+2039			
+291	body	斜体 · 字母或标点	U+F0123	002-print	765	0.99546	3	3	0	7	1550	397	128	BMBLPO+AbileItalic	0x24	U+0024	&	ss16=1	
+292	body	斜体 · 字母或标点	U+F0124	001-print	320	0.99557	49	10	0	7	1561	399	128	BMBLPO+AbileItalic	0x5B	U+005B	(	ss16=1	
+293	body	正文 · 连写	U+F0125	print-drawn	1468	0.97267	67	18	0	7	2230	402	138	BMBLMK+AiutoItalic	0x88	U+2039	Wh	ss15=1	
 294	add	§7.32 · 双向对照表	U+F0126	002-scope	190	0.99141	130	11	1	24	1920	2988	235	BFMJKC+AbileItalic	0x27	U+0027			24-071
-296	title	由标题、书名或强调样式处理			496		88	19	0	7	3322	409	123	BMBMFC+AlibiItalic	0x62	U+0062			
-297	title	由标题、书名或强调样式处理			524		35	11	0	7	3325	410	123	BMBMFC+AlibiItalic	0x6B	U+006B			
-298	body	正文、数字及标点由正文样式处理			874		47	15	0	8	1054	416	128	BMBLPO+AbileItalic	0x4D	U+004D			
-299	body	正文或标题的连写，保留分写字母			1209		27	13	0	8	1096	417	133	BMBLOM+AxyzAxyz	0xA9	U+00A9			
-300	body	正文、数字及标点由正文样式处理			878		9	5	0	8	1115	418	128	BMBLPO+AbileItalic	0x57	U+0057			
-301	body	正文、数字及标点由正文样式处理			465		3	2	0	8	1120	419	128	BMBLPO+AbileItalic	0x35	U+0035			
-302	body	正文、数字及标点由正文样式处理			465		4	3	0	8	1122	420	128	BMBLPO+AbileItalic	0x31	U+0031			
+296	title	小型大写 · 字母或标点	U+F0128	001-print	496	0.99691	88	19	0	7	3322	409	123	BMBMFC+AlibiItalic	0x62	U+0062	B	ss17=1	
+297	title	小型大写 · 字母或标点	U+F0129	001-print	524	0.99816	35	11	0	7	3325	410	123	BMBMFC+AlibiItalic	0x6B	U+006B	K	ss17=1	
+298	body	斜体 · 字母或标点	U+F012A	002-print	874	0.99826	47	15	0	8	1054	416	128	BMBLPO+AbileItalic	0x4D	U+004D	M	ss16=1	
+299	body	正文 · 连写	U+F012B	print-drawn	1209	0.95741	27	13	0	8	1096	417	133	BMBLOM+AxyzAxyz	0xA9	U+00A9	Wi	ss15=1	
+300	body	斜体 · 字母或标点	U+F012C	002-print	878	0.99774	9	5	0	8	1115	418	128	BMBLPO+AbileItalic	0x57	U+0057	W	ss16=1	
+301	body	斜体 · 字母或标点	U+F012D	002-print	465	0.99682	3	2	0	8	1120	419	128	BMBLPO+AbileItalic	0x35	U+0035	5	ss16=1	
+302	body	斜体 · 字母或标点	U+F012E	001-print	465	0.99742	4	3	0	8	1122	420	128	BMBLPO+AbileItalic	0x31	U+0031	1	ss16=1	
 304	add	斜体小写字母	U+F0130	002-scope	488	0.99618	65	17	0	8	1165	422	128	BMBLPO+AbileItalic	0x71	U+0071	q	ss04=1	
 305	add	§7.32 · 双向对照表	U+F0131	002-scope	272	0.99605	42	12	1	23	1414	3031	235	BFMJKC+AbileItalic	0x6A	U+006A	j	ss04=1	23-034
 306	add	§7.32 · 双向对照表	U+F0132	002-scope	521	0.99527	5	4	1	24	1505	3542	235	BFMJKC+AbileItalic	0xFA	U+00FA			24-048
-307	body	正文、数字及标点由正文样式处理			471		77	14	0	8	1321	427	128	BMBLPO+AbileItalic	0x53	U+0053			
-316	title	由标题、书名或强调样式处理			525		28	8	0	8	1559	436	164	BMBLJG+AlibiAlibi	0x62	U+0062			
-317	title	由标题、书名或强调样式处理			273		125	14	0	8	1561	437	164	BMBLJG+AlibiAlibi	0x6C	U+006C			
-318	title	由标题、书名或强调样式处理			487		1	1	0	8	1569	438	151	BMBOJM+AzzurroAzzurro	0x62	U+0062			
-320	body	正文或标题的连写，保留分写字母			714		34	11	0	8	2892	451	151	BMBOJM+AzzurroAzzurro	0x01	U+2248			
+307	body	斜体 · 字母或标点	U+F0133	002-print	471	0.99675	77	14	0	8	1321	427	128	BMBLPO+AbileItalic	0x53	U+0053	S	ss16=1	
+316	title	粗体 · 字母或标点	U+F013C	002-print	525	0.99883	28	8	0	8	1559	436	164	BMBLJG+AlibiAlibi	0x62	U+0062	b	ss18=1	
+317	title	粗体 · 字母或标点	U+F013D	002-print	273	0.99957	125	14	0	8	1561	437	164	BMBLJG+AlibiAlibi	0x6C	U+006C	l	ss18=1	
+318	title	书名 · 字母或标点	U+F013E	002-print	487	0.99805	1	1	0	8	1569	438	151	BMBOJM+AzzurroAzzurro	0x62	U+0062	b	ss19=1	
+320	body	正文 · 连写	U+F0140	print-drawn	714	0.97256	34	11	0	8	2892	451	151	BMBOJM+AzzurroAzzurro	0x01	U+2248	Fi	ss15=1	
 321	add	重音或分音符字母	U+00ED	001-scope	272	0.99788	3	1	0	8	2952	453	143	BMBLLI+AbileAbile	0xEC	U+00EC			
-322	title	由标题、书名或强调样式处理			704		7	4	0	8	3029	456	113	BMBOMP+AzzurroItalic	0x01	U+222B			
+322	title	正文 · 连写	U+F0142	print-drawn	704	0.97565	7	4	0	8	3029	456	113	BMBOMP+AzzurroItalic	0x01	U+222B	Fl	ss20=1	
 323	add	重音或分音符字母	U+00E9	001-scope	411	0.99670	1	1	0	8	3032	457	143	BMBLLI+AbileAbile	0xE9	U+00E9			
-324	body	正文或标题的连写，保留分写字母			909		11	6	0	8	3110	459	133	BMBLOM+AxyzAxyz	0x63	U+0063			
-325	body	正文、数字及标点由正文样式处理			360		66	13	0	9	109	461	143	BMBLLI+AbileAbile	0x4A	U+004A			
+324	body	正文 · 连写	U+F0144	print-drawn	909	0.93903	11	6	0	8	3110	459	133	BMBLOM+AxyzAxyz	0x63	U+0063	Vi	ss15=1	
+325	body	正文 · 字母或标点	U+F0145	002-print	360	0.99922	66	13	0	9	109	461	143	BMBLLI+AbileAbile	0x4A	U+004A	J	ss15=1	
 326	add	重音或分音符字母	U+00E8	001-scope	411	0.99670	1	1	0	9	372	463	143	BMBLLI+AbileAbile	0xE8	U+00E8			
 328	add	百分号位置	U+F0148	001-scope	750	0.99343	6	5	0	9	731	465	108	BMBPFG+AgensAgens	0x25	U+0025			
-329	body	正文、数字及标点由正文样式处理			336		63	9	0	9	1013	466	128	BMBLPO+AbileItalic	0x28	U+0028			
-330	body	正文、数字及标点由正文样式处理			739		37	14	0	9	1228	468	128	BMBLPO+AbileItalic	0x44	U+0044			
+329	body	斜体 · 原形码	U+F0149	002-print	336	0.99630	63	9	0	9	1013	466	128	BMBLPO+AbileItalic	0x28	U+0028	(		
+330	body	斜体 · 字母或标点	U+F014A	002-print	739	0.99800	37	14	0	9	1228	468	128	BMBLPO+AbileItalic	0x44	U+0044	D	ss16=1	
 332	add	§7.32 · 双向对照表	U+F014C	002-scope	466	0.99582	35	8	1	24	969	3510	235	BFMJKC+AbileItalic	0xE0	U+00E0			24-012
-334	body	正文或标题的连写，保留分写字母			1008		17	9	0	9	2289	472	138	BMBLMK+AiutoItalic	0x81	U+2020			
+334	body	斜体 · 连写	U+F014E	002-print	1008	0.99791	17	9	0	9	2289	472	138	BMBLMK+AiutoItalic	0x81	U+2020	Th	ss16=1	
 336	add	作者署名的连写	U+F0150	001-scope	1644	0.99447	3	3	0	10	2094	480	108	BMBPFG+AgensAgens	0x1C	U+02DD			
 337	add	§7.32 · 双向对照表	U+F0151	002-scope	262	0.99531	5	4	1	24	2350	3640	235	BFMJKC+AbileItalic	0x3A	U+003A			24-098
-338	title	由标题、书名或强调样式处理			465		9	8	0	11	0	482	285	BDENDJ+AlibiAlibi	0x31	U+0031			
-339	title	由标题、书名或强调样式处理			603		18	9	0	11	2	484	285	BDENDJ+AlibiAlibi	0x50	U+0050			
-340	title	由标题、书名或强调样式处理			535		62	15	0	11	6	488	285	BDENDJ+AlibiAlibi	0x75	U+0075			
+338	title	粗体 · 字母或标点	U+F0152	002-print	465	0.99830	9	8	0	11	0	482	285	BDENDJ+AlibiAlibi	0x31	U+0031	1	ss18=1	
+339	title	粗体 · 字母或标点	U+F0153	002-print	603	0.99753	18	9	0	11	2	484	285	BDENDJ+AlibiAlibi	0x50	U+0050	P	ss18=1	
+340	title	粗体 · 字母或标点	U+F0154	002-print	535	0.99876	62	15	0	11	6	488	285	BDENDJ+AlibiAlibi	0x75	U+0075	u	ss18=1	
 348	add	field 中与右侧字母配合的 f	U+F015C	scope-drawn	274	0.96834	1	1	0	11	1717	577	218	BDENKA+AiutoItalic	0xE1	U+00E1			
 349	add	例词中的短竖笔字形	U+F015D	001-scope	272	0.99766	2	2	0	11	1718	578	264	BDENOF+AgensAgens	0xA4	U+00A4			
-354	body	正文、数字及标点由正文样式处理			320		10	4	0	11	2687	603	223	BDENHO+AbileItalic	0x7B	U+007B			
-355	body	正文、数字及标点由正文样式处理			320		9	3	0	11	2689	604	223	BDENHO+AbileItalic	0x7D	U+007D			
-357	title	由标题、书名或强调样式处理			697		11	7	0	12	0	606	285	BDENDJ+AlibiAlibi	0x54	U+0054			
-358	title	由标题、书名或强调样式处理			435		206	15	0	12	2	607	285	BDENDJ+AlibiAlibi	0x61	U+0061			
-359	title	由标题、书名或强调样式处理			415		152	14	0	12	5	610	285	BDENDJ+AlibiAlibi	0x63	U+0063			
-360	title	由标题、书名或强调样式处理			283		261	14	0	12	7	611	285	BDENDJ+AlibiAlibi	0x69	U+0069			
-361	title	由标题、书名或强调样式处理			531		75	13	0	12	8	612	285	BDENDJ+AlibiAlibi	0x70	U+0070			
-362	body	正文、数字及标点由正文样式处理			262		58	15	0	12	206	617	223	BDENHO+AbileItalic	0x18	U+02D8			
-363	title	由标题、书名或强调样式处理			544		195	16	0	12	432	625	203	BDEOJP+AlibiItalic	0x67	U+0067			
+354	body	斜体 · 字母或标点	U+F0162	001-print	320	0.99989	10	4	0	11	2687	603	223	BDENHO+AbileItalic	0x7B	U+007B	[	ss16=1	
+355	body	斜体 · 字母或标点	U+F0163	002-print	320	0.99941	9	3	0	11	2689	604	223	BDENHO+AbileItalic	0x7D	U+007D	]	ss16=1	
+357	title	粗体 · 字母或标点	U+F0165	002-print	697	0.99781	11	7	0	12	0	606	285	BDENDJ+AlibiAlibi	0x54	U+0054	T	ss18=1	
+358	title	粗体 · 字母或标点	U+F0166	002-print	435	0.99843	206	15	0	12	2	607	285	BDENDJ+AlibiAlibi	0x61	U+0061	a	ss18=1	
+359	title	粗体 · 字母或标点	U+F0167	002-print	415	0.99791	152	14	0	12	5	610	285	BDENDJ+AlibiAlibi	0x63	U+0063	c	ss18=1	
+360	title	粗体 · 字母或标点	U+F0168	002-print	283	0.99885	261	14	0	12	7	611	285	BDENDJ+AlibiAlibi	0x69	U+0069	i	ss18=1	
+361	title	粗体 · 字母或标点	U+F0169	002-print	531	0.99787	75	13	0	12	8	612	285	BDENDJ+AlibiAlibi	0x70	U+0070	p	ss18=1	
+362	body	斜体 · 原形码	U+F016A	001-print	262	0.99788	58	15	0	12	206	617	223	BDENHO+AbileItalic	0x18	U+02D8	.		
+363	title	小型大写 · 字母或标点	U+F016B	002-print	544	0.99759	195	16	0	12	432	625	203	BDEOJP+AlibiItalic	0x67	U+0067	G	ss17=1	
 365	add	重音或分音符字母	U+00E1	001-scope	417	0.99517	4	2	0	12	1122	632	228	BDENFL+AbileAbile	0xE1	U+00E1			
-389	body	正文或标题的连写，保留分写字母			528		48	14	0	14	1647	702	223	BDENHO+AbileItalic	0x93	U+FB01			
-391	history	字体比较中的同一组例字			500		6	2	0	14	2904	708	351	BDFALI+ManojManoj	0x6F	U+006F			
-392	history	字体比较中的同一组例字			465		5	2	0	14	2907	709	346	BDFAMK+CarolCarol	0x6F	U+006F			
-393	history	字体比较中的同一组例字			371		6	2	0	14	2910	710	341	BDFANM+ColtoColto	0x6F	U+006F			
-394	history	字体比较中的同一组例字			444		6	2	0	14	2913	711	336	BDFAON+FridaFrida	0x6F	U+006F			
+389	body	斜体 · 连写	U+F0185	002-print	528	0.99716	48	14	0	14	1647	702	223	BDENHO+AbileItalic	0x93	U+FB01	fi	ss16=1	
+391	history	Manoj · 字母或标点	U+F0187	print-drawn	500	0.97597	6	2	0	14	2904	708	351	BDFALI+ManojManoj	0x6F	U+006F	o	ss11=1	
+392	history	Carol · 字母或标点	U+F0188	print-drawn	465	0.97682	5	2	0	14	2907	709	346	BDFAMK+CarolCarol	0x6F	U+006F	o	ss12=1	
+393	history	Colto · 字母或标点	U+F0189	print-drawn	371	0.97099	6	2	0	14	2910	710	341	BDFANM+ColtoColto	0x6F	U+006F	o	ss13=1	
+394	history	Frida · 字母或标点	U+F018A	print-drawn	444	0.98117	6	2	0	14	2913	711	336	BDFAON+FridaFrida	0x6F	U+006F	o	ss14=1	
 407	add	§7.32 · 双向对照表	U+F0197	scope-composed	521	0.99701	5	4	1	24	1487	3016	103	BFNDML+AdhocItalic	0x75	U+0075			24-047
 411	add	§7.32 · 双向对照表	U+F019B	001-scope	426	0.99599	11	3	1	23	1508	3126	103	BFNDML+AdhocItalic	0x24	U+0024			23-046
-415	body	正文或标题的连写，保留分写字母			1128		9	5	0	16	2581	750	203	BDEOJP+AlibiItalic	0x1D	U+02DB			
-416	title	由标题、书名或强调样式处理			316		28	11	0	16	2594	752	285	BDENDJ+AlibiAlibi	0x66	U+0066			
-417	title	由标题、书名或强调样式处理			755		1	1	0	16	2596	753	319	BDFCKC+AzzurroItalic	0x4E	U+004E			
-418	title	由标题、书名或强调样式处理			602		9	3	0	16	2597	754	319	BDFCKC+AzzurroItalic	0x50	U+0050			
-419	title	由标题、书名或强调样式处理			660		1	1	0	16	2598	755	319	BDFCKC+AzzurroItalic	0x54	U+0054			
-420	title	由标题、书名或强调样式处理			272		1	1	0	16	2599	756	319	BDFCKC+AzzurroItalic	0x2F	U+002F			
-421	title	由标题、书名或强调样式处理			799		2	1	0	16	2600	757	319	BDFCKC+AzzurroItalic	0x48	U+0048			
-422	title	由标题、书名或强调样式处理			549		1	1	0	16	2602	758	319	BDFCKC+AzzurroItalic	0x68	U+0068			
-424	title	由标题、书名或强调样式处理			849		23	8	0	16	2604	760	285	BDENDJ+AlibiAlibi	0x8D	U+201C			
-425	title	由标题、书名或强调样式处理			383		1	1	0	16	2611	761	319	BDFCKC+AzzurroItalic	0x72	U+0072			
-427	body	正文、数字及标点由正文样式处理			562		41	10	0	17	1832	768	223	BDENHO+AbileItalic	0x85	U+2013			
-428	body	正文、数字及标点由正文样式处理			622		225	12	0	17	2284	769	223	BDENHO+AbileItalic	0x56	U+0056			
-429	body	正文、数字及标点由正文样式处理			646		284	16	0	17	2296	770	223	BDENHO+AbileItalic	0x43	U+0043			
-430	body	正文、数字及标点由正文样式处理			730		36	8	0	18	1076	773	223	BDENHO+AbileItalic	0x4F	U+004F			
-431	body	正文、数字及标点由正文样式处理			465		2	2	0	18	2922	778	223	BDENHO+AbileItalic	0x32	U+0032			
-432	body	正文或标题的连写，保留分写字母			783		7	3	0	19	245	780	223	BDENHO+AbileItalic	0x91	U+201A			
-433	body	正文标点或 & 形，按原页核对			384		6	4	0	19	2733	783	208	BDEOBJ+AxyzAxyz	0xE8	U+00E8			
-434	body	正文标点或 & 形，按原页核对			364		6	4	0	19	2738	784	208	BDEOBJ+AxyzAxyz	0xB6	U+00B6			
-435	body	正文或标题的连写，保留分写字母			529		18	7	0	20	1385	785	223	BDENHO+AbileItalic	0x82	U+2021			
-450	title	由标题、书名或强调样式处理			807		7	4	0	22	2351	803	285	BDENDJ+AlibiAlibi	0x4F	U+004F			
-451	title	由标题、书名或强调样式处理			469		40	10	0	22	2356	805	285	BDENDJ+AlibiAlibi	0x76	U+0076			
-452	title	由标题、书名或强调样式处理			522		58	12	0	22	2368	806	285	BDENDJ+AlibiAlibi	0x68	U+0068			
-453	title	由标题、书名或强调样式处理			813		53	11	0	22	2379	807	285	BDENDJ+AlibiAlibi	0x6D	U+006D			
-454	title	由标题、书名或强调样式处理			479		35	12	0	22	2385	808	285	BDENDJ+AlibiAlibi	0x67	U+0067			
-455	title	由标题、书名或强调样式处理			491		34	11	0	22	2386	809	285	BDENDJ+AlibiAlibi	0x79	U+0079			
+415	body	粗体 · 连写	U+F019F	print-drawn	1128	0.98992	9	5	0	16	2581	750	203	BDEOJP+AlibiItalic	0x1D	U+02DB	Th	ss18=1	
+416	title	粗体 · 字母或标点	U+F01A0	002-print	316	0.99893	28	11	0	16	2594	752	285	BDENDJ+AlibiAlibi	0x66	U+0066	f	ss18=1	
+417	title	标题 · 字母或标点	U+F01A1	002-print	755	0.97131	1	1	0	16	2596	753	319	BDFCKC+AzzurroItalic	0x4E	U+004E	N	ss20=1	
+418	title	标题 · 字母或标点	U+F01A2	002-print	602	0.97866	9	3	0	16	2597	754	319	BDFCKC+AzzurroItalic	0x50	U+0050	P	ss20=1	
+419	title	标题 · 字母或标点	U+F01A3	002-print	660	0.97564	1	1	0	16	2598	755	319	BDFCKC+AzzurroItalic	0x54	U+0054	T	ss20=1	
+420	title	标题 · 字母或标点	U+F01A4	002-print	272	0.97590	1	1	0	16	2599	756	319	BDFCKC+AzzurroItalic	0x2F	U+002F	/	ss20=1	
+421	title	标题 · 字母或标点	U+F01A5	002-print	799	0.98088	2	1	0	16	2600	757	319	BDFCKC+AzzurroItalic	0x48	U+0048	H	ss20=1	
+422	title	标题 · 字母或标点	U+F01A6	002-print	549	0.97070	1	1	0	16	2602	758	319	BDFCKC+AzzurroItalic	0x68	U+0068	h	ss20=1	
+424	title	粗体 · 字母或标点	U+F01A8	002-print	849	0.99619	23	8	0	16	2604	760	285	BDENDJ+AlibiAlibi	0x8D	U+201C	&	ss18=1	
+425	title	标题 · 字母或标点	U+F01A9	002-print	383	0.97910	1	1	0	16	2611	761	319	BDFCKC+AzzurroItalic	0x72	U+0072	r	ss20=1	
+427	body	斜体 · 字母或标点	U+F01AB	002-print	562	1.00000	41	10	0	17	1832	768	223	BDENHO+AbileItalic	0x85	U+2013	–	ss16=1	
+428	body	斜体 · 字母或标点	U+F01AC	002-print	622	0.99876	225	12	0	17	2284	769	223	BDENHO+AbileItalic	0x56	U+0056	V	ss16=1	
+429	body	斜体 · 字母或标点	U+F01AD	002-print	646	0.99627	284	16	0	17	2296	770	223	BDENHO+AbileItalic	0x43	U+0043	C	ss16=1	
+430	body	斜体 · 字母或标点	U+F01AE	002-print	730	0.99147	36	8	0	18	1076	773	223	BDENHO+AbileItalic	0x4F	U+004F	O	ss16=1	
+431	body	斜体 · 字母或标点	U+F01AF	001-print	465	0.99044	2	2	0	18	2922	778	223	BDENHO+AbileItalic	0x32	U+0032	2	ss16=1	
+432	body	斜体 · 连写	U+F01B0	002-print	783	0.99657	7	3	0	19	245	780	223	BDENHO+AbileItalic	0x91	U+201A	ffi	ss16=1	
+433	body	正文 · 字母或标点	U+F01B1	002-print	384	0.99473	6	4	0	19	2733	783	208	BDEOBJ+AxyzAxyz	0xE8	U+00E8	‹	ss15=1	
+434	body	正文 · 字母或标点	U+F01B2	002-print	364	0.99570	6	4	0	19	2738	784	208	BDEOBJ+AxyzAxyz	0xB6	U+00B6	›	ss15=1	
+435	body	斜体 · 连写	U+F01B3	002-print	529	0.99614	18	7	0	20	1385	785	223	BDENHO+AbileItalic	0x82	U+2021	ff	ss16=1	
+450	title	粗体 · 字母或标点	U+F01C2	002-print	807	0.99699	7	4	0	22	2351	803	285	BDENDJ+AlibiAlibi	0x4F	U+004F	O	ss18=1	
+451	title	粗体 · 字母或标点	U+F01C3	002-print	469	0.99663	40	10	0	22	2356	805	285	BDENDJ+AlibiAlibi	0x76	U+0076	v	ss18=1	
+452	title	粗体 · 字母或标点	U+F01C4	002-print	522	0.99960	58	12	0	22	2368	806	285	BDENDJ+AlibiAlibi	0x68	U+0068	h	ss18=1	
+453	title	粗体 · 字母或标点	U+F01C5	002-print	813	0.99835	53	11	0	22	2379	807	285	BDENDJ+AlibiAlibi	0x6D	U+006D	m	ss18=1	
+454	title	粗体 · 字母或标点	U+F01C6	002-print	479	0.99726	35	12	0	22	2385	808	285	BDENDJ+AlibiAlibi	0x67	U+0067	g	ss18=1	
+455	title	粗体 · 字母或标点	U+F01C7	002-print	491	0.99796	34	11	0	22	2386	809	285	BDENDJ+AlibiAlibi	0x79	U+0079	y	ss18=1	
 457	add	重音或分音符字母	U+00EF	001-scope	272	0.99631	1	1	0	23	1141	811	228	BDENFL+AbileAbile	0xEF	U+00EF			
-462	language	希腊文例词和附标			376		14	4	0	24	693	816	259	BDFILF+DianaItalic	0x6E	U+006E			
-463	language	希腊文例词和附标			462		5	5	0	24	694	817	259	BDFILF+DianaItalic	0xD2	U+00D2			
-464	language	希腊文例词和附标			456		8	3	0	24	695	818	259	BDFILF+DianaItalic	0x6D	U+006D			
-465	language	希腊文例词和附标			462		19	3	0	24	696	819	259	BDFILF+DianaItalic	0x6F	U+006F			
-466	language	希腊文例词和附标			372		14	5	0	24	697	820	259	BDFILF+DianaItalic	0x77	U+0077			
+462	language	希腊文 · 字母或标点	U+03BD	print-drawn	376	0.97969	14	4	0	24	693	816	259	BDFILF+DianaItalic	0x6E	U+006E	ν		
+463	language	希腊文 · 字母或标点	U+03CC	print-composed	462	0.97972	5	5	0	24	694	817	259	BDFILF+DianaItalic	0xD2	U+00D2	ό		
+464	language	希腊文 · 字母或标点	U+F01D0	print-drawn	456	0.96932	8	3	0	24	695	818	259	BDFILF+DianaItalic	0x6D	U+006D	μ	ss09=1	
+465	language	希腊文 · 字母或标点	U+03BF	print-drawn	462	0.97755	19	3	0	24	696	819	259	BDFILF+DianaItalic	0x6F	U+006F	ο		
+466	language	希腊文 · 字母或标点	U+03C2	print-drawn	372	0.96997	14	5	0	24	697	820	259	BDFILF+DianaItalic	0x77	U+0077	ς		
 467	add	§7.32 · 双向对照表	U+F01D3	002-scope	426	0.99686	17	6	1	24	1517	3024	235	BFMJKC+AbileItalic	0xF3	U+00F3			24-049
-468	language	希腊文例词和附标			444		8	4	0	24	724	822	259	BDFILF+DianaItalic	0x6B	U+006B			
-469	language	希腊文例词和附标			484		18	4	0	24	725	823	259	BDFILF+DianaItalic	0x61	U+0061			
-470	language	希腊文例词和附标			645		1	1	0	24	727	824	259	BDFILF+DianaItalic	0x01	U+2248			
+468	language	希腊文 · 字母或标点	U+03BA	print-drawn	444	0.96776	8	4	0	24	724	822	259	BDFILF+DianaItalic	0x6B	U+006B	κ		
+469	language	希腊文 · 字母或标点	U+F01D5	print-drawn	484	0.97065	18	4	0	24	725	823	259	BDFILF+DianaItalic	0x61	U+0061	α	ss09=1	
+470	language	希腊文 · 字母或标点	U+03CE	print-composed	645	0.97024	1	1	0	24	727	824	259	BDFILF+DianaItalic	0x01	U+2248	ώ		
 471	add	§7.32 · 双向对照表	U+F01D7	002-scope	426	0.99760	5	4	1	24	1533	3544	235	BFMJKC+AbileItalic	0xF4	U+00F4			24-050
-472	language	希腊文例词和附标			414		6	4	0	24	764	826	259	BDFILF+DianaItalic	0x64	U+0064			
-473	language	希腊文例词和附标			423		1	1	0	24	765	827	259	BDFILF+DianaItalic	0x02	U+221E			
-474	language	希腊文例词和附标			423		11	3	0	24	766	828	259	BDFILF+DianaItalic	0x6C	U+006C			
+472	language	希腊文 · 字母或标点	U+F01D8	print-drawn	414	0.96736	6	4	0	24	764	826	259	BDFILF+DianaItalic	0x64	U+0064	δ	ss09=1	
+473	language	希腊文 · 字母或标点	U+1FC6	print-composed	423	0.94261	1	1	0	24	765	827	259	BDFILF+DianaItalic	0x02	U+221E	ῆ		
+474	language	希腊文 · 字母或标点	U+F01DA	print-drawn	423	0.97922	11	3	0	24	766	828	259	BDFILF+DianaItalic	0x6C	U+006C	λ	ss09=1	
 475	add	§7.32 · 双向对照表	U+F01DB	002-scope	363	0.99670	5	5	1	24	808	3499	235	BFMJKC+AbileItalic	0xEA	U+00EA			24-004
-482	body	正文、数字及标点由正文样式处理			372		18	9	0	24	2960	837	223	BDENHO+AbileItalic	0xF7	U+00F7			
+482	body	斜体 · 字母或标点	U+F01E2	002-print	372	0.99433	18	9	0	24	2960	837	223	BDENHO+AbileItalic	0xF7	U+00F7	;	ss16=1	
 483	add	例词之间的缩写	U+F01E3	001-scope	813	0.99479	28	10	0	25	704	841	218	BDENKA+AiutoItalic	0x84	U+2014			
-484	body	正文或标题的连写，保留分写字母			513		23	9	0	25	733	842	223	BDENHO+AbileItalic	0x94	U+FB02			
+484	body	斜体 · 连写	U+F01E4	002-print	513	0.99634	23	9	0	25	733	842	223	BDENHO+AbileItalic	0x94	U+FB02	fl	ss16=1	
 485	add	§7.32 · 双向对照表	U+F01E5	002-scope	292	0.99566	3	2	1	23	1389	3446	105	BFNEHE+AgensItalic	0x69	U+0069			23-032
 486	add	§7.32 · 双向对照表	U+F01E6	002-scope	521	0.99648	3	2	1	23	1739	3478	105	BFNEHE+AgensItalic	0x75	U+0075			23-071
 487	add	§7.32 · 双向对照表	U+F01E7	scope-composed	292	0.99748	6	3	1	24	787	3498	103	BFNDML+AdhocItalic	0xA4	U+00A4			24-002
 488	add	§7.32 · 双向对照表	U+F01E8	scope-composed	521	0.99656	5	3	1	24	1507	3543	103	BFNDML+AdhocItalic	0xA8	U+00A8			24-048
 489	add	§7.32 · 双向对照表	U+F01E9	002-scope	363	0.99484	27	10	1	24	797	3010	235	BFMJKC+AbileItalic	0xE9	U+00E9			24-003
-497	title	由标题、书名或强调样式处理			465		5	4	0	27	0	855	483	BLFGNH+AlibiAlibi	0x32	U+0032			
-498	title	由标题、书名或强调样式处理			799		6	4	0	27	2	857	483	BLFGNH+AlibiAlibi	0x44	U+0044			
-499	title	由标题、书名或强调样式处理			453		64	11	0	28	601	977	458	BLFHID+AlibiItalic	0x79	U+0079			
-500	title	由标题、书名或强调样式处理			486		6	4	0	28	2052	993	458	BLFHID+AlibiItalic	0x7A	U+007A			
-501	history	字体比较中的同一组例字			278		2	1	0	30	2334	1015	555	BLGCGG+ManojManoj	0x66	U+0066			
-502	history	字体比较中的同一组例字			559		3	1	0	30	2335	1016	550	BLGCII+CarolCarol	0x61	U+0061			
-503	history	字体比较中的同一组例字			278		4	1	0	30	2336	1017	545	BLGCJK+FridaFrida	0x6C	U+006C			
-504	history	字体比较中的同一组例字			296		4	1	0	30	2337	1018	540	BLGCKM+ColtoColto	0x6C	U+006C			
-505	history	字体比较中的同一组例字			371		2	1	0	30	2340	1019	540	BLGCKM+ColtoColto	0x64	U+0064			
-506	history	字体比较中的同一组例字			406		2	1	0	30	2342	1021	550	BLGCII+CarolCarol	0x67	U+0067			
-507	history	字体比较中的同一组例字			556		2	1	0	30	2345	1022	555	BLGCGG+ManojManoj	0x70	U+0070			
-508	history	字体比较中的同一组例字			334		4	1	0	30	2346	1023	550	BLGCII+CarolCarol	0x6C	U+006C			
-509	history	字体比较中的同一组例字			426		3	1	0	30	2347	1024	540	BLGCKM+ColtoColto	0x61	U+0061			
-510	history	字体比较中的同一组例字			444		2	1	0	30	2348	1025	545	BLGCJK+FridaFrida	0x79	U+0079			
-511	history	字体比较中的同一组例字			462		2	1	0	30	2351	1026	550	BLGCII+CarolCarol	0x74	U+0074			
-512	history	字体比较中的同一组例字			722		2	1	0	30	2353	1028	555	BLGCGG+ManojManoj	0x6D	U+006D			
-513	history	字体比较中的同一组例字			389		3	1	0	30	2355	1029	545	BLGCJK+FridaFrida	0x72	U+0072			
-514	history	字体比较中的同一组例字			426		3	1	0	30	2356	1030	540	BLGCKM+ColtoColto	0x72	U+0072			
-515	history	字体比较中的同一组例字			652		2	1	0	30	2358	1032	550	BLGCII+CarolCarol	0x77	U+0077			
-516	history	字体比较中的同一组例字			556		2	1	0	30	2578	1033	555	BLGCGG+ManojManoj	0x61	U+0061			
-517	history	字体比较中的同一组例字			222		3	1	0	30	2579	1034	555	BLGCGG+ManojManoj	0x6C	U+006C			
-518	history	字体比较中的同一组例字			556		1	1	0	30	2583	1035	555	BLGCGG+ManojManoj	0x64	U+0064			
-519	history	字体比较中的同一组例字			556		1	1	0	30	2585	1036	555	BLGCGG+ManojManoj	0x67	U+0067			
-520	history	字体比较中的同一组例字			500		1	1	0	30	2591	1037	555	BLGCGG+ManojManoj	0x79	U+0079			
-521	history	字体比较中的同一组例字			278		1	1	0	30	2594	1038	555	BLGCGG+ManojManoj	0x74	U+0074			
-522	history	字体比较中的同一组例字			389		2	1	0	30	2598	1039	555	BLGCGG+ManojManoj	0x72	U+0072			
-523	history	字体比较中的同一组例字			722		1	1	0	30	2601	1040	555	BLGCGG+ManojManoj	0x77	U+0077			
-524	history	字体比较中的同一组例字			459		1	1	0	30	2606	1041	550	BLGCII+CarolCarol	0x66	U+0066			
-525	history	字体比较中的同一组例字			496		1	1	0	30	2612	1042	550	BLGCII+CarolCarol	0x64	U+0064			
-526	history	字体比较中的同一组例字			530		1	1	0	30	2617	1044	550	BLGCII+CarolCarol	0x70	U+0070			
-527	history	字体比较中的同一组例字			532		1	1	0	30	2620	1045	550	BLGCII+CarolCarol	0x79	U+0079			
-528	history	字体比较中的同一组例字			760		1	1	0	30	2625	1046	550	BLGCII+CarolCarol	0x6D	U+006D			
-529	history	字体比较中的同一组例字			513		2	1	0	30	2627	1047	550	BLGCII+CarolCarol	0x72	U+0072			
-530	history	字体比较中的同一组例字			352		1	1	0	30	2635	1048	540	BLGCKM+ColtoColto	0x66	U+0066			
-531	history	字体比较中的同一组例字			407		1	1	0	30	2643	1049	540	BLGCKM+ColtoColto	0x67	U+0067			
-532	history	字体比较中的同一组例字			389		1	1	0	30	2645	1050	540	BLGCKM+ColtoColto	0x70	U+0070			
-533	history	字体比较中的同一组例字			407		1	1	0	30	2648	1051	540	BLGCKM+ColtoColto	0x79	U+0079			
-534	history	字体比较中的同一组例字			371		1	1	0	30	2651	1052	540	BLGCKM+ColtoColto	0x74	U+0074			
-535	history	字体比较中的同一组例字			593		1	1	0	30	2653	1053	540	BLGCKM+ColtoColto	0x6D	U+006D			
-536	history	字体比较中的同一组例字			519		1	1	0	30	2658	1054	540	BLGCKM+ColtoColto	0x77	U+0077			
-537	history	字体比较中的同一组例字			333		1	1	0	30	2663	1055	545	BLGCJK+FridaFrida	0x66	U+0066			
-538	history	字体比较中的同一组例字			444		2	1	0	30	2664	1056	545	BLGCJK+FridaFrida	0x61	U+0061			
-539	history	字体比较中的同一组例字			444		1	1	0	30	2669	1057	545	BLGCJK+FridaFrida	0x64	U+0064			
-540	history	字体比较中的同一组例字			444		1	1	0	30	2671	1058	545	BLGCJK+FridaFrida	0x67	U+0067			
-541	history	字体比较中的同一组例字			444		1	1	0	30	2674	1059	545	BLGCJK+FridaFrida	0x70	U+0070			
-542	history	字体比较中的同一组例字			278		1	1	0	30	2680	1060	545	BLGCJK+FridaFrida	0x74	U+0074			
-543	history	字体比较中的同一组例字			667		1	1	0	30	2682	1061	545	BLGCJK+FridaFrida	0x6D	U+006D			
-544	history	字体比较中的同一组例字			667		1	1	0	30	2687	1062	545	BLGCJK+FridaFrida	0x77	U+0077			
-561	body	正文或标题的连写，保留分写字母			554		7	7	0	32	2007	1116	483	BLFGNH+AlibiAlibi	0x93	U+FB01			
-562	body	正文、数字及标点由正文样式处理			574		21	9	0	33	1798	1121	463	BLFHBO+AbileItalic	0x52	U+0052			
+497	title	粗体 · 字母或标点	U+F01F1	002-print	465	0.99244	5	4	0	27	0	855	483	BLFGNH+AlibiAlibi	0x32	U+0032	2	ss18=1	
+498	title	粗体 · 字母或标点	U+F01F2	002-print	799	0.99790	6	4	0	27	2	857	483	BLFGNH+AlibiAlibi	0x44	U+0044	D	ss18=1	
+499	title	小型大写 · 字母或标点	U+F01F3	002-print	453	0.99799	64	11	0	28	601	977	458	BLFHID+AlibiItalic	0x79	U+0079	Y	ss17=1	
+500	title	小型大写 · 字母或标点	U+F01F4	001-print	486	0.99778	6	4	0	28	2052	993	458	BLFHID+AlibiItalic	0x7A	U+007A	Z	ss17=1	
+501	history	Manoj · 字母或标点	U+F01F5	print-drawn	278	0.97361	2	1	0	30	2334	1015	555	BLGCGG+ManojManoj	0x66	U+0066	f	ss11=1	
+502	history	Carol · 字母或标点	U+F01F6	print-drawn	559	0.97824	3	1	0	30	2335	1016	550	BLGCII+CarolCarol	0x61	U+0061	a	ss12=1	
+503	history	Frida · 字母或标点	U+F01F7	print-drawn	278	0.97955	4	1	0	30	2336	1017	545	BLGCJK+FridaFrida	0x6C	U+006C	l	ss14=1	
+504	history	Colto · 字母或标点	U+F01F8	print-drawn	296	0.95075	4	1	0	30	2337	1018	540	BLGCKM+ColtoColto	0x6C	U+006C	l	ss13=1	
+505	history	Colto · 字母或标点	U+F01F9	print-drawn	371	0.97311	2	1	0	30	2340	1019	540	BLGCKM+ColtoColto	0x64	U+0064	d	ss13=1	
+506	history	Carol · 字母或标点	U+F01FA	print-drawn	406	0.96769	2	1	0	30	2342	1021	550	BLGCII+CarolCarol	0x67	U+0067	g	ss12=1	
+507	history	Manoj · 字母或标点	U+F01FB	print-drawn	556	0.97639	2	1	0	30	2345	1022	555	BLGCGG+ManojManoj	0x70	U+0070	p	ss11=1	
+508	history	Carol · 字母或标点	U+F01FC	print-drawn	334	0.97722	4	1	0	30	2346	1023	550	BLGCII+CarolCarol	0x6C	U+006C	l	ss12=1	
+509	history	Colto · 字母或标点	U+F01FD	print-drawn	426	0.94022	3	1	0	30	2347	1024	540	BLGCKM+ColtoColto	0x61	U+0061	a	ss13=1	
+510	history	Frida · 字母或标点	U+F01FE	print-drawn	444	0.96552	2	1	0	30	2348	1025	545	BLGCJK+FridaFrida	0x79	U+0079	y	ss14=1	
+511	history	Carol · 字母或标点	U+F01FF	print-drawn	462	0.96601	2	1	0	30	2351	1026	550	BLGCII+CarolCarol	0x74	U+0074	t	ss12=1	
+512	history	Manoj · 字母或标点	U+F0200	print-drawn	722	0.96267	2	1	0	30	2353	1028	555	BLGCGG+ManojManoj	0x6D	U+006D	m	ss11=1	
+513	history	Frida · 字母或标点	U+F0201	print-drawn	389	0.95983	3	1	0	30	2355	1029	545	BLGCJK+FridaFrida	0x72	U+0072	r	ss14=1	
+514	history	Colto · 字母或标点	U+F0202	print-drawn	426	0.95605	3	1	0	30	2356	1030	540	BLGCKM+ColtoColto	0x72	U+0072	r	ss13=1	
+515	history	Carol · 字母或标点	U+F0203	print-drawn	652	0.96609	2	1	0	30	2358	1032	550	BLGCII+CarolCarol	0x77	U+0077	w	ss12=1	
+516	history	Manoj · 字母或标点	U+F0204	print-drawn	556	0.95779	2	1	0	30	2578	1033	555	BLGCGG+ManojManoj	0x61	U+0061	a	ss11=1	
+517	history	Manoj · 字母或标点	U+F0205	print-drawn	222	0.97918	3	1	0	30	2579	1034	555	BLGCGG+ManojManoj	0x6C	U+006C	l	ss11=1	
+518	history	Manoj · 字母或标点	U+F0206	print-drawn	556	0.95864	1	1	0	30	2583	1035	555	BLGCGG+ManojManoj	0x64	U+0064	d	ss11=1	
+519	history	Manoj · 字母或标点	U+F0207	print-drawn	556	0.95991	1	1	0	30	2585	1036	555	BLGCGG+ManojManoj	0x67	U+0067	g	ss11=1	
+520	history	Manoj · 字母或标点	U+F0208	print-drawn	500	0.95199	1	1	0	30	2591	1037	555	BLGCGG+ManojManoj	0x79	U+0079	y	ss11=1	
+521	history	Manoj · 字母或标点	U+F0209	print-drawn	278	0.95255	1	1	0	30	2594	1038	555	BLGCGG+ManojManoj	0x74	U+0074	t	ss11=1	
+522	history	Manoj · 字母或标点	U+F020A	print-drawn	389	0.95301	2	1	0	30	2598	1039	555	BLGCGG+ManojManoj	0x72	U+0072	r	ss11=1	
+523	history	Manoj · 字母或标点	U+F020B	print-drawn	722	0.95540	1	1	0	30	2601	1040	555	BLGCGG+ManojManoj	0x77	U+0077	w	ss11=1	
+524	history	Carol · 字母或标点	U+F020C	print-drawn	459	0.97566	1	1	0	30	2606	1041	550	BLGCII+CarolCarol	0x66	U+0066	f	ss12=1	
+525	history	Carol · 字母或标点	U+F020D	print-drawn	496	0.97775	1	1	0	30	2612	1042	550	BLGCII+CarolCarol	0x64	U+0064	d	ss12=1	
+526	history	Carol · 字母或标点	U+F020E	print-drawn	530	0.96445	1	1	0	30	2617	1044	550	BLGCII+CarolCarol	0x70	U+0070	p	ss12=1	
+527	history	Carol · 字母或标点	U+F020F	print-drawn	532	0.96740	1	1	0	30	2620	1045	550	BLGCII+CarolCarol	0x79	U+0079	y	ss12=1	
+528	history	Carol · 字母或标点	U+F0210	print-drawn	760	0.97872	1	1	0	30	2625	1046	550	BLGCII+CarolCarol	0x6D	U+006D	m	ss12=1	
+529	history	Carol · 字母或标点	U+F0211	print-drawn	513	0.97699	2	1	0	30	2627	1047	550	BLGCII+CarolCarol	0x72	U+0072	r	ss12=1	
+530	history	Colto · 字母或标点	U+F0212	print-drawn	352	0.96157	1	1	0	30	2635	1048	540	BLGCKM+ColtoColto	0x66	U+0066	f	ss13=1	
+531	history	Colto · 字母或标点	U+F0213	print-drawn	407	0.95362	1	1	0	30	2643	1049	540	BLGCKM+ColtoColto	0x67	U+0067	g	ss13=1	
+532	history	Colto · 字母或标点	U+F0214	print-drawn	389	0.97127	1	1	0	30	2645	1050	540	BLGCKM+ColtoColto	0x70	U+0070	p	ss13=1	
+533	history	Colto · 字母或标点	U+F0215	print-drawn	407	0.95935	1	1	0	30	2648	1051	540	BLGCKM+ColtoColto	0x79	U+0079	y	ss13=1	
+534	history	Colto · 字母或标点	U+F0216	print-drawn	371	0.96462	1	1	0	30	2651	1052	540	BLGCKM+ColtoColto	0x74	U+0074	t	ss13=1	
+535	history	Colto · 字母或标点	U+F0217	print-drawn	593	0.95720	1	1	0	30	2653	1053	540	BLGCKM+ColtoColto	0x6D	U+006D	m	ss13=1	
+536	history	Colto · 字母或标点	U+F0218	print-drawn	519	0.96064	1	1	0	30	2658	1054	540	BLGCKM+ColtoColto	0x77	U+0077	w	ss13=1	
+537	history	Frida · 字母或标点	U+F0219	print-drawn	333	0.96574	1	1	0	30	2663	1055	545	BLGCJK+FridaFrida	0x66	U+0066	f	ss14=1	
+538	history	Frida · 字母或标点	U+F021A	print-drawn	444	0.95818	2	1	0	30	2664	1056	545	BLGCJK+FridaFrida	0x61	U+0061	a	ss14=1	
+539	history	Frida · 字母或标点	U+F021B	print-drawn	444	0.95931	1	1	0	30	2669	1057	545	BLGCJK+FridaFrida	0x64	U+0064	d	ss14=1	
+540	history	Frida · 字母或标点	U+F021C	print-drawn	444	0.97213	1	1	0	30	2671	1058	545	BLGCJK+FridaFrida	0x67	U+0067	g	ss14=1	
+541	history	Frida · 字母或标点	U+F021D	print-drawn	444	0.95245	1	1	0	30	2674	1059	545	BLGCJK+FridaFrida	0x70	U+0070	p	ss14=1	
+542	history	Frida · 字母或标点	U+F021E	print-drawn	278	0.97665	1	1	0	30	2680	1060	545	BLGCJK+FridaFrida	0x74	U+0074	t	ss14=1	
+543	history	Frida · 字母或标点	U+F021F	print-drawn	667	0.97629	1	1	0	30	2682	1061	545	BLGCJK+FridaFrida	0x6D	U+006D	m	ss14=1	
+544	history	Frida · 字母或标点	U+F0220	print-drawn	667	0.97701	1	1	0	30	2687	1062	545	BLGCJK+FridaFrida	0x77	U+0077	w	ss14=1	
+561	body	粗体 · 连写	U+F0231	print-drawn	554	0.98242	7	7	0	32	2007	1116	483	BLFGNH+AlibiAlibi	0x93	U+FB01	fi	ss18=1	
+562	body	斜体 · 字母或标点	U+F0232	002-print	574	0.99650	21	9	0	33	1798	1121	463	BLFHBO+AbileItalic	0x52	U+0052	R	ss16=1	
 568	add	角度说明中的菱形	U+F0238	002-scope	513	1.00000	2	1	0	34	74	1140	478	BLFGPJ+AbileAbile	0x24	U+0024			
-569	body	正文或标题的连写，保留分写字母			1334		24	5	0	34	316	1142	473	BLFGPK+AiutoItalic	0x01	U+2211			
-575	body	正文、数字及标点由正文样式处理			336		61	8	0	36	1200	1181	463	BLFHBO+AbileItalic	0x29	U+0029			
+569	body	斜体 · 连写	U+F0239	002-print	1334	0.99709	24	5	0	34	316	1142	473	BLFGPK+AiutoItalic	0x01	U+2211	Wh	ss16=1	
+575	body	斜体 · 原形码	U+F023F	002-print	336	0.99634	61	8	0	36	1200	1181	463	BLFHBO+AbileItalic	0x29	U+0029	)		
 576	add	§7.32 · 双向对照表	U+F0240	scope-composed	292	0.99709	13	3	1	23	1373	3444	103	BFNDML+AdhocItalic	0xE9	U+00E9			23-030
 577	add	§7.32 · 双向对照表	U+F0241	scope-composed	521	0.99660	5	2	1	23	1723	3476	103	BFNDML+AdhocItalic	0x05	U+221E			23-069
 578	add	§7.32 · 双向对照表	U+F0242	002-scope	292	0.99563	9	2	1	23	1381	3445	105	BFNEHE+AgensItalic	0xA4	U+00A4			23-031
@@ -377,11 +377,11 @@
 592	add	§7.32 · 双向对照表	U+F0250	scope-composed	426	0.99578	9	2	1	23	1523	3455	105	BFNEHE+AgensItalic	0x4F	U+004F			23-048
 593	add	其他例词、对照及附标	U+F0251	scope-composed	521	0.99697	2	1	0	37	876	1203	414	BLGLEK+AgensItalic	0x01	U+2265			
 594	add	§7.32 · 双向对照表	U+F0252	002-scope	521	0.99611	6	2	1	23	1731	3477	105	BFNEHE+AgensItalic	0xA8	U+00A8			23-070
-604	body	正文、数字及标点由正文样式处理			703		35	10	0	39	245	1223	463	BLFHBO+AbileItalic	0x47	U+0047			
-609	body	正文或标题的连写，保留分写字母			594		4	4	0	41	663	1235	483	BLFGNH+AlibiAlibi	0x82	U+2021			
-624	body	正文、数字及标点由正文样式处理			581		31	11	0	42	3083	1264	463	BLFHBO+AbileItalic	0x42	U+0042			
-628	body	正文、数字及标点由正文样式处理			315		71	8	0	43	2472	1273	463	BLFHBO+AbileItalic	0x3F	U+003F			
-636	body	正文、数字及标点由正文样式处理			585		1	1	0	44	307	1290	463	BLFHBO+AbileItalic	0xDF	U+00DF			
+604	body	斜体 · 字母或标点	U+F025C	002-print	703	0.99737	35	10	0	39	245	1223	463	BLFHBO+AbileItalic	0x47	U+0047	G	ss16=1	
+609	body	粗体 · 连写	U+F0261	print-drawn	594	0.98287	4	4	0	41	663	1235	483	BLFGNH+AlibiAlibi	0x82	U+2021	ff	ss18=1	
+624	body	斜体 · 字母或标点	U+F0270	002-print	581	0.99785	31	11	0	42	3083	1264	463	BLFHBO+AbileItalic	0x42	U+0042	B	ss16=1	
+628	body	斜体 · 字母或标点	U+F0274	002-print	315	0.99694	71	8	0	43	2472	1273	463	BLFHBO+AbileItalic	0x3F	U+003F	?	ss16=1	
+636	body	斜体 · 原形码	U+F027C	002-print	585	0.99620	1	1	0	44	307	1290	463	BLFHBO+AbileItalic	0xDF	U+00DF	S		
 637	add	§7.32 · 双向对照表	U+F027D	scope-drawn	750	0.95235	6	3	1	24	1107	3522	105	BFNEHE+AgensItalic	0xE6	U+00E6			24-020
 639	add	§7.32 · 双向对照表	U+F027F	002-scope	399	0.99229	19	3	1	23	1259	3428	103	BFNDML+AdhocItalic	0xE6	U+00E6			23-020
 640	add	§7.32 · 双向对照表	U+F0280	002-scope	292	0.99809	10	4	1	24	777	3495	103	BFNDML+AdhocItalic	0xAA	U+00AA			24-002
@@ -389,36 +389,36 @@
 644	add	§7.32 · 双向对照表	U+F0284	002-scope	397	0.99167	6	3	1	24	830	3501	103	BFNDML+AdhocItalic	0xF9	U+00F9			24-006
 645	add	§7.32 · 双向对照表	U+F0285	scope-drawn	264	0.97487	4	2	1	24	851	3503	105	BFNEHE+AgensItalic	0xD9	U+00D9			24-007
 646	add	其他例词、对照及附标	U+F0286	scope-composed	498	0.97492	2	2	0	44	1138	1301	419	BLGLCH+AdhocItalic	0x02	U+2202			
-647	body	正文、数字及标点由正文样式处理			438		1	1	0	44	1143	1302	463	BLFHBO+AbileItalic	0xB4	U+00B4			
+647	body	斜体 · 原形码	U+F0287	002-print	438	0.99411	1	1	0	44	1143	1302	463	BLFHBO+AbileItalic	0xB4	U+00B4	d		
 648	add	其他例词、对照及附标	U+F0288	002-scope	488	0.99650	2	2	0	44	1154	1303	414	BLGLEK+AgensItalic	0xE4	U+00E4			
 649	add	图 7.3 · 下表对照写法	U+F0289	002-scope	476	0.99806	2	2	0	44	1197	1304	419	BLGLCH+AdhocItalic	0xDC	U+00DC			
 650	add	§7.32 · 双向对照表	U+F028A	scope-composed	390	0.97088	4	2	1	23	1793	3482	105	BFNEHE+AgensItalic	0x5A	U+005A			23-077
 651	add	§7.32 · 双向对照表	U+F028B	002-scope	356	0.99539	8	3	1	23	1808	3196	235	BFMJKC+AbileItalic	0xCB	U+00CB			23-079
-674	body	正文或标题的连写，保留分写字母			1023		58	6	0	45	1559	1441	627	BCGNKP+AzzurroAzzurro	0x24	U+0024			
+674	body	小型大写 · 连写	U+F02A2	002-print	1023	0.99788	58	6	0	45	1559	1441	627	BCGNKP+AzzurroAzzurro	0x24	U+0024	TH	ss17=1	
 675	add	§7.32 · 双向对照表	U+F02A3	scope-composed	426	0.99272	17	4	1	24	2358	3642	103	BFNDML+AdhocItalic	0x6F	U+006F			24-098
-676	language	希腊文例词和附标			462		1	1	0	48	1104	1487	654	BCGPKF+DianaItalic	0xD9	U+00D9			
-677	language	希腊文例词和附标			432		7	4	0	48	1105	1488	654	BCGPKF+DianaItalic	0x72	U+0072			
-678	body	正文、数字及标点由正文样式处理			465		1	1	0	50	827	1504	579	BCGNGK+AbileItalic	0x33	U+0033			
-682	title	由标题、书名或强调样式处理			465		2	2	0	56	0	1563	773	BMJAHC+AlibiAlibi	0x34	U+0034			
-683	body	正文、数字及标点由正文样式处理			690		11	7	0	56	941	1633	752	BMJAKG+AbileAbile	0x4B	U+004B			
+676	language	希腊文 · 字母或标点	U+1F40	print-composed	462	0.96620	1	1	0	48	1104	1487	654	BCGPKF+DianaItalic	0xD9	U+00D9	ὀ		
+677	language	希腊文 · 字母或标点	U+03C1	print-drawn	432	0.97324	7	4	0	48	1105	1488	654	BCGPKF+DianaItalic	0x72	U+0072	ρ		
+678	body	斜体 · 字母或标点	U+F02A6	002-print	465	0.99635	1	1	0	50	827	1504	579	BCGNGK+AbileItalic	0x33	U+0033	3	ss16=1	
+682	title	粗体 · 字母或标点	U+F02AA	002-print	465	0.99863	2	2	0	56	0	1563	773	BMJAHC+AlibiAlibi	0x34	U+0034	4	ss18=1	
+683	body	正文 · 字母或标点	U+F02AB	002-print	690	0.99786	11	7	0	56	941	1633	752	BMJAKG+AbileAbile	0x4B	U+004B	K	ss15=1	
 684	add	图内小型大写 L	U+F02AC	001-scope	437	0.99796	44	5	0	56	2070	1665	752	BMJAKG+AbileAbile	0xAC	U+00AC			
 685	add	§7.32 · 双向对照表	U+F02AD	scope-composed	526	0.99706	11	4	1	23	1483	3453	235	BFMJKC+AbileItalic	0xF1	U+00F1			23-043
 686	add	其他例词、对照及附标	U+F02AE	scope-composed	476	0.99535	6	3	0	59	1739	1721	807	BMJFOC+AdhocItalic	0x01	U+2206			
-687	language	西里尔文例词			564		1	1	0	59	1886	1722	828	BMJFPD+CirilItalic	0x6E	U+006E			
-688	language	西里尔文例词			379		3	2	0	59	1887	1723	828	BMJFPD+CirilItalic	0x65	U+0065			
-689	language	西里尔文例词			748		7	4	0	59	1888	1724	828	BMJFPD+CirilItalic	0x74	U+0074			
+687	language	西里尔文 · 字母或标点	U+043D	print-drawn	564	0.96960	1	1	0	59	1886	1722	828	BMJFPD+CirilItalic	0x6E	U+006E	н		
+688	language	西里尔文 · 字母或标点	U+0435	print-drawn	379	0.97011	3	2	0	59	1887	1723	828	BMJFPD+CirilItalic	0x65	U+0065	е		
+689	language	西里尔文 · 字母或标点	U+0442	print-drawn	748	0.95581	7	4	0	59	1888	1724	828	BMJFPD+CirilItalic	0x74	U+0074	т		
 693	add	其他例词、对照及附标	U+F02B5	scope-composed	372	0.99217	14	5	0	60	1190	1741	807	BMJFOC+AdhocItalic	0x65	U+0065			
 694	add	§7.32 · 双向对照表	U+F02B6	002-scope	292	0.99620	22	9	1	24	767	3493	235	BFMJKC+AbileItalic	0xEC	U+00EC			24-001
-696	language	希腊文例词和附标			280		3	2	0	60	1200	1745	817	BMJHBC+DianaItalic	0xA4	U+00A4			
-697	language	希腊文例词和附标			279		23	4	0	60	1202	1747	817	BMJHBC+DianaItalic	0x69	U+0069			
-699	body	正文、数字及标点由正文样式处理			340		15	7	0	60	1563	1755	737	BMJCPC+AbileItalic	0x4A	U+004A			
-700	language	希腊文例词和附标			612		1	1	0	61	75	1759	817	BMJHBC+DianaItalic	0x4C	U+004C			
+696	language	希腊文 · 字母或标点	U+03AF	print-composed	280	0.96877	3	2	0	60	1200	1745	817	BMJHBC+DianaItalic	0xA4	U+00A4	ί		
+697	language	希腊文 · 字母或标点	U+F02B9	print-drawn	279	0.96843	23	4	0	60	1202	1747	817	BMJHBC+DianaItalic	0x69	U+0069	ι	ss09=1	
+699	body	斜体 · 字母或标点	U+F02BB	002-print	340	0.99826	15	7	0	60	1563	1755	737	BMJCPC+AbileItalic	0x4A	U+004A	J	ss16=1	
+700	language	希腊文 · 字母或标点	U+039B	print-drawn	612	0.97112	1	1	0	61	75	1759	817	BMJHBC+DianaItalic	0x4C	U+004C	Λ		
 705	add	单位 cm 的连写	U+F02C1	scope-drawn	1023	0.95956	5	2	0	61	594	1766	732	BMJDML+AxyzAxyz	0xFB	U+00FB			
 706	add	单位 c/s 的连写	U+F02C2	scope-drawn	670	0.96526	4	1	0	61	646	1767	732	BMJDML+AxyzAxyz	0xF4	U+00F4			
 719	add	图 4.4 · 发声图格 F	U+F02CF	scope-drawn	311	0.98002	1	1	0	61	1930	1792	747	BMJBCN+AiutoItalic	0xC8	U+00C8			
 724	add	图 4.4 · 发声图格 F+	U+F02D4	scope-drawn	311	0.98470	1	1	0	61	1973	1797	747	BMJBCN+AiutoItalic	0x5E	U+005E			
 726	add	图 4.4 · 发声图格 D	U+F02D6	scope-drawn	311	0.97306	1	1	0	61	1975	1799	747	BMJBCN+AiutoItalic	0xCB	U+00CB			
-731	title	由标题、书名或强调样式处理			319		9	4	0	68	1977	1929	757	BMJAIE+AlibiItalic	0x6A	U+006A			
+731	title	小型大写 · 字母或标点	U+F02DB	002-print	319	0.99925	9	4	0	68	1977	1929	757	BMJAIE+AlibiItalic	0x6A	U+006A	J	ss17=1	
 734	add	图 4.4 · 发声图格 H	U+F02DE	scope-drawn	311	0.99481	1	1	0	61	2209	1814	747	BMJBCN+AiutoItalic	0xDA	U+00DA			
 735	add	图 4.4 · 发声图格 I	U+F02DF	scope-drawn	311	0.98521	1	1	0	61	2210	1815	747	BMJBCN+AiutoItalic	0x01	U+220F			
 736	add	图 4.4 · 发声图格 J	U+F02E0	scope-drawn	311	0.98653	1	1	0	61	2211	1816	747	BMJBCN+AiutoItalic	0xD8	U+00D8			
@@ -427,51 +427,51 @@
 743	add	图 4.4 · 发声图格 G3	U+F02E7	scope-drawn	311	0.98330	2	1	0	61	2278	1825	747	BMJBCN+AiutoItalic	0xDB	U+00DB			
 744	add	图 4.4 · 发声图格 G4	U+F02E8	scope-drawn	311	0.98469	1	1	0	61	2279	1826	747	BMJBCN+AiutoItalic	0x2A	U+002A			
 784	add	§7.32 · 双向对照表	U+F0310	002-scope	426	0.99658	14	5	1	24	1531	3128	235	BFMJKC+AbileItalic	0xF2	U+00F2			24-050
-789	title	由标题、书名或强调样式处理			465		2	2	0	73	0	2150	1008	BKALCC+AlibiAlibi	0x36	U+0036			
-790	title	由标题、书名或强调样式处理			642		17	7	0	73	2	2152	1008	BKALCC+AlibiAlibi	0x41	U+0041			
-791	title	由标题、书名或强调样式处理			665		7	4	0	73	492	2197	1008	BKALCC+AlibiAlibi	0x56	U+0056			
-792	title	由标题、书名或强调样式处理			581		4	2	0	73	1711	2253	946	BKALHJ+AlibiItalic	0x71	U+0071			
+789	title	粗体 · 字母或标点	U+F0315	002-print	465	0.99698	2	2	0	73	0	2150	1008	BKALCC+AlibiAlibi	0x36	U+0036	6	ss18=1	
+790	title	粗体 · 字母或标点	U+F0316	002-print	642	0.99860	17	7	0	73	2	2152	1008	BKALCC+AlibiAlibi	0x41	U+0041	A	ss18=1	
+791	title	粗体 · 字母或标点	U+F0317	002-print	665	0.99881	7	4	0	73	492	2197	1008	BKALCC+AlibiAlibi	0x56	U+0056	V	ss18=1	
+792	title	小型大写 · 字母或标点	U+F0318	001-print	581	0.99708	4	2	0	73	1711	2253	946	BKALHJ+AlibiItalic	0x71	U+0071	Q	ss17=1	
 793	add	§7.32 · 双向对照表	U+F0319	002-scope	521	0.99527	15	4	1	23	1755	3079	235	BFMJKC+AbileItalic	0xFC	U+00FC			23-072
-794	body	正文、数字及标点由正文样式处理			488		1	1	0	74	700	2328	951	BKALJL+AbileItalic	0x80	U+2022			
-795	body	正文、数字及标点由正文样式处理			730		1	1	0	74	704	2329	951	BKALJL+AbileItalic	0xD6	U+00D6			
+794	body	斜体 · 字母或标点	U+F031A	print-drawn	488	0.97164	1	1	0	74	700	2328	951	BKALJL+AbileItalic	0x80	U+2022	ß	ss16=1	
+795	body	斜体 · 字母或标点	U+00D6	002-print	730	0.99231	1	1	0	74	704	2329	951	BKALJL+AbileItalic	0xD6	U+00D6	Ö		
 796	add	§7.32 · 双向对照表	U+F031C	002-scope	426	0.99615	21	3	1	23	1542	3082	235	BFMJKC+AbileItalic	0xF6	U+00F6			23-050
 800	add	§7.32 · 双向对照表	U+F0320	002-scope	363	0.99525	14	5	1	24	822	2994	235	BFMJKC+AbileItalic	0xE8	U+00E8			24-005
 801	add	图 7.3 · 下表对照写法	U+F0321	002-scope	526	0.99571	2	2	0	76	1980	2410	1053	BKBENP+AgensItalic	0xF2	U+00F2			
 802	add	§7.32 · 双向对照表	U+F0322	002-scope	456	0.99504	2	2	1	24	2222	3628	105	BFNEHE+AgensItalic	0x3B	U+003B			24-088
 803	add	图 7.3 · 下表对照写法	U+F0323	002-scope	416	0.99471	2	2	0	76	2163	2422	1053	BKBENP+AgensItalic	0x21	U+0021			
 805	add	§7.32 · 双向对照表	U+F0325	002-scope	466	0.99180	17	6	1	24	1181	2949	235	BFMJKC+AbileItalic	0xE1	U+00E1			24-024
-806	title	由标题、书名或强调样式处理			936		6	6	0	80	763	2438	1008	BKALCC+AlibiAlibi	0x4D	U+004D			
-807	title	由标题、书名或强调样式处理			508		18	8	0	84	1990	2457	1008	BKALCC+AlibiAlibi	0x53	U+0053			
+806	title	粗体 · 字母或标点	U+F0326	002-print	936	0.99853	6	6	0	80	763	2438	1008	BKALCC+AlibiAlibi	0x4D	U+004D	M	ss18=1	
+807	title	粗体 · 字母或标点	U+F0327	002-print	508	0.99725	18	8	0	84	1990	2457	1008	BKALCC+AlibiAlibi	0x53	U+0053	S	ss18=1	
 808	add	重音或分音符字母	U+00E0	001-scope	417	0.99495	1	1	0	84	2498	2459	961	BKALEF+AbileAbile	0xE0	U+00E0			
-811	body	正文、数字及标点由正文样式处理			730		8	5	0	86	1708	2469	951	BKALJL+AbileItalic	0x51	U+0051			
+811	body	斜体 · 字母或标点	U+F032B	print-drawn	730	0.97723	8	5	0	86	1708	2469	951	BKALJL+AbileItalic	0x51	U+0051	Q	ss16=1	
 812	add	§7.32 · 双向对照表	U+F032C	scope-composed	466	0.99526	12	6	1	23	1107	3407	103	BFNDML+AdhocItalic	0x61	U+0061			23-005
 813	add	其他例词、对照及附标	U+F032D	scope-composed	466	0.99502	1	1	0	87	257	2475	972	BKCGIH+AdhocItalic	0x01	U+2211			
-814	title	由标题、书名或强调样式处理			369		7	6	0	87	1261	2479	1008	BKALCC+AlibiAlibi	0x49	U+0049			
-824	title	由标题、书名或强调样式处理			465		1	1	1	1	0	2512	242	BFMJEK+AlibiAlibi	0x37	U+0037			
-825	title	由标题、书名或强调样式处理			825		5	1	1	1	6	2518	242	BFMJEK+AlibiAlibi	0x91	U+201A			
-826	title	由标题、书名或强调样式处理			357		10	1	1	1	12	2523	232	BFMJGO+AzzurroAzzurro	0x49	U+0049			
+814	title	粗体 · 字母或标点	U+F032E	002-print	369	0.99945	7	6	0	87	1261	2479	1008	BKALCC+AlibiAlibi	0x49	U+0049	I	ss18=1	
+824	title	粗体 · 字母或标点	U+F0338	002-print	465	0.94024	1	1	1	1	0	2512	242	BFMJEK+AlibiAlibi	0x37	U+0037	7	ss18=1	
+825	title	粗体 · 连写	U+F0339	print-drawn	825	0.98556	5	1	1	1	6	2518	242	BFMJEK+AlibiAlibi	0x91	U+201A	ffi	ss18=1	
+826	title	书名 · 原形码	U+F033A	002-print	357	0.99955	10	1	1	1	12	2523	232	BFMJGO+AzzurroAzzurro	0x49	U+0049	I		
 835	add	图 7.1 的举例缩写	U+F0343	001-scope	774	0.99587	13	7	1	2	509	2702	249	BFMJGN+AlibiItalic	0x92	U+2122			
-966	title	由标题、书名或强调样式处理			376		14	1	1	3	14	2916	102	BFNAMK+AzzurroBold	0x49	U+0049			
-967	title	由标题、书名或强调样式处理			637		14	1	1	3	15	2917	102	BFNAMK+AzzurroBold	0x50	U+0050			
-968	title	由标题、书名或强调样式处理			657		14	1	1	3	16	2918	102	BFNAMK+AzzurroBold	0x41	U+0041			
+966	title	标题异体 · 原形码	U+F03C6	002-print	376	0.95382	14	1	1	3	14	2916	102	BFNAMK+AzzurroBold	0x49	U+0049	I		
+967	title	标题异体 · 原形码	U+F03C7	002-print	637	0.96083	14	1	1	3	15	2917	102	BFNAMK+AzzurroBold	0x50	U+0050	P		
+968	title	标题异体 · 原形码	U+F03C8	002-print	657	0.94151	14	1	1	3	16	2918	102	BFNAMK+AzzurroBold	0x41	U+0041	A		
 971	add	其他例词、对照及附标	U+F03CB	scope-composed	384	0.99609	2	2	1	4	906	2948	103	BFNDML+AdhocItalic	0x01	U+221A			
-972	language	希腊文例词和附标			411		4	3	1	4	921	2953	104	BFNDPO+DianaItalic	0xCA	U+00CA			
-973	language	希腊文例词和附标			484		5	2	1	4	929	2960	104	BFNDPO+DianaItalic	0xE3	U+00E3			
-974	language	希腊文例词和附标			390		13	2	1	4	930	2961	104	BFNDPO+DianaItalic	0x67	U+0067			
+972	language	希腊文 · 字母或标点	U+03CD	print-composed	411	0.97104	4	3	1	4	921	2953	104	BFNDPO+DianaItalic	0xCA	U+00CA	ύ		
+973	language	希腊文 · 字母或标点	U+03AC	print-composed	484	0.97351	5	2	1	4	929	2960	104	BFNDPO+DianaItalic	0xE3	U+00E3	ά		
+974	language	希腊文 · 字母或标点	U+F03CE	print-drawn	390	0.97413	13	2	1	4	930	2961	104	BFNDPO+DianaItalic	0x67	U+0067	γ	ss09=1	
 977	add	§7.32 · 双向对照表	U+F03D1	scope-composed	526	0.99768	3	1	1	23	1494	2980	103	BFNDML+AdhocItalic	0xBF	U+00BF			23-044
-978	body	正文、数字及标点由正文样式处理			601		2	2	1	4	1781	2983	235	BFMJKC+AbileItalic	0x5A	U+005A			
+978	body	斜体 · 字母或标点	U+F03D2	002-print	601	0.99450	2	2	1	4	1781	2983	235	BFMJKC+AbileItalic	0x5A	U+005A	Z	ss16=1	
 979	add	§7.32 · 双向对照表	U+F03D3	002-scope	489	0.99677	4	2	1	23	1129	2987	105	BFNEHE+AgensItalic	0x42	U+0042			23-007
 982	add	其他例词、对照及附标	U+F03D6	002-scope	449	0.99498	2	1	1	4	2511	2996	103	BFNDML+AdhocItalic	0x76	U+0076			
 984	add	§7.32 · 双向对照表	U+F03D8	002-scope	521	0.99537	5	3	1	24	1483	2998	235	BFMJKC+AbileItalic	0xF9	U+00F9			24-047
 986	add	第 7 章 · 字母变体	U+F03DA	002-scope	279	0.99507	2	1	1	4	2559	3000	103	BFNDML+AdhocItalic	0xE3	U+00E3			
 987	add	第 7 章 · 字母变体	U+F03DB	scope-drawn	600	0.95501	1	1	1	4	2609	3001	103	BFNDML+AdhocItalic	0xE2	U+00E2			
 988	add	第 7 章 · 字母变体	U+F03DC	scope-drawn	699	0.96333	1	1	1	4	2623	3004	103	BFNDML+AdhocItalic	0x56	U+0056			
-990	language	希腊文例词和附标			381		5	2	1	4	3277	3011	104	BFNDPO+DianaItalic	0x7A	U+007A			
-991	language	希腊文例词和附标			408		1	1	1	4	3278	3012	104	BFNDPO+DianaItalic	0xB0	U+00B0			
-992	language	希腊文例词和附标			465		6	2	1	4	3279	3013	104	BFNDPO+DianaItalic	0x73	U+0073			
-993	language	希腊文例词和附标			375		6	2	1	4	3280	3014	104	BFNDPO+DianaItalic	0x74	U+0074			
-1037	title	由标题、书名或强调样式处理			807		2	2	1	13	34	3147	242	BFMJEK+AlibiAlibi	0x51	U+0051			
-1038	title	由标题、书名或强调样式处理			499		2	2	1	13	38	3148	242	BFMJEK+AlibiAlibi	0x6B	U+006B			
+990	language	希腊文 · 字母或标点	U+03B6	print-drawn	381	0.94833	5	2	1	4	3277	3011	104	BFNDPO+DianaItalic	0x7A	U+007A	ζ		
+991	language	希腊文 · 字母或标点	U+03AD	print-composed	408	0.96889	1	1	1	4	3278	3012	104	BFNDPO+DianaItalic	0xB0	U+00B0	έ		
+992	language	希腊文 · 字母或标点	U+F03E0	print-drawn	465	0.97592	6	2	1	4	3279	3013	104	BFNDPO+DianaItalic	0x73	U+0073	σ	ss09=1	
+993	language	希腊文 · 字母或标点	U+03C4	print-drawn	375	0.98315	6	2	1	4	3280	3014	104	BFNDPO+DianaItalic	0x74	U+0074	τ		
+1037	title	粗体 · 字母或标点	U+F040D	print-drawn	807	0.98135	2	2	1	13	34	3147	242	BFMJEK+AlibiAlibi	0x51	U+0051	Q	ss18=1	
+1038	title	粗体 · 字母或标点	U+F040E	002-print	499	0.99849	2	2	1	13	38	3148	242	BFMJEK+AlibiAlibi	0x6B	U+006B	k	ss18=1	
 1039	add	IPA 缩写中的专用字样	U+F040F	002-scope	285	0.99772	6	3	1	13	66	3151	256	BFMJMF+AiutoItalic	0x43	U+0043			
 1040	add	IPA 缩写中的专用字样	U+F0410	002-scope	375	0.99469	6	3	1	13	67	3152	256	BFMJMF+AiutoItalic	0x41	U+0041			
 1041	add	IPA 缩写中的专用字样	U+F0411	002-scope	415	0.99516	6	3	1	13	68	3153	256	BFMJMF+AiutoItalic	0x4E	U+004E			
@@ -657,31 +657,31 @@
 1355	add	§7.32 · 双向对照表	U+F054B	scope-drawn	299	0.96642	1	1	1	24	2367	3644	105	BFNEHE+AgensItalic	0xA1	U+00A1			24-099
 1356	add	§7.32 · 双向对照表	U+F054C	scope-composed	526	0.99017	1	1	1	24	2370	3645	105	BFNEHE+AgensItalic	0x3F	U+003F			24-099
 1357	add	§7.32 · 双向对照表	U+F054D	scope-composed	526	0.99619	1	1	1	24	2376	3646	105	BFNEHE+AgensItalic	0x1E	U+02DA			24-100
-1358	title	由标题、书名或强调样式处理			253		9	5	1	25	738	3648	242	BFMJEK+AlibiAlibi	0x27	U+0027			
-1359	title	由标题、书名或强调样式处理			627		7	3	1	25	1448	3650	97	BFMPBG+AzzurroItalic	0x41	U+0041			
-1360	title	由标题、书名或强调样式处理			309		4	1	1	25	1449	3651	97	BFMPBG+AzzurroItalic	0x74	U+0074			
-1361	title	由标题、书名或强调样式处理			279		2	1	1	25	1450	3652	97	BFMPBG+AzzurroItalic	0x6C	U+006C			
-1362	title	由标题、书名或强调样式处理			487		3	1	1	25	1451	3653	97	BFMPBG+AzzurroItalic	0x61	U+0061			
-1363	title	由标题、书名或强调样式处理			543		3	1	1	25	1452	3654	97	BFMPBG+AzzurroItalic	0x6E	U+006E			
-1364	title	由标题、书名或强调样式处理			384		1	1	1	25	1454	3655	97	BFMPBG+AzzurroItalic	0x65	U+0065			
-1365	title	由标题、书名或强调样式处理			574		1	1	1	25	1456	3657	97	BFMPBG+AzzurroItalic	0x4C	U+004C			
-1366	title	由标题、书名或强调样式处理			300		4	1	1	25	1457	3658	97	BFMPBG+AzzurroItalic	0x69	U+0069			
-1367	title	由标题、书名或强调样式处理			417		1	1	1	25	1459	3659	97	BFMPBG+AzzurroItalic	0x67	U+0067			
-1368	title	由标题、书名或强调样式处理			539		1	1	1	25	1460	3660	97	BFMPBG+AzzurroItalic	0x75	U+0075			
-1369	title	由标题、书名或强调样式处理			297		1	1	1	25	1462	3661	97	BFMPBG+AzzurroItalic	0x73	U+0073			
-1370	title	由标题、书名或强调样式处理			371		1	1	1	25	1465	3662	97	BFMPBG+AzzurroItalic	0x63	U+0063			
-1371	title	由标题、书名或强调样式处理			451		2	1	1	25	1466	3663	97	BFMPBG+AzzurroItalic	0x6F	U+006F			
-1372	title	由标题、书名或强调样式处理			363		7	3	1	25	1467	3664	97	BFMPBG+AzzurroItalic	0x49	U+0049			
-1373	body	正文标点或 & 形，按原页核对			398		3	1	1	25	1477	3665	265	BFMJPI+AxyzAxyz	0xA3	U+00A3			
-1374	title	由标题、书名或强调样式处理			575		6	5	1	25	1486	3667	242	BFMJEK+AlibiAlibi	0x4C	U+004C			
-1375	body	正文标点或 & 形，按原页核对			402		3	1	1	25	1501	3668	265	BFMJPI+AxyzAxyz	0x01	U+221E			
-1376	title	由标题、书名或强调样式处理			464		8	6	1	25	1514	3669	242	BFMJEK+AlibiAlibi	0x78	U+0078			
-1377	title	由标题、书名或强调样式处理			295		1	1	1	25	1534	3670	242	BFMJEK+AlibiAlibi	0x21	U+0021			
+1358	title	粗体 · 字母或标点	U+F054E	002-print	253	0.99809	9	5	1	25	738	3648	242	BFMJEK+AlibiAlibi	0x27	U+0027	’	ss18=1	
+1359	title	标题 · 字母或标点	U+F054F	002-print	627	0.97098	7	3	1	25	1448	3650	97	BFMPBG+AzzurroItalic	0x41	U+0041	A	ss20=1	
+1360	title	标题 · 字母或标点	U+F0550	002-print	309	0.96839	4	1	1	25	1449	3651	97	BFMPBG+AzzurroItalic	0x74	U+0074	t	ss20=1	
+1361	title	标题 · 字母或标点	U+F0551	002-print	279	0.97036	2	1	1	25	1450	3652	97	BFMPBG+AzzurroItalic	0x6C	U+006C	l	ss20=1	
+1362	title	标题 · 字母或标点	U+F0552	002-print	487	0.98003	3	1	1	25	1451	3653	97	BFMPBG+AzzurroItalic	0x61	U+0061	a	ss20=1	
+1363	title	标题 · 字母或标点	U+F0553	002-print	543	0.97904	3	1	1	25	1452	3654	97	BFMPBG+AzzurroItalic	0x6E	U+006E	n	ss20=1	
+1364	title	标题 · 字母或标点	U+F0554	002-print	384	0.95789	1	1	1	25	1454	3655	97	BFMPBG+AzzurroItalic	0x65	U+0065	e	ss20=1	
+1365	title	标题 · 字母或标点	U+F0555	002-print	574	0.97043	1	1	1	25	1456	3657	97	BFMPBG+AzzurroItalic	0x4C	U+004C	L	ss20=1	
+1366	title	标题 · 字母或标点	U+F0556	002-print	300	0.96261	4	1	1	25	1457	3658	97	BFMPBG+AzzurroItalic	0x69	U+0069	i	ss20=1	
+1367	title	标题 · 字母或标点	U+F0557	002-print	417	0.97452	1	1	1	25	1459	3659	97	BFMPBG+AzzurroItalic	0x67	U+0067	g	ss20=1	
+1368	title	标题 · 字母或标点	U+F0558	002-print	539	0.97930	1	1	1	25	1460	3660	97	BFMPBG+AzzurroItalic	0x75	U+0075	u	ss20=1	
+1369	title	标题 · 字母或标点	U+F0559	002-print	297	0.96488	1	1	1	25	1462	3661	97	BFMPBG+AzzurroItalic	0x73	U+0073	s	ss20=1	
+1370	title	标题 · 字母或标点	U+F055A	002-print	371	0.98069	1	1	1	25	1465	3662	97	BFMPBG+AzzurroItalic	0x63	U+0063	c	ss20=1	
+1371	title	标题 · 字母或标点	U+F055B	002-print	451	0.97869	2	1	1	25	1466	3663	97	BFMPBG+AzzurroItalic	0x6F	U+006F	o	ss20=1	
+1372	title	标题 · 字母或标点	U+F055C	002-print	363	0.97535	7	3	1	25	1467	3664	97	BFMPBG+AzzurroItalic	0x49	U+0049	I	ss20=1	
+1373	body	粗体 · 字母或标点	U+F055D	002-print	398	0.99838	3	1	1	25	1477	3665	265	BFMJPI+AxyzAxyz	0xA3	U+00A3	‹	ss18=1	
+1374	title	粗体 · 字母或标点	U+F055E	002-print	575	0.99593	6	5	1	25	1486	3667	242	BFMJEK+AlibiAlibi	0x4C	U+004C	L	ss18=1	
+1375	body	粗体 · 字母或标点	U+F055F	002-print	402	0.99837	3	1	1	25	1501	3668	265	BFMJPI+AxyzAxyz	0x01	U+221E	›	ss18=1	
+1376	title	粗体 · 字母或标点	U+F0560	002-print	464	0.99819	8	6	1	25	1514	3669	242	BFMJEK+AlibiAlibi	0x78	U+0078	x	ss18=1	
+1377	title	粗体 · 字母或标点	U+F0561	002-print	295	0.99841	1	1	1	25	1534	3670	242	BFMJEK+AlibiAlibi	0x21	U+0021	!	ss18=1	
 1380	add	其他例词、对照及附标	U+F0564	002-scope	282	0.99971	80	3	1	25	2799	3677	111	BFOIBC+AiutoAiuto	0x26	U+0026			
 1381	add	其他例词、对照及附标	U+F0565	scope-composed	340	0.98416	2	1	1	25	2878	3678	111	BFOIBC+AiutoAiuto	0x22	U+0022			
 1382	add	其他例词、对照及附标	U+F0566	scope-composed	426	0.99674	1	1	1	26	1815	3679	103	BFNDML+AdhocItalic	0xB4	U+00B4			
-1383	language	希腊文例词和附标			408		9	2	1	26	1949	3680	104	BFNDPO+DianaItalic	0x65	U+0065			
-1384	language	希腊文例词和附标			645		8	2	1	26	1953	3681	104	BFNDPO+DianaItalic	0x76	U+0076			
+1383	language	希腊文 · 字母或标点	U+03B5	print-drawn	408	0.96587	9	2	1	26	1949	3680	104	BFNDPO+DianaItalic	0x65	U+0065	ε		
+1384	language	希腊文 · 字母或标点	U+03C9	print-drawn	645	0.97133	8	2	1	26	1953	3681	104	BFNDPO+DianaItalic	0x76	U+0076	ω		
 1385	add	其他例词、对照及附标	U+F0569	002-scope	168	0.95826	3	1	1	26	3057	3682	111	BFOIBC+AiutoAiuto	0x39	U+0039			
 1386	add	例词中相向的尖号	U+F056A	001-scope	515	1.00000	4	1	1	27	251	3683	271	BFMKCL+AgensAgens	0x3E	U+003E			
 1391	add	第 7 章 · 近形对照	U+F056F	001-scope	531	0.99698	1	1	1	27	2218	3689	271	BFMKCL+AgensAgens	0x41	U+0041			
@@ -705,96 +705,96 @@
 1412	add	§7.40 · 西里尔字母辨形	U+0454	scope-drawn	435	0.96456	1	1	1	28	465	3712	114	BFPGBF+CirilCiril	0x71	U+0071	є		
 1413	add	§7.40 · 西里尔字母辨形	U+0437	scope-drawn	375	0.95733	1	1	1	28	473	3713	114	BFPGBF+CirilCiril	0x8F	U+2018	з		
 1421	add	§7.41 · 混用字母示例	U+F058D	scope-drawn	371	0.95991	1	1	1	28	1671	3722	110	BFOCML+EsopoItalic	0x65	U+0065			
-1425	title	由标题、书名或强调样式处理			405		10	5	1	29	1794	3727	242	BFMJEK+AlibiAlibi	0x7A	U+007A			
-1429	body	正文标点或 & 形，按原页核对			820		2	2	1	31	88	3790	376	CJONMA+AbileItalic	0x8D	U+201C			
+1425	title	粗体 · 字母或标点	U+F0591	002-print	405	0.99768	10	5	1	29	1794	3727	242	BFMJEK+AlibiAlibi	0x7A	U+007A	z	ss18=1	
+1429	body	斜体 · 原形码	U+F0595	002-print	820	0.99373	2	2	1	31	88	3790	376	CJONMA+AbileItalic	0x8D	U+201C	&		
 1470	add	图中的 D 形标记	U+F05BE	002-scope	969	0.99620	2	1	1	41	1722	4074	376	CJONMA+AbileItalic	0x01	U+2202			
 1471	add	图中的 J 形标记	U+F05BF	002-scope	547	0.99661	2	1	1	41	1723	4075	376	CJONMA+AbileItalic	0xAA	U+00AA			
-1490	body	正文、数字及标点由正文样式处理			216		42	6	1	47	2694	4137	376	CJONMA+AbileItalic	0x21	U+0021			
-1492	body	正文、数字及标点由正文样式处理			292		2	2	1	49	143	4155	376	CJONMA+AbileItalic	0xEE	U+00EE			
-1493	language	西里尔文例词			438		1	1	1	49	2147	4169	501	CKAECK+CirilItalic	0x62	U+0062			
-1494	language	西里尔文例词			443		1	1	1	49	2148	4170	501	CKAECK+CirilItalic	0x6F	U+006F			
-1495	language	西里尔文例词			461		1	1	1	49	2149	4171	501	CKAECK+CirilItalic	0x64	U+0064			
-1496	language	西里尔文例词			553		1	1	1	49	2150	4172	501	CKAECK+CirilItalic	0x6B	U+006B			
-1497	language	西里尔文例词			500		3	2	1	49	2151	4173	501	CKAECK+CirilItalic	0x61	U+0061			
-1501	body	正文或标题的连写，保留分写字母			714		1	1	1	50	1388	4182	296	CJPNFB+AngloAnglo	0x8B	U+2030			
-1587	ornament	花饰单独排版			2165		20	6	1	62	723	4361	404	CKBMBF+AxyzItalic	0x19	U+02C7			
-1623	title	由标题、书名或强调样式处理			568		13	3	1	65	33	4471	296	CJPNFB+AngloAnglo	0x4C	U+004C			
-1625	title	由标题、书名或强调样式处理			270		6	5	1	66	30	4475	333	CJONKN+AlibiAlibi	0x2C	U+002C			
-1626	title	由标题、书名或强调样式处理			642		1	1	1	66	599	4479	333	CJONKN+AlibiAlibi	0x42	U+0042			
-1627	title	由标题、书名或强调样式处理			566		2	1	1	66	1717	4503	286	CKCAGJ+AngloItalic	0x45	U+0045			
-1628	title	由标题、书名或强调样式处理			546		8	2	1	67	312	4513	286	CKCAGJ+AngloItalic	0x4C	U+004C			
-2138	language	希腊文例词和附标			451		1	1	1	86	3072	5514	731	CILKMN+DianaItalic	0x78	U+0078			
-2139	language	希腊文例词和附标			645		1	1	1	86	3073	5515	731	CILKMN+DianaItalic	0xB0	U+00B0			
-2140	language	希腊文例词和附标			463		1	1	1	86	3074	5516	731	CILKMN+DianaItalic	0x72	U+0072			
-2141	language	希腊文例词和附标			279		1	1	1	86	3075	5517	731	CILKMN+DianaItalic	0x69	U+0069			
-2142	language	希腊文例词和附标			463		1	1	1	86	3094	5518	731	CILKMN+DianaItalic	0x67	U+0067			
-2143	language	希腊文例词和附标			408		1	1	1	86	3095	5519	731	CILKMN+DianaItalic	0x65	U+0065			
-2144	language	希腊文例词和附标			492		1	1	1	86	3097	5521	731	CILKMN+DianaItalic	0x6F	U+006F			
+1490	body	斜体 · 字母或标点	U+F05D2	002-print	216	0.99810	42	6	1	47	2694	4137	376	CJONMA+AbileItalic	0x21	U+0021	!	ss16=1	
+1492	body	斜体 · 字母或标点	U+00EE	002-print	292	0.99701	2	2	1	49	143	4155	376	CJONMA+AbileItalic	0xEE	U+00EE	î		
+1493	language	西里尔文 · 字母或标点	U+0432	print-drawn	438	0.97319	1	1	1	49	2147	4169	501	CKAECK+CirilItalic	0x62	U+0062	в		
+1494	language	西里尔文 · 字母或标点	U+043E	print-drawn	443	0.98205	1	1	1	49	2148	4170	501	CKAECK+CirilItalic	0x6F	U+006F	о		
+1495	language	西里尔文 · 字母或标点	U+0434	print-drawn	461	0.97190	1	1	1	49	2149	4171	501	CKAECK+CirilItalic	0x64	U+0064	д		
+1496	language	西里尔文 · 字母或标点	U+F05D8	print-drawn	553	0.96800	1	1	1	49	2150	4172	501	CKAECK+CirilItalic	0x6B	U+006B	к	ss09=1	
+1497	language	西里尔文 · 字母或标点	U+0430	print-drawn	500	0.96651	3	2	1	49	2151	4173	501	CKAECK+CirilItalic	0x61	U+0061	а		
+1501	body	正文 · 连写	U+F05DD	print-drawn	714	0.97828	1	1	1	50	1388	4182	296	CJPNFB+AngloAnglo	0x8B	U+2030	Fl	ss15=1	
+1587	ornament	装饰花饰，仅按图形保存	U+F0633	print-drawn	2165	0.96126	20	6	1	62	723	4361	404	CKBMBF+AxyzItalic	0x19	U+02C7			
+1623	title	标题异体 · 原形码	U+F0657	002-print	568	0.99838	13	3	1	65	33	4471	296	CJPNFB+AngloAnglo	0x4C	U+004C	L		
+1625	title	粗体 · 字母或标点	U+F0659	002-print	270	0.99801	6	5	1	66	30	4475	333	CJONKN+AlibiAlibi	0x2C	U+002C	,	ss18=1	
+1626	title	粗体 · 字母或标点	U+F065A	002-print	642	0.99824	1	1	1	66	599	4479	333	CJONKN+AlibiAlibi	0x42	U+0042	B	ss18=1	
+1627	title	标题异体 · 原形码	U+F065B	002-print	566	0.99731	2	1	1	66	1717	4503	286	CKCAGJ+AngloItalic	0x45	U+0045	E		
+1628	title	标题异体 · 原形码	U+F065C	002-print	546	0.99690	8	2	1	67	312	4513	286	CKCAGJ+AngloItalic	0x4C	U+004C	L		
+2138	language	§9.27 · 原页存疑，参看例词校样	U+F085A	print-drawn	451	0.95834	1	1	1	86	3072	5514	731	CILKMN+DianaItalic	0x78	U+0078	χ	ss10=1	
+2139	language	§9.27 · 原页存疑，参看例词校样	U+1FA2	print-drawn	645	0.94730	1	1	1	86	3073	5515	731	CILKMN+DianaItalic	0xB0	U+00B0	ᾢ		
+2140	language	§9.27 · 原页存疑，参看例词校样	U+F085C	print-drawn	463	0.97256	1	1	1	86	3074	5516	731	CILKMN+DianaItalic	0x72	U+0072	ρ	ss10=1	
+2141	language	§9.27 · 原页存疑，参看例词校样	U+F085D	print-drawn	279	0.95257	1	1	1	86	3075	5517	731	CILKMN+DianaItalic	0x69	U+0069	ι	ss10=1	
+2142	language	§9.27 · 原页存疑，参看例词校样	U+F085E	print-drawn	463	0.96088	1	1	1	86	3094	5518	731	CILKMN+DianaItalic	0x67	U+0067	γ	ss10=1	
+2143	language	§9.27 · 原页存疑，参看例词校样	U+F085F	print-drawn	408	0.96322	1	1	1	86	3095	5519	731	CILKMN+DianaItalic	0x65	U+0065	ε	ss10=1	
+2144	language	§9.27 · 原页存疑，参看例词校样	U+F0860	print-drawn	492	0.97097	1	1	1	86	3097	5521	731	CILKMN+DianaItalic	0x6F	U+006F	ο	ss10=1	
 2145	add	祖鲁语例词中的连写	U+F0861	scope-composed	780	0.97646	1	1	1	87	2060	5532	703	CILLFD+AzzurroItalic	0xBA	U+00BA			
 2146	add	威尔士语例词中的大写连写	U+F0862	scope-composed	564	0.96606	1	1	1	87	2111	5534	703	CILLFD+AzzurroItalic	0x40	U+0040			
 2147	add	威尔士语例词中的小写连写	U+F0863	scope-composed	530	0.98241	1	1	1	87	2115	5535	703	CILLFD+AzzurroItalic	0x9A	U+0131			
-2819	title	由标题、书名或强调样式处理			595		3	2	1	155	844	7906	1467	CLNOIO+AlibiAlibi	0x45	U+0045			
-2820	title	由标题、书名或强调样式处理			274		3	1	1	155	845	7907	1467	CLNOIO+AlibiAlibi	0x6A	U+006A			
+2819	title	粗体 · 字母或标点	U+F0B03	002-print	595	0.99597	3	2	1	155	844	7906	1467	CLNOIO+AlibiAlibi	0x45	U+0045	E	ss18=1	
+2820	title	粗体 · 字母或标点	U+F0B04	002-print	274	0.99906	3	1	1	155	845	7907	1467	CLNOIO+AlibiAlibi	0x6A	U+006A	j	ss18=1	
 2821	add	豪萨语例词 · 钩形字母	U+F0B05	scope-composed	470	0.98285	1	1	1	156	628	7914	1457	CLODLD+AdhocItalic	0x6B	U+006B			
 2822	add	豪萨语例词 · 钩形字母	U+F0B06	scope-composed	489	0.98374	1	1	1	157	530	7924	1457	CLODLD+AdhocItalic	0x62	U+0062			
 2823	add	豪萨语例词 · 钩形字母	U+F0B07	scope-composed	520	0.96419	1	1	1	157	548	7925	1457	CLODLD+AdhocItalic	0xC3	U+00C3			
-2919	title	由标题、书名或强调样式处理			291		1	1	1	168	247	8332	1898	OAPPCD+AddeItalic	0x6C	U+006C			
-2920	title	由标题、书名或强调样式处理			306		2	1	1	168	255	8339	1898	OAPPCD+AddeItalic	0x69	U+0069			
-2921	body	正文、数字及标点由正文样式处理			564		22	3	1	169	426	8372	1681	OAPPBA+AbileItalic	0x59	U+0059			
-2923	body	正文或标题的连写，保留分写字母			696		5	2	1	171	1825	8466	1826	OBABJC+AzzurroAzzurro	0x8C	U+201E			
-2931	language	西里尔文例词			748		2	1	1	172	660	8596	1840	OBACPG+CirilItalic	0x01	U+220F			
-2932	language	西里尔文例词			480		2	1	1	172	663	8599	1840	OBACPG+CirilItalic	0x70	U+0070			
-2945	language	西里尔文例词			771		2	1	1	177	1391	8708	1840	OBACPG+CirilItalic	0xB5	U+00B5			
-2946	language	西里尔文例词			413		2	1	1	177	1394	8710	1840	OBACPG+CirilItalic	0xEC	U+00EC			
-2947	language	西里尔文例词			363		1	1	1	177	1413	8714	1840	OBACPG+CirilItalic	0x63	U+0063			
+2919	title	标题异体 · 原形码	U+F0B67	002-print	291	0.99850	1	1	1	168	247	8332	1898	OAPPCD+AddeItalic	0x6C	U+006C	l		
+2920	title	标题异体 · 原形码	U+F0B68	002-print	306	0.99732	2	1	1	168	255	8339	1898	OAPPCD+AddeItalic	0x69	U+0069	i		
+2921	body	斜体 · 字母或标点	U+F0B69	002-print	564	0.99852	22	3	1	169	426	8372	1681	OAPPBA+AbileItalic	0x59	U+0059	Y	ss16=1	
+2923	body	斜体 · 连写	U+F0B6B	print-drawn	696	0.96375	5	2	1	171	1825	8466	1826	OBABJC+AzzurroAzzurro	0x8C	U+201E	Fi	ss16=1	
+2931	language	西里尔文 · 字母或标点	U+041F	print-drawn	748	0.98081	2	1	1	172	660	8596	1840	OBACPG+CirilItalic	0x01	U+220F	П		
+2932	language	西里尔文 · 字母或标点	U+0440	print-drawn	480	0.96863	2	1	1	172	663	8599	1840	OBACPG+CirilItalic	0x70	U+0070	р		
+2945	language	西里尔文 · 字母或标点	U+0436	print-drawn	771	0.96705	2	1	1	177	1391	8708	1840	OBACPG+CirilItalic	0xB5	U+00B5	ж		
+2946	language	西里尔文 · 字母或标点	U+044C	print-drawn	413	0.97092	2	1	1	177	1394	8710	1840	OBACPG+CirilItalic	0xEC	U+00EC	ь		
+2947	language	西里尔文 · 字母或标点	U+0441	print-drawn	363	0.96973	1	1	1	177	1413	8714	1840	OBACPG+CirilItalic	0x63	U+0063	с		
 3097	add	重音或分音符字母	U+00C9	001-scope	599	0.98909	1	1	1	225	1368	9922	2090	HMKFDF+AngloAnglo	0xC9	U+00C9			
 3098	add	其他例词、对照及附标	U+F0C1A	002-scope	260	0.99881	1	1	2	3	118	10077	198	ADKCEM+AbileItalic	0x7C	U+007C			
 3101	add	其他例词、对照及附标	U+F0C1D	scope-composed	426	0.99670	1	1	2	4	719	10177	88	ADKKJM+AdhocItalic	0xF8	U+00F8			
 3102	add	其他例词、对照及附标	U+F0C1E	scope-composed	372	0.99596	1	1	2	4	791	10180	88	ADKKJM+AdhocItalic	0x92	U+2122			
-3103	body	正文、数字及标点由正文样式处理			355		1	1	2	10	43	10276	198	ADKCEM+AbileItalic	0xE7	U+00E7			
+3103	body	斜体 · 字母或标点	U+F0C1F	002-print	355	0.98713	1	1	2	10	43	10276	198	ADKCEM+AbileItalic	0xE7	U+00E7	ç	ss16=1	
 3107	add	重音或分音符字母	U+00E4	001-scope	417	0.99491	1	1	2	14	684	10350	183	ADKCCJ+AbileAbile	0xE4	U+00E4			
 3108	add	第 22 章 · 希腊文附标	U+F0C24	scope-drawn	197	0.98923	1	1	2	19	1303	10380	94	ADPLMA+DianaDiana	0xC5	U+00C5			
 3109	add	第 22 章 · 希腊文附标	U+F0C25	scope-drawn	343	0.96724	1	1	2	19	1314	10382	94	ADPLMA+DianaDiana	0xC7	U+00C7			
 3110	add	第 22 章 · 希腊文附标	U+F0C26	scope-drawn	204	0.99282	1	1	2	19	1325	10383	94	ADPLMA+DianaDiana	0xC4	U+00C4			
-3111	language	希腊文例词和附标			412		4	1	2	20	54	10392	81	ADKEMM+DianaItalic	0x6A	U+006A			
-3112	language	希腊文例词和附标			441		5	1	2	20	86	10394	81	ADKEMM+DianaItalic	0x70	U+0070			
-3113	language	希腊文例词和附标			432		2	1	2	20	131	10398	81	ADKEMM+DianaItalic	0x3D	U+003D			
-3114	language	希腊文例词和附标			319		1	1	2	20	161	10401	81	ADKEMM+DianaItalic	0x2F	U+002F			
-3115	language	希腊文例词和附标			280		3	1	2	20	162	10402	81	ADKEMM+DianaItalic	0x2D	U+002D			
-3116	language	希腊文例词和附标			456		7	1	2	20	215	10405	81	ADKEMM+DianaItalic	0x62	U+0062			
-3117	language	希腊文例词和附标			411		21	1	2	20	221	10408	81	ADKEMM+DianaItalic	0x75	U+0075			
+3111	language	希腊文 · 字母或标点	U+03BE	print-drawn	412	0.96628	4	1	2	20	54	10392	81	ADKEMM+DianaItalic	0x6A	U+006A	ξ		
+3112	language	希腊文 · 字母或标点	U+03C0	print-drawn	441	0.96869	5	1	2	20	86	10394	81	ADKEMM+DianaItalic	0x70	U+0070	π		
+3113	language	希腊文 · 字母或标点	U+1FE5	print-composed	432	0.96092	2	1	2	20	131	10398	81	ADKEMM+DianaItalic	0x3D	U+003D	ῥ		
+3114	language	希腊文 · 字母或标点	U+F0C2A	002-print	319	1.00000	1	1	2	20	161	10401	81	ADKEMM+DianaItalic	0x2F	U+002F	/	ss09=1	
+3115	language	希腊文 · 字母或标点	U+F0C2B	001-print	280	1.00000	3	1	2	20	162	10402	81	ADKEMM+DianaItalic	0x2D	U+002D	-	ss09=1	
+3116	language	希腊文 · 字母或标点	U+F0C2C	print-drawn	456	0.97302	7	1	2	20	215	10405	81	ADKEMM+DianaItalic	0x62	U+0062	β	ss09=1	
+3117	language	希腊文 · 字母或标点	U+03C5	print-drawn	411	0.96805	21	1	2	20	221	10408	81	ADKEMM+DianaItalic	0x75	U+0075	υ		
 3118	add	其他例词、对照及附标	U+F0C2E	scope-composed	384	0.99043	1	1	2	20	256	10412	88	ADKKJM+AdhocItalic	0x79	U+0079			
-3119	language	希腊文例词和附标			480		4	1	2	20	297	10414	81	ADKEMM+DianaItalic	0x66	U+0066			
-3120	language	希腊文例词和附标			492		3	1	2	20	376	10416	81	ADKEMM+DianaItalic	0x63	U+0063			
+3119	language	希腊文 · 字母或标点	U+F0C2F	print-drawn	480	0.96418	4	1	2	20	297	10414	81	ADKEMM+DianaItalic	0x66	U+0066	φ	ss09=1	
+3120	language	希腊文 · 字母或标点	U+03C8	print-drawn	492	0.96073	3	1	2	20	376	10416	81	ADKEMM+DianaItalic	0x63	U+0063	ψ		
 3121	add	第 22 章 · 希腊文附标	U+F0C31	scope-drawn	213	0.95445	2	1	2	20	411	10418	81	ADKEMM+DianaItalic	0xC9	U+00C9			
 3122	add	第 22 章 · 希腊文附标	U+F0C32	scope-drawn	223	0.98775	2	1	2	20	432	10420	81	ADKEMM+DianaItalic	0xD1	U+00D1			
 3123	add	第 22 章 · 希腊文附标	U+F0C33	scope-drawn	204	0.99005	1	1	2	20	476	10421	81	ADKEMM+DianaItalic	0xC4	U+00C4			
-3124	language	希腊文例词和附标			459		4	1	2	20	502	10423	81	ADKEMM+DianaItalic	0x79	U+0079			
+3124	language	希腊文 · 字母或标点	U+F0C34	print-drawn	459	0.97204	4	1	2	20	502	10423	81	ADKEMM+DianaItalic	0x79	U+0079	θ	ss09=1	
 3125	add	第 22 章 · 希腊文附标	U+F0C35	scope-drawn	197	0.99196	1	1	2	20	519	10424	81	ADKEMM+DianaItalic	0xC5	U+00C5			
 3126	add	第 22 章 · 希腊文附标	U+F0C36	scope-drawn	343	0.95530	1	1	2	20	554	10426	81	ADKEMM+DianaItalic	0xC7	U+00C7			
 3127	add	第 22 章 · 希腊文附标	U+F0C37	002-scope	280	0.99900	1	1	2	20	555	10427	95	ADPNJE+AiutoAiuto	0x34	U+0034			
 3128	add	其他例词、对照及附标	U+F0C38	scope-drawn	691	0.98036	1	1	2	20	597	10428	96	ADPNMH+AgensItalic	0xD3	U+00D3			
-3129	language	希腊文例词和附标			483		3	1	2	20	607	10431	81	ADKEMM+DianaItalic	0x26	U+0026			
-3130	language	希腊文例词和附标			423		3	1	2	20	635	10434	81	ADKEMM+DianaItalic	0x1B	U+02D9			
-3131	language	希腊文例词和附标			645		3	1	2	20	663	10435	81	ADKEMM+DianaItalic	0x86	U+0192			
-3132	language	希腊文例词和附标			483		1	1	2	20	834	10436	81	ADKEMM+DianaItalic	0x7E	U+007E			
-3133	language	希腊文例词和附标			438		1	1	2	20	1117	10437	94	ADPLMA+DianaDiana	0x7A	U+007A			
+3129	language	希腊文 · 字母或标点	U+1FB3	print-composed	483	0.96360	3	1	2	20	607	10431	81	ADKEMM+DianaItalic	0x26	U+0026	ᾳ		
+3130	language	希腊文 · 字母或标点	U+1FC3	print-composed	423	0.95533	3	1	2	20	635	10434	81	ADKEMM+DianaItalic	0x1B	U+02D9	ῃ		
+3131	language	希腊文 · 字母或标点	U+1FF3	print-composed	645	0.96092	3	1	2	20	663	10435	81	ADKEMM+DianaItalic	0x86	U+0192	ῳ		
+3132	language	希腊文 · 字母或标点	U+1FB1	print-composed	483	0.96893	1	1	2	20	834	10436	81	ADKEMM+DianaItalic	0x7E	U+007E	ᾱ		
+3133	language	希腊文 · 字母或标点	U+F0C3D	print-drawn	438	0.96711	1	1	2	20	1117	10437	94	ADPLMA+DianaDiana	0x7A	U+007A	ζ	ss10=1	
 3134	add	第 22 章 · 希腊文附标	U+F0C3E	scope-drawn	339	0.94719	1	1	2	20	1517	10438	81	ADKEMM+DianaItalic	0xE2	U+00E2			
-3135	language	希腊文例词和附标			615		2	1	2	20	1518	10439	81	ADKEMM+DianaItalic	0x41	U+0041			
-3136	language	希腊文例词和附标			484		1	1	2	20	1526	10441	81	ADKEMM+DianaItalic	0xFC	U+00FC			
-3137	language	希腊文例词和附标			280		2	1	2	20	1544	10442	81	ADKEMM+DianaItalic	0x8B	U+2030			
+3135	language	希腊文 · 字母或标点	U+0391	002-print	615	0.99315	2	1	2	20	1518	10439	81	ADKEMM+DianaItalic	0x41	U+0041	Α		
+3136	language	希腊文 · 字母或标点	U+1F86	print-composed	484	0.94736	1	1	2	20	1526	10441	81	ADKEMM+DianaItalic	0xFC	U+00FC	ᾆ		
+3137	language	希腊文 · 字母或标点	U+1F36	print-composed	280	0.93536	2	1	2	20	1544	10442	81	ADKEMM+DianaItalic	0x8B	U+2030	ἶ		
 3138	add	第 22 章 · 希腊文附标	U+F0C42	scope-drawn	188	0.96116	1	1	2	20	1637	10444	95	ADPNJE+AiutoAiuto	0xD3	U+00D3			
-3139	language	希腊文例词和附标			484		1	1	2	20	1667	10445	81	ADKEMM+DianaItalic	0xF1	U+00F1			
-3140	language	希腊文例词和附标			423		1	1	2	20	1695	10446	81	ADKEMM+DianaItalic	0x01	U+03C0			
-3141	language	希腊文例词和附标			645		2	1	2	20	1722	10447	81	ADKEMM+DianaItalic	0x8D	U+201C			
-3142	language	希腊文例词和附标			462		1	1	2	20	1753	10448	81	ADKEMM+DianaItalic	0x1A	U+02C6			
-3143	language	希腊文例词和附标			279		2	1	2	20	1799	10450	81	ADKEMM+DianaItalic	0xDB	U+00DB			
-3144	language	希腊文例词和附标			411		2	1	2	20	1821	10452	81	ADKEMM+DianaItalic	0x23	U+0023			
-3145	language	希腊文例词和附标			484		2	1	2	20	1876	10454	81	ADKEMM+DianaItalic	0xE9	U+00E9			
-3146	language	希腊文例词和附标			279		1	1	2	20	1877	10455	81	ADKEMM+DianaItalic	0x1C	U+02DD			
-3147	language	希腊文例词和附标			280		1	1	2	20	1900	10456	81	ADKEMM+DianaItalic	0x94	U+FB02			
-3148	language	希腊文例词和附标			423		2	1	2	20	1902	10457	81	ADKEMM+DianaItalic	0xC6	U+00C6			
-3149	language	希腊文例词和附标			281		1	1	2	20	2106	10458	81	ADKEMM+DianaItalic	0x89	U+203A			
-3150	language	希腊文例词和附标			279		1	1	2	21	470	10465	81	ADKEMM+DianaItalic	0xC2	U+00C2			
-3154	body	正文或标题的连写，保留分写字母			800		1	1	3	2	302	10646	52	ADBAGL+AxyzAxyz	0x8B	U+2030			
-3156	body	正文或标题的连写，保留分写字母			832		3	1	3	12	24	10852	52	ADBAGL+AxyzAxyz	0x01	U+2248			
+3139	language	希腊文 · 字母或标点	U+1FB4	print-composed	484	0.96600	1	1	2	20	1667	10445	81	ADKEMM+DianaItalic	0xF1	U+00F1	ᾴ		
+3140	language	希腊文 · 字母或标点	U+1FC4	print-composed	423	0.95908	1	1	2	20	1695	10446	81	ADKEMM+DianaItalic	0x01	U+03C0	ῄ		
+3141	language	希腊文 · 字母或标点	U+1FF7	print-composed	645	0.94918	2	1	2	20	1722	10447	81	ADKEMM+DianaItalic	0x8D	U+201C	ῷ		
+3142	language	希腊文 · 字母或标点	U+1F44	print-composed	462	0.96837	1	1	2	20	1753	10448	81	ADKEMM+DianaItalic	0x1A	U+02C6	ὄ		
+3143	language	希腊文 · 字母或标点	U+03CA	print-composed	279	0.96944	2	1	2	20	1799	10450	81	ADKEMM+DianaItalic	0xDB	U+00DB	ϊ		
+3144	language	希腊文 · 字母或标点	U+03CB	print-composed	411	0.96876	2	1	2	20	1821	10452	81	ADKEMM+DianaItalic	0x23	U+0023	ϋ		
+3145	language	希腊文 · 字母或标点	U+1F00	print-composed	484	0.96223	2	1	2	20	1876	10454	81	ADKEMM+DianaItalic	0xE9	U+00E9	ἀ		
+3146	language	希腊文 · 字母或标点	U+0390	print-composed	279	0.95235	1	1	2	20	1877	10455	81	ADKEMM+DianaItalic	0x1C	U+02DD	ΐ		
+3147	language	希腊文 · 字母或标点	U+1F31	print-composed	280	0.94409	1	1	2	20	1900	10456	81	ADKEMM+DianaItalic	0x94	U+FB02	ἱ		
+3148	language	希腊文 · 字母或标点	U+03AE	print-composed	423	0.96556	2	1	2	20	1902	10457	81	ADKEMM+DianaItalic	0xC6	U+00C6	ή		
+3149	language	希腊文 · 字母或标点	U+1FD6	print-composed	281	0.93629	1	1	2	20	2106	10458	81	ADKEMM+DianaItalic	0x89	U+203A	ῖ		
+3150	language	希腊文 · 字母或标点	U+1F37	print-composed	279	0.93485	1	1	2	21	470	10465	81	ADKEMM+DianaItalic	0xC2	U+00C2	ἷ		
+3154	body	斜体 · 连写	U+F0C52	002-print	800	0.96038	1	1	3	2	302	10646	52	ADBAGL+AxyzAxyz	0x8B	U+2030	Ti	ss16=1	
+3156	body	正文 · 连写	U+F0C54	print-drawn	832	0.96982	3	1	3	12	24	10852	52	ADBAGL+AxyzAxyz	0x01	U+2248	Ti	ss15=1	

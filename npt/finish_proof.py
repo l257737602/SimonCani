@@ -84,7 +84,7 @@ def exports(rows,scores):
 def board(title,caption,ids,samples,clips,filename):
     out,pen,txt=sheet(1512,1478)
     txt(36,52,title,35,INK,True)
-    txt(1225,54,'SimonCani  0.180',23,GREEN,True)
+    txt(1225,54,'SimonCani  0.190',23,GREEN,True)
     txt(38,110,'每格左侧为原页局部，右侧为新字体实排。下方依次标出文件、PDF 页序和绘制序号。',22,GREY)
     for i,s in enumerate(ids):
         r=samples[s]

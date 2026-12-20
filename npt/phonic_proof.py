@@ -51,7 +51,7 @@ def phonic_proof(doc,p,parts):
                         p.shapes[s]['width'],f'{scores[s]:.5f}'])
     board,pen,label=sheet(1512,2024)
     label(36,54,'第 11–14 章   /   50 个新增字形',36,INK,True)
-    label(1227,55,'SimonCani  0.180',23,GREEN,True)
+    label(1227,55,'SimonCani  0.190',23,GREEN,True)
     label(37,114,'左为原页局部，右为编译后的字体。每格下方标注 PDF 页序、绘制序号和原形码。',23,GREY)
     label(37,1977,'图 11.5 以波线表示振动。图 14.2、14.3 使用点阵。试排时每格前进 311 单位，两个相邻格共用一条边。',20,GREY)
 
@@ -65,7 +65,7 @@ def phonic_proof(doc,p,parts):
         (180,2111,2960,'半低平调','图 12.3 首行第四格。')]
     guide,g,txt=sheet(1440,1150)
     txt(38,55,'章号 Ch 和复制出来的 Ç',36,INK,True)
-    txt(1153,55,'SimonCani  0.180',23,GREEN,True)
+    txt(1153,55,'SimonCani  0.190',23,GREEN,True)
     txt(39,111,'同一个提取值可能对应不同的印形。原页局部的橙色三角指向本次核对的位置。',22,GREY)
     for x,t in [(52,'PDF 页序与绘制序号'),(342,'原页局部'),(798,'提取值'),(934,'试排'),(1051,'此处的读法')]:
         txt(x,177,t,20,GREY,True)

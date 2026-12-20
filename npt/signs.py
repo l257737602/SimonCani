@@ -54,5 +54,5 @@ def verify_signs(book):
             assert (cp is None and r['status']=='outside') or (cp in book.cm and r['source']!='PDF'),r
             writer.writerow([sid,r['status'],r['source'],u(cp),int(cp in book.cm),count[sid],seen[sid],*first[sid]])
     present=sum(book.p.rows[s]['cp'] in book.cm for s in first)
-    assert (present,len(first))==(1552,1658)
+    assert (present,len(first))==(1658,1658)
     print('Chapter 10 audit',len(first),'unique shapes,',present,'assigned,',len(seen),'in occurrence ledger')

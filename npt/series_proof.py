@@ -118,7 +118,7 @@ def paired_index(items, pics, by, p):
 <img class="list" alt="正文 {n}" src="data:image/png;base64,{pics[ref,pos,'list']}">{main}</div>
 <div>{label}<img alt="配图 {m}" src="data:image/png;base64,{pics[ref,pos,'figure']}">{other}</div>
 </article>''')
-    header = '''<header><small>SIMONCANI NPT　/　0.180　　 <a href="reading.html">逐处核对</a>　　
+    header = '''<header><small>SIMONCANI NPT　/　0.190　　 <a href="reading.html">逐处核对</a>　　
 <a href="series-1.png">补字校样 1</a>　 <a href="series-2.png">补字校样 2</a>　 <a href="series-3.png">附录补字</a>　 <a href="series-4.png">标题及附标</a>　 <a href="details.png">11 组待核</a></small>
 <h1>擦音、近音、颤音与边音的 351 项图文对照</h1>
 <p>§10.5–8 按小节和位置配对，保留各自的印刷编号。327 项主符号相同，6 项与另写相同，2 项与简记相同，5 项共用一幅无编号图，11 项待复核。</p>
@@ -156,7 +156,7 @@ def series_proof(doc, p, parts):
     for page, group in enumerate(groups,1):
         out,pen,label = sheet(1540,245+151*((len(group)+6)//7))
         label(37,51,'辅音补字    /    ' + f'#{group[0]} – #{group[-1]}',34,INK,True)
-        label(1190,51,f'SimonCani   0.180      {page} / 4',23,GREEN,True)
+        label(1190,51,f'SimonCani   0.190      {page} / 4',23,GREEN,True)
         label(37,110,'左为原书局部，右为主测试版。下方标出 PDF 页序、绘制序号和项目码位。',21,GREY)
         label(1090,110,'橙点标出需细看轮廓的字形。',20,RUST)
         label(37,out.height-46,'共 186 个新增字形。印刷编号、原图及异文可在 details.html 和 reading.html 中逐处对照。',19,GREY)

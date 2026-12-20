@@ -9,6 +9,7 @@ from reading import NOTES, export_readings
 from scope_parts import TABLE, CELLS, ITALIC
 from contrast_draw import RIGHT,ALTERNATES
 from snippets import firsts
+import print_map
 from fontTools.ttLib import TTFont
 
 def tsv(name,keys,rows):
@@ -128,6 +129,12 @@ def proofdata(p,db):
         if sid in TABLE:refs.insert(0,'§7.32 · 两张对照表见 romance.html')
         if sid in ITALIC.values():refs.append('斜体小写 · '+next(k for k,v in ITALIC.items() if v==sid)+' + ss04')
         if sid in CELLS:refs.append('图 4.4 · 发声图格')
+        if sid in print_map.COVER:
+            refs.append('封面 · '+p.by[sid][0]['font'].split('+')[-1])
+        elif sid in print_map.ALL:
+            tag=print_map.tag_for(sid)
+            refs.append(print_map.ROLE[sid]+(' · '+tag if tag else ''))
+            if 2138<=sid<=2144:refs.append('§9.27 · 希腊文拼法待核，参看原例及拉丁转写。')
         if sid==321:refs.append('FIRST 第 8 页，提取为 ì，纸面为 í，勿按提取值替换。')
         if sid==333:refs.append('章号缩写，例如 FIRST 第 9 页 Ch 4')
         if sid==201:refs.append('此例用作右单书名号形引号')

@@ -174,7 +174,7 @@ def half_sheet(doc,p,parts):
     def txt(x,y,t,n=22,color=ink,b=False):
         draw.text((x,y),t,font=font(n,b),fill=color,anchor='lm')
     txt(37,49,'第 8 章    /    30 个半圆唇形式',35,ink,True)
-    txt(1114,52,'SimonCani  0.180',23,green,True)
+    txt(1114,52,'SimonCani  0.190',23,green,True)
     txt(38,111,'每格左侧是图 8.10 的原页，右侧是测试版实排。编号按项目顺序。',21,grey)
     txt(962,111,'橙点标出用上游字形重组的 11 项。',20,rust)
     page=doc[52];k=6
@@ -208,7 +208,7 @@ def summary(doc):
     def txt(x,y,t,n=22,color=ink,b=False):
         draw.text((x,y),t,font=font(n,b),fill=color,anchor='lm')
     txt(46,55,'SimonCani    /    第 7 章的四处图文分歧',38,ink,True)
-    txt(1170,58,'NPT    /    0.180',24,green,True)
+    txt(1170,58,'NPT    /    0.190',24,green,True)
     txt(48,116,'以下均为 PDF 原页局部。右列按正文记音，保留左侧的原图字形和标签供复核。',23,grey)
     for x,t in [(50,'图 7.1    /    书页 82'),(548,'§7.28    /    书页 100'),(1032,'正文读法')]:
         txt(x,185,t,24,green,True)

@@ -36,8 +36,8 @@ display:flex;gap:24px;align-items:center;flex-wrap:wrap}.plate{display:block}.pl
 @media(max-width:860px){article{grid-template-columns:1fr 1fr}#tools{position:static}.pair{grid-template-columns:1fr 1fr}.pair>small{grid-column:1/-1}}
 @media(max-width:580px){article,.pair{grid-template-columns:1fr}.pair img{margin-bottom:12px}.clip{margin:auto}nav{gap:11px}#demo{gap:6px}.bar button{padding:5px 8px}}
 </style>
-<header><nav><b>SimonCani NPT　/　0.180</b><a href="scope.html">799 形核查</a><a href="romance.html">§7.32 双向对照</a>
-<a href="scope-highlights.png">本版校样</a><a href="contrasts-740.png">§7.40 十八组辨形</a><a href="review.html">全书索引</a><a href="reading.html">逐处核对</a></nav>
+<header><nav><b>SimonCani NPT　/　0.190</b><a href="scope.html">799 形核查</a><a href="romance.html">§7.32 双向对照</a>
+<a href="scope-highlights.png">0.170 校样</a><a href="scripts.html">多文字例词</a><a href="SimonCani-Cover.docx">可编辑封面</a><a href="contrasts-740.png">§7.40 十八组辨形</a><a href="review.html">全书索引</a><a href="reading.html">逐处核对</a></nav>
 <h1>@@TITLE@@</h1><p id="intro"></p></header>
 <main>
 <div id="tools">
@@ -56,14 +56,14 @@ const link=(d,p)=>'<a target="_blank" rel="noopener" href="'+DB.urls[d]+'#page='
 const list=$('list'),query=$('q'),mode=$('mode'),size=16;
 let matches=[],page=0,timer;
 $('intro').textContent=book?'书页 103 由斜体查 IPA，104 由 IPA 查斜体。两表的选例和详略不同。左图取自原页，右图按同一坐标用主版重排。展开编号可逐字复制。星号和省略号随原行保留。':
-'上一版有 799 种印形未收录，本版补入 365 种。橙色三角指向原页样字，绿色由主版排印。提取值仅供检索。分类依据典型用例，同形在别处可能另有含义。';
+'0.170 补入 365 种，本版再补入 346 种。余下的 88 种保留为封面文字和样式。橙色三角指向原页样字，绿色由主版排印。提取值仅供检索。分类依据典型用例，同形在别处可能另有含义。';
 query.placeholder=book?'输入 #编号、U+码位、条目号或绘制序号':'输入 #编号、U+码位、提取字符、字节或分类';
 const options=book?{'':'两个方向','23':'斜体到 IPA','24':'IPA 到斜体',carry:'有续行',cross:'跨栏',tail:'带星号或省略'}:
-{'':'全部 799 形',add:'本版补入',outside:'暂未收录',examples:'字母辨形与专用字样',table:'§7.32 专表',public:'标准码位',italic:'斜体小写',...DB.groups};
+{'':'全部 799 形',print:'本版 346 形',add:'0.170 补入',outside:'封面样式',examples:'字母辨形与专用字样',table:'§7.32 专表',public:'标准码位',italic:'斜体小写',...DB.groups};
 for(const [key,label] of Object.entries(options)) mode.add(new Option(label,key));
 mode.value='';
 const shortcuts=book?[['跨栏例','cross',''],['6 条续行','carry',''],['上置斜线','','#815'],['多层附标','','#1154'],['含星号或省略','tail','']]:
-[['补入 365 形','add',''],['提取 ì 的原例','','#321'],['图 4.4','','图 4.4'],['§7.39 连字','','§7.39'],['斜体小写','italic',''],['§7.40 辨形','','§7.40'],['40 种专门字样','examples','']];
+[['本版 346 形','print',''],['文字例词','language',''],['四组例字','history',''],['0.170 补入','add',''],['提取 ì 的原例','','#321'],['图 4.4','','图 4.4'],['§7.39 连字','','§7.39'],['斜体小写','italic',''],['§7.40 辨形','','§7.40'],['40 种专门字样','examples','']];
 for(const [label,key,value] of shortcuts){
  const b=document.createElement('button');b.textContent=label;b.onclick=()=>{select(key,value)};$('tips').appendChild(b)
 }
@@ -79,19 +79,21 @@ function found(r,k,q){
   if(id!==null)return marks.some(m=>m[0]===id);
   return !q||q===r[0]||marks.some(([s,c,n])=>q===cp(c).toLowerCase()||String(n)===q||chr(c)===query.value.trim())
  }
- if(k==='outside'?r.cp!==null:k==='table'?!r.entry:k==='public'?!(r.cp&&r.cp<0xf0000):k==='italic'?r.feat!=='ss04':k==='examples'?!r.example:k&&r.action!==k)return false;
+ if(k==='print'?!r.src.includes('print'):k==='outside'?r.cp!==null:k==='table'?!r.entry:k==='public'?!(r.cp&&r.cp<0xf0000):k==='italic'?r.feat!=='ss04':k==='examples'?!r.example:k&&r.action!==k)return false;
  if(id!==null)return r.id===id;
  if(!q)return true;
  if(/^u\+/.test(q))return !!r.cp&&cp(r.cp).toLowerCase()===q;
  if(Array.from(q).length===1)return r.raw===query.value.trim()||r.ch===query.value.trim()||r.cp===query.value.trim().codePointAt(0);
- return [r.font,r.byte,r.src,r.role,r.feat,DB.groups[r.action],DB.files[r.doc],r.entry].join(' ').toLowerCase().includes(q)
+ return [r.font,r.byte,r.src,r.role,r.feat,r.ch,DB.groups[r.action],DB.files[r.doc],r.entry].join(' ').toLowerCase().includes(q)
 }
 function card(r){
- const letter=r.ch?'<div>输入 <code>'+r.ch+(r.feat?' + '+r.feat:'')+'</code></div>':'';
+ const uncertain=r.id>=2138&&r.id<=2144;
+ const letter=r.ch?'<div>'+(uncertain?'待核候选':'文字')+' <code>'+esc(r.ch)+(r.feat?' + '+r.feat:'')+'</code></div>':'';
  const trial=r.cp?'<span class="sample">'+esc(chr(r.cp))+'</span><br><code>'+cp(r.cp)+'</code><br><button data-copy="'+r.cp+'" class="mini">复制原形码</button>':
- '<span class="muted">未分配原形码</span>';
+ '<span style="font:'+(r.font.includes('Italic')?'italic ':'')+(r.font.includes('Bold')?'bold ':'')+
+ '36px Arial,sans-serif">'+esc(r.ch)+'</span><br><small>封面样式</small>';
  const compare=r.pairs.map(([s,c,q1,q2])=>'<div>左例 <span class="sample" style="font-size:28px">'+esc(chr(c))+'</span> <code>#'+s+'</code> <small>序号 '+q1+' / '+q2+'</small></div>').join('');
- const jump=r.entry?'<div><a href="romance.html#'+r.entry+'">对照表 '+r.entry+'</a></div>':'';
+ const jump=uncertain?'<div><a href="scripts.html#MAIN-86-'+(r.id<2142?'3072':'3094')+'">原例与拉丁转写</a></div>':r.entry?'<div><a href="romance.html#'+r.entry+'">对照表 '+r.entry+'</a></div>':'';
  return '<article><div><span class="tag '+(r.cp?'':'pending')+'">'+DB.groups[r.action]+'</span><br><b>#'+r.id+'　'+esc(r.role)+'</b><br>'+
  link(r.doc,r.page)+' · 序号 '+r.seq+'<br><small>'+r.slots+' 个来源 · '+fmt(r.n)+' 次绘制</small></div>'+
  '<div class="center"><div class="clip"><img alt="原页样字 #'+r.id+'" src="data:image/webp;base64,'+r.clip+'"></div>'+
@@ -134,5 +136,5 @@ list.onclick=async e=>{
  clearTimeout(timer);timer=setTimeout(()=>$('message').textContent='',1900)}
  catch{prompt('请复制 '+cp(c),chr(c))}
 };
-select('',book&&/^#(23|24)-\d{3}$/.test(location.hash)?location.hash.slice(1):'');
+select('',book&&/^#(23|24)-\d{3}$/.test(location.hash)?location.hash.slice(1):!book&&/^#\d+$/.test(location.hash)?location.hash:'');
 </script></html>

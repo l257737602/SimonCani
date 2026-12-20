@@ -18,6 +18,7 @@ from phonic_draw import draw_phonic
 from series_draw import draw_series
 from scope_parts import SLICES as SCOPE,EXAMPLES
 from scope_draw import draw_scope
+import print_draw,print_map
 
 def name_for(c):
     return 'uni%04X'%c if c<65536 else 'u%05X'%c
@@ -57,7 +58,7 @@ def build(p,donors,study=False):
     appended=[]
     for row in p.rows:
         sid=row['id'];cp=row['cp'];source=row['source']
-        if sid in SCOPE:continue
+        if sid in SCOPE or sid in print_map.ALL:continue
         if cp is None or source=='OTF' or sid in (838,843):continue
         if cp in cm:raise ValueError(('duplicate',sid,cp))
         if source=='OTF-unencoded':
@@ -142,6 +143,10 @@ def build(p,donors,study=False):
         add(p.rows[sid]['cp'],w,ops)
     from input_plan import draw_forms
     draw_forms(p,cm,cs,add)
+    print_draw.append_forms(p,donors,add)
+    for sid,ch in print_map.ALIAS.items():
+        assert ord(ch) not in cm
+        cm[ord(ch)]=cm[p.rows[sid]['cp']]
     for c in (0x31a,0x334,0x335,0x359):
         nm=cm[c];f['hmtx'].metrics[nm]=(0,f['hmtx'][nm][1])
         # Set the Type 2 advance too. These original marks start with width.
@@ -163,15 +168,15 @@ def build(p,donors,study=False):
     f['maxp'].numGlyphs=len(order);top.numGlyphs=len(order)
     assert len(order)==len(top.charset)==len(set(order))
     postname=family.replace(' ','-')
-    changes={1:family,2:'Regular',3:'0.180;NPT;'+postname,4:family,5:'Version 0.180',6:postname,
+    changes={1:family,2:'Regular',3:'0.190;NPT;'+postname,4:family,5:'Version 0.190',6:postname,
              10:'Local research build from SimonCani e7e6e68 by Giancarlo Antonino Antonucci. Added NPT coverage and layout. Provisional PUA values.'+
                 (' Alternate family name for older proof documents.' if study else ''),
              13:'Upstream SimonCani is CC BY-SA 4.0. Changes under the same terms. Verify third-party rights separately.',
              14:'https://creativecommons.org/licenses/by-sa/4.0/'}
     for k,v in changes.items():
         for platform,encoding,lang in [(1,0,0),(3,1,0x409)]:f['name'].setName(v,k,platform,encoding,lang)
-    top.FamilyName=family;top.FullName=family;top.version='0.180';cff.fontNames=[postname]
-    f['head'].fontRevision=0.180
+    top.FamilyName=family;top.FullName=family;top.version='0.190';cff.fontNames=[postname]
+    f['head'].fontRevision=0.190
     meta=layout(f,cm,p)
     f['OS/2'].recalcUnicodeRanges(f)
     f['OS/2'].usWinAscent=1130;f['OS/2'].usWinDescent=595
