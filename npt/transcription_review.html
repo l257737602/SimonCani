@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Natural Phonetics &amp; Tonetics · FIRST 原页对照</title>
+<style>
+@font-face{font-family:NPT;src:url(data:font/otf;base64,@@FONT@@) format("opentype")}
+*{box-sizing:border-box}body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#f3f3ef;color:#182b2a;font:14px/1.5 system-ui,"Microsoft Yahei",sans-serif}
+header,footer,form,nav,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+header,footer{padding:10px 16px;background:white;gap:10px 18px}
+header{border-bottom:1px solid #ccd5d1}footer{border-top:1px solid #ccd5d1}
+strong{color:#075747}header strong{font-size:17px;letter-spacing:.03em}
+input,select,button{font:inherit;padding:.28em .55em;border-radius:5px;border:1px solid #c2ceca;background:white;color:inherit}
+button,select{cursor:pointer}button:hover,button[aria-pressed=true]{background:#e3f3ec}button:disabled{color:#8b9b97;cursor:auto}
+button[type=submit]{background:#08604d;color:white;border-color:#08604d}
+:focus-visible{outline:2px solid #15755c;outline-offset:1px}#page{width:4.2em}#query{width:15em}#info{color:#495e57;font-size:13px}
+main{flex:1;min-height:0;display:grid;grid-template-columns:46% 1fr;gap:12px;padding:12px}
+section{background:white;overflow:auto;scrollbar-gutter:stable;border:1px solid #d7dcd9;border-radius:6px}
+.tools{position:sticky;top:0;background:#fafbf8;border-bottom:1px solid #e1e6e3;padding:7px 14px;z-index:2;color:#385e55;font-size:13px;min-height:44px}
+.tools strong{margin-right:auto}#sheet{width:100%;position:relative}#sheet.large{width:162%}
+#original{width:100%;height:auto;display:block}#hot{position:absolute;inset:0}
+#hot button{display:block;position:absolute;cursor:pointer;opacity:0;border-radius:1px;padding:0}
+#hot button:hover{opacity:1;background:transparent;outline:1px dotted #096a5a;border:0}
+#hot button.active{opacity:1;background:rgba(255,191,24,.21);outline:1px solid #bb7f11;border:0}
+#rows{padding:12px clamp(9px,2vw,30px) 40vh;--size:21px}
+#rows>div{color:#131b1a;font:var(--size)/1.47 NPT,"Times New Roman",serif;font-variant-ligatures:none;
+ white-space:pre-wrap;overflow-wrap:anywhere;tab-size:5}
+#rows [role=button]{cursor:pointer;scroll-margin:60px}
+#rows [role=button]:hover{background:#edf6f3}
+#rows [role=button].active{box-shadow:0 0 0 1px #edc665;background:#fff1cc}
+#rows .title,#rows .subhead,#rows .paragraph,#rows .section,#rows .caption,#rows .item{margin-top:.75em}
+#rows .title{font-size:calc(var(--size)*1.36)}#rows .caption{color:#245649}
+#rows img{display:block;max-width:100%;max-height:365px;margin:auto}
+.bold{font-weight:700}.slant{font-style:italic}.sm{font-size:.86em}.up{vertical-align:super;font-size:.68em}
+.abbr{font-feature-settings:"dlig" 1,"liga" 0}.other{font-family:"Times New Roman",serif}.cover{font-family:Arial,sans-serif}
+#bookmark{font:14px Consolas,monospace;width:12.5em;color:#075747;cursor:text}
+#hint{font-size:13px;color:#4e605b;flex:1;min-width:14em}
+@media(max-width:820px){main{grid-template-columns:1fr;grid-template-rows:42% 1fr;padding:5px;gap:6px}
+header,footer{padding:6px;gap:4px 8px}header strong,#hint{display:none}.tools{min-height:34px;padding:3px 8px}
+#rows{--size:18px}body{font-size:13px}#query{width:11em}}
+</style>
+<header>
+ <strong>NPT · FIRST</strong>
+ <nav aria-label="原书导航">
+  <select id="part" aria-label="章节"></select>
+  <button id="back" type="button" aria-label="上一页">‹</button>
+  <label>PDF 第 <input type="number" min="1" value="1" id="page"> 页</label>
+  <button id="next" type="button" aria-label="下一页">›</button>
+ </nav>
+ <form id="find">
+  <input id="query" type="search" aria-label="搜索转写" placeholder="搜正文、音标或 Word 书签">
+  <button type="submit">查找</button><button id="prevHit" type="button" aria-label="上一条">↑</button><button id="nextHit" type="button" aria-label="下一条">↓</button>
+  <span id="info" aria-live="polite"></span>
+ </form>
+</header>
+<main>
+ <section id="left"><div class="tools"><strong id="source"></strong><button id="zoom" aria-pressed="false">放大原页</button></div>
+  <div id="sheet"><img id="original" alt="PDF 原页"><div id="hot"></div></div>
+ </section>
+ <section id="right"><div class="tools"><strong>Word 转写</strong>点任一侧的原行或图进行核对</div><div id="rows" lang="en"></div></section>
+</main>
+<footer>
+ <label>Word 书签 <input id="bookmark" readonly title="单击全选，用 Ctrl+C 复制"></label>
+ <span id="number"></span><span id="hint"></span>
+</footer>
+<script type="application/json" id="data">@@PAGES@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), pages=JSON.parse($('data').textContent);
+$('data').remove();
+const parts=[[1,'封面'],[2,'目录'],[5,'前言'],[11,'第 1 章'],[27,'第 2 章'],[45,'第 3 章'],[56,'第 4 章'],[69,'第 5 章'],[73,'第 6 章']];
+for(const [n,name] of parts) $('part').add(new Option(name,n));
+$('page').max=pages.length;
+const all=new Map(), paragraphs=new Map();
+pages.forEach((p,i)=>p.rows.forEach(r=>{
+ r.page=i+1;
+ all.set(r.k,r);
+ if(!paragraphs.has(r.n)) paragraphs.set(r.n,[]);
+ paragraphs.get(r.n).push(r);
+}));
+let current=0, active=null, results=[], index=-1, term='';
+function reveal(panel,node,center){
+ const a=panel.getBoundingClientRect(), b=node.getBoundingClientRect();
+ if(center || b.top<a.top+48 || b.bottom>a.bottom-6)
+  panel.scrollTop+=b.top-a.top-(panel.clientHeight-b.height+45)/2;
+ if(b.left<a.left || b.right>a.right) panel.scrollLeft+=b.left-a.left-(panel.clientWidth-b.width)/2;
+}
+function selectRow(r,origin){
+ if(!r)return;
+ if(current!==r.page)return showPage(r.page,r);
+ document.querySelectorAll('.active').forEach(b=>b.classList.remove('active'));
+ active=r;
+ r.link.classList.add('active');r.region.classList.add('active');
+ $('bookmark').value=r.k;
+ $('number').textContent='第 '+r.n+' 段'+(r.fig?' · '+(r.fig.startsWith('§')?r.fig:'图 '+r.fig):'');
+ const notes=[];
+ if(r.edits.includes('join-hyphen'))notes.push('换行短横已去掉');
+ if(r.edits.includes('keep-hyphen'))notes.push('保留原短横');
+ if(r.edits.includes('arch-over-monogram'))notes.push('单字母上方的弧使用组合附标，宽度略窄');
+ if(r.edits.includes('letter-example'))notes.push('字形对比保留原样');
+ if(!r.fig && r.reading!==r.text)notes.push('检索用拼写 '+r.reading);
+ $('hint').textContent=notes.join(' · ') || '在 Word 的“定位”中选择“书签”，输入左侧名称即可回到该处。';
+ if(origin!=='right') reveal($('right'),r.link,true);
+ if(origin!=='left') reveal($('left'),r.region,false);
+}
+function showPage(n,target){
+ if(!Number.isInteger(n)||n<1||n>pages.length){$('page').value=current;return}
+ if(current)pages[current-1].rows.forEach(r=>{delete r.link;delete r.region});
+ current=n;const data=pages[n-1];
+ $('page').value=n;$('part').value=parts.filter(p=>p[0]<=n).at(-1)[0];
+ $('source').textContent='PDF 原页  '+n+' / '+pages.length;
+ $('back').disabled=n===1;$('next').disabled=n===pages.length;
+ $('hot').replaceChildren();$('rows').replaceChildren();
+ $('original').onload=()=>{if(current===n && active)reveal($('left'),active.region,false)};
+ $('original').src='data:image/png;base64,'+data.src;
+ let previous,paragraph;
+ data.rows.forEach(r=>{
+  const a=document.createElement('button'),b=document.createElement('span');
+  const [x,y,w,h]=r.box;
+  a.style.cssText='left:'+x+'%;top:'+y+'%;width:'+w+'%;height:'+h+'%';
+  if(r.role==='caption')a.style.zIndex=1;
+  a.tabIndex=-1;a.title=r.k;a.setAttribute('aria-label',r.k);
+  a.onclick=()=>selectRow(r,'left');b.onclick=()=>selectRow(r,'right');
+  if(previous!==r.n){
+   paragraph=document.createElement('div');paragraph.className=r.role;
+   $('rows').append(paragraph);previous=r.n;
+  }
+  b.setAttribute('role','button');b.tabIndex=0;b.innerHTML=r.html;b.title=r.k;b.id=r.k;
+  b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectRow(r,'right')}};
+  if(r.fig)b.style.display='block';
+  r.region=a;r.link=b;
+  $('hot').append(a);paragraph.append(b);
+ });
+ $('left').scrollTo(0,0);$('right').scrollTo(0,0);
+ selectRow(target||data.rows[0]);
+}
+function find(direction){
+ const q=$('query').value.trim().toLowerCase().normalize('NFC');
+ if(!q){$('info').textContent='';term='';return}
+ if(q!==term){
+  term=q;results=[];index=-1;
+  for(const lines of paragraphs.values()){
+   const hits=new Set();
+   for(const field of ['text','reading']){
+    const strings=lines.map(r=>r[field].toLowerCase().normalize('NFC'));
+    const full=strings.join('');
+    let offset=0;
+    strings.forEach((s,i)=>{
+     const at=full.indexOf(q,offset);
+     if(at>=offset && at<offset+s.length)hits.add(lines[i]);
+     offset+=s.length;
+    });
+   }
+   for(const r of lines)if(hits.has(r)||r.k.toLowerCase()===q)results.push(r);
+  }
+ }
+ if(!results.length){$('info').textContent='未找到';return}
+ index=index<0?(direction<0?results.length-1:0):(index+direction+results.length)%results.length;
+ $('info').textContent=(index+1)+' / '+results.length+' 行';
+ selectRow(results[index]);
+}
+$('bookmark').onclick=e=>e.target.select();
+$('find').onsubmit=e=>{e.preventDefault();find(1)};
+$('prevHit').onclick=()=>find(-1);$('nextHit').onclick=()=>find(1);
+$('query').oninput=()=>{$('info').textContent='';term=''};
+$('back').onclick=()=>showPage(current-1);$('next').onclick=()=>showPage(current+1);
+$('page').onchange=e=>showPage(Number(e.target.value));$('part').onchange=e=>showPage(Number(e.target.value));
+$('page').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
+$('zoom').onclick=()=>{
+ const zoom=$('sheet').classList.toggle('large');$('zoom').setAttribute('aria-pressed',zoom);
+ $('zoom').textContent=zoom?'适合宽度':'放大原页';reveal($('left'),active.region,true);
+};
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('input,select')||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(['ArrowLeft','ArrowRight'].includes(e.key))showPage(current+(e.key==='ArrowRight'?1:-1));
+});
+const start=all.get(location.hash.slice(1));showPage(start?start.page:1,start);
+document.fonts.ready.then(()=>reveal($('right'),active.link,true));
+</script>
+</html>
