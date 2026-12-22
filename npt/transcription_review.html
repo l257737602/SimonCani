@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>Natural Phonetics &amp; Tonetics · FIRST 原页对照</title>
+<title>Natural Phonetics &amp; Tonetics · @@VOLUME@@ 原页对照</title>
 <style>
 @font-face{font-family:NPT;src:url(data:font/otf;base64,@@FONT@@) format("opentype")}
 *{box-sizing:border-box}body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#f3f3ef;color:#182b2a;font:14px/1.5 system-ui,"Microsoft Yahei",sans-serif}
@@ -32,6 +32,9 @@ section{background:white;overflow:auto;scrollbar-gutter:stable;border:1px solid 
 #rows .title,#rows .subhead,#rows .paragraph,#rows .section,#rows .caption,#rows .item{margin-top:.75em}
 #rows .title{font-size:calc(var(--size)*1.36)}#rows .caption{color:#245649}
 #rows img{display:block;max-width:100%;max-height:365px;margin:auto}
+#rows .grid{display:grid;gap:0 12px;margin:1em 0;font-size:calc(var(--size)*.88);line-height:1.4}
+#rows .grid [role=button]{padding:2px 0;border-bottom:1px solid #e0ebe6;min-width:0}
+#rows .note{font-size:calc(var(--size)*.85);border-top:1px solid #afc2ba;padding-top:.5em}
 .bold{font-weight:700}.slant{font-style:italic}.sm{font-size:.86em}.up{vertical-align:super;font-size:.68em}
 .abbr{font-feature-settings:"dlig" 1,"liga" 0}.other{font-family:"Times New Roman",serif}.cover{font-family:Arial,sans-serif}
 #bookmark{font:14px Consolas,monospace;width:12.5em;color:#075747;cursor:text}
@@ -41,7 +44,7 @@ header,footer{padding:6px;gap:4px 8px}header strong,#hint{display:none}.tools{mi
 #rows{--size:18px}body{font-size:13px}#query{width:11em}}
 </style>
 <header>
- <strong>NPT · FIRST</strong>
+ <strong>NPT · @@VOLUME@@</strong>
  <nav aria-label="原书导航">
   <select id="part" aria-label="章节"></select>
   <button id="back" type="button" aria-label="上一页">‹</button>
@@ -69,7 +72,7 @@ header,footer{padding:6px;gap:4px 8px}header strong,#hint{display:none}.tools{mi
 'use strict';
 const $=id=>document.getElementById(id), pages=JSON.parse($('data').textContent);
 $('data').remove();
-const parts=[[1,'封面'],[2,'目录'],[5,'前言'],[11,'第 1 章'],[27,'第 2 章'],[45,'第 3 章'],[56,'第 4 章'],[69,'第 5 章'],[73,'第 6 章']];
+const parts=@@PARTS@@;
 for(const [n,name] of parts) $('part').add(new Option(name,n));
 $('page').max=pages.length;
 const all=new Map(), paragraphs=new Map();
@@ -99,6 +102,13 @@ function selectRow(r,origin){
  if(r.edits.includes('keep-hyphen'))notes.push('保留原短横');
  if(r.edits.includes('arch-over-monogram'))notes.push('单字母上方的弧使用组合附标，宽度略窄');
  if(r.edits.includes('letter-example'))notes.push('字形对比保留原样');
+ if(r.edits.includes('tone@'))notes.push('已按原页组合调符');
+ if(r.edits.includes('double-ink'))notes.push('同位置重复绘制的弧只排一次');
+ if(r.edits.includes('stack@'))notes.push('附标已按原页与底字拼合');
+ if(r.edits.includes('spacing-mark@'))notes.push('单列附标独立占位');
+ if(r.edits.includes('greek-review@'))notes.push('两处希腊文待核。Word 保留原形，检索拼写仅供定位');
+ if(r.k==='MAIN_64_891'||r.k==='MAIN_66_56')notes.push('原书这两节均印作 8.38');
+ if(r.grid)notes.push('表内第 '+r.grid[0]+' 行，第 '+r.grid[1]+' 列');
  if(!r.fig && r.reading!==r.text)notes.push('检索用拼写 '+r.reading);
  $('hint').textContent=notes.join(' · ') || '在 Word 的“定位”中选择“书签”，输入左侧名称即可回到该处。';
  if(origin!=='right') reveal($('right'),r.link,true);
@@ -114,7 +124,7 @@ function showPage(n,target){
  $('hot').replaceChildren();$('rows').replaceChildren();
  $('original').onload=()=>{if(current===n && active)reveal($('left'),active.region,false)};
  $('original').src='data:image/png;base64,'+data.src;
- let previous,paragraph;
+ let previous,paragraph,grid;
  data.rows.forEach(r=>{
   const a=document.createElement('button'),b=document.createElement('span');
   const [x,y,w,h]=r.box;
@@ -122,7 +132,15 @@ function showPage(n,target){
   if(r.role==='caption')a.style.zIndex=1;
   a.tabIndex=-1;a.title=r.k;a.setAttribute('aria-label',r.k);
   a.onclick=()=>selectRow(r,'left');b.onclick=()=>selectRow(r,'right');
-  if(previous!==r.n){
+  if(r.grid){
+   if(!grid){
+    const cols=Math.max(...data.rows.filter(v=>v.grid).map(v=>v.grid[1]));
+    grid=document.createElement('div');grid.className='grid';
+    grid.style.gridTemplateColumns='repeat('+cols+',minmax('+(cols>3?'5.4em':'8.5em')+',1fr))';
+    $('rows').append(grid);
+   }
+   b.style.gridRow=r.grid[0];b.style.gridColumn=r.grid[1];paragraph=grid;previous=null;
+  }else if(previous!==r.n){
    paragraph=document.createElement('div');paragraph.className=r.role;
    $('rows').append(paragraph);previous=r.n;
   }

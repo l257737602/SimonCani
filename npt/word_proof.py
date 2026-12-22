@@ -25,18 +25,18 @@ def element(tag,**attrs):
     return node
 
 
-def embed(doc,target=TARGET):
+def embed(doc,target=TARGET,font_path=FONT,family_name=NAME):
     data=BytesIO()
     doc.save(data)
     with ZipFile(data) as z:
         entries={n:z.read(n) for n in z.namelist()}
     table=ET.fromstring(entries['word/fontTable.xml'])
-    assert not any(n.get(qn('w:name'))==NAME for n in table)
-    family=element('w:font',name=NAME)
+    assert not any(n.get(qn('w:name'))==family_name for n in table)
+    family=element('w:font',name=family_name)
     family.append(element('w:charset',val='00'))
     family.append(element('w:family',val='roman'))
     family.append(element('w:pitch',val='variable'))
-    font=bytearray(FONT.read_bytes())
+    font=bytearray(font_path.read_bytes())
     key=UUID('9F1C7947-B7DF-4F96-B8C1-498B710F10AF')
     mask=key.bytes[::-1]
     for j in range(32):
@@ -61,7 +61,7 @@ def embed(doc,target=TARGET):
         embedded=bytearray(z.read('word/fonts/font1.odttf'))
         for i in range(32):
             embedded[i]^=mask[i%16]
-        assert bytes(embedded)==FONT.read_bytes()
+        assert bytes(embedded)==font_path.read_bytes()
 
 
 def specimen(p,text,size=19,ligatures='none'):

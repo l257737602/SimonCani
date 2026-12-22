@@ -23,6 +23,25 @@ python npt/transcription_review.py
 
 [transcribe.py](transcribe.py) 依据字形编号和位置恢复文字。[transcribe_word.py](transcribe_word.py) 写出并重新读取文档，核对书签、章节、章号、图题、图片边界和重点实例。[transcription_review.py](transcription_review.py) 从 Word 书签和原书坐标生成对照页，并核对 FIRST 的 256,029 次文字绘制都恰好归入一条记录。记录完整性检查无法判定每个音标的语义，初稿仍需校读。
 
+## MAIN 转写初稿 · 第 7 至 9 章
+
+[NPT-Main.docx](work/NPT-Main.docx) 覆盖 MAIN 的 PDF 第 1–90 页，从 §7.0 到 §9.33 和图 9.2.4。共 118 个编号小节、26 处章号连字和 3,529 个书签。第 8 章附录从第 62 页开始，第 9 章从第 68 页开始。PDF 页序与原书印刷页码有出入，下次接写从 PDF 第 91 页第 10 章开始。
+
+- [NPT-Main.html](work/NPT-Main.html) 保存原页和从 Word 回读的转写。点选任一侧的文字、表格单元或图版可定位另一侧。可试搜 `Ch 8 to Ch 14`、`[ffi, ffi]`、`umhlaba`、`ɾrː` 和 `rːɾ`。最后两种写法在第 88 页有意对比。对照页是生成时的快照。
+- [NPT-Main.tsv](work/NPT-Main.tsv) 记录全部 251,084 次文字绘制。页眉和空行也保留记录。表格的 `table_row` 与 `table_column` 从 1 开始。编号图题 32 处均可编辑。第 23、24、51、56、60 页共 5 张 Word 表格，含图 8.11，366 个有内容的单元格各有书签。其余 31 幅编号图和两处装饰保留原图，图内标注仅供定位。
+- [SimonCani-NPT-Main.otf](work/SimonCani-NPT-Main.otf) 是文档内嵌的本地派生字体。保留基础版字形和码位，另为 28 处单列附标和 72 处附标组合分配私用码。[main-forms.tsv](work/main-forms.tsv) 记录每处的原页、绘制序号、各部件的位置及检索拼写。这些数字按出现位置统计，同一构形可能多次出现。拼合只用项目字形，PDF 提供相对位置与尺寸。若阅读器忽略内嵌字体，请用离线对照页核对。
+
+原书两处 §8.38 保持原编号，可按书签 `MAIN_64_891` 和 `MAIN_66_56` 区分。第 86 页 `MAIN_86_3024` 的 chéri、géiso 两个希腊文例词保留印形并标作待核，检索用的候选拼法另见 [script-examples.tsv](script-examples.tsv)。第 28 页连字和逐字母拼写并列，检索时两者都能用普通字母找到。
+
+准备好上述基础字体、原页索引和 `readings` 表后，在仓库根目录运行以下命令。会重建同名本地文件，手工修订请另存。
+
+```powershell
+python npt/main_word.py
+python npt/transcription_review.py --main
+```
+
+[main_transcribe.py](main_transcribe.py) 恢复阅读顺序、跨行词和表内位置。[main_forms.py](main_forms.py) 检查新增字形的边界及字宽。[main_word.py](main_word.py) 回读文档，检查章号、段落、图题、书签和表格，并按原位置复核第 9 章的 92 组例词、53 处附标组合、43 组部件和 3 处对照。对照页生成时逐页核对每个绘制序号恰好出现一次。语义与实际 Word 显示仍需校读。
+
 ## 0.190 的字形、例词和可编辑封面
 
 四份 PDF 中的 3,160 种印形现已逐种安排排法。主版可显示 3,072 种，含 3 种空白，涉及 874,075 次绘制。其余 88 种全部来自 FIRST 的封面，204 次绘制改用普通文字和 Arial 样式。MAIN 及两份第 22 章文件的单次绘字均能在字体中找到对应形状。这个口径只统计文本绘制指令，仍需按上下文确定符号的读法与组合，图版、曲线和正文排版另计。

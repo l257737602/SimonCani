@@ -25,8 +25,8 @@ ITALIC = (set(pm.ITALIC.values()) | pm.SLANTED.keys() | pm.BOOK.keys() |
 SMALL = pm.SMALLCAPS.keys() | {256,257}
 
 
-def style_document(doc):
-    doc.core_properties.comments = f'Editable transcription. FIRST, PDF 1–{LAST}. SimonCani NPT.'
+def style_document(doc, volume='FIRST', last=LAST):
+    doc.core_properties.comments = f'Editable transcription. {volume}, PDF 1–{last}. SimonCani NPT.'
     settings = doc.settings.element
     for v in settings.xpath('./w:compat/w:compatSetting'):
         if v.get(qn('w:name')) == 'compatibilityMode':
@@ -188,11 +188,11 @@ def place_figure(p, line, index):
     p._p.append(element('w:bookmarkEnd',id=index))
 
 
-def write_line(p, line, index, size, bold):
+def write_line(p, line, index, size, bold, format_part=appearance):
     if line.role == 'plate':
         return place_figure(p,line,index)
     p._p.append(element('w:bookmarkStart',id=index,name=line.mark))
-    for (font,italic,small,raised,abbr,tie), parts in groupby(line.parts, appearance):
+    for (font,italic,small,raised,abbr,tie), parts in groupby(line.parts, format_part):
         value = ''.join(t for s,t in parts)
         run = p.add_run(value)
         run.font.name = font
@@ -211,20 +211,23 @@ def write_line(p, line, index, size, bold):
     p._p.append(element('w:bookmarkEnd',id=index))
 
 
-def write_index(paras, headers):
-    with BASE.with_suffix('.tsv').open('w',encoding='utf-8-sig',newline='') as f:
+def write_index(paras, headers, base=BASE, cover=True, cells=False):
+    with base.with_suffix('.tsv').open('w',encoding='utf-8-sig',newline='') as f:
         writer = csv.writer(f, delimiter='\t',lineterminator='\n')
-        writer.writerow('pdf_page first_seq last_seq bookmark docx_paragraph role text edits reading seq_ranges'.split())
-        with (WORK/'cover-lines.tsv').open(encoding='utf-8-sig') as cover:
-            for i,row in enumerate(csv.DictReader(cover,delimiter='\t'),1):
-                a, b = row['first_seq'], row['last_seq']
-                writer.writerow([1,a,b,'FIRST_1_'+a,i,'cover',row['text'],row['edit'],row['text'],a+'-'+b])
+        writer.writerow('pdf_page first_seq last_seq bookmark docx_paragraph role text edits reading seq_ranges'.split()
+                        + (['table_row','table_column'] if cells else []))
+        if cover:
+            with (WORK/'cover-lines.tsv').open(encoding='utf-8-sig') as source:
+                for i,row in enumerate(csv.DictReader(source,delimiter='\t'),1):
+                    a, b = row['first_seq'], row['last_seq']
+                    writer.writerow([1,a,b,'FIRST_1_'+a,i,'cover',row['text'],row['edit'],row['text'],a+'-'+b])
         lines = [l for p in paras for l in p]
         for l in sorted(headers+lines,key=lambda x:(x.page,-x.y)):
             first,last = (l.spans[0][0],l.spans[-1][1]) if l.spans else ('','')
+            grid = ([i+1 for i in l.cell] if l.cell else ['','']) if cells else []
             writer.writerow([l.page,first,last,l.mark if l.para else '',l.para or '',
                              l.role,l.text,','.join(l.edits),l.reading,
-                             ','.join(f'{a}-{b}' for a,b in l.spans)])
+                             ','.join(f'{a}-{b}' for a,b in l.spans)] + grid)
 
 
 def verify_book(doc, paras, count):
