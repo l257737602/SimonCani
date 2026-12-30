@@ -1,0 +1,28 @@
+[
+  {
+    "base_anchors": 3292,
+    "mark_glyphs": 57,
+    "stackable": 53,
+    "new_pairs": 8,
+    "family": "SimonCani NPT",
+    "sha256": "4a943db60c013e472bdf5e6446a1c763010359c72af9feffc420de15ca25fcf9",
+    "glyphs": 3357,
+    "mapped": 3299,
+    "new_public": 206,
+    "new_bmp_private": 230,
+    "new_supplementary_private": 2350
+  },
+  {
+    "base_anchors": 3292,
+    "mark_glyphs": 57,
+    "stackable": 53,
+    "new_pairs": 8,
+    "family": "SimonCani Study",
+    "sha256": "f10ef9d3fa390b080f75b97ec1ae7ae545a80cab969f923e5a628f95b1275257",
+    "glyphs": 3357,
+    "mapped": 3299,
+    "new_public": 206,
+    "new_bmp_private": 230,
+    "new_supplementary_private": 2350
+  }
+]

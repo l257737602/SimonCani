@@ -1,0 +1,34 @@
+[
+  {
+    "id": 0,
+    "file": "npt-ch-00-06_2023-06-20_first.pdf",
+    "pages": 90,
+    "sha256": "826958e8e79ace3d96cc16aaa8f52192b7ce41973ad4dc288aa98aa3464138e5",
+    "subsets": 138,
+    "occurrences": 256029
+  },
+  {
+    "id": 1,
+    "file": "npt-ch-07-14_2023-07-20_main.pdf",
+    "pages": 227,
+    "sha256": "085da4f47126df40997557b7edae2ec68eccdb3b1cf557e7e9ec2dd6e348e3c2",
+    "subsets": 252,
+    "occurrences": 560219
+  },
+  {
+    "id": 2,
+    "file": "npt_22_dead_languages_1.pdf",
+    "pages": 26,
+    "sha256": "be2a80c8bd603b9f598dba0f3ee1cfcb54251242311921193fcd37fdc8541da7",
+    "subsets": 23,
+    "occurrences": 38065
+  },
+  {
+    "id": 3,
+    "file": "npt_22_dead_languages_2.pdf",
+    "pages": 18,
+    "sha256": "84ec2cb41162529d7acd5187290da83e368c8bcac6eaffa8888535bb3365841f",
+    "subsets": 17,
+    "occurrences": 19966
+  }
+]
