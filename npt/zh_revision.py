@@ -3,7 +3,6 @@
 Work under work/qa. A separate invocation publishes only validated changes
 whose input and output hashes still match. Never modify the English masters.
 """
-from collections import Counter
 from hashlib import sha256
 from html import escape
 from pathlib import Path
@@ -18,7 +17,7 @@ from docx.oxml.ns import qn
 from lxml import etree as ET
 from pypdf import PdfReader, PdfWriter
 from pypdf._cmap import get_encoding
-from pypdf.generic import ArrayObject, ByteStringObject, NameObject
+from pypdf.generic import ArrayObject, ByteStringObject, NameObject, TextStringObject
 
 from zh_font import POSTSCRIPT, check_docx, font
 from zh_pdf_font import add_font, check_pdf
@@ -36,11 +35,21 @@ RULES=[
     ('发音器官的大小','发声器官的大小'), ('发音器官','构音器官'),
     ('声带开始振动','声襞开始振动'), ('又使声带振动','又使声襞振动'),
     ('首节沿用试译中的“声带”，后文也称“声襞”。','本章所采用的术语“声襞”，通常也称“声带”。'),
-    ('狭音的条件变体','狭音类条件音素'), ('近音的种种条件变体','各种近音类条件音素'),
+    # Only the variants explicitly called taxophonic in the English master.
+    # D227 (C variants) and D309 (space-time variants) are distinct.
+    ('随语音环境而变的条件变体','随语音环境而变的条件音素'),  # F615
+    ('表中所列的浊音变体','表列的浊音条件音素'),  # D56
+    ('表中也列了几个重要的辅音变体','表中也列出重要的辅音条件音素'),  # D67
+    ('这样的音串，元音前和词尾的浊音变体','等音串，元音前和词尾的浊音条件音素'),  # D73
+    ('塞音音位也不再有狭音的条件变体','塞音音位也不再以狭音为条件音素'),  # D239
+    ('不重叠时有延续音变体','单式有延续音条件音素'),  # D250
+    ('中近音的种种条件变体','中的几种近音条件音素'),  # D281
+    ('辅音的浊音变体出现在两个元音之间','辅音的浊音条件音素出现在元音之间'),  # D288
 ]
-HAN=re.compile(r'[\u3400-\u9fff]')
+# D73 moves one full-width comma within a run of equal-width Chinese cells.
+CELL=re.compile(r'[\u3400-\u9fff，]')
 for old,new in RULES:
-    assert len(old)==len(new) and all(a==b or HAN.fullmatch(a) and HAN.fullmatch(b)
+    assert len(old)==len(new) and all(a==b or CELL.fullmatch(a) and CELL.fullmatch(b)
                                       for a,b in zip(old,new)),(old,new)
 
 
@@ -52,11 +61,15 @@ def revise(text):
 
 def glossary(text):
     text=text.replace('speech chain\t语流\t3.2.6–3.2.7\t指连贯说话时的音序，要考察词与词如何衔接。',
-        'speech chain\t语流\t3.2.6–3.2.7、11.2、12.9、13.2、13.31、14.2\t连贯说话时一个音接着一个音，词与词之间也未必有停顿。')
+        'speech chain\t语流\t3.2.6–3.2.7、11.2、12.10 前标题、13.2、13.31、14.2\t连贯说话时一个音接着一个音，词与词之间也未必有停顿。')
     text=text.replace('speech chain\t语链\t11.2\t实际话语中一个音接一个音，词与词之间也未必有停顿。',
         'articulator\t构音器官\t2.13、2.16、11.2\t参与构音的器官。以舌尖和齿龈为例，前者能活动，后者相对固定。')
     text=text.replace('coarticulation\t协同发音\t12.1\t几个音段的发音动作相互配合、影响。',
-        'coarticulation\t协同构音\t1.13、6.2.3、7.3、7.19、8.7、12.1\t前后音段的构音动作在时间上有所重叠，彼此影响。')
+        'coarticulation\t协同构音\t1.13、6.2.3、7.3、7.19、8.7、9.8、11.2、12.1\t构音动作在时间上重叠，彼此配合或影响。可以是相邻音段的动作，也可以是同一音段中不同器官的动作。')
+    text=text.replace('taxophone\t条件音素\t1.5、22.69\t',
+        'taxophone\t条件音素\t1.5、6.1.2、22.20、22.25、22.28、22.43、22.49、22.62、22.65、22.69\t')
+    text=text.replace('vocal folds\t声襞\t1.13、1.18\t',
+        'vocal folds\t声襞\t1.13、1.18、4.1.7.1、8.1、14.7\t')
     return revise(text)
 
 
@@ -87,7 +100,7 @@ def word(src,dest):
 
 
 def replace_page(page,old,new,extra,changes,cache):
-    """Keep original advance widths, marked content and all non-Han bytes."""
+    """Keep original advances, marked content and all non-edited glyphs."""
     fonts=page['/Resources']['/Font']
     faces={}
     for tag,ref in fonts.items():
@@ -97,8 +110,8 @@ def replace_page(page,old,new,extra,changes,cache):
         if ref.idnum not in cache:
             cache[ref.idnum]=(2 if obj['/Subtype']=='/Type0' else 1,get_encoding(obj)[1])
         faces[tag]=cache[ref.idnum]
-    expected=HAN.findall(old)
-    updated=HAN.findall(new)
+    expected=CELL.findall(old)
+    updated=CELL.findall(new)
     assert len(expected)==len(updated)
     src=page.get_contents()
     ops=[]
@@ -141,7 +154,7 @@ def replace_page(page,old,new,extra,changes,cache):
             for i in range(0,len(raw),step):
                 code=raw[i:i+step]
                 c=encoding.get(chr(int.from_bytes(code,'big')),'')
-                if HAN.fullmatch(c):
+                if CELL.fullmatch(c):
                     assert expected[pos]==c,(pos,expected[pos],c)
                     target=updated[pos]
                     pos+=1
@@ -165,15 +178,38 @@ def replace_page(page,old,new,extra,changes,cache):
     page.replace_contents(src.flate_encode())
 
 
+def revise_outlines(parent):
+    """Edit titles in place so destinations and the original tree stay intact."""
+    entry=parent.get('/First')
+    while entry:
+        item=entry.get_object()
+        title=item['/Title']
+        revised=revise(title)
+        if title!=revised:
+            item[NameObject('/Title')]=TextStringObject(revised)
+        revise_outlines(item)
+        entry=item.get('/Next')
+
+
+def outline_index(pdf,transform=str):
+    def walk(nodes):
+        return [walk(x) if isinstance(x,list) else
+                (transform(x.title),pdf.get_destination_page_number(x)) for x in nodes]
+    return walk(pdf.outline)
+
+
 def proof(src,dest):
     pdf=PdfReader(src)
     compact=lambda p: ''.join(p.extract_text().split())
     texts=list(map(compact,pdf.pages))
     text=''.join(texts)
     new=revise(text)
-    if new==text:
+    outlines=outline_index(pdf,revise)
+    if new==text and outlines==outline_index(pdf):
         return
     writer=PdfWriter(clone_from=pdf)
+    if '/Outlines' in writer.root_object:
+        revise_outlines(writer.root_object['/Outlines'])
     changes={}
     cache={}
     pos=0
@@ -186,11 +222,14 @@ def proof(src,dest):
             replace_page(writer.pages[i],old,revised,extra,changes,cache)
             changed.append(i)
             texts[i]=revised
-    face=add_font(writer,changes)
-    for i in changed:
-        writer.pages[i]['/Resources']['/Font'][extra]=face
+    if changed:
+        face=add_font(writer,changes)
+        for i in changed:
+            writer.pages[i]['/Resources']['/Font'][extra]=face
     writer.write(dest)
-    pages=PdfReader(dest).pages
+    checked=PdfReader(dest)
+    assert outline_index(checked)==outlines,src.name
+    pages=checked.pages
     assert len(texts)==len(pages)
     for i,p in enumerate(pages):
         assert compact(p)==texts[i],(src.name,i)
@@ -222,9 +261,15 @@ def stage(part):
     body='<tbody>'+''.join('<tr>'+''.join('<td>'+escape(v)+'</td>' for v in t)+'</tr>' for t in rows)+'</tbody>'
     manifest={}
     log=REVIEW/(part+'.json')
-    if log.exists():
-        log.unlink()
-    for src in stages(part):
+    sources=stages(part)
+    # Re-running the original command after publication must not discard
+    # the reviewed files or replace their manifest with an empty one.
+    for src in sources:
+        backup=BEFORE/src.name
+        if backup.exists() and digest(src)!=digest(backup):
+            raise ValueError(f'{src.name} differs from the review baseline. '
+                             'Use --check to verify an already published review.')
+    for src in sources:
         dest=REVIEW/src.name
         prior=digest(src)
         if not (BEFORE/src.name).exists():
@@ -256,23 +301,50 @@ def stage(part):
     print(part,len(manifest),'revised')
 
 
-def publish(part):
+def verify(part,published=False):
     changes=json.loads((REVIEW/(part+'.json')).read_text(encoding='utf8'))
+    allowed={p.name:p for p in stages(part)}
+    assert changes and changes.keys()<=allowed.keys()
     for name,(old,new) in changes.items():
-        target=TERMS if name==TERMS.name else WORK/name
-        assert digest(target) in (old,new) and digest(REVIEW/name)==new,name
+        current=digest(allowed[name])
+        assert current in (old,new) and digest(REVIEW/name)==new,name
         assert digest(BEFORE/name)==old,name
+        if published:
+            assert current==new,name
+    if published:
+        for name in allowed.keys()-changes.keys():
+            assert digest(allowed[name])==digest(BEFORE/name),name
+        print(part,len(changes),'revised,',len(allowed)-len(changes),'unchanged')
+    return changes
+
+
+def publish(part):
+    changes=verify(part)
     for name,(old,new) in changes.items():
         target=TERMS if name==TERMS.name else WORK/name
+        current=digest(target)
+        if current==new:
+            continue
+        assert current==old,name
         tmp=target.with_suffix(target.suffix+'.reviewing')
         shutil.copy2(REVIEW/name,tmp)
+        assert digest(tmp)==new and digest(target)==old,name
         tmp.replace(target)
-    print('published',len(changes))
+    verify(part,published=True)
 
 
 if __name__=='__main__':
+    if not __debug__:
+        raise SystemExit('Run without -O. The revision checks require assertions.')
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('part',choices=['text','pdf'])
-    parser.add_argument('--publish',action='store_true')
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument('--publish',action='store_true')
+    mode.add_argument('--check',action='store_true',help='Verify the published files without changing them')
     args=parser.parse_args()
-    (publish if args.publish else stage)(args.part)
+    if args.check:
+        verify(args.part,published=True)
+    elif args.publish:
+        publish(args.part)
+    else:
+        stage(args.part)
