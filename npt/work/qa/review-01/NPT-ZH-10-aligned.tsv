@@ -1,0 +1,838 @@
+﻿段落	首书签	末书签	原文件页	例音及符号组	英文母稿	中文译文
+M929	MAIN_91_0	MAIN_91_0	91	0	10. Consonants & contoids (2)	10　辅音与辅音音素（二）
+M930	MAIN_91_30	MAIN_91_30	91	0	August 2013 Canepari’s updating of canIPA contoids in Natural Phonetics & Tonetics	Canepari 于 2013 年 8 月修订了 Natural Phonetics & Tonetics 中有关 canIPA 辅音音素的内容。
+M931	MAIN_91_111	MAIN_91_582	91	0	10.01. For the sake of thoroughness and to facilitate finding and memorizing the various consonantal articulations, we have to consider some lists, which may not be considered just entertaining, but are however something necessary. By grouping them into seven sections, with internal subdivisions, we will provide some 500 articulations (although there can certainly be others, by combining further places and manners of articulation). They will appear after the rich, but partial, table (fig 10.1).	10.01 为了尽量列得周全，也为了便于查找、记忆辅音的各种发音，我们得看几份清单。这恐怕算不上有趣，却少不了。清单分七大类，每类再细分，共列出约 500 种构音。当然，把更多的构音部位和构音方式组合起来，还可以得到更多种。这些清单排在内容丰富但未能尽收各项的总表（图 10.1）之后。
+M932	MAIN_91_602	MAIN_91_760	91	0	Obviously, diphonic pairs count as one articulation, not as two. Therefore, in practice, every articulation can produce a diphonic pair, with two contoids which are distinguished only by their phonation type (ie voiced or voiceless).	显然，一对清浊音只算一种构音。也就是说，实际上每种构音都可以发出一对辅音音素，两者只在发声类型上有别，一个浊，一个清。
+M933	MAIN_91_831	MAIN_91_1549	91	1	In the table of fig 10.1 (which is long and therefore divided into three parts, to avoid reducing it too much and make it indecipherable), we will give only the (more than) 300 ‘commonest’ or most ‘important’ articulations (out of the almost 500 included in the lists), depending on vertical and horizontal axes, for more than 500 contoids (out of the some 800 included in NPT, and in fig 10.2-8). The signs 󰡨 (which alternate with the names of the manners provided, on the left side) indicate the ‘intermediate’ manners, which do not appear in the table. Thus, the table of contoids, although occupying three pages (fig 10.1), is merely indicative, giving only about 70% of all articulations. And, of course, the orograms show much better than definitions their real articulations, also by comparing similar orograms.	图 10.1 的总表很长。为免缩得太小，看不清楚，分成了三部分。沿着纵横两轴查表，可以找到 300 多种“最常见”或“最重要”的构音（清单中共有近 500 种），对应 500 多个辅音音素（本书及图 10.2 至 10.8 共收约 800 个）。表格左侧，󰡨 与构音方式的名称相间排列，标出表内没有列出的“中间”方式。因此，这张辅音音素表（图 10.1）虽占三页，也只供概览，约收全部构音的七成。要了解实际如何发音，口腔剖面图当然比文字定义直观得多，把相近的几幅图放在一起比较尤其如此。
+M934	MAIN_91_1630	MAIN_91_1630	91	0	Table of the main canIPA contoids	canIPA 主要辅音音素表
+M935	MAIN_91_1662	MAIN_91_1819	91	0	10.02. We will now give the table of the main contoids belonging to the canIPA alphabet. It will emerge rather clearly that unitary symbols are preferable to the official ones which need so many diacritics in order to be exact.	10.02 下面列出 canIPA 音标体系中的主要辅音音素。看过表就很清楚了，跟那些要加上许多附加符号才能标得准确的官方符号相比，用一个独立符号更合适。
+M936	MAIN_91_1882	MAIN_91_2044	91	0	However, the way they are placed in the table is quite sufficient to make their values clear (as happens to the vocoids in the vocogram), especially if they are coupled with their orograms (which are to be analyzed very carefully).	单凭这些符号在表里的位置，就足以看清各自的音值，跟元音图中元音音素的情形一样。如果再对照相应的口腔剖面图，就更清楚了。这些图务必仔细分析。
+M937	MAIN_91_2111	MAIN_91_2111	91	0	canIPA contoids (displayed according to articulation manners)	canIPA 辅音音素（按构音方式排列）
+M938	MAIN_91_2171	MAIN_91_2413	91	0	10.1. In our lists, in double square brackets, less common –but more precise– symbols appear, which can be rendered with more ‘normal’ symbols, given in simple brackets – in less sophisticated transcriptions, once their exact articulations are clearly known.	10.1 清单里，双层方括号内列的是较少见却更精确的符号，单层方括号内列的是更“常规”的符号。只要已经弄清了确切的发音动作，做不那么精细的转写时，便可以用后者代替前者。
+M939	MAIN_92_81	MAIN_92_172	92	0	fig 10.1. canIPA contoids (more than 300 articulations out of almost 500, and more than 500 phones out of almost 800, cf fig 10.1-7).	图 10.1　canIPA 辅音音素（近 500 种构音中列出 300 多种，近 800 个音素中列出 500 多个，参看图 10.1 至 10.7）。
+M943	MAIN_95_0	MAIN_95_319	95	0	For sonant (or sonorant, cf § 11.21) phones, which are more often voiced, we will indicate the rarest voiceless phones in round brackets (in the lists). Instead, we will indicate less frequent articulations, which are given near more normal ones (and represented by the same symbols), by putting them in round brackets (in the figures).	响音（sonant 或 sonorant，参看 §11.21）多为浊音。在清单里，我们把其中最少见的清音放在圆括号内。在图中，圆括号另有用处。较罕见的构音如果列在较常见的构音旁边，又用同样的符号表示，就把较罕见的那种括起来。
+M944	MAIN_95_327	MAIN_95_646	95	1	When no symbol is given in square brackets, it is substituted with /. For voiceless phones this appears first, while it is shown last for voiced phones. Thus, any possible ambiguity is avoided. Obviously, a symbol appearing alone stands for a laryngeal stop (or a phone with mixed phonation, or else with the phonation type indicated by the corresponding laryngogram).	方括号中缺了一个符号时，就用 / 代替。缺清音符号，斜线放在前面，缺浊音符号，斜线放在后面。这样便不会混淆。显然，单独出现的一个符号表示喉塞音，或表示采用混合发声的音素，又或者，其发声类型由相应的喉部示意图标明。
+M945	MAIN_95_690	MAIN_95_1084	95	2	An eight-pointed asterisk, ⁕, placed before the lips of a given orogram, highlights the few canonical articulations, which constitute the frame of the official consonant inventory (although, somehow, canIPA and offIPA symbols do not fully correspond). Finally, a small ring, °, indicates that that articulation does not appear in the table of fig 10.1 (which –otherwise– would become impossible to handle and see adequately).	口腔剖面图中，嘴唇前面的八角星号 ⁕ 标出少数几种典型的构音。它们构成了官方辅音表的骨架，尽管 canIPA 和 offIPA 的符号并不完全对应。最后，小圆圈 ° 表示该种构音未收入图 10.1 的总表。要是全收进去，表就大得没法用，也看不清了。
+M946	MAIN_95_1108	MAIN_95_1266	95	0	In these synopses, we will use the most precise symbols, to couple each articulation exactly with its symbol, although for some of these, generally, commoner symbols can be used (as can be seen in § 10.2-8).	在这些总览图中，我们将使用最精确的符号，好让每种构音都能和它的符号准确对应。不过，其中有些构音，平时也可以用较常见的符号表示（见 §10.2 至 §10.8）。
+M947	MAIN_95_1315	MAIN_95_1473	95	0	For all our articulations (with their unitary symbols), we thought it useful to add the corresponding offIPA ‘transcriptions’ (given within ‘ ’), in order to show their ‘composition’ (almost as in chemical or algebraic formulae).	每种构音都有各自的独立符号。我们觉得，在旁边添上相应的 offIPA “转写”（置于单引号内）颇有用处，可以看清它们的“组成”，就像看化学式或代数式一样。
+M948	MAIN_95_1539	MAIN_95_1776	95	0	This will be useful both to understand the combinations of the few basic symbols with so many diacritics (even if we did not use all those which could have been necessary for absolute precision), and to highlight that it is unthinkable to do ‘diacritical transcriptions’, as all other ‘phonetic alphabets’ do.	这样做，一来可以看出少数几个基本符号如何搭配那么多附加符号（真要做到分毫不差，所需的附加符号我们还没用全），二来也能凸显，若像其他“音标体系”那样做满篇附加符号的转写，实在难以想象。
+M949	MAIN_95_1846	MAIN_95_2324	95	0	Among the fundamental criteria of the original IPA, in fact, was also that of avoiding articulatory diacritics. Let us recall that it is paramount to carefully observe the orograms, to constantly compare them, and to find similarities between symbols too, by starting from the official ones, from which the others have been derived (although with useful modifications and some necessary substitutions). Obviously, not all the offIPA diacritics we are forced to use combine well (and some are also left out).	其实，尽量不用表示构音的附加符号，也是国际音标创立之初的基本准则之一。再提醒一句，最要紧的是仔细观察口腔剖面图，反复对照，也要找出符号之间相似的地方。不妨从官方符号入手，其他符号都是从它们衍生出来的，虽说其间做了些有益的修改，也有些地方不得不另换符号。显然，我们不得不用到的那些 offIPA 附加符号，彼此并非都能很好地组合，有的也就省去了。
+M951	MAIN_96_0	MAIN_96_0	96	2	Nasals /N/ [N, 󰢈] (108)	鼻音 /N/ [N, 󰢈]（108 种）
+M952	MAIN_96_21	MAIN_96_100	96	0	10.2. These include three synopses grouped into ‘front’, ‘back’, and ‘semi-nasal’ (which have no complete occlusion between the articulators).	10.2 鼻音分三组列图。第一组是“前部鼻音”，第二组是“后部鼻音”，第三组是“半鼻音”。发半鼻音时，两处构音器官之间没有完全闭塞。
+M953	MAIN_96_160	MAIN_96_160	96	1	10.2.1. Front nasals [N] (39).	10.2.1 前部鼻音 [N]（39 种）。
+M954	MAIN_96_186	MAIN_96_186	96	3	"[(), m]󰣾¹	bilabial (= between the lips) ‘[m̥, m]’ (≠, =)"	"[(), m]󰣾¹	双唇鼻音（上下唇之间） ‘[m̥, m]’ (≠, =)"
+M955	MAIN_96_241	MAIN_96_241	96	2	"[/, 󰙣]󰣾²	bilabial rounded (= bilab. with lip rounding) ‘[mʷ]’"	"[/, 󰙣]󰣾²	圆唇双唇鼻音（双唇构音兼圆唇） ‘[mʷ]’"
+M956	MAIN_96_301	MAIN_96_301	96	2	"[[/, 󰣿]]󰣾³	alveolarized bilabial (= bilab. w. tip approach. alv. ridge, without contact) ‘[m󰤀􀀀]’"	"[[/, 󰣿]]󰣾³	齿龈化双唇鼻音（双唇构音，舌尖靠近齿龈隆起而不接触） ‘[m󰤀􀀀]’"
+M957	MAIN_96_397	MAIN_96_397	96	2	"[(󰤁), ]󰣾󰡿	palatalized bilabial ‘[m̥ʲ, mʲ]’"	"[(󰤁), ]󰣾󰡿	硬腭化双唇鼻音 ‘[m̥ʲ, mʲ]’"
+M958	MAIN_96_438	MAIN_96_438	96	2	"[/, 󰤂]󰣾󰢀	prevelarized bilabial ‘[m̥ˠ, mˠ]’"	"[/, 󰤂]󰣾󰢀	前软腭化双唇鼻音 ‘[m̥ˠ, mˠ]’"
+M959	MAIN_96_478	MAIN_96_478	96	2	"[(󰤃), ᵯ]󰣾󰢆	velarized bilabial ‘[m̥ˠ, mˠ]’"	"[(󰤃), ᵯ]󰣾󰢆	软腭化双唇鼻音 ‘[m̥ˠ, mˠ]’"
+M960	MAIN_96_517	MAIN_96_517	96	3	"[/, ᵯ]󰣾󰢇	[[󰤄]] uvularized bilabial ‘[m􀀁]’"	"[/, ᵯ]󰣾󰢇	[[󰤄]] 小舌化双唇鼻音 ‘[m􀀁]’"
+M961	MAIN_96_556	MAIN_96_556	96	2	"[/, 󰙲]󰣾󰤅	labial-apical (= between the upper lip and the tip of the tongue) ‘[m̼]’"	"[/, 󰙲]󰣾󰤅	唇舌尖鼻音（舌尖和上唇之间） ‘[m̼]’"
+M962	MAIN_96_636	MAIN_96_636	96	3	"[[/, 󰚈]]󰣾󰤆	[m] labiodentalized bilabial ‘[m󰤇]’"	"[[/, 󰚈]]󰣾󰤆	[m] 唇齿化双唇鼻音 ‘[m󰤇]’"
+M963	MAIN_96_681	MAIN_96_681	96	3	"[(), ɱ]¹󰣾	labiodental (= between the lower lip and the upper teeth) ‘[􀀂, ɱ]’ (≠, =)"	"[(), ɱ]¹󰣾	唇齿鼻音（下唇和上齿之间） ‘[􀀂, ɱ]’ (≠, =)"
+M964	MAIN_96_764	MAIN_96_764	96	2	"[/, ]¹¹	hyper-labiodental (= labiodent., w. firmer contact, no air passes betw. teeth) ‘[􀀃]’"	"[/, ]¹¹	强唇齿鼻音（唇齿接触更紧，气流不从齿缝通过） ‘[􀀃]’"
+M965	MAIN_96_856	MAIN_96_856	96	2	"[/, ]¹²	labiodental rounded (= labiodent. + lip rounding) ‘[ɱʷ]’"	"[/, ]¹²	圆唇唇齿鼻音（唇齿构音兼圆唇） ‘[ɱʷ]’"
+M966	MAIN_96_920	MAIN_96_920	96	2	"[/, ]¹³	palatalized labiodental ‘[ɱʲ]’"	"[/, ]¹³	硬腭化唇齿鼻音 ‘[ɱʲ]’"
+M967	MAIN_96_958	MAIN_96_958	96	2	"[/, ]¹󰡿	velarized labiodental ‘[ɱˠ]’"	"[/, ]¹󰡿	软腭化唇齿鼻音 ‘[ɱˠ]’"
+M968	MAIN_96_994	MAIN_96_994	96	3	"[/, ]¹󰢀	[[󰤉]] uvularized labiodental ‘[ɱ􀀄]’"	"[/, ]¹󰢀	[[󰤉]] 小舌化唇齿鼻音 ‘[ɱ􀀄]’"
+M969	MAIN_96_1037	MAIN_96_1037	96	2	"[[/, 󰢂]]¹󰢆	pre-dental ‘[􀀅]’"	"[[/, 󰢂]]¹󰢆	前齿鼻音 ‘[􀀅]’"
+M970	MAIN_96_1065	MAIN_96_1065	96	3	"[[(), ]]¹󰢇	[(), ] dental–bilabial (= simult. dent. & bilab.) ‘[m󰤀n̺]’"	"[[(), ]]¹󰢇	[(), ] 齿–双唇鼻音（齿和双唇同时构音） ‘[m󰤀n̺]’"
+M971	MAIN_96_1136	MAIN_96_1136	96	2	"[[/, ]]¹󰤅	bilabialized dental (= with secondary labialization) ‘[􀀆󰤀􀀇]’"	"[[/, ]]¹󰤅	双唇化齿鼻音（伴随唇化） ‘[􀀆󰤀􀀇]’"
+M972	MAIN_96_1210	MAIN_96_1210	96	2	"[[/, 󰙹]]¹󰤆	bilabialized palatalized dental (= with secondary labializ. & palataliz. ) ‘[􀀈󰤀􀀉ʲ]’"	"[[/, 󰙹]]¹󰤆	双唇化硬腭化齿鼻音（伴随唇化和硬腭化） ‘[􀀈󰤀􀀉ʲ]’"
+M973	MAIN_96_1307	MAIN_96_1307	96	4	"[[/, ]]²󰣾	[n] dental, or prodental (= dent. with a lowered or raised tip) ‘[n̺] or [n̟]’"	"[[/, ]]²󰣾	[n] 齿鼻音或齿前鼻音（齿音，舌尖放低或抬高） ‘[n̺] 或 [n̟]’"
+M974	MAIN_96_1391	MAIN_96_1391	96	3	"[[/, ]]²¹	[󰌆] dental rounded ‘[􀀊ʷ]’"	"[[/, ]]²¹	[󰌆] 圆唇齿鼻音 ‘[􀀊ʷ]’"
+M975	MAIN_96_1427	MAIN_96_1427	96	3	"[[/, ]]²²	[ᵰ] uvularized dental ‘[􀀋􀀌]’"	"[[/, ]]²²	[ᵰ] 小舌化齿鼻音 ‘[􀀋􀀌]’"
+M976	MAIN_96_1468	MAIN_96_1468	96	3	"[[/, ]]²³	[n] denti-alveolar (or postdental, or prealveolar) ‘[􀀍]’"	"[[/, ]]²³	[n] 齿龈交界鼻音（又称齿后音或齿龈前音） ‘[􀀍]’"
+M977	MAIN_96_1534	MAIN_96_1534	96	3	"[(), ]²󰡿	alveolar–bilabial (= simult. alveol. & bilab.) ‘[􀀎ʷ, n̺ʷ]’ or ‘[􀀏󰤀m, n̺󰤀m]’"	"[(), ]²󰡿	齿龈–双唇鼻音（齿龈和双唇同时构音） ‘[􀀎ʷ, n̺ʷ]’ 或 ‘[􀀏󰤀m, n̺󰤀m]’"
+M978	MAIN_96_1620	MAIN_96_1620	96	2	"[[/, ]]²󰢀	bilabialized alveolar ‘[n̺󰤀􀀐]’"	"[[/, ]]²󰢀	双唇化齿龈鼻音 ‘[n̺󰤀􀀐]’"
+M979	MAIN_96_1662	MAIN_96_1662	96	2	"[[/, 󰙹]]²󰢆	labio-palatalized alveolar (= with second. labializ. & palataliz.) ‘[n̺󰤀􀀑ʲ]’"	"[[/, 󰙹]]²󰢆	唇化兼硬腭化齿龈鼻音（伴随唇化和硬腭化） ‘[n̺󰤀􀀑ʲ]’"
+M980	MAIN_96_1750	MAIN_96_1750	96	3	"[(), n]²󰢇	alveolar (= between the alveoli and the tip of the tongue) ‘[􀀒, n̺]’ (≠, ≡)"	"[(), n]²󰢇	齿龈鼻音（舌尖和齿龈之间） ‘[􀀒, n̺]’ (≠, ≡)"
+M981	MAIN_96_1836	MAIN_96_1836	96	2	"[/, 󰌆]²󰤅	alveolar rounded ‘[n̺ʷ]’"	"[/, 󰌆]²󰤅	圆唇齿龈鼻音 ‘[n̺ʷ]’"
+M982	MAIN_96_1868	MAIN_96_1868	96	3	"[[/, 󰙱]]²󰤆	[n] labiodentalized alveolar ‘[n̺󰤇]’"	"[[/, 󰙱]]²󰤆	[n] 唇齿化齿龈鼻音 ‘[n̺󰤇]’"
+M983	MAIN_96_1914	MAIN_96_1914	96	2	"[(󰤌), ᵰ]³󰣾	velarized alveolar ‘[􀀓ˠ, n̺ˠ]’"	"[(󰤌), ᵰ]³󰣾	软腭化齿龈鼻音 ‘[􀀓ˠ, n̺ˠ]’"
+M984	MAIN_96_1955	MAIN_96_1955	96	3	"[[/, ]]³¹	[ᵰ] semi-velarized alveolar (with very slight velariz.) ‘[n̺ˠ̞]’"	"[[/, ]]³¹	[ᵰ] 半软腭化齿龈鼻音（软腭化程度很轻） ‘[n̺ˠ̞]’"
+M985	MAIN_96_2029	MAIN_96_2029	96	3	"[[󰢼]]³²	[ᵰ] uvularized alveolar ‘[􀀔􀀕, n̺ˠ̞]’"	"[[󰢼]]³²	[ᵰ] 小舌化齿龈鼻音 ‘[􀀔􀀕, n̺ˠ̞]’"
+M986	MAIN_96_2074	MAIN_96_2074	96	3	"[(), ɳ]³³	postalveolar: (apico-)… (= not laminal) ‘[􀀖, ɳ]’ (≠, =)"	"[(), ɳ]³³	舌尖龈后鼻音（不用舌叶） ‘[􀀖, ɳ]’ (≠, =)"
+M987	MAIN_96_2139	MAIN_96_2139	96	2	"[/, ]³󰡿	postalveolar rounded: (apico-)… ‘[ɳʷ]’"	"[/, ]³󰡿	圆唇舌尖龈后鼻音 ‘[ɳʷ]’"
+M988	MAIN_96_2185	MAIN_96_2185	96	2	"[[/, ]]³󰢀	labialized postalveolar ‘[ɳ󰤀m̞]’"	"[[/, ]]³󰢀	唇化龈后鼻音 ‘[ɳ󰤀m̞]’"
+M989	MAIN_96_2227	MAIN_96_2227	96	2	"[[/, ]]³󰢆	postalveolar–bilabial: (apico-)… (= simult. postalveol. & bilab.) ‘[ɳ󰤀m]’"	"[[/, ]]³󰢆	舌尖龈后–双唇鼻音（龈后和双唇同时构音） ‘[ɳ󰤀m]’"
+M990	MAIN_96_2309	MAIN_96_2309	96	2	"[[/, 󰤎]]³󰢇	velarized postalveolar: (apico-)… ‘[ɳ󰤀mˠ]’"	"[[/, 󰤎]]³󰢇	软腭化舌尖龈后鼻音 ‘[ɳ󰤀mˠ]’"
+M991	MAIN_96_2361	MAIN_96_2361	96	2	"[/, ]³󰤅	apico-palatal (= between the [hard] palate and the tip) ‘[􀀗]’"	"[/, ]³󰤅	舌尖硬腭鼻音（舌尖和硬腭之间） ‘[􀀗]’"
+M992	MAIN_96_2432	MAIN_96_2432	96	2	"[/, ]³󰤆	apico-palatal rounded (with lip rounding) ‘[􀀘ʷ]’."	"[/, ]³󰤆	圆唇舌尖硬腭鼻音（双唇收圆） ‘[􀀘ʷ]’。"
+M993	MAIN_97_751	MAIN_97_751	97	0	fig 10.2.1. Front nasal orograms (39).	图 10.2.1　前部鼻音的口腔剖面图（39 种）。
+M995	MAIN_97_0	MAIN_97_0	97	1	10.2.2. Back nasals [N] (23).	10.2.2 后部鼻音 [N]（23 种）。
+M996	MAIN_97_25	MAIN_97_25	97	3	"[[/, ]]󰡿󰣾	[] postalveo-palatal: (lamino-)… ‘[􀐀, 􀐁]’"	"[[/, ]]󰡿󰣾	[] 舌叶龈后硬腭鼻音 ‘[􀐀, 􀐁]’"
+M997	MAIN_97_82	MAIN_97_82	97	3	"[[/, ]]󰡿¹	[󰙾] velarized postalveo-palatal: (lamino-)… ‘[􀐂ˠ]’"	"[[/, ]]󰡿¹	[󰙾] 软腭化舌叶龈后硬腭鼻音 ‘[􀐂ˠ]’"
+M998	MAIN_97_144	MAIN_97_144	97	2	"[(), ]󰡿²	pre-palatal: (lamino-)… (= between the prepalate and the lamina) ‘[􀐃ʲ, n̻ʲ]’"	"[(), ]󰡿²	舌叶前腭鼻音（舌叶和前腭之间） ‘[􀐃ʲ, n̻ʲ]’"
+M999	MAIN_97_231	MAIN_97_231	97	2	"[[/, ]]󰡿³	labiodentalized pre-palatal: (lamino-)… ‘[n̻󰤇ʲ]’"	"[[/, ]]󰡿³	唇齿化舌叶前腭鼻音 ‘[n̻󰤇ʲ]’"
+M1000	MAIN_97_289	MAIN_97_289	97	3	"[/, 󰤏]󰡿󰡿	pro-palatal (= between prepalatal and palatal) ‘[􀐄]’ (≠)"	"[/, 󰤏]󰡿󰡿	硬腭前部鼻音（介于前腭与硬腭之间） ‘[􀐄]’ (≠)"
+M1001	MAIN_97_353	MAIN_97_353	97	3	"[(), 󰌟]󰡿󰢀	palatal (= between the [hard] palate and the [medio]dorsum) ‘[􀐅, 󰌟]’ (≠, =)"	"[(), 󰌟]󰡿󰢀	硬腭鼻音（舌背中部与硬腭之间） ‘[􀐅, 󰌟]’ (≠, =)"
+M1002	MAIN_97_438	MAIN_97_438	97	2	"[/, ]󰡿󰢆	palatal rounded ‘[󰌟ʷ]’"	"[/, ]󰡿󰢆	圆唇硬腭鼻音 ‘[󰌟ʷ]’"
+M1003	MAIN_97_468	MAIN_97_468	97	3	"[/, 󰚁]]󰡿󰢇	[[󰣗] uvularized palatal ‘[󰌟ˠ̠]’"	"[/, 󰚁]]󰡿󰢇	[[󰣗] 小舌化硬腭鼻音 ‘[󰌟ˠ̠]’"
+M1004	MAIN_97_507	MAIN_97_507	97	3	"[[/, ]]󰡿󰤅	[󰌟] postpalatal (= retracted palatal or advanced prevelar) ‘[􀐆]’"	"[[/, ]]󰡿󰤅	[󰌟] 后腭鼻音（硬腭音后移，或前软腭音前移） ‘[􀐆]’"
+M1005	MAIN_97_582	MAIN_97_582	97	3	"[[/, 󰚃]]󰡿󰤆	[󰆄] prevelar (= between the prevelum and the [post]dorsum) ‘[􀐇]’"	"[[/, 󰚃]]󰡿󰤆	[󰆄] 前软腭鼻音（舌背后部与前软腭之间） ‘[􀐇]’"
+M1006	MAIN_97_657	MAIN_97_657	97	4	"[[/, 󰣓]]󰢀󰣾	[󰆄] provelar (= between prevelar and velar) ‘[􀐈]’ (≠)"	"[[/, 󰣓]]󰢀󰣾	[󰆄] 软腭前部鼻音（介于前软腭与软腭之间） ‘[􀐈]’ (≠)"
+M1007	MAIN_98_0	MAIN_98_0	98	4	"[[/, 󰣔]]󰢀¹	[󰆄] provelar rounded ‘[􀠀ʷ]’ (≠)"	"[[/, 󰣔]]󰢀¹	[󰆄] 圆唇软腭前部鼻音 ‘[􀠀ʷ]’ (≠)"
+M1008	MAIN_98_42	MAIN_98_42	98	3	"[(), 󰆄]󰢀²	velar (= between the velum and the [post]dorsum) ‘[􀠁, 󰆄]’ (≠, =)"	"[(), 󰆄]󰢀²	软腭鼻音（舌背后部与软腭之间） ‘[􀠁, 󰆄]’ (≠, =)"
+M1009	MAIN_98_116	MAIN_98_116	98	2	"[/, ]󰢀³	velar rounded (with lip rounding) ‘[󰆄ʷ]’"	"[/, ]󰢀³	圆唇软腭鼻音（双唇收圆） ‘[󰆄ʷ]’"
+M1010	MAIN_98_164	MAIN_98_164	98	2	"[/, ]󰢀󰡿	velar–bilabial (= simult. velar and bilabial) ‘[󰆄󰤀m]’"	"[/, ]󰢀󰡿	软腭–双唇鼻音（软腭和双唇同时构音） ‘[󰆄󰤀m]’"
+M1011	MAIN_98_224	MAIN_98_224	98	3	"[[/, 󰚉]]󰢀󰢀	[/, 󰆄] labiodentalized velar ‘[󰆄󰤇]’"	"[[/, 󰚉]]󰢀󰢀	[/, 󰆄] 唇齿化软腭鼻音 ‘[󰆄󰤇]’"
+M1012	MAIN_98_269	MAIN_98_269	98	2	"[/, 󰣪]󰢀󰢆	velar–dental (= simult. velar and dental) ‘[󰆄󰤀n̪]’"	"[/, 󰣪]󰢀󰢆	软腭–齿鼻音（软腭和齿同时构音） ‘[󰆄󰤀n̪]’"
+M1013	MAIN_98_326	MAIN_98_326	98	2	"[[/, 󰤐]]󰢀󰢇	dentalized velar (with secondary dentalization) ‘[󰆄󰤑􀠂]’"	"[[/, 󰤐]]󰢀󰢇	齿化软腭鼻音（伴随齿化） ‘[󰆄󰤑􀠂]’"
+M1014	MAIN_98_393	MAIN_98_393	98	2	"[/, 󰣪]󰢀󰤅	velar–alveolar (= simult. velar and alveolar) ‘[󰆄󰤀n̺]’"	"[/, 󰣪]󰢀󰤅	软腭–齿龈鼻音（软腭和齿龈同时构音） ‘[󰆄󰤀n̺]’"
+M1015	MAIN_98_454	MAIN_98_454	98	2	"[[/, 󰤐]]󰢀󰤆	alveolarized velar ‘[󰆄󰤑􀠃]’"	"[[/, 󰤐]]󰢀󰤆	齿龈化软腭鼻音 ‘[󰆄󰤑􀠃]’"
+M1016	MAIN_98_492	MAIN_98_492	98	3	"[(), 󰊓]󰢆󰣾	uvular (= between the uvula and the [post]dorsum) ‘[󰊓̥, 󰊓]’ (≠, =)"	"[(), 󰊓]󰢆󰣾	小舌鼻音（舌背后部与小舌之间） ‘[󰊓̥, 󰊓]’ (≠, =)"
+M1017	MAIN_98_567	MAIN_98_567	98	2	"[/, ]󰢆¹	uvular rounded ‘[󰊓ʷ]’"	"[/, ]󰢆¹	圆唇小舌鼻音 ‘[󰊓ʷ]’"
+M1018	MAIN_98_596	MAIN_98_596	98	3	"[/, 󰣳]󰢆²	pharyngealized uvular ‘[󰊓ˤ] or [􀠄]’"	"[/, 󰣳]󰢆²	咽化小舌鼻音 ‘[󰊓ˤ] 或 [􀠄]’"
+M1019	MAIN_98_639	MAIN_98_639	98	3	"[/, 󰣴]󰢆³	pharyngealized uvular rounded ‘[󰊓ˤʷ] or [􀠅ʷ]’."	"[/, 󰣴]󰢆³	圆唇咽化小舌鼻音 ‘[󰊓ˤʷ] 或 [􀠅ʷ]’。"
+M1020	MAIN_98_1376	MAIN_98_1376	98	0	fig 10.2.2. Back nasal orograms (23).	图 10.2.2　后部鼻音的口腔剖面图（23 种）。
+M1022	MAIN_98_694	MAIN_98_694	98	0	10.2.3. Semi-nasal (45).	10.2.3 半鼻音（45 种）。
+M1023	MAIN_98_716	MAIN_98_716	98	3	"[[/, ꬺ]]󰢆¹	[m] bilabial semi-nasal (= bilabial, but with no full contact) ‘[m̞]’"	"[[/, ꬺ]]󰢆¹	[m] 双唇半鼻音（两唇接触不完全） ‘[m̞]’"
+M1024	MAIN_98_795	MAIN_98_795	98	3	"[[/, 󰡬]]󰢆²	[m] bilabial semi-nasal rounded ‘[m̞ʷ]’"	"[[/, 󰡬]]󰢆²	[m] 圆唇双唇半鼻音 ‘[m̞ʷ]’"
+M1025	MAIN_98_844	MAIN_98_844	98	2	"[[/, 󰡫]]󰢆³	palatalized bilabial semi-nasal ‘[m̞ʲ]’"	"[[/, 󰡫]]󰢆³	硬腭化双唇半鼻音 ‘[m̞ʲ]’"
+M1026	MAIN_98_893	MAIN_98_893	98	2	"[[/, 󰡬]]󰢆󰡿	velarized bilabial semi-nasal (= bilabial, with no full contact & velarization) ‘[m̞ˠ]’"	"[[/, 󰡬]]󰢆󰡿	软腭化双唇半鼻音（两唇接触不完全，兼有软腭化） ‘[m̞ˠ]’"
+M1027	MAIN_98_990	MAIN_98_990	98	2	"[[/, 󰡭]]󰢆󰢀	labial-apical semi-nasal ‘[􀠆]’"	"[[/, 󰡭]]󰢆󰢀	唇舌尖半鼻音 ‘[􀠆]’"
+M1028	MAIN_98_1032	MAIN_98_1032	98	3	"[[/, ]]󰢆󰢆	[ɱ] labiodental semi-nasal (= labiodental, with no full contact) ‘[ɱ̞]’"	"[[/, ]]󰢆󰢆	[ɱ] 唇齿半鼻音（下唇和上齿接触不完全） ‘[ɱ̞]’"
+M1029	MAIN_98_1112	MAIN_98_1112	98	2	"[[/, 󰡮]]󰢆󰢇	labiodental semi-nasal rounded ‘[ɱ̞ʷ]’"	"[[/, 󰡮]]󰢆󰢇	圆唇唇齿半鼻音 ‘[ɱ̞ʷ]’"
+M1030	MAIN_98_1159	MAIN_98_1159	98	2	"[[/, 󰡯]]󰢆󰤅	palatalized labiodental semi-nasal ‘[ɱ̞ʲ]’"	"[[/, 󰡯]]󰢆󰤅	硬腭化唇齿半鼻音 ‘[ɱ̞ʲ]’"
+M1031	MAIN_98_1210	MAIN_98_1210	98	3	"[[/, 󰡰]]󰢆󰤆	[ɱ] velarized labiodental semi-nasal ‘[ɱ̞ˠ]’"	"[[/, 󰡰]]󰢆󰤆	[ɱ] 软腭化唇齿半鼻音 ‘[ɱ̞ˠ]’"
+M1032	MAIN_98_1262	MAIN_98_1262	98	2	"[[/, 󰡱]]󰢇󰣾	dental-bilabial semi-nasal ‘[􀠇ʷ]’"	"[[/, 󰡱]]󰢇󰣾	齿–双唇半鼻音 ‘[􀠇ʷ]’"
+M1033	MAIN_98_1307	MAIN_98_1307	98	2	"[[/, 󰡲]]󰢇¹	pre-dental semi-nasal ‘[􀠈]’"	"[[/, 󰡲]]󰢇¹	前齿半鼻音 ‘[􀠈]’"
+M1034	MAIN_99_0	MAIN_99_0	99	3	"[[/, 󰤒]]󰢇²	[n] dental-bilabial semi-nasal (= dental, with no full contact) ‘[􀰀]’"	"[[/, 󰤒]]󰢇²	[n] 齿–双唇半鼻音（在齿部接触不完全） ‘[􀰀]’"
+M1035	MAIN_99_81	MAIN_99_81	99	2	"[[/, 󰡴]]󰢇³	dental-bilabial semi-nasal rounded ‘[􀰁ʷ]’"	"[[/, 󰡴]]󰢇³	圆唇齿–双唇半鼻音 ‘[􀰁ʷ]’"
+M1036	MAIN_99_134	MAIN_99_134	99	2	"[[/, 󰡵]]󰢇󰡿	labiodentalized dental semi-nasal ‘[􀰂󰤇]’"	"[[/, 󰡵]]󰢇󰡿	唇齿化齿半鼻音 ‘[􀰂󰤇]’"
+M1037	MAIN_99_186	MAIN_99_186	99	2	"[[/, 󰡶]]󰢇󰢀	velarized dental semi-nasal ‘[􀰃ˠ]’"	"[[/, 󰡶]]󰢇󰢀	软腭化齿半鼻音 ‘[􀰃ˠ]’"
+M1038	MAIN_99_231	MAIN_99_231	99	3	"[[/, 󰡷]]󰢇󰢆	[n] denti-alveolar semi-nasal ‘[􀰄]’"	"[[/, 󰡷]]󰢇󰢆	[n] 齿龈交界半鼻音 ‘[􀰄]’"
+M1039	MAIN_99_277	MAIN_99_277	99	3	"[[/, ]]󰢇󰢇	[n] alveolar semi-nasal (= alveolar, with no full contact) ‘[􀰅]’"	"[[/, ]]󰢇󰢇	[n] 齿龈半鼻音（在齿龈处接触不完全） ‘[􀰅]’"
+M1040	MAIN_99_353	MAIN_99_353	99	3	"[[/, 󰢢]]󰢇󰤅	[n] alveolar semi-nasal rounded ‘[􀰆ʷ]’"	"[[/, 󰢢]]󰢇󰤅	[n] 圆唇齿龈半鼻音 ‘[􀰆ʷ]’"
+M1041	MAIN_99_403	MAIN_99_403	99	2	"[[/, 󰢣]]󰢇󰤆	labiodentalized alveolar semi-nasal ‘[􀰇ˠ]’"	"[[/, 󰢣]]󰢇󰤆	唇齿化齿龈半鼻音 ‘[􀰇ˠ]’"
+M1042	MAIN_99_487	MAIN_99_487	99	0	fig 10.2.3. Semi-nasal orograms (45).	图 10.2.3　半鼻音的口腔剖面图（45 种）。
+M1044	MAIN_100_0	MAIN_100_0	100	2	"[[/, 󰢪]]󰤅󰣾	alveolar velarized semi-nasal ‘[􁀀ˠ]’"	"[[/, 󰢪]]󰤅󰣾	软腭化齿龈半鼻音 ‘[􁀀ˠ]’"
+M1045	MAIN_100_48	MAIN_100_48	100	2	"[[/, 󰢫]]󰤅¹	alveolar uvularized semi-nasal ‘[􁀁􁀂]’"	"[[/, 󰢫]]󰤅¹	小舌化齿龈半鼻音 ‘[􁀁􁀂]’"
+M1046	MAIN_100_98	MAIN_100_98	100	4	"[[/, ]]󰤅²	(or [[󰤓]]) [ɳ] semi-postalveolar semi-nasal (= postalveolar) ‘[􁀃]’"	"[[/, ]]󰤅²	（或 [[󰤓]]） [ɳ] 半龈后半鼻音（即龈后音） ‘[􁀃]’"
+M1047	MAIN_100_175	MAIN_100_175	100	4	"[[/, 󰤕]]󰤅³	(or [[󰤔]]) [ɳ] velarized semi-postalveolar semi-nasal (= postalveolar…) ‘[􁀄ˠ]’"	"[[/, 󰤕]]󰤅³	（或 [[󰤔]]） [ɳ] 软腭化半龈后半鼻音（即龈后音……） ‘[􁀄ˠ]’"
+M1048	MAIN_100_264	MAIN_100_264	100	2	"[[/, 󰢤]]󰤅󰡿	apico-palatal semi-nasal ‘[􁀅]’"	"[[/, 󰢤]]󰤅󰡿	舌尖硬腭半鼻音 ‘[􁀅]’"
+M1049	MAIN_100_306	MAIN_100_306	100	2	"[[/, 󰢥]]󰤅󰢀	apico-palatal semi-nasal rounded ‘[􁀆ʷ]’"	"[[/, 󰢥]]󰤅󰢀	圆唇舌尖硬腭半鼻音 ‘[􁀆ʷ]’"
+M1050	MAIN_100_357	MAIN_100_357	100	2	"[[/, ]]󰤅󰢆	postalveo-palatal semi-nasal ‘[􁀇]’"	"[[/, ]]󰤅󰢆	龈后硬腭半鼻音 ‘[􁀇]’"
+M1051	MAIN_100_404	MAIN_100_404	100	2	"[[/, 󰢦]]󰤅󰢇	velarized postalveo-palatal semi-nasal ‘[􁀈ˠ]’"	"[[/, 󰢦]]󰤅󰢇	软腭化龈后硬腭半鼻音 ‘[􁀈ˠ]’"
+M1052	MAIN_100_462	MAIN_100_462	100	3	"[[/, 󰣆]]󰤅󰤅	[] prepalatal semi-nasal (= prepalatal, with no full contact) ‘[􁀉ʲ]’"	"[[/, 󰣆]]󰤅󰤅	[] 前腭半鼻音（在前腭处接触不完全） ‘[􁀉ʲ]’"
+M1053	MAIN_100_543	MAIN_100_543	100	2	"[[/, 󰢧]]󰤅󰤆	labiodentalized prepalatal semi-nasal ‘[􁀊ʲ󰤇]’"	"[[/, 󰢧]]󰤅󰤆	唇齿化前腭半鼻音 ‘[􁀊ʲ󰤇]’"
+M1054	MAIN_100_600	MAIN_100_600	100	3	"[[/, ]]󰤆󰣾	[󰌟] palatal semi-nasal (= with no full contact) ‘[􁀋]’"	"[[/, ]]󰤆󰣾	[󰌟] 硬腭半鼻音（接触不完全） ‘[􁀋]’"
+M1055	MAIN_100_664	MAIN_100_664	100	2	"[[/, 󰢨]]󰤆¹	palatal semi-nasal rounded ‘[􁀌ʷ]’"	"[[/, 󰢨]]󰤆¹	圆唇硬腭半鼻音 ‘[􁀌ʷ]’"
+M1056	MAIN_100_708	MAIN_100_708	100	2	"[[/, 󰣟]]󰤆²	uvularized palatal semi-nasal ‘[􁀍􁀎]’"	"[[/, 󰣟]]󰤆²	小舌化硬腭半鼻音 ‘[􁀍􁀎]’"
+M1057	MAIN_100_756	MAIN_100_756	100	2	"[[/, 󰢤]]󰤆³	apico-palatal semi-nasal ‘[􁀏]’"	"[[/, 󰢤]]󰤆³	舌尖硬腭半鼻音 ‘[􁀏]’"
+M1058	MAIN_100_798	MAIN_100_798	100	2	"[[/, 󰣡]]󰤆󰡿	pre-velar semi-nasal ‘[􁀐]’"	"[[/, 󰣡]]󰤆󰡿	前软腭半鼻音 ‘[􁀐]’"
+M1059	MAIN_100_836	MAIN_100_836	100	2	"[[/, 󰣝]]󰤆󰢀	pro-velar semi-nasal (between prevelar & velar) ‘[􁀑]’"	"[[/, 󰣝]]󰤆󰢀	软腭前部半鼻音（介于前软腭与软腭之间） ‘[􁀑]’"
+M1060	MAIN_100_901	MAIN_100_901	100	2	"[[/, 󰣞]]󰤆󰢆	pro-velar semi-nasal rounded (between prevelar & velar) ‘[􁀒ʷ]’"	"[[/, 󰣞]]󰤆󰢆	圆唇软腭前部半鼻音（介于前软腭与软腭之间） ‘[􁀒ʷ]’"
+M1061	MAIN_100_975	MAIN_100_975	100	3	"[[/, ꬼ]]󰤆󰢇	[󰆄] velar semi-nasal ‘[􁀓]’"	"[[/, ꬼ]]󰤆󰢇	[󰆄] 软腭半鼻音 ‘[􁀓]’"
+M1062	MAIN_100_1012	MAIN_100_1012	100	3	"[[/, 󰣢]]󰤆󰤅	[󰆄] velar semi-nasal rounded ‘[􁀔ʷ]’"	"[[/, 󰣢]]󰤆󰤅	[󰆄] 圆唇软腭半鼻音 ‘[􁀔ʷ]’"
+M1063	MAIN_100_1058	MAIN_100_1058	100	2	"[[/, 󰣣]]󰤆󰤆	velar–bilabial semi-nasal (= simult. velar and bilabial) ‘[󰆄󰤀m̞]’"	"[[/, 󰣣]]󰤆󰤆	软腭–双唇半鼻音（软腭和双唇同时构音） ‘[󰆄󰤀m̞]’"
+M1064	MAIN_100_1132	MAIN_100_1132	100	2	"[[/, 󰣤]]¹󰣾󰣾	labiodentalized velar semi-nasal ‘[􁀕󰤇]’"	"[[/, 󰣤]]¹󰣾󰣾	唇齿化软腭半鼻音 ‘[􁀕󰤇]’"
+M1065	MAIN_100_1183	MAIN_100_1183	100	2	"[[/, 󰣥]]¹󰣾¹	velar–alveolar semi-nasal ‘[􁀖󰤑􁀗]’"	"[[/, 󰣥]]¹󰣾¹	软腭–齿龈半鼻音 ‘[􁀖󰤑􁀗]’"
+M1066	MAIN_100_1230	MAIN_100_1230	100	3	"[[/, 󰣦]¹󰣾²	[󰊓] uvular semi-nasal (= uvular, with no full contact) ‘[󰊓̞]’"	"[[/, 󰣦]¹󰣾²	[󰊓] 小舌半鼻音（在小舌处接触不完全） ‘[󰊓̞]’"
+M1067	MAIN_100_1301	MAIN_100_1301	100	2	"[[/, 󰣧]¹󰣾³	uvular semi-nasal rounded ‘[󰊓̞ʷ]’"	"[[/, 󰣧]¹󰣾³	圆唇小舌半鼻音 ‘[󰊓̞ʷ]’"
+M1068	MAIN_100_1344	MAIN_100_1344	100	2	"[[/, 󰣨]¹󰣾󰡿	pharyngealized uvular semi-nasal ‘[󰊓̞ˤ]’"	"[[/, 󰣨]¹󰣾󰡿	咽化小舌半鼻音 ‘[󰊓̞ˤ]’"
+M1069	MAIN_100_1394	MAIN_100_1394	100	2	"[[/, 󰣩]¹󰣾󰢀	pharyngealized uvular semi-nasal rounded ‘[󰊓̞ˤʷ]’."	"[[/, 󰣩]¹󰣾󰢀	圆唇咽化小舌半鼻音 ‘[󰊓̞ˤʷ]’。"
+M1071	MAIN_101_30	MAIN_101_30	101	2	Stops /K/ [K, 󰤘] (76)	塞音 /K/ [K, 󰤘]（76 种）
+M1072	MAIN_101_50	MAIN_101_125	101	0	10.3. These include four synopses: front, back, and laryngeal; with the addition of some ‘semi-stops’.	10.3 塞音分四组列图。除了前部塞音、后部塞音和喉塞音，还添了一些“半塞音”。
+M1073	MAIN_101_151	MAIN_101_151	101	1	10.3.1. Front stops [K] (39).	10.3.1 前部塞音 [K]（39 种）。
+M1074	MAIN_101_176	MAIN_101_176	101	3	"[p, b]󰣾¹	bilabial (= between the lips) ‘[p, b]’ (=)"	"[p, b]󰣾¹	双唇塞音（上下唇之间） ‘[p, b]’ (=)"
+M1075	MAIN_101_226	MAIN_101_226	101	2	"[, ]󰣾²	bilabial rounded (= bilabial with lip rounding) ‘[pʷ, bʷ]’"	"[, ]󰣾²	圆唇双唇塞音（双唇构音兼圆唇） ‘[pʷ, bʷ]’"
+M1076	MAIN_101_292	MAIN_101_292	101	2	"[, 󰚬]󰣾³	palatalized bilabial ‘[pʲ, bʲ]’"	"[, 󰚬]󰣾³	硬腭化双唇塞音 ‘[pʲ, bʲ]’"
+M1077	MAIN_101_331	MAIN_101_331	101	2	"[󰚭, 󰚮]󰣾󰡿	velarized bilabial ‘[pˠ, bˠ]’"	"[󰚭, 󰚮]󰣾󰡿	软腭化双唇塞音 ‘[pˠ, bˠ]’"
+M1078	MAIN_101_368	MAIN_101_368	101	2	"[󰤙, 󰤚]󰣾󰢀	velarized bilabial rounded ‘[pˠʷ, bˠʷ]’"	"[󰤙, 󰤚]󰣾󰢀	圆唇软腭化双唇塞音 ‘[pˠʷ, bˠʷ]’"
+M1079	MAIN_101_415	MAIN_101_415	101	3	"[󰚭, 󰚮]󰣾󰢆	[[󰤛, 󰤜]] uvularized bilabial ‘[pˠ̠, bˠ̠]’"	"[󰚭, 󰚮]󰣾󰢆	[[󰤛, 󰤜]] 小舌化双唇塞音 ‘[pˠ̠, bˠ̠]’"
+M1080	MAIN_101_463	MAIN_101_463	101	3	"[󰤙, 󰤚]󰣾󰢇	[[󰤝, 󰤞]] uvularized bilabial rounded ‘[pˠ̠ʷ, bˠ̠ʷ]’"	"[󰤙, 󰤚]󰣾󰢇	[[󰤝, 󰤞]] 圆唇小舌化双唇塞音 ‘[pˠ̠ʷ, bˠ̠ʷ]’"
+M1081	MAIN_101_521	MAIN_101_521	101	3	"[[, ]]󰣾󰤅	[p, b] labiodental (=between the lower lip and the upper teeth) ‘[p󰤇, b󰤇]’"	"[[, ]]󰣾󰤅	[p, b] 唇齿塞音（下唇和上齿之间） ‘[p󰤇, b󰤇]’"
+M1082	MAIN_101_605	MAIN_101_605	101	3	"[[󰤟, 󰤠]]󰣾󰤆	[p, b] labiodental rounded (=between lower lip and upper teeth) ‘[p󰤇ʷ, b󰤇ʷ]’"	"[[󰤟, 󰤠]]󰣾󰤆	[p, b] 圆唇唇齿塞音（下唇和上齿之间） ‘[p󰤇ʷ, b󰤇ʷ]’"
+M1083	MAIN_101_691	MAIN_101_691	101	2	"[󰑊, 󰑋]¹󰣾	labial-apical (= between the upper lip and the tip of the tongue) ‘[t̼, d̼]’"	"[󰑊, 󰑋]¹󰣾	唇舌尖塞音（舌尖和上唇之间） ‘[t̼, d̼]’"
+M1084	MAIN_101_775	MAIN_101_775	101	2	"[[󰤡, 󰤢]]¹¹	semi-alveolarized bilabial (= bilab. with tip approaching alveoli, no contact) ‘[p󰤀􁐀, b󰤑􁐁]’"	"[[󰤡, 󰤢]]¹¹	半齿龈化双唇塞音（双唇构音，舌尖靠近齿龈隆起而不接触） ‘[p󰤀􁐀, b󰤑􁐁]’"
+M1085	MAIN_101_882	MAIN_101_882	101	2	"[󰚯, 󰚰]¹²	dental–bilabial (= simult. dent. & bilab.) ‘[t̪󰤀p, d̪󰤑b]’"	"[󰚯, 󰚰]¹²	齿–双唇塞音（齿和双唇同时构音） ‘[t̪󰤀p, d̪󰤑b]’"
+M1086	MAIN_101_946	MAIN_101_946	101	2	"[[󰤣, 󰤤]]¹³	semi-labialized dental (= with secondary labialization) ‘[􁐂󰤀􁐃, 􁐄󰤑􁐅]’"	"[[󰤣, 󰤤]]¹³	半唇化齿塞音（伴随唇化） ‘[􁐂󰤀􁐃, 􁐄󰤑􁐅]’"
+M1087	MAIN_101_1032	MAIN_101_1032	101	3	"[[󰚵, 󰚶]]¹󰡿	[t, d] labiodentalized dental (with a lowered tip) ‘[􁐆󰤇, d̪󰤇]’"	"[[󰚵, 󰚶]]¹󰡿	[t, d] 唇齿化齿塞音（舌尖放低） ‘[􁐆󰤇, d̪󰤇]’"
+M1088	MAIN_101_1105	MAIN_101_1105	101	5	"[[󰤥, 󰤦]]¹󰢀	[[󰚵, 󰚶]] [t, d] labiodentalized denti-alveolar (with a raised tip) ‘[􁐇󰤇, 􁐈󰤇]’󰤥󰤦"	"[[󰤥, 󰤦]]¹󰢀	[[󰚵, 󰚶]] [t, d] 唇齿化齿龈交界塞音（舌尖抬高） ‘[􁐇󰤇, 􁐈󰤇]’󰤥󰤦"
+M1089	MAIN_101_1197	MAIN_101_1197	101	3	"[[, ]]¹󰢆	[t, d] dental, or predental (with a lowered tip) ‘[􁐉, 􁐊]’"	"[[, ]]¹󰢆	[t, d] 齿塞音或前齿塞音（舌尖放低） ‘[􁐉, 􁐊]’"
+M1090	MAIN_101_1267	MAIN_101_1267	101	2	"[t, d]¹󰢇	dental, or lamino-dental (with a raised tip) ‘[􁐋, d̪]’"	"[t, d]¹󰢇	齿塞音或舌叶齿塞音（舌尖抬高） ‘[􁐋, d̪]’"
+M1091	MAIN_101_1329	MAIN_101_1329	101	2	"[, ]¹󰤅	dental rounded ‘[􁐌ʷ, d̪ʷ]’"	"[, ]¹󰤅	圆唇齿塞音 ‘[􁐌ʷ, d̪ʷ]’"
+M1092	MAIN_101_1365	MAIN_101_1365	101	2	"[ᵵ, 󰑔]¹󰤆	velarized dental ‘[􁐍ˠ, d̪ˠ]’"	"[ᵵ, 󰑔]¹󰤆	软腭化齿塞音 ‘[􁐍ˠ, d̪ˠ]’"
+M1093	MAIN_101_1403	MAIN_101_1403	101	3	"[ᵵ, 󰑔]²󰣾	[[󰤧, 󰤨]] uvularized dental ‘[􁐎ˠ̠, d̪ˠ̠]’"	"[ᵵ, 󰑔]²󰣾	[[󰤧, 󰤨]] 小舌化齿塞音 ‘[􁐎ˠ̠, d̪ˠ̠]’"
+M1094	MAIN_101_1452	MAIN_101_1452	101	3	"[[󰒼, 󰒓]]²¹	[t, d] denti-alveolar (or postdental, or prealveolar) (with raised tip) ‘[􁐏, 􁐐]’"	"[[󰒼, 󰒓]]²¹	[t, d] 齿龈交界塞音（又称齿后音或齿龈前音，舌尖抬高） ‘[􁐏, 􁐐]’"
+M1095	MAIN_101_1545	MAIN_101_1545	101	2	"[[󰤩, 󰤪]]²²	semi-labialized denti-alveolar (with no firm bilabial contact) ‘[􁐑󰤀􁐒, 􁐓󰤑􁐔]’"	"[[󰤩, 󰤪]]²²	半唇化齿龈交界塞音（两唇没有紧贴） ‘[􁐑󰤀􁐒, 􁐓󰤑􁐔]’"
+M1096	MAIN_101_1636	MAIN_101_1636	101	2	"[󰚱, ]²³	alveolar–bilabial (= simult. alveol. & bilab.) ‘[􁐕󰤀p, 􁐖󰤑b]’"	"[󰚱, ]²³	齿龈–双唇塞音（齿龈和双唇同时构音） ‘[􁐕󰤀p, 􁐖󰤑b]’"
+M1097	MAIN_101_1704	MAIN_101_1704	101	2	"[󰅙, 󰉵]²󰡿	alveolar (= between the alveoli and the tip of the tongue) ‘[t̺, d̺]’"	"[󰅙, 󰉵]²󰡿	齿龈塞音（舌尖和齿龈之间） ‘[t̺, d̺]’"
+M1098	MAIN_101_1781	MAIN_101_1781	101	2	"[[󰤫, 󰤬]]²󰢀	semi-labialized alveolar (with no firm bilabial contact) ‘[􁐗󰤀􁐘, 􁐙󰤑􁐚]’"	"[[󰤫, 󰤬]]²󰢀	半唇化齿龈塞音（两唇没有紧贴） ‘[􁐗󰤀􁐘, 􁐙󰤑􁐚]’"
+M1099	MAIN_101_1864	MAIN_101_1864	101	2	"[󰚹, 󰚺]²󰢆	alveolar rounded (with lip rounding) ‘[t̺ʷ, d̺ʷ]’"	"[󰚹, 󰚺]²󰢆	圆唇齿龈塞音（双唇收圆） ‘[t̺ʷ, d̺ʷ]’"
+M1100	MAIN_101_1921	MAIN_101_1921	101	2	"[󰚻, 󰚼]²󰢇	velarized alveolar ‘[t̺ˠ, d̺ˠ]’"	"[󰚻, 󰚼]²󰢇	软腭化齿龈塞音 ‘[t̺ˠ, d̺ˠ]’"
+M1101	MAIN_101_1960	MAIN_101_1960	101	3	"[󰚻, 󰚼]²󰤅	[[󰢷, 󰢸]] uvularized alveolar ‘[t̺ˠ̠, d̺ˠ̠]’"	"[󰚻, 󰚼]²󰤅	[[󰢷, 󰢸]] 小舌化齿龈塞音 ‘[t̺ˠ̠, d̺ˠ̠]’"
+M1102	MAIN_101_2010	MAIN_101_2010	101	2	"[󰤭, 󰤮]²󰤆	velarized alveolar rounded ‘[t̺ˠʷ, d̺ˠʷ]’"	"[󰤭, 󰤮]²󰤆	圆唇软腭化齿龈塞音 ‘[t̺ˠʷ, d̺ˠʷ]’"
+M1103	MAIN_101_2059	MAIN_101_2059	101	2	"[󰤯, 󰤰]³󰣾	back-alveolar: (apico-)… (= not laminal) ‘[􁐛, 􁐜]’"	"[󰤯, 󰤰]³󰣾	舌尖齿龈偏后塞音（不用舌叶） ‘[􁐛, 􁐜]’"
+M1104	MAIN_101_2120	MAIN_101_2120	101	3	"[ʈ, ɖ]³¹	postalveolar: (apico-)… (= not laminal) ‘[ʈ, ɖ]’ (=)"	"[ʈ, ɖ]³¹	舌尖龈后塞音（不用舌叶） ‘[ʈ, ɖ]’ (=)"
+M1105	MAIN_101_2180	MAIN_101_2180	101	2	"[󰚳, ]³²	postalveolar–bilabial: (apico-)… (= simult. postalveol. & bilab.) ‘[ʈ󰤀p, ɖ󰤑b]’"	"[󰚳, ]³²	舌尖龈后–双唇塞音（龈后和双唇同时构音） ‘[ʈ󰤀p, ɖ󰤑b]’"
+M1106	MAIN_101_2265	MAIN_101_2265	101	2	"[, 󰚾]³³	postalveolar rounded: (apico-)… ‘[􁐝ʷ, ɖ̺ʷ]’"	"[, 󰚾]³³	圆唇舌尖龈后塞音 ‘[􁐝ʷ, ɖ̺ʷ]’"
+M1107	MAIN_101_2317	MAIN_101_2317	101	2	"[󰚿, 󰛀]³󰡿	velarized postalveolar: (apico-)… ‘[􁐞ˠ, ɖ̺ˠ]’"	"[󰚿, 󰛀]³󰡿	软腭化舌尖龈后塞音 ‘[􁐞ˠ, ɖ̺ˠ]’"
+M1108	MAIN_101_2371	MAIN_101_2371	101	2	"[󰛁, 󰛂]³󰢀	velarized postalveolar rounded: (apico-)… (with lip rounding) ‘[􁐟ˠʷ, ɖ̺ˠʷ]’"	"[󰛁, 󰛂]³󰢀	圆唇软腭化舌尖龈后塞音（双唇收圆） ‘[􁐟ˠʷ, ɖ̺ˠʷ]’"
+M1109	MAIN_101_2455	MAIN_101_2455	101	2	"[󰤲, 󰤳]³󰢆	back-postalveolar: (apico-)… (= not laminal) ‘[􁐠, 􁐡]’"	"[󰤲, 󰤳]³󰢆	舌尖龈后偏后塞音（不用舌叶） ‘[􁐠, 􁐡]’"
+M1110	MAIN_101_2517	MAIN_101_2517	101	2	"[, ]³󰢇	apicopalatal (= between the [hard] palate and the tip) ‘[􁐢, 􁐣]’"	"[, ]³󰢇	舌尖硬腭塞音（舌尖和硬腭之间） ‘[􁐢, 􁐣]’"
+M1111	MAIN_101_2591	MAIN_101_2591	101	2	"[, ]³󰤅	apicopalatal rounded (with lip rounding) ‘[􁐤ʷ, 􁐥ʷ]’"	"[, ]³󰤅	圆唇舌尖硬腭塞音（双唇收圆） ‘[􁐤ʷ, 􁐥ʷ]’"
+M1112	MAIN_101_2653	MAIN_101_2653	101	2	"[󰤵, 󰤶]³󰤆	velarized apicopalatal rounded (with lip rounding) ‘[􁐦ˠʷ, 􁐧ˠʷ]’."	"[󰤵, 󰤶]³󰤆	圆唇软腭化舌尖硬腭塞音（双唇收圆） ‘[􁐦ˠʷ, 􁐧ˠʷ]’。"
+M1113	MAIN_102_805	MAIN_102_805	102	0	fig 10.3.1. Front stop orograms (39).	图 10.3.1　前部塞音的口腔剖面图（39 种）。
+M1115	MAIN_102_30	MAIN_102_30	102	1	10.3.2. Back stops [K] (25).	10.3.2 后部塞音 [K]（25 种）。
+M1116	MAIN_102_54	MAIN_102_54	102	2	"[[, ]]³󰤅	postalveo-palatal: (lamino-)… ‘[􁠀ʲ, 􁠁ʲ]’"	"[[, ]]³󰤅	舌叶龈后硬腭塞音 ‘[􁠀ʲ, 􁠁ʲ]’"
+M1117	MAIN_102_108	MAIN_102_108	102	2	"[[󰝞, ᶁ]]³󰤆	postalveo-palatal protruded: (lamino-)… ‘[􁠂ʲʷ, 􁠃ʲʷ]’"	"[[󰝞, ᶁ]]³󰤆	前突唇舌叶龈后硬腭塞音 ‘[􁠂ʲʷ, 􁠃ʲʷ]’"
+M1118	MAIN_102_174	MAIN_102_174	102	2	"[[󰝤, 󰝥]]󰡿󰣾	postalveo-velar: (lamino-)… ‘[􁠄ʲˠ, 􁠅ʲˠ]’"	"[[󰝤, 󰝥]]󰡿󰣾	舌叶龈后软腭塞音 ‘[􁠄ʲˠ, 􁠅ʲˠ]’"
+M1119	MAIN_102_228	MAIN_102_228	102	2	"[[󰝢, 󰝣]]󰡿¹	postalveo-velar protruded: (lamino-)… ‘[􁠆ʲˠʷ, 􁠇ʲˠʷ]’"	"[[󰝢, 󰝣]]󰡿¹	前突唇舌叶龈后软腭塞音 ‘[􁠆ʲˠʷ, 􁠇ʲˠʷ]’"
+M1120	MAIN_102_294	MAIN_102_294	102	2	"[󰑀, ]󰡿²	pre-palatal: (lamino-)… (= between the prepalate and the lamina) ‘[t̻ʲ, d̻ʲ]’"	"[󰑀, ]󰡿²	舌叶前腭塞音（舌叶和前腭之间） ‘[t̻ʲ, d̻ʲ]’"
+M1121	MAIN_102_379	MAIN_102_379	102	2	"[, ]󰡿³	labialized prepalatal (with vertical labialization): (lamino-)… ‘[t̻ʲβ, d̻ʲβ]’"	"[, ]󰡿³	唇化前腭塞音（舌叶构音，双唇上下靠拢） ‘[t̻ʲβ, d̻ʲβ]’"
+M1122	MAIN_102_465	MAIN_102_465	102	2	"[󰤷, 󰤸]󰡿󰡿	pre-palatal rounded: (lamino-)… ‘[t̻ʲʷ, d̻ʲʷ]’"	"[󰤷, 󰤸]󰡿󰡿	圆唇舌叶前腭塞音 ‘[t̻ʲʷ, d̻ʲʷ]’"
+M1123	MAIN_102_519	MAIN_102_519	102	3	"[󰤹, 󰤺]󰡿󰢀	pro-palatal (= between prepalatal and palatal) ‘[􁠈, 􁠉]’ (≠)"	"[󰤹, 󰤺]󰡿󰢀	硬腭前部塞音（介于前腭与硬腭之间） ‘[􁠈, 􁠉]’ (≠)"
+M1124	MAIN_102_587	MAIN_102_587	102	3	"[c, ɟ]󰡿󰢆	palatal (= between the [hard] palate and the [medio]dorsum) ‘[c, ɟ]’ (=)"	"[c, ɟ]󰡿󰢆	硬腭塞音（舌背中部与硬腭之间） ‘[c, ɟ]’ (=)"
+M1125	MAIN_102_667	MAIN_102_667	102	2	"[󰛆, 󰛇]󰡿󰢇	palatal rounded ‘[cʷ, ɟʷ]’"	"[󰛆, 󰛇]󰡿󰢇	圆唇硬腭塞音 ‘[cʷ, ɟʷ]’"
+M1126	MAIN_102_701	MAIN_102_701	102	3	"[󰛈, 󰛉]󰡿󰤅	[[󰣍, 󰣎]] uvularized palatal ‘[c􁠊, ɟ􁠋]’"	"[󰛈, 󰛉]󰡿󰤅	[[󰣍, 󰣎]] 小舌化硬腭塞音 ‘[c􁠊, ɟ􁠋]’"
+M1127	MAIN_102_748	MAIN_102_748	102	3	"[󰤻, 󰤼]󰡿󰤆	[[󰤽, 󰤾]] uvularized palatal rounded ‘[c􁠌ʷ, ɟ􁠍ʷ]’"	"[󰤻, 󰤼]󰡿󰤆	[[󰤽, 󰤾]] 圆唇小舌化硬腭塞音 ‘[c􁠌ʷ, ɟ􁠍ʷ]’"
+M1128	MAIN_103_30	MAIN_103_30	103	3	"[[, 󰛋]]󰢀󰣾	[c, ɟ] postpalatal (= retracted palatal or advanced prevelar) ‘[􁰀, 􁰁]’"	"[[, 󰛋]]󰢀󰣾	[c, ɟ] 后腭塞音（硬腭音后移，或前软腭音前移） ‘[􁰀, 􁰁]’"
+M1129	MAIN_103_112	MAIN_103_112	103	3	"[[ꝁ, 󰉸]]󰢀¹	[k, ɡ] prevelar (= between the prevelum and the [post]dorsum) ‘[k̟, 􁰂]’"	"[[ꝁ, 󰉸]]󰢀¹	[k, ɡ] 前软腭塞音（舌背后部与前软腭之间） ‘[k̟, 􁰂]’"
+M1130	MAIN_103_194	MAIN_103_194	103	3	"[k, ɡ]󰢀²	velar (= between the velum and the [post]dorsum) ‘[k, ɡ]’ (=)"	"[k, ɡ]󰢀²	软腭塞音（舌背后部与软腭之间） ‘[k, ɡ]’ (=)"
+M1131	MAIN_103_263	MAIN_103_263	103	2	"[, ]󰢀³	velar rounded (with lip rounding) ‘[kʷ, ɡʷ]’"	"[, ]󰢀³	圆唇软腭塞音（双唇收圆） ‘[kʷ, ɡʷ]’"
+M1132	MAIN_103_315	MAIN_103_315	103	2	"[󰌎, ]󰢀󰡿	velar–bilabial (= simult. velar and bilabial) ‘[k󰤑p, ɡ󰤑b]’"	"[󰌎, ]󰢀󰡿	软腭–双唇塞音（软腭和双唇同时构音） ‘[k󰤑p, ɡ󰤑b]’"
+M1133	MAIN_103_380	MAIN_103_380	103	2	"[[󰤿, 󰥀]]󰢀󰢀	semi-dentalized velar (with tip approach. the teeth, but with no contact) ‘[k󰤑t̞, ɡ󰤑􁰃]’"	"[[󰤿, 󰥀]]󰢀󰢀	半齿化软腭塞音（舌尖靠近牙齿而不接触） ‘[k󰤑t̞, ɡ󰤑􁰃]’"
+M1134	MAIN_103_478	MAIN_103_478	103	2	"[󰣫, 󰣬]󰢀󰢆	velar–dental (= simult. velar and dental) ‘[k󰤑t̪, ɡ󰤑d̪]’"	"[󰣫, 󰣬]󰢀󰢆	软腭–齿塞音（软腭和齿同时构音） ‘[k󰤑t̪, ɡ󰤑d̪]’"
+M1135	MAIN_103_541	MAIN_103_541	103	3	"[[󰥁, 󰥂]]󰢀󰢇	[󰣫, 󰣬] velar–alveolar (= simult. velar and alveolar) ‘[k󰤑t̺, ɡ󰤑d̺]’"	"[[󰥁, 󰥂]]󰢀󰢇	[󰣫, 󰣬] 软腭–齿龈塞音（软腭和齿龈同时构音） ‘[k󰤑t̺, ɡ󰤑d̺]’"
+M1136	MAIN_103_616	MAIN_103_616	103	3	"[q, ɢ]󰢀󰤅	uvular (= between the uvula and the [post]dorsum) ‘[q, ɢ]’ (=)"	"[q, ɢ]󰢀󰤅	小舌塞音（舌背后部与小舌之间） ‘[q, ɢ]’ (=)"
+M1137	MAIN_103_686	MAIN_103_686	103	2	"[󰛒, ]󰢀󰤆	uvular rounded ‘[qʷ, ɢʷ]’"	"[󰛒, ]󰢀󰤆	圆唇小舌塞音 ‘[qʷ, ɢʷ]’"
+M1138	MAIN_103_719	MAIN_103_719	103	2	"[󰛐, 󰛑]󰢆󰣾	pharyngealized uvular ‘[qˤ, ɢˤ]’"	"[󰛐, 󰛑]󰢆󰣾	咽化小舌塞音 ‘[qˤ, ɢˤ]’"
+M1139	MAIN_103_759	MAIN_103_759	103	2	"[󰛔, 󰛕]󰢆¹	pharyngealized uvular rounded ‘[qˤʷ, ɢˤʷ]’"	"[󰛔, 󰛕]󰢆¹	圆唇咽化小舌塞音 ‘[qˤʷ, ɢˤʷ]’"
+M1140	MAIN_103_809	MAIN_103_809	103	2	"[ʡ, 󰐳]󰢆²	pharyngeal (= between the lower pharynx and root of tongue, ‘epiglottal’) ‘[ʡ, ʡ̬]’."	"[ʡ, 󰐳]󰢆²	咽塞音（舌根和咽下部之间，即所谓“会厌音”） ‘[ʡ, ʡ̬]’。"
+M1141	MAIN_103_1292	MAIN_103_1292	103	0	fig 10.3.2. Back stop orograms (25).	图 10.3.2　后部塞音的口腔剖面图（25 种）。
+M1144	MAIN_103_902	MAIN_103_902	103	1	10.3.3. Laryngeal stops [󰥃] (4) – voiceless (or a-voiced, by definition).	10.3.3 喉塞音 [󰥃]（4 种）。都是清音，或者说，按定义都不分清浊。
+M1145	MAIN_103_970	MAIN_103_970	103	3	"[ʔ]󰢆³	laryngeal (= between the vocal folds, including the arytenoid cartilages) ‘[ʔ]’ (=)"	"[ʔ]󰢆³	喉塞音（两声襞之间，包括杓状软骨在内） ‘[ʔ]’ (=)"
+M1146	MAIN_103_1058	MAIN_103_1058	103	3	"[[]]󰢆󰡿	[ʔ] laryngeal rounded (with lip rounding) ‘[ʔʷ]’"	"[[]]󰢆󰡿	[ʔ] 圆唇喉塞音（双唇收圆） ‘[ʔʷ]’"
+M1147	MAIN_103_1112	MAIN_103_1112	103	3	"[[]]󰢆󰢀	[ʔ] palatalized laryngeal (with the dorsum raised towards the [hard] palate) ‘[ʔʲ]’"	"[[]]󰢆󰢀	[ʔ] 硬腭化喉塞音（舌背向硬腭抬起） ‘[ʔʲ]’"
+M1148	MAIN_103_1200	MAIN_103_1284	103	4	"[[󰥄]]󰢆󰢆	[󰛘] – [ʔ] uvularized laryngeal (with the [post]dorsum raised towards the uvula) ‘[ʔ􁰄]’."	"[[󰥄]]󰢆󰢆	[󰛘] – [ʔ] 小舌化喉塞音（舌背后部向小舌抬起） ‘[ʔ􁰄]’。"
+M1149	MAIN_104_1106	MAIN_104_1106	104	0	fig 10.3.3. Laryngeal stop orograms (4).	图 10.3.3　喉塞音的口腔剖面图（4 种）。
+M1151	MAIN_104_30	MAIN_104_517	104	1	10.3.4. Some ‘semi-stops’ are also possible, which are less firmly articulated (ie with partial occlusion). They remain different both from very tense constrictives and very lax stopstrictives. We will indicate here only those produced at the most important places of articulation, practically the official ones (8). Their generic symbol is [󰤘], whereas they can be represented with the diacritic shown. It is important to observe well (in the nearby enlargements) the non-contact at the articulation places. For the laryngeal phone cf fig 10.3.3, but most of all cf fig 4.4.B.	10.3.4 还有一些“半塞音”，构音时闭得没那么紧，只形成部分闭塞。即使拿很紧的狭音或很松的塞狭音来比，半塞音跟它们仍有区别。这里仅列最重要的几个部位，差不多就是官方音标所列的那些部位（8 种）。半塞音的通用符号是 [󰤘]，具体的音可以用下面所示的附标来写。请仔细看旁边的放大图，认清构音部位上两者没有接触的地方。喉部的那个音素参看图 10.3.3，尤其要看图 4.4.B。
+M1152	MAIN_104_588	MAIN_104_588	104	4	"[[󰥅, 󰥆]] or [󰥇, ]󰢆󰢇	[p, b] bilabial (with no full contact) ‘[􂀀, b̞]’"	"[[󰥅, 󰥆]] 或 [󰥇, ]󰢆󰢇	[p, b] 双唇半塞音（接触不完全） ‘[􂀀, b̞]’"
+M1153	MAIN_104_655	MAIN_104_655	104	3	"[[󰥉, 󰥊]] [󰥋, ]󰢆󰤅	[t, d] dentale (with no full contact) ‘[􂀁, 􂀂]’"	"[[󰥉, 󰥊]] [󰥋, ]󰢆󰤅	[t, d] 齿半塞音（接触不完全） ‘[􂀁, 􂀂]’"
+M1154	MAIN_104_720	MAIN_104_720	104	3	"[[󰥍, 󰥎]] [󰥏, 󰥐]󰢆󰤆	[󰅙, 󰉵] alveolar (with no full contact) ‘[􂀃, 􂀄]’"	"[[󰥍, 󰥎]] [󰥏, 󰥐]󰢆󰤆	[󰅙, 󰉵] 齿龈半塞音（接触不完全） ‘[􂀃, 􂀄]’"
+M1155	MAIN_104_786	MAIN_104_786	104	3	"[[󰥑, 󰥒]] [󰥓, 󰥔]󰢇󰣾	[ʈ, ɖ] postalveolar (with no full contact) ‘[􂀅, 􂀆]’"	"[[󰥑, 󰥒]] [󰥓, 󰥔]󰢇󰣾	[ʈ, ɖ] 龈后半塞音（接触不完全） ‘[􂀅, 􂀆]’"
+M1156	MAIN_104_853	MAIN_104_853	104	3	"[[󰥕, 󰥖]] [󰥗, 󰥘]󰢇¹	[c, ɟ] palatal (with no full contact) ‘[c̞, 􂀇]’"	"[[󰥕, 󰥖]] [󰥗, 󰥘]󰢇¹	[c, ɟ] 硬腭半塞音（接触不完全） ‘[c̞, 􂀇]’"
+M1157	MAIN_104_916	MAIN_104_916	104	3	"[[󰥙, 󰥚]] [󰥛, ]󰢇²	[k, ɡ] velar (with no full contact) ‘[k̞, 􂀈]’"	"[[󰥙, 󰥚]] [󰥛, ]󰢇²	[k, ɡ] 软腭半塞音（接触不完全） ‘[k̞, 􂀈]’"
+M1158	MAIN_104_977	MAIN_104_977	104	3	"[[󰥝, 󰥞]] [󰥟, 󰥠]󰢇³	[q, ɢ] uvular (with no full contact) ‘[􂀉, ɢ̞]’"	"[[󰥝, 󰥞]] [󰥟, 󰥠]󰢇³	[q, ɢ] 小舌半塞音（接触不完全） ‘[􂀉, ɢ̞]’"
+M1159	MAIN_104_1039	MAIN_104_1039	104	3	"[[󰥃]] [󰥡]󰢇󰡿	[ʔ] laryngeal (with no full contact) ‘[ʔ̞]’."	"[[󰥃]] [󰥡]󰢇󰡿	[ʔ] 喉半塞音（接触不完全） ‘[ʔ̞]’。"
+M1160	MAIN_104_1158	MAIN_104_1158	104	0	fig 10.3.4. Semi-stop diagrams (8).	图 10.3.4　半塞音示意图（8 种）。
+M1163	MAIN_105_30	MAIN_105_30	105	2	Stop-strictives // [, , , , 󰥥, 󰥦, , ] (still called ‘affricates’ – 112)	塞狭音 // [, , , , 󰥥, 󰥦, , ]（仍有人称为“塞擦音”，112 种）
+M1164	MAIN_105_105	MAIN_105_349	105	0	10.4. These include ten synopses of plain (or ‘slit’, or un-grooved) and grooved phones. Of course, grooved refers to the actual groove which can be formed on the tip and lamina of the tongue. Also some laterals and trills are given, since for these phones a stopstrictive manner is frequent.	10.4 这里分十组列图，既有普通的音素，也就是“缝隙型”或无沟的音素，也有有沟的音素。所谓有沟，当然是指舌尖、舌叶上实际能形成的那道沟。还列了几个边音和颤音，因为这些音素常以塞狭方式发出。
+M1165	MAIN_105_391	MAIN_105_710	105	0	We include the synopses of stop-semistrictives (or stop-semiconstrictives, with a semiconstrictive second element, § 10.4.5-6) and also the synopses of semi-stop-strictives. There are two kinds of semistop-strictives: by detension and by proportion. Those by detension have, as their first element, a semistop (§ 10.3.4 & § 10.4.7-8). Those by proportion have a very short stop as their first element.	我们列出了塞半狭音的图，也列出了半塞狭音的图。塞半狭音又写作 stop-semiconstrictive，第二个成分是半狭音（§10.4.5–6）。半塞狭音有两种，区别或在松紧，或在时长比例。前一种以半塞音起头（§10.3.4 和 §10.4.7–8），后一种以一个很短的塞音起头。
+M1166	MAIN_105_785	MAIN_105_785	105	2	10.4.1. Stop-strictives // [] (25).	10.4.1 塞狭音 // []（25 种）。
+M1167	MAIN_105_821	MAIN_105_821	105	2	"[󰝸, 󰝹]󰣾¹	bilabial (= between the lips) ‘[p󰤑󰌌, b󰤑β]’"	"[󰝸, 󰝹]󰣾¹	双唇塞狭音（上下唇之间） ‘[p󰤑󰌌, b󰤑β]’"
+M1168	MAIN_105_871	MAIN_105_871	105	2	"[󰡽, 󰡾]󰣾²	bilabial rounded (= bilabial with lip rounding) ‘[p󰤑󰌌ʷ, b󰤑βʷ]’"	"[󰡽, 󰡾]󰣾²	圆唇双唇塞狭音（双唇构音兼圆唇） ‘[p󰤑󰌌ʷ, b󰤑βʷ]’"
+M1169	MAIN_105_941	MAIN_105_941	105	2	"[󰐝, ]󰣾³	labiodental (= between the lower lip and the upper teeth) ‘[p󰤑f, b󰤑v]’"	"[󰐝, ]󰣾³	唇齿塞狭音（下唇和上齿之间） ‘[p󰤑f, b󰤑v]’"
+M1170	MAIN_105_1019	MAIN_105_1019	105	2	"[󰝺, 󰝻]󰣾󰡿	dental, or pro-dental (with a lowered tip) ‘[t󰏉θ̟, d󰏉ð̟]’"	"[󰝺, 󰝻]󰣾󰡿	齿塞狭音或齿前塞狭音（舌尖放低） ‘[t󰏉θ̟, d󰏉ð̟]’"
+M1171	MAIN_105_1083	MAIN_105_1083	105	2	"[, ]󰣾󰢀	dental, or lamino-dental (with a raised tip of the tongue) ‘[t󰏉θ, d󰏉ð]’"	"[, ]󰣾󰢀	齿塞狭音或舌叶齿塞狭音（舌尖抬高） ‘[t󰏉θ, d󰏉ð]’"
+M1172	MAIN_105_1161	MAIN_105_1161	105	2	"[󰢜, 󰢝]󰣾󰢆	dental rounded (with raised tip of the tongue) ‘[t󰏉θʷ, d󰏉ðʷ]’"	"[󰢜, 󰢝]󰣾󰢆	圆唇齿塞狭音（舌尖抬高） ‘[t󰏉θʷ, d󰏉ðʷ]’"
+M1173	MAIN_105_1229	MAIN_105_1229	105	2	"[󰢙, 󰢚]󰣾󰢇	velarized dental (with raised tip) ‘[t󰏉θ􂐀, d󰏉ð􂐁]’"	"[󰢙, 󰢚]󰣾󰢇	软腭化齿塞狭音（舌尖抬高） ‘[t󰏉θ􂐀, d󰏉ð􂐁]’"
+M1174	MAIN_105_1287	MAIN_105_1287	105	2	"[󰥩, 󰥪]󰣾󰤅	velarized dental rounded (with raised tip) ‘[t󰏉θ􂐂ʷ, d󰏉ð􂐃ʷ]’"	"[󰥩, 󰥪]󰣾󰤅	圆唇软腭化齿塞狭音（舌尖抬高） ‘[t󰏉θ􂐂ʷ, d󰏉ð􂐃ʷ]’"
+M1175	MAIN_105_1355	MAIN_105_1355	105	3	"[󰢙, 󰢚]󰣾󰤆	[[󰥫, 󰥬]] uvularized dental (with raised tip) ‘[t󰏉θ􂐄, d󰏉ð􂐅]’"	"[󰢙, 󰢚]󰣾󰤆	[[󰥫, 󰥬]] 小舌化齿塞狭音（舌尖抬高） ‘[t󰏉θ􂐄, d󰏉ð􂐅]’"
+M1176	MAIN_105_1422	MAIN_105_1422	105	3	"[󰥩, 󰥪]¹󰣾	[[󰥭, 󰥮]] uvularized dental rounded (with raised tip) ‘[t󰏉θ􂐆ʷ, d󰏉ð􂐇ʷ]’"	"[󰥩, 󰥪]¹󰣾	[[󰥭, 󰥮]] 圆唇小舌化齿塞狭音（舌尖抬高） ‘[t󰏉θ􂐆ʷ, d󰏉ð􂐇ʷ]’"
+M1177	MAIN_105_1499	MAIN_105_1499	105	2	"[, ]¹¹	alveolar (= between the alveoli and the tip of the tongue) ‘[t󰥯􂐈, d󰏉􂐉]’"	"[, ]¹¹	齿龈塞狭音（舌尖和齿龈之间） ‘[t󰥯􂐈, d󰏉􂐉]’"
+M1178	MAIN_105_1584	MAIN_105_1584	105	2	"[󰝼, 󰝽]¹²	alveolar rounded (= alveoalr with lip rounding) ‘[t󰥯􂐊ʷ, d󰏉􂐋ʷ]’"	"[󰝼, 󰝽]¹²	圆唇齿龈塞狭音（齿龈音兼圆唇） ‘[t󰥯􂐊ʷ, d󰏉􂐋ʷ]’"
+M1179	MAIN_105_1660	MAIN_105_1660	105	2	"[󰝾, 󰝿]¹³	postalveolar: (apico-)… (= not laminal) ‘[ʈ󰤑􂐌, ɖ󰤑􂐍]’"	"[󰝾, 󰝿]¹³	舌尖龈后塞狭音（不用舌叶） ‘[ʈ󰤑􂐌, ɖ󰤑􂐍]’"
+M1180	MAIN_105_1723	MAIN_105_1723	105	2	"[󰞀, 󰞁]¹󰡿	postalveolar rounded: (apico-)… ‘[ʈ󰤑􂐎ʷ, ɖ󰤑􂐏ʷ]’"	"[󰞀, 󰞁]¹󰡿	圆唇舌尖龈后塞狭音 ‘[ʈ󰤑􂐎ʷ, ɖ󰤑􂐏ʷ]’"
+M1181	MAIN_105_1780	MAIN_105_1780	105	2	"[, 󰊴]¹󰢀	palatal (= between the [hard] palate and the [medio]dorsum) ‘[c󰤀󰅛, ɟ͡󰏣]’"	"[, 󰊴]¹󰢀	硬腭塞狭音（舌背中部与硬腭之间） ‘[c󰤀󰅛, ɟ͡󰏣]’"
+M1182	MAIN_105_1860	MAIN_105_1860	105	2	"[󰞧, 󰞨]¹󰢆	palatal rounded (with lip rounding) ‘[c󰤀󰅛ʷ, ɟ͡󰏣ʷ]’"	"[󰞧, 󰞨]¹󰢆	圆唇硬腭塞狭音（双唇收圆） ‘[c󰤀󰅛ʷ, ɟ͡󰏣ʷ]’"
+M1183	MAIN_105_1918	MAIN_105_1918	105	3	"[󰞩, 󰞪]¹󰢇	[[󰣙, 󰣚]] uvularized palatal ‘[c󰤀󰅛ˠ̠, ɟ͡󰏣ˠ̠]’"	"[󰞩, 󰞪]¹󰢇	[[󰣙, 󰣚]] 小舌化硬腭塞狭音 ‘[c󰤀󰅛ˠ̠, ɟ͡󰏣ˠ̠]’"
+M1184	MAIN_105_1969	MAIN_105_1969	105	2	"[󰣉, 󰣛]¹󰤅	postpalatal (= retracted palatal or advanced prevelar) ‘[c󰤀􂐐, ɟ͡􂐑]’"	"[󰣉, 󰣛]¹󰤅	后腭塞狭音（硬腭音后移，或前软腭音前移） ‘[c󰤀􂐐, ɟ͡􂐑]’"
+M1185	MAIN_105_2046	MAIN_105_2046	105	3	"[[󰞫, 󰞬]]¹󰤆	[, ] prevelar (= between the prevelum and the [post]dorsum) ‘[k󰤀x̟, ɡ󰤀􂐒]’"	"[[󰞫, 󰞬]]¹󰤆	[, ] 前软腭塞狭音（舌背后部与前软腭之间） ‘[k󰤀x̟, ɡ󰤀􂐒]’"
+M1186	MAIN_105_2132	MAIN_105_2132	105	2	"[, ]²󰣾	velar (= between the velum and the [post]dorsum) ‘[k󰤀x, ɡ󰤀ɣ]’"	"[, ]²󰣾	软腭塞狭音（舌背后部与软腭之间） ‘[k󰤀x, ɡ󰤀ɣ]’"
+M1187	MAIN_105_2201	MAIN_105_2201	105	2	"[, ]²¹	velar rounded (with lip rounding) ‘[k󰤀xʷ, ɡ󰤀ɣʷ]’"	"[, ]²¹	圆唇软腭塞狭音（双唇收圆） ‘[k󰤀xʷ, ɡ󰤀ɣʷ]’"
+M1188	MAIN_105_2257	MAIN_105_2257	105	2	"[󰝴, ]²²	uvular (= between the uvula and the [post]dorsum) ‘[q󰤀χ, ɢ󰤀ʁ]’"	"[󰝴, ]²²	小舌塞狭音（舌背后部与小舌之间） ‘[q󰤀χ, ɢ󰤀ʁ]’"
+M1189	MAIN_105_2327	MAIN_105_2327	105	2	"[󰞯, ]²³	uvular rounded ‘[q󰤀χʷ, ɢ󰤀ʁʷ]’"	"[󰞯, ]²³	圆唇小舌塞狭音 ‘[q󰤀χʷ, ɢ󰤀ʁʷ]’"
+M1190	MAIN_105_2364	MAIN_105_2364	105	2	"[, 󰞲]²󰡿	pharyngealized uvular ‘[q󰤑􂐓, ɢ󰏉􂐔]’"	"[, 󰞲]²󰡿	咽化小舌塞狭音 ‘[q󰤑􂐓, ɢ󰏉􂐔]’"
+M1191	MAIN_105_2411	MAIN_105_2411	105	2	"[, 󰞴]²󰢀	pharyngealized uvular rounded ‘[q󰤑􂐕ʷ, ɢ󰏉􂐖ʷ]’."	"[, 󰞴]²󰢀	圆唇咽化小舌塞狭音 ‘[q󰤑􂐕ʷ, ɢ󰏉􂐖ʷ]’。"
+M1192	MAIN_106_1596	MAIN_106_1596	106	0	fig 10.4.1. Stop-strictive orograms (25).	图 10.4.1　塞狭音的口腔剖面图（25 种）。
+M1194	MAIN_106_30	MAIN_106_30	106	2	10.4.2. Grooved stop-strictives // [] (39).	10.4.2 有沟塞狭音 // []（39 种）。
+M1195	MAIN_106_74	MAIN_106_74	106	2	"[󰞅, 󰞆]²󰢆	labiodentalized dental (with a lowered tip of the tongue) ‘[t󰤀s̪󰤇, d󰤑z̪󰤇]’"	"[󰞅, 󰞆]²󰢆	有沟唇齿化齿塞狭音（舌尖放低） ‘[t󰤀s̪󰤇, d󰤑z̪󰤇]’"
+M1196	MAIN_106_154	MAIN_106_154	106	2	"[󰥱, 󰥲]²󰢇	labiodentalized dental (with a raised tip of the tongue) ‘[t󰤀s󰤇, d󰤑z󰤇]’"	"[󰥱, 󰥲]²󰢇	有沟唇齿化齿塞狭音（舌尖抬高） ‘[t󰤀s󰤇, d󰤑z󰤇]’"
+M1197	MAIN_106_231	MAIN_106_231	106	3	"[󰥳, 󰥴]²󰤅	[[󰥵, 󰥶]] uvulo-labiodentalized dental (with a raised tip) ‘[t󰤀s̪ˠ̠󰤇, d󰤑z̪ˠ̠󰤇]’"	"[󰥳, 󰥴]²󰤅	[[󰥵, 󰥶]] 有沟小舌化兼唇齿化齿塞狭音（舌尖抬高） ‘[t󰤀s̪ˠ̠󰤇, d󰤑z̪ˠ̠󰤇]’"
+M1198	MAIN_106_314	MAIN_106_314	106	2	"[ʦ, ʣ]²󰤆	dental (with a lowered tip) ‘[t󰤀s̪, d󰤑z̪]’"	"[ʦ, ʣ]²󰤆	有沟齿塞狭音（舌尖放低） ‘[t󰤀s̪, d󰤑z̪]’"
+M1199	MAIN_106_363	MAIN_106_363	106	2	"[󰞃, 󰞄]³󰣾	dental rounded (with a lowered tip + lip rounding) ‘[t󰤀s̪ʷ, d󰤑z̪ʷ]’"	"[󰞃, 󰞄]³󰣾	有沟圆唇齿塞狭音（舌尖放低，双唇收圆） ‘[t󰤀s̪ʷ, d󰤑z̪ʷ]’"
+M1200	MAIN_106_436	MAIN_106_436	106	3	"[[󰓃, 󰞂]]³¹	[ʦ, ʣ] denti-alveolar (with a raised tip) ‘[t󰤀s̪, d󰤑z̪]’"	"[[󰓃, 󰞂]]³¹	[ʦ, ʣ] 有沟齿龈交界塞狭音（舌尖抬高） ‘[t󰤀s̪, d󰤑z̪]’"
+M1201	MAIN_106_501	MAIN_106_501	106	3	"[[󰥷, 󰥸]]³²	[󰞃, 󰞄] denti-alveolar rounded (with a raised tip + lip rounding) ‘[t󰤀􂠀ʷ, d󰤑􂠁ʷ]’"	"[[󰥷, 󰥸]]³²	[󰞃, 󰞄] 有沟圆唇齿龈交界塞狭音（舌尖抬高，双唇收圆） ‘[t󰤀􂠀ʷ, d󰤑􂠁ʷ]’"
+M1202	MAIN_106_591	MAIN_106_591	106	2	"[󰑺, ]³³	alveolar (between the alveoli and the tip) ‘[t󰤀s̺, d󰤑z̺]’"	"[󰑺, ]³³	有沟齿龈塞狭音（舌尖和齿龈之间） ‘[t󰤀s̺, d󰤑z̺]’"
+M1203	MAIN_106_656	MAIN_106_656	106	2	"[󰞇, 󰞈]³󰡿	alveolar rounded ‘[t󰤀s̺ʷ, d󰤑z̺ʷ]’"	"[󰞇, 󰞈]³󰡿	有沟圆唇齿龈塞狭音 ‘[t󰤀s̺ʷ, d󰤑z̺ʷ]’"
+M1204	MAIN_106_697	MAIN_106_697	106	2	"[󰥹, 󰥺]³󰢀	alveolar protruded ‘[t󰤀s̺ʷ̟, d󰤑z̺ʷ̟]’"	"[󰥹, 󰥺]³󰢀	有沟前突唇齿龈塞狭音 ‘[t󰤀s̺ʷ̟, d󰤑z̺ʷ̟]’"
+M1205	MAIN_106_742	MAIN_106_742	106	2	"[󰞍, 󰞎]³󰢆	velarized alveolar ‘[t󰤀s̺ˠ, d󰤑z̺ˠ]’"	"[󰞍, 󰞎]³󰢆	有沟软腭化齿龈塞狭音 ‘[t󰤀s̺ˠ, d󰤑z̺ˠ]’"
+M1206	MAIN_106_785	MAIN_106_785	106	2	"[󰞏, 󰞐]³󰢇	velarized alveolar rounded (with lip rounding) ‘[t󰤀s̺ʷ, d󰤑z̺ʷ]’"	"[󰞏, 󰞐]³󰢇	有沟圆唇软腭化齿龈塞狭音（双唇收圆） ‘[t󰤀s̺ʷ, d󰤑z̺ʷ]’"
+M1207	MAIN_106_855	MAIN_106_855	106	2	"[󰑼, ꭦ]³󰤅	postalveolar: (apico-)… (= not laminal) ‘[ʈ󰤀ʂ, ɖ󰤑ʐ]’"	"[󰑼, ꭦ]³󰤅	有沟舌尖龈后塞狭音（不用舌叶） ‘[ʈ󰤀ʂ, ɖ󰤑ʐ]’"
+M1208	MAIN_106_915	MAIN_106_915	106	2	"[󰞑, 󰞒]³󰤆	postalveolar rounded: (apico-)… (= not laminal) ‘[ʈ󰤀ʂʷ, ɖ󰤑ʐʷ]’"	"[󰞑, 󰞒]³󰤆	有沟圆唇舌尖龈后塞狭音（不用舌叶） ‘[ʈ󰤀ʂʷ, ɖ󰤑ʐʷ]’"
+M1209	MAIN_106_985	MAIN_106_985	106	2	"[󰞓, 󰞔]󰡿󰣾	velarized postalveolar: (apico-)… (= not laminal) ‘[ʈ󰤀ʂˠ, ɖ󰤑ʐˠ]’"	"[󰞓, 󰞔]󰡿󰣾	有沟软腭化舌尖龈后塞狭音（不用舌叶） ‘[ʈ󰤀ʂˠ, ɖ󰤑ʐˠ]’"
+M1210	MAIN_106_1057	MAIN_106_1057	106	2	"[󰢵, 󰢶]󰡿¹	postalveolar rounded: (apico-)… (= not laminal) ‘[ʈ󰤀ʂˠʷ, ɖ󰤑ʐˠʷ]’"	"[󰢵, 󰢶]󰡿¹	有沟圆唇舌尖龈后塞狭音（不用舌叶） ‘[ʈ󰤀ʂˠʷ, ɖ󰤑ʐˠʷ]’"
+M1211	MAIN_106_1129	MAIN_106_1129	106	2	"[󰞕, ]󰡿²	apicopalatal (= between the [hard] palate and the tip) ‘[ʈ͡􂠂, ɖ󰤑􂠃]’"	"[󰞕, ]󰡿²	有沟舌尖硬腭塞狭音（舌尖和硬腭之间） ‘[ʈ͡􂠂, ɖ󰤑􂠃]’"
+M1212	MAIN_106_1206	MAIN_106_1206	106	2	"[󰞗, 󰞘]󰡿³	apicopalatal rounded (with lip rounding) ‘[ʈ͡􂠄ʷ, ɖ󰤑􂠅ʷ]’"	"[󰞗, 󰞘]󰡿³	有沟圆唇舌尖硬腭塞狭音（双唇收圆） ‘[ʈ͡􂠄ʷ, ɖ󰤑􂠅ʷ]’"
+M1213	MAIN_106_1271	MAIN_106_1360	106	2	"[, ]󰡿󰡿	postalveo-palatal: (lamino-)… (between the postalveolar area and the lamina, with raising of the mediodorsum, and with a lowered tip) ‘[􂠆󰤑ʃʲ, 􂠇󰤑󰋷ʲ]’"	"[, ]󰡿󰡿	有沟舌叶龈后硬腭塞狭音（舌叶对着龈后区，舌背中部抬高，舌尖放低） ‘[􂠆󰤑ʃʲ, 􂠇󰤑󰋷ʲ]’"
+M1214	MAIN_106_1426	MAIN_106_1426	106	2	"[[󰥻, 󰥼]]󰡿󰢀	postalveo-palatal half-protruded: (lamino-)… ‘[􂠈󰤑ʃ󰥽ʷ󰥾, 􂠉󰤑󰋷󰥽ʷ󰥾]’"	"[[󰥻, 󰥼]]󰡿󰢀	有沟半前突唇舌叶龈后硬腭塞狭音 ‘[􂠈󰤑ʃ󰥽ʷ󰥾, 􂠉󰤑󰋷󰥽ʷ󰥾]’"
+M1215	MAIN_106_1501	MAIN_106_1501	106	2	"[󰙢, ʤ]󰡿󰢆	postalveo-palatal protruded: (lamino-)… (with protr., not just round.) ‘[􂠊󰤑ʃʷ, 􂠋󰤑󰋷ʷ]’"	"[󰙢, ʤ]󰡿󰢆	有沟前突唇舌叶龈后硬腭塞狭音（双唇除收圆外还向前突） ‘[􂠊󰤑ʃʷ, 􂠋󰤑󰋷ʷ]’"
+M1216	MAIN_107_30	MAIN_107_30	107	2	"[󰙝, ]󰡿󰢇	postalveo-palatal over-rounded: (lamino-)… (with round. and protr.) ‘[􂰀󰤑ʃʷ̹, 􂰁󰤑󰋷ʷ̹]’"	"[󰙝, ]󰡿󰢇	有沟过度圆唇舌叶龈后硬腭塞狭音（双唇收圆并前突） ‘[􂰀󰤑ʃʷ̹, 􂰁󰤑󰋷ʷ̹]’"
+M1217	MAIN_107_124	MAIN_107_215	107	3	"[[󰝚, ]]󰡿󰤅	[, ] postalveo-palatal: (lamino-)… (between the postalveolar area and the lamina, with raising of the mediodorsum, and with raised tip) ‘[􂰂󰤑ʃʲ, 􂰃󰤑󰋷ʲ]’"	"[[󰝚, ]]󰡿󰤅	[, ] 有沟舌叶龈后硬腭塞狭音（舌叶对着龈后区，舌背中部和舌尖都抬高） ‘[􂰂󰤑ʃʲ, 􂰃󰤑󰋷ʲ]’"
+M1218	MAIN_107_289	MAIN_107_289	107	3	"[[󰥿, 󰦀]]󰡿󰤆	[󰙢, ʤ] postalveo-palatal half-protruded: (lamino-)… ‘[􂰄󰤑ʃ󰥽ʷ󰥾, 􂰅󰤑󰋷󰥽ʷ󰥾]’"	"[[󰥿, 󰦀]]󰡿󰤆	[󰙢, ʤ] 有沟半前突唇舌叶龈后硬腭塞狭音 ‘[􂰄󰤑ʃ󰥽ʷ󰥾, 􂰅󰤑󰋷󰥽ʷ󰥾]’"
+M1219	MAIN_107_372	MAIN_107_372	107	3	"[[󰝘, 󰝙]]󰢀󰣾	[󰙢, ʤ] postalveo-palatal protruded: (lami.)… ‘[􂰆󰤑ʃʷ, 􂰇󰤑󰋷ʷ]’"	"[[󰝘, 󰝙]]󰢀󰣾	[󰙢, ʤ] 有沟前突唇舌叶龈后硬腭塞狭音 ‘[􂰆󰤑ʃʷ, 􂰇󰤑󰋷ʷ]’"
+M1220	MAIN_107_444	MAIN_107_444	107	3	"[[󰝜, 󰝝]]󰢀¹	[󰙝, ] postalveo-palatal over-rounded: (lamino-)… ‘[􂰈󰤑ʃʷ̹, 􂰉󰤑󰋷ʷ̹]’"	"[[󰝜, 󰝝]]󰢀¹	[󰙝, ] 有沟过度圆唇舌叶龈后硬腭塞狭音 ‘[􂰈󰤑ʃʷ̹, 􂰉󰤑󰋷ʷ̹]’"
+M1221	MAIN_107_523	MAIN_107_611	107	2	"[󰞙, 󰞚]󰢀²	postalveo-prevelar: (lamino-)… (with raising of the dorsum towards the prevelum, not towards the palate) ‘[􂰊󰤑ʃˠ̟, 􂰋󰤑󰋷ˠ̟]’"	"[󰞙, 󰞚]󰢀²	有沟舌叶龈后前软腭塞狭音（舌背朝前软腭抬起，方向有别于硬腭） ‘[􂰊󰤑ʃˠ̟, 􂰋󰤑󰋷ˠ̟]’"
+M1222	MAIN_107_654	MAIN_107_654	107	2	"[[󰦁, 󰦂]]󰢀³	postalveo-prevelar half-protruded: (lamino-)… ‘[􂰌󰤑ʃˠ̟󰥽ʷ󰥾, 􂰍󰤑󰋷ˠ̟󰥽ʷ󰥾]’"	"[[󰦁, 󰦂]]󰢀³	有沟半前突唇舌叶龈后前软腭塞狭音 ‘[􂰌󰤑ʃˠ̟󰥽ʷ󰥾, 􂰍󰤑󰋷ˠ̟󰥽ʷ󰥾]’"
+M1223	MAIN_107_735	MAIN_107_735	107	2	"[󰞛, 󰞜]󰢀󰡿	postalveo-prevelar protruded: (lamino-)… ‘[􂰎󰤑ʃˠ̟ʷ, 􂰏󰤑󰋷ˠ̟ʷ]’"	"[󰞛, 󰞜]󰢀󰡿	有沟前突唇舌叶龈后前软腭塞狭音 ‘[􂰎󰤑ʃˠ̟ʷ, 􂰏󰤑󰋷ˠ̟ʷ]’"
+M1224	MAIN_107_805	MAIN_107_805	107	2	"[󰞝, 󰞞]󰢀󰢀	postalveo-prevelar over-rounded: (lamino-)… ‘[􂰐󰤑ʃˠ̟ʷ̹, 􂰑󰤑󰋷ˠ̟ʷ̹]’"	"[󰞝, 󰞞]󰢀󰢀	有沟过度圆唇舌叶龈后前软腭塞狭音 ‘[􂰐󰤑ʃˠ̟ʷ̹, 􂰑󰤑󰋷ˠ̟ʷ̹]’"
+M1225	MAIN_107_880	MAIN_107_880	107	2	"[󰝖, 󰝗]󰢀󰢆	postalveo-velar: (lamino-)… (with raising of the dorsum towards vel.) ‘[􂰒󰤑ʃˠ, 􂰓󰤑󰋷ˠ]’"	"[󰝖, 󰝗]󰢀󰢆	有沟舌叶龈后软腭塞狭音（舌背向软腭抬起） ‘[􂰒󰤑ʃˠ, 􂰓󰤑󰋷ˠ]’"
+M1226	MAIN_107_975	MAIN_107_975	107	2	"[[󰦃, 󰦄]]󰢀󰢇	postalveo-velar half-protruded: (lamino-)…‘[􂰔󰤑ʃˠ󰥽ʷ󰥾, 􂰕󰤑󰋷ˠ󰥽ʷ󰥾]’"	"[[󰦃, 󰦄]]󰢀󰢇	有沟半前突唇舌叶龈后软腭塞狭音 ‘[􂰔󰤑ʃˠ󰥽ʷ󰥾, 􂰕󰤑󰋷ˠ󰥽ʷ󰥾]’"
+M1227	MAIN_107_1050	MAIN_107_1050	107	2	"[󰝔, 󰝕]󰢀󰤅	postalveo-velar protruded: (lamino-)…‘[􂰖󰤑ʃˠʷ, 􂰗󰤑󰋷ˠʷ]’"	"[󰝔, 󰝕]󰢀󰤅	有沟前突唇舌叶龈后软腭塞狭音 ‘[􂰖󰤑ʃˠʷ, 􂰗󰤑󰋷ˠʷ]’"
+M1228	MAIN_107_1114	MAIN_107_1114	107	2	"[󰞟, 󰞠]󰢀󰤆	postalveo-velar over-rounded: (lamino-)… ‘[􂰘󰤑ʃˠʷ̹, 􂰙󰤑󰋷ˠʷ̹]’"	"[󰞟, 󰞠]󰢀󰤆	有沟过度圆唇舌叶龈后软腭塞狭音 ‘[􂰘󰤑ʃˠʷ̹, 􂰙󰤑󰋷ˠʷ̹]’"
+M1229	MAIN_107_1184	MAIN_107_1184	107	0	fig 10.4.2. Grooved stop-strictive orograms (39).	图 10.4.2　有沟塞狭音的口腔剖面图（39 种）。
+M1231	MAIN_108_30	MAIN_108_30	108	2	"[󰦅, 󰦆]󰢆󰣾	labiodentalized postalveo-velar: (lamino-)… ‘[􃀀󰤑ʃˠ󰤇, 􃀁󰤑󰋷ˠ󰤇]’"	"[󰦅, 󰦆]󰢆󰣾	有沟唇齿化舌叶龈后软腭塞狭音 ‘[􃀀󰤑ʃˠ󰤇, 􃀁󰤑󰋷ˠ󰤇]’"
+M1232	MAIN_108_101	MAIN_108_101	108	2	"[󰊳, 󰑖]󰢆¹	pre-palatal: (lamino-)… (= between the prepalate and the lamina) ‘[t󰤀s̻ʲ, d󰤑z̻ʲ]’"	"[󰊳, 󰑖]󰢆¹	有沟舌叶前腭塞狭音（舌叶和前腭之间） ‘[t󰤀s̻ʲ, d󰤑z̻ʲ]’"
+M1233	MAIN_108_189	MAIN_108_189	108	2	"[ʨ, ʥ]󰢆²	bilabialized pre-palatal: (lamino-)… (with vertical labialization) ‘[t󰤀s̻ʲβ, d󰤑z̻ʲβ]’"	"[ʨ, ʥ]󰢆²	有沟双唇化舌叶前腭塞狭音（双唇上下靠拢） ‘[t󰤀s̻ʲβ, d󰤑z̻ʲβ]’"
+M1234	MAIN_108_281	MAIN_108_281	108	2	"[󰞡, 󰞢]󰢆³	pre-palatal rounded: (lamino-)… ‘[t󰤀s̻ʲʷ̹, d󰤑z̻ʲʷ̹]’."	"[󰞡, 󰞢]󰢆³	有沟圆唇舌叶前腭塞狭音 ‘[t󰤀s̻ʲʷ̹, d󰤑z̻ʲʷ̹]’。"
+M1235	MAIN_108_341	MAIN_108_341	108	3	"[󰦇, 󰦈]󰢆󰡿	pro-palatal (= between prepalatal and palatal) ‘[t󰤀s̻ʲ, d󰤑z̻ʲ]’ (≠)"	"[󰦇, 󰦈]󰢆󰡿	有沟硬腭前部塞狭音（介于前腭与硬腭之间） ‘[t󰤀s̻ʲ, d󰤑z̻ʲ]’ (≠)"
+M1236	MAIN_108_414	MAIN_108_414	108	1	10.4.3. Lateral stop-strictives [󰥥] (11).	10.4.3 边塞狭音 [󰥥]（11 种）。
+M1237	MAIN_108_452	MAIN_108_452	108	3	"[[󰞺, 󰞻]]󰢆󰢀	[󰑁, ] dental (with lateral contraction of the tongue) ‘[t󰤑ɬ̪, 􃀂󰤑ɮ]’"	"[[󰞺, 󰞻]]󰢆󰢀	[󰑁, ] 齿边塞狭音（舌侧收缩） ‘[t󰤑ɬ̪, 􃀂󰤑ɮ]’"
+M1238	MAIN_108_529	MAIN_108_529	108	2	"[󰑁, ]󰢆󰢆	alveolar (with lateral contraction) ‘[t󰤀s̻ʲ, d󰤑z̻ʲ]’"	"[󰑁, ]󰢆󰢆	齿龈边塞狭音（舌侧收缩） ‘[t󰤀s̻ʲ, d󰤑z̻ʲ]’"
+M1239	MAIN_108_588	MAIN_108_588	108	2	"[󰦉, 󰦊]󰢆󰢇	alveolar rounded (with lateral contraction) ‘[t󰤀s̻ʲ, d󰤑z̻ʲʷ]’"	"[󰦉, 󰦊]󰢆󰢇	圆唇齿龈边塞狭音（舌侧收缩） ‘[t󰤀s̻ʲ, d󰤑z̻ʲʷ]’"
+M1240	MAIN_108_656	MAIN_108_656	108	2	"[󰦋, 󰦌]󰢆󰤅	velarized alveolar (with lateral contraction) ‘[t󰤑ɬ̺ˠ, 􃀃󰤑ɮˠ]’"	"[󰦋, 󰦌]󰢆󰤅	软腭化齿龈边塞狭音（舌侧收缩） ‘[t󰤑ɬ̺ˠ, 􃀃󰤑ɮˠ]’"
+M1241	MAIN_108_725	MAIN_108_725	108	2	"[󰦍, 󰦎]󰢆󰤆	velarized alveolar rounded (with lateral contraction) ‘[t󰤑ɬ̺ˠʷ, 􃀄󰤑ɮˠʷ]’"	"[󰦍, 󰦎]󰢆󰤆	圆唇软腭化齿龈边塞狭音（舌侧收缩） ‘[t󰤑ɬ̺ˠʷ, 􃀄󰤑ɮˠʷ]’"
+M1242	MAIN_108_804	MAIN_108_804	108	2	"[󰞼, ]󰢇󰣾	postalveolar (with lateral contraction) ‘[ʈ󰤑􃀅, ɖ󰤑􃀆]’"	"[󰞼, ]󰢇󰣾	龈后边塞狭音（舌侧收缩） ‘[ʈ󰤑􃀅, ɖ󰤑􃀆]’"
+M1243	MAIN_108_867	MAIN_108_867	108	3	"[[󰟀, 󰟁]]󰢇¹	[󰞾, 󰞿] postalveo-palatal (with lateral contraction) ‘[t󰤑􃀇ʲ, 􃀈󰤑ɮʲ]’"	"[[󰟀, 󰟁]]󰢇¹	[󰞾, 󰞿] 龈后硬腭边塞狭音（舌侧收缩） ‘[t󰤑􃀇ʲ, 􃀈󰤑ɮʲ]’"
+M1244	MAIN_108_946	MAIN_108_946	108	2	"[󰞾, 󰞿]󰢇²	prepalatal (with lateral contraction) ‘[t󰤑ɬ̻ʲ̟, 􃀉󰤑ɮʲ̟]’"	"[󰞾, 󰞿]󰢇²	前腭边塞狭音（舌侧收缩） ‘[t󰤑ɬ̻ʲ̟, 􃀉󰤑ɮʲ̟]’"
+M1245	MAIN_108_1009	MAIN_108_1009	108	2	"[󰟂, ]󰢇³	palatal (with lateral contraction) ‘[c󰤑􃀊, ɟ󰤑􃀋]’"	"[󰟂, ]󰢇³	硬腭边塞狭音（舌侧收缩） ‘[c󰤑􃀊, ɟ󰤑􃀋]’"
+M1246	MAIN_108_1068	MAIN_108_1068	108	2	"[󰟄, 󰟅]󰢇󰡿	velar (with lateral contraction) ‘[k󰤀􃀌, ɡ󰤀􃀍]’"	"[󰟄, 󰟅]󰢇󰡿	软腭边塞狭音（舌侧收缩） ‘[k󰤀􃀌, ɡ󰤀􃀍]’"
+M1247	MAIN_108_1125	MAIN_108_1125	108	2	"[, ]󰢇󰢀	uvular (with lateral contraction) ‘[k󰤀􃀎, ɡ󰤀􃀏]’."	"[, ]󰢇󰢀	小舌边塞狭音（舌侧收缩） ‘[k󰤀􃀎, ɡ󰤀􃀏]’。"
+M1248	MAIN_108_1631	MAIN_108_1631	108	0	fig 10.4.3. Lateral stop-strictive orograms (11).	图 10.4.3　边塞狭音的口腔剖面图（11 种）。
+M1250	MAIN_108_1185	MAIN_108_1185	108	1	10.4.4. Tapped and trilled stop-strictives [󰥦] (4).	10.4.4 带轻击或颤动的塞狭音 [󰥦]（4 种）。
+M1251	MAIN_108_1232	MAIN_108_1232	108	2	"[󰞉, 󰞊]󰢇󰢆	tapped alveolar ‘[t󰤀􃀐, d󰤑􃀑]’"	"[󰞉, 󰞊]󰢇󰢆	带轻击的齿龈塞狭音 ‘[t󰤀􃀐, d󰤑􃀑]’"
+M1252	MAIN_108_1272	MAIN_108_1272	108	2	"[󰞋, 󰞌]󰢇󰢇	trilled alveolar ‘[t󰤀􃀒, d󰤑􃀓]’"	"[󰞋, 󰞌]󰢇󰢇	带颤动的齿龈塞狭音 ‘[t󰤀􃀒, d󰤑􃀓]’"
+M1253	MAIN_108_1313	MAIN_108_1313	108	2	"[, ]󰢇󰤅	trilled uvular ‘[q󰤀􃀔ˤ, ɢ󰤀􃀕ˤ]’"	"[, ]󰢇󰤅	带颤动的小舌塞狭音 ‘[q󰤀􃀔ˤ, ɢ󰤀􃀕ˤ]’"
+M1254	MAIN_108_1354	MAIN_108_1354	108	2	"[, ]󰢇󰤆	trilled uvular rounded ‘[q󰤀􃀖ˤʷ, ɢ󰤀􃀗ˤʷ]’."	"[, ]󰢇󰤆	带颤动的圆唇小舌塞狭音 ‘[q󰤀􃀖ˤʷ, ɢ󰤀􃀗ˤʷ]’。"
+M1255	MAIN_108_1809	MAIN_108_1809	108	0	fig 10.4.4. Tap & trill stop-strictive orograms (4).	图 10.4.4　带轻击或颤动的塞狭音的口腔剖面图（4 种）。
+M1257	MAIN_108_1406	MAIN_108_1406	108	1	10.4.5. Stop-semi(con)strictives [] (7, others are possible).	10.4.5 塞半狭音 []（7 种，还可以有别的）。
+M1258	MAIN_108_1466	MAIN_108_1466	108	3	"[[󰦏, 󰦐]]󰤅󰣾	[󰝸, 󰝹] bilabial (= with semi-constrictive second element) ‘[p͡􃀘, b󰤑β̞]’"	"[[󰦏, 󰦐]]󰤅󰣾	[󰝸, 󰝹] 双唇塞半狭音（后段是半狭音） ‘[p͡􃀘, b󰤑β̞]’"
+M1259	MAIN_108_1547	MAIN_108_1547	108	3	"[[󰦑, 󰟉]]󰤅¹	[󰐝, ] labiodental (= with semi-constrictive second element) ‘[p󰤑􃀙, b󰤀􃀚]’"	"[[󰦑, 󰟉]]󰤅¹	[󰐝, ] 唇齿塞半狭音（后段是半狭音） ‘[p󰤑􃀙, b󰤀􃀚]’"
+M1260	MAIN_109_30	MAIN_109_30	109	3	"[[󰟊, 󰟋]]󰤅²	[, ] dental (= with semi-constrictive second element) ‘[t󰤑θ̞, d󰤑ð̞]’"	"[[󰟊, 󰟋]]󰤅²	[, ] 齿塞半狭音（后段是半狭音） ‘[t󰤑θ̞, d󰤑ð̞]’"
+M1261	MAIN_109_109	MAIN_109_109	109	3	"[[, ]]󰤅³	[, 󰊴] palatal (= with semi-constrictive second element) ‘[c󰤑􃐀, ɟ󰤑􃐁]’"	"[[, ]]󰤅³	[, 󰊴] 硬腭塞半狭音（后段是半狭音） ‘[c󰤑􃐀, ɟ󰤑􃐁]’"
+M1262	MAIN_109_189	MAIN_109_189	109	3	"[[, ]]󰤅󰡿	[, ] velar (= with semi-constrictive second element) ‘[k󰤀x̞, ɡ󰤑􃐂]’"	"[[, ]]󰤅󰡿	[, ] 软腭塞半狭音（后段是半狭音） ‘[k󰤀x̞, ɡ󰤑􃐂]’"
+M1263	MAIN_109_267	MAIN_109_267	109	3	"[[, ]]󰤅󰢀	[󰝴, ] velar rounded (= with semi-constrictive second element) ‘[k󰤀x̞ʷ, ɡ͡􃐃ʷ]’"	"[[, ]]󰤅󰢀	[󰝴, ] 圆唇软腭塞半狭音（后段是半狭音） ‘[k󰤀x̞ʷ, ɡ͡􃐃ʷ]’"
+M1264	MAIN_109_355	MAIN_109_355	109	3	"[[󰦒, 󰦓]]󰤅󰢆	[󰝴, ] uvular (= with semi-constrictive second element) ‘[k󰤀􃐄, ɡ󰤀ʁ̞]’."	"[[󰦒, 󰦓]]󰤅󰢆	[󰝴, ] 小舌塞半狭音（后段是半狭音） ‘[k󰤀􃐄, ɡ󰤀ʁ̞]’。"
+M1265	MAIN_109_1973	MAIN_109_1973	109	0	fig 10.4.5. Stop-semi-(con)strictive orograms (7).	图 10.4.5　塞半狭音的口腔剖面图（7 种）。
+M1267	MAIN_109_435	MAIN_109_592	109	1	10.4.6. Grooved stop-semi(con)strictives [] (8, others are possible). Of course, their groove is less marked than for normal phones, and thus possible even for palatal and postpalatal phones.	10.4.6 有沟塞半狭音 []（8 种，还可以有别的）。它们的沟当然比一般音素的浅，所以即便是硬腭音和后腭音，也能这样发。
+M1268	MAIN_109_623	MAIN_109_623	109	3	"[[󰟒, 󰟓]]󰤅󰢇	[ʦ, ʣ] dental (= with semi-constrictive second element) ‘[􃐅󰤀s̞, 􃐆󰤑z̞]’"	"[[󰟒, 󰟓]]󰤅󰢇	[ʦ, ʣ] 有沟齿塞半狭音（后段是半狭音） ‘[􃐅󰤀s̞, 􃐆󰤑z̞]’"
+M1269	MAIN_109_703	MAIN_109_703	109	3	"[[󰦔, 󰦕]]󰤅󰤅	[󰑺, ] alveolar (= with semi-constrictive second element) ‘[􃐇󰤀s̞, 􃐈󰤑z̞]’"	"[[󰦔, 󰦕]]󰤅󰤅	[󰑺, ] 有沟齿龈塞半狭音（后段是半狭音） ‘[􃐇󰤀s̞, 􃐈󰤑z̞]’"
+M1270	MAIN_109_786	MAIN_109_786	109	3	"[[󰟔, 󰟕]]󰤅󰤆	[󰑼, ꭦ] postalveolar (= with semi-constrictive second element) ‘[t󰤀􃐉, d󰤑ʐ̞]’"	"[[󰟔, 󰟕]]󰤅󰤆	[󰑼, ꭦ] 有沟龈后塞半狭音（后段是半狭音） ‘[t󰤀􃐉, d󰤑ʐ̞]’"
+M1271	MAIN_109_872	MAIN_109_872	109	3	"[[󰞣, ]]󰤆󰣾	[, ] postalveo-palatal (= with semi-constrictive second element) ‘[􃐊󰤑ʃ̞ʲ, 􃐋󰤑􃐌ʲ]’"	"[[󰞣, ]]󰤆󰣾	[, ] 有沟龈后硬腭塞半狭音（后段是半狭音） ‘[􃐊󰤑ʃ̞ʲ, 􃐋󰤑􃐌ʲ]’"
+M1272	MAIN_109_966	MAIN_109_966	109	3	"[[󰞥, ]]󰤆¹	[󰙢, ʤ] postalveo-palatal protruded (= with semi-constr. second elem.) ‘[􃐍󰤑ʃ̞ʷ, 􃐎󰤑􃐏ʷ]’"	"[[󰞥, ]]󰤆¹	[󰙢, ʤ] 有沟前突唇龈后硬腭塞半狭音（后段是半狭音） ‘[􃐍󰤑ʃ̞ʷ, 􃐎󰤑􃐏ʷ]’"
+M1273	MAIN_109_1063	MAIN_109_1063	109	3	"[[󰟖, 󰟗]]󰤆²	[󰊳, 󰑖] prepalatal (= with semi-constrictive second element) ‘[􃐐󰤀s̞ʲ, 􃐑󰤑z̞ʲ]’"	"[[󰟖, 󰟗]]󰤆²	[󰊳, 󰑖] 有沟前腭塞半狭音（后段是半狭音） ‘[􃐐󰤀s̞ʲ, 􃐑󰤑z̞ʲ]’"
+M1274	MAIN_109_1150	MAIN_109_1150	109	3	"[󰦖, 󰦗]󰤆³	palatal (almost [, 󰊴] but with grooved & semi-constr. second el.) ‘[k󰤀􃐒󰦘, ɡ󰤀􃐓󰦙]’"	"[󰦖, 󰦗]󰤆³	有沟硬腭塞半狭音（近似 [, 󰊴]，后段为有沟半狭音） ‘[k󰤀􃐒󰦘, ɡ󰤀􃐓󰦙]’"
+M1275	MAIN_109_1239	MAIN_109_1239	109	3	"[[󰦚, 󰦛]]󰤆󰡿	postpalatal (almost [󰣉, 󰣛] but with grooved & semi-constr. second el.) ‘[k͡􃐔󰦘, ɡ͡􃐕󰦙]’."	"[[󰦚, 󰦛]]󰤆󰡿	有沟后腭塞半狭音（近似 [󰣉, 󰣛]，后段为有沟半狭音） ‘[k͡􃐔󰦘, ɡ͡􃐕󰦙]’。"
+M1276	MAIN_109_1855	MAIN_109_1855	109	0	fig 10.4.6. Grooved stop-semi-(con)strictive orograms (8).	图 10.4.6　有沟塞半狭音的口腔剖面图（8 种）。
+M1278	MAIN_109_1337	MAIN_109_1337	109	1	10.4.7. Semistop-strictives by proportion [] (6, others are possible).	10.4.7 闭塞时间缩短的半塞狭音 []（6 种，还可以有别的）。
+M1279	MAIN_109_1407	MAIN_109_1407	109	3	"[[, ]]󰤆󰢀	[󰐝, ] labiodental (= with reduced first element) ‘[􃐖󰤑f, 􃐗󰤑v]’"	"[[, ]]󰤆󰢀	[󰐝, ] 唇齿半塞狭音（起首闭塞的时间缩短） ‘[􃐖󰤑f, 􃐗󰤑v]’"
+M1280	MAIN_109_1478	MAIN_109_1478	109	3	"[[, ]]󰤆󰢆	[, ] dental (= with reduced first element) ‘[􃐘󰤑θ, 􃐙󰤑ð]’"	"[[, ]]󰤆󰢆	[, ] 齿半塞狭音（起首闭塞的时间缩短） ‘[􃐘󰤑θ, 􃐙󰤑ð]’"
+M1281	MAIN_109_1546	MAIN_109_1546	109	3	"[[󰦝, 󰦞]]󰤆󰢇	[, ] alveolar (= with reduced first element) ‘[􃐚󰤑􃐛, 􃐜󰤑􃐝]’"	"[[󰦝, 󰦞]]󰤆󰢇	[, ] 齿龈半塞狭音（起首闭塞的时间缩短） ‘[􃐚󰤑􃐛, 􃐜󰤑􃐝]’"
+M1282	MAIN_109_1621	MAIN_109_1621	109	3	"[[, ]]󰤆󰤅	[, 󰊴] palatal (= with reduced first el.) ‘[􃐞͡󰅛, 􃐟󰤑ʝ]’"	"[[, ]]󰤆󰤅	[, 󰊴] 硬腭半塞狭音（起首闭塞的时间缩短） ‘[􃐞͡󰅛, 􃐟󰤑ʝ]’"
+M1283	MAIN_109_1685	MAIN_109_1685	109	3	"[[, ]]󰤆󰤆	[, ] velar (= with reduced first element) ‘[􃐠󰤀x, 􃐡󰤑ɣ]’"	"[[, ]]󰤆󰤆	[, ] 软腭半塞狭音（起首闭塞的时间缩短） ‘[􃐠󰤀x, 􃐡󰤑ɣ]’"
+M1284	MAIN_109_1750	MAIN_109_1750	109	3	"[[󰟠, 󰟡]]¹󰣾󰣾	[󰝴, ] velar rounded (= with reduced first element) ‘[􃐢󰤀xʷ, 􃐣󰤑ɣʷ]’."	"[[󰟠, 󰟡]]¹󰣾󰣾	[󰝴, ] 圆唇软腭半塞狭音（起首闭塞的时间缩短） ‘[􃐢󰤀xʷ, 􃐣󰤑ɣʷ]’。"
+M1285	MAIN_110_1261	MAIN_110_1261	110	0	fig 10.4.7. Semi-stop-strictives by proportion (6).	图 10.4.7　闭塞时间缩短的半塞狭音（6 种）。
+M1287	MAIN_110_30	MAIN_110_30	110	1	10.4.8. Grooved semi-stop-strictives by proportion [] (5).	10.4.8 闭塞时间缩短的有沟半塞狭音 []（5 种）。
+M1288	MAIN_110_87	MAIN_110_87	110	3	"[[, ]]¹󰣾¹	[ʦ, ʣ] dental (= with reduced first element) ‘[􃠀󰤀s̪, 􃠁󰤑z̪]’"	"[[, ]]¹󰣾¹	[ʦ, ʣ] 有沟齿半塞狭音（起首闭塞的时间缩短） ‘[􃠀󰤀s̪, 􃠁󰤑z̪]’"
+M1289	MAIN_110_156	MAIN_110_156	110	3	"[[󰟤, ]]¹󰣾²	[󰑼, ꭦ] postalveolar (= with reduced first element) ‘[􃠂󰤀ʂ, 􃠃󰤑ʐ]’"	"[[󰟤, ]]¹󰣾²	[󰑼, ꭦ] 有沟龈后半塞狭音（起首闭塞的时间缩短） ‘[􃠂󰤀ʂ, 􃠃󰤑ʐ]’"
+M1290	MAIN_110_229	MAIN_110_229	110	3	"[[, ]]¹󰣾³	[, ] postalveo-palatal (= with reduced first element) ‘[􃠄󰤑􃠅ʲ, 􃠆󰤑􃠇ʲ]’"	"[[, ]]¹󰣾³	[, ] 有沟龈后硬腭半塞狭音（起首闭塞的时间缩短） ‘[􃠄󰤑􃠅ʲ, 􃠆󰤑􃠇ʲ]’"
+M1291	MAIN_110_313	MAIN_110_313	110	3	"[[, ]]¹󰣾󰡿	[󰙢, ʤ] postalveo-palatal protruded (= with reduced first element) ‘[􃠈󰤑􃠉ʷ, 􃠊󰤑􃠋ʷ]’"	"[[, ]]¹󰣾󰡿	[󰙢, ʤ] 有沟前突唇龈后硬腭半塞狭音（起首闭塞的时间缩短） ‘[􃠈󰤑􃠉ʷ, 􃠊󰤑􃠋ʷ]’"
+M1292	MAIN_110_407	MAIN_110_407	110	3	"[[󰟪, ]]¹󰣾󰢀	[󰊳, 󰑖] prepalatal (= with reduced first element) ‘[􃠌󰤀s̻ʲ, 􃠍󰤑z̻ʲ]’."	"[[󰟪, ]]¹󰣾󰢀	[󰊳, 󰑖] 有沟前腭半塞狭音（起首闭塞的时间缩短） ‘[􃠌󰤀s̻ʲ, 􃠍󰤑z̻ʲ]’。"
+M1293	MAIN_110_1001	MAIN_110_1001	110	0	fig 10.4.8. Grooved semi-stop-constrictives by proportion (5).	图 10.4.8　闭塞时间缩短的有沟半塞狭音（5 种）。
+M1295	MAIN_110_483	MAIN_110_483	110	1	10.4.9. Semistop-strictives by detension [] (6, others are possible).	10.4.9 闭塞较松的半塞狭音 []（6 种，还可以有别的）。
+M1296	MAIN_110_552	MAIN_110_552	110	3	"[[󰦟, 󰦠]]¹󰣾󰢆	[󰐝, ] labiodental (= with semistopped first element) ‘[􃠎󰤑f, 􃠏͡v]’"	"[[󰦟, 󰦠]]¹󰣾󰢆	[󰐝, ] 唇齿半塞狭音（前段是半塞音） ‘[􃠎󰤑f, 􃠏͡v]’"
+M1297	MAIN_110_628	MAIN_110_628	110	3	"[[󰦡, 󰦢]]¹󰣾󰢇	[, ] dental (= with semistopped first element) ‘[􃠐󰤑θ, 􃠑󰤑ð]’"	"[[󰦡, 󰦢]]¹󰣾󰢇	[, ] 齿半塞狭音（前段是半塞音） ‘[􃠐󰤑θ, 􃠑󰤑ð]’"
+M1298	MAIN_110_701	MAIN_110_701	110	3	"[[󰦣, 󰦤]]¹󰣾󰤅	[, ] alveolar (= with semistopped first element) ‘[􃠒󰤑􃠓, 􃠔󰤑􃠕]’"	"[[󰦣, 󰦤]]¹󰣾󰤅	[, ] 齿龈半塞狭音（前段是半塞音） ‘[􃠒󰤑􃠓, 􃠔󰤑􃠕]’"
+M1299	MAIN_110_781	MAIN_110_781	110	3	"[[󰦥, 󰦦]]¹󰣾󰤆	[, 󰊴] palatal (= with semistopped first el.) ‘[􃠖͡󰅛, 􃠗󰤑ʝ]’"	"[[󰦥, 󰦦]]¹󰣾󰤆	[, 󰊴] 硬腭半塞狭音（前段是半塞音） ‘[􃠖͡󰅛, 􃠗󰤑ʝ]’"
+M1300	MAIN_110_850	MAIN_110_850	110	3	"[[󰦧, 󰦨]]¹¹󰣾	[, ] velar (= with semistopped first element) ‘[􃠘󰤀x, 􃠙󰤑ɣ]’"	"[[󰦧, 󰦨]]¹¹󰣾	[, ] 软腭半塞狭音（前段是半塞音） ‘[􃠘󰤀x, 􃠙󰤑ɣ]’"
+M1301	MAIN_110_920	MAIN_110_920	110	3	"[[󰦩, 󰦪]]¹¹²	[󰝴, ] velar rounded (= with semistopped first element) ‘[􃠚󰤀xʷ, 􃠛󰤑ɣʷ]’."	"[[󰦩, 󰦪]]¹¹²	[󰝴, ] 圆唇软腭半塞狭音（前段是半塞音） ‘[􃠚󰤀xʷ, 􃠛󰤑ɣʷ]’。"
+M1302	MAIN_110_1106	MAIN_110_1106	110	0	fig 10.4.9. Semi-stop-constrictives by detension (6).	图 10.4.9　闭塞较松的半塞狭音（6 种）。
+M1304	MAIN_111_30	MAIN_111_30	111	1	10.4.10. Grooved semistop-strictives by detension [] (5, others are possible).	10.4.10 闭塞较松的有沟半塞狭音 []（5 种，还可以有别的）。
+M1305	MAIN_111_108	MAIN_111_108	111	3	"[[󰦫, 󰦬]]¹¹³	[ʦ, ʣ] dental (= with semistopped first element) ‘[􃰀󰤀s̪,􃰁󰤑z̪]’"	"[[󰦫, 󰦬]]¹¹³	[ʦ, ʣ] 有沟齿半塞狭音（前段是半塞音） ‘[􃰀󰤀s̪,􃰁󰤑z̪]’"
+M1306	MAIN_111_181	MAIN_111_181	111	3	"[[󰦭, 󰦮]]¹¹󰡿	[󰑼, ꭦ] postalveolar (= with semistopped first element) ‘[􃰂󰤀ʂ, 􃰃󰤑ʐ]’"	"[[󰦭, 󰦮]]¹¹󰡿	[󰑼, ꭦ] 有沟龈后半塞狭音（前段是半塞音） ‘[􃰂󰤀ʂ, 􃰃󰤑ʐ]’"
+M1307	MAIN_111_258	MAIN_111_258	111	3	"[[󰦯, 󰦰]]¹¹󰢀	[, ] postalveo-palatal (= with semistopped first element) ‘[􃰄󰤑􃰅ʲ,􃰆󰤑􃰇ʲ]’"	"[[󰦯, 󰦰]]¹¹󰢀	[, ] 有沟龈后硬腭半塞狭音（前段是半塞音） ‘[􃰄󰤑􃰅ʲ,􃰆󰤑􃰇ʲ]’"
+M1308	MAIN_111_346	MAIN_111_346	111	3	"[[󰦱, 󰦲]]¹¹󰢆	[󰙢, ʤ] postalveo-palatal protruded (= with semistopped first element) ‘[􃰈󰤑􃰉ʷ,􃰊󰤑􃰋ʷ]’"	"[[󰦱, 󰦲]]¹¹󰢆	[󰙢, ʤ] 有沟前突唇龈后硬腭半塞狭音（前段是半塞音） ‘[􃰈󰤑􃰉ʷ,􃰊󰤑􃰋ʷ]’"
+M1309	MAIN_111_444	MAIN_111_444	111	3	"[[󰦳, 󰦴]]¹¹󰢇	[󰊳, 󰑖] prepalatal (= with semistopped first element) ‘[􃰌󰤀s̻ʲ, 􃰍󰤑z̻ʲ]’."	"[[󰦳, 󰦴]]¹¹󰢇	[󰊳, 󰑖] 有沟前腭半塞狭音（前段是半塞音） ‘[􃰌󰤀s̻ʲ, 􃰍󰤑z̻ʲ]’。"
+M1310	MAIN_111_572	MAIN_111_572	111	0	fig 10.4.10. Grooved semi-stop-strictives by detension (5).	图 10.4.10　闭塞较松的有沟半塞狭音（5 种）。
+M1313	MAIN_112_30	MAIN_112_30	112	2	Constrictives /Σ/ [X, 󰦶, S, 󰦷, 󰦸] (still called ‘fricatives’ – 127)	狭音 /Σ/ [X, 󰦶, S, 󰦷, 󰦸]（仍有人称为“擦音”，127 种）
+M1314	MAIN_112_93	MAIN_112_498	112	0	10.5. These comprise five synopses of plain (or ‘slit’, or un-grooved) and grooved phones. Again, grooved refers to the actual groove which can be formed on the tip and lamina of the tongue. The possible laryngeal constrictives are also shown; and semi-constrictives are given, as well (including grooved ones). Instead, the synopses of lateral and trilled constrictives are placed among the corresponding manners, since that is their prevailing aspect.	10.5 狭音分五组列图，既有普通的音素，即“缝隙型”或无沟的音素，也有有沟的音素。这里所说的沟，还是指舌尖、舌叶上能形成的那道沟。我们也画出了喉部能发的狭音，还列有半狭音，其中也有有沟的。至于狭边音和狭颤音，分别归在边音和颤音的图里，因为在这两类音上，占主导地位的是边音和颤音的特征。
+M1315	MAIN_112_537	MAIN_112_537	112	1	10.5.1. Constrictives [X] (40).	10.5.1 狭音 [X]（40 种）。
+M1316	MAIN_112_566	MAIN_112_566	112	3	"[φ, ß]󰣾¹	bilabial (= between the lips) ‘[󰌌, β]’ (≠)"	"[φ, ß]󰣾¹	双唇狭音（上下唇之间） ‘[󰌌, β]’ (≠)"
+M1317	MAIN_112_616	MAIN_112_616	112	2	"[, 󰛚]󰣾²	bilabial rounded (= bilabial with lip rounding) ‘[󰌌ʷ, βʷ]’"	"[, 󰛚]󰣾²	圆唇双唇狭音（双唇构音兼圆唇） ‘[󰌌ʷ, βʷ]’"
+M1318	MAIN_112_682	MAIN_112_682	112	2	"[, ]󰣾³	palatalized bilabial ‘[󰌌ʲ, βʲ]’"	"[, ]󰣾³	硬腭化双唇狭音 ‘[󰌌ʲ, βʲ]’"
+M1319	MAIN_112_721	MAIN_112_721	112	2	"[󰡻, 󰡼]󰣾󰡿	velarized bilabial ‘[󰌌ˠ, βˠ]’"	"[󰡻, 󰡼]󰣾󰡿	软腭化双唇狭音 ‘[󰌌ˠ, βˠ]’"
+M1320	MAIN_112_758	MAIN_112_758	112	3	"[[󰦹, 󰦺]]󰣾󰢀	[󰡻, 󰡼] uvularized bilabial ‘[󰌌􄀀, β􄀁]’"	"[[󰦹, 󰦺]]󰣾󰢀	[󰡻, 󰡼] 小舌化双唇狭音 ‘[󰌌􄀀, β􄀁]’"
+M1321	MAIN_112_806	MAIN_112_806	112	2	"[󰛛, 󰛜]󰣾󰢆	labial-apical (= between the upper lip and the tip of the tongue) ‘[s̼, z̼]’"	"[󰛛, 󰛜]󰣾󰢆	唇舌尖狭音（舌尖和上唇之间） ‘[s̼, z̼]’"
+M1322	MAIN_112_890	MAIN_112_890	112	3	"[f, v]󰣾󰢇	labiodental (= between the lower lip and the upper teeth) ‘[f, v]’ (=)"	"[f, v]󰣾󰢇	唇齿狭音（下唇和上齿之间） ‘[f, v]’ (=)"
+M1323	MAIN_112_968	MAIN_112_968	112	2	"[󰛝, ]󰣾󰤅	labiodental rounded ‘[fʷ, vʷ]’"	"[󰛝, ]󰣾󰤅	圆唇唇齿狭音 ‘[fʷ, vʷ]’"
+M1324	MAIN_112_1005	MAIN_112_1005	112	2	"[󰛟, ]󰣾󰤆	palatalized labiodental ‘[fʲ, vʲ]’"	"[󰛟, ]󰣾󰤆	硬腭化唇齿狭音 ‘[fʲ, vʲ]’"
+M1325	MAIN_112_1047	MAIN_112_1047	112	2	"[󰛡, ]¹󰣾	velarized labiodental ‘[fˠ, vˠ]’"	"[󰛡, ]¹󰣾	软腭化唇齿狭音 ‘[fˠ, vˠ]’"
+M1326	MAIN_112_1087	MAIN_112_1087	112	2	"[󰛣, 󰛤]¹¹	velarized labiodental rounded ‘[fˠʷ, vˠʷ]’"	"[󰛣, 󰛤]¹¹	圆唇软腭化唇齿狭音 ‘[fˠʷ, vˠʷ]’"
+M1327	MAIN_112_1137	MAIN_112_1137	112	3	"[[󰦻, 󰦼]]¹²	[󰛡, ] uvularized labiodental ‘[f􄀂, v􄀃]’"	"[[󰦻, 󰦼]]¹²	[󰛡, ] 小舌化唇齿狭音 ‘[f􄀂, v􄀃]’"
+M1328	MAIN_112_1188	MAIN_112_1188	112	3	"[[󰦽, 󰦾]]¹³	[󰛣, 󰛤] uvularized labiodental rounded ‘[f􄀄ʷ, v􄀅ʷ]’"	"[[󰦽, 󰦾]]¹³	[󰛣, 󰛤] 圆唇小舌化唇齿狭音 ‘[f􄀄ʷ, v􄀅ʷ]’"
+M1329	MAIN_112_1249	MAIN_112_1249	112	3	"[[󰛥, 󰢁]]¹󰡿	[θ, ð] dental or pre-dental (with a lowered tip), or predorsal-dental ‘[θ󰏉s, ð󰏉z]’"	"[[󰛥, 󰢁]]¹󰡿	[θ, ð] 齿狭音或前齿狭音（舌尖放低，又称舌背前部齿音） ‘[θ󰏉s, ð󰏉z]’"
+M1330	MAIN_112_1340	MAIN_112_1340	112	3	"[[󰛧, ]]¹󰢀	[θ, ð] pro--dental (with a raised and protruding tip), or interdental ‘[θ̟, ð̟]’"	"[[󰛧, ]]¹󰢀	[θ, ð] 齿前狭音（舌尖抬起并伸出，又称齿间音） ‘[θ̟, ð̟]’"
+M1331	MAIN_112_1429	MAIN_112_1429	112	3	"[θ, ð]¹󰢆	dental (with a raised tip) ‘[θ, ð]’ (=)"	"[θ, ð]¹󰢆	齿狭音（舌尖抬高） ‘[θ, ð]’ (=)"
+M1332	MAIN_112_1475	MAIN_112_1475	112	2	"[󰛩, ]¹󰢇	dental rounded (with a raised tip) ‘[θʷ, ðʷ]’"	"[󰛩, ]¹󰢇	圆唇齿狭音（舌尖抬高） ‘[θʷ, ðʷ]’"
+M1333	MAIN_112_1527	MAIN_112_1527	112	3	"[[󰦿, ]]¹󰤅	([θj, ðj]) palatalized dental (with a lowered or raised tip) ‘[θʲ, ðʲ]’"	"[[󰦿, ]]¹󰤅	（[θj, ðj]） 硬腭化齿狭音（舌尖放低或抬高） ‘[θʲ, ðʲ]’"
+M1334	MAIN_112_1606	MAIN_112_1606	112	2	"[󰛫, ]¹󰤆	velarized dental (with a raised tip) ‘[θˠ, ðˠ]’"	"[󰛫, ]¹󰤆	软腭化齿狭音（舌尖抬高） ‘[θˠ, ðˠ]’"
+M1335	MAIN_112_1660	MAIN_112_1660	112	3	"[[󰧁, 󰧂]]²󰣾	[󰛫, ] uvularized dental (with a raised tip) ‘[θ􄀆, ð􄀇]’"	"[[󰧁, 󰧂]]²󰣾	[󰛫, ] 小舌化齿狭音（舌尖抬高） ‘[θ􄀆, ð􄀇]’"
+M1336	MAIN_112_1725	MAIN_112_1725	112	2	"[ƨ, ]²¹	alveolar ‘[􄀈, 􄀉]’"	"[ƨ, ]²¹	齿龈狭音 ‘[􄀈, 􄀉]’"
+M1337	MAIN_112_1755	MAIN_112_1755	112	2	"[󰛭, ]²²	alveolar rounded ‘[􄀊ʷ, 􄀋ʷ]’"	"[󰛭, ]²²	圆唇齿龈狭音 ‘[􄀊ʷ, 􄀋ʷ]’"
+M1338	MAIN_112_1795	MAIN_112_1795	112	2	"[󰛯, ]²³	postalveolar: (apico-)… (not lam.) ‘[􄀌, 􄀍]’"	"[󰛯, ]²³	舌尖龈后狭音（不用舌叶） ‘[􄀌, 􄀍]’"
+M1339	MAIN_112_1850	MAIN_112_1850	112	2	"[󰛱, ]²󰡿	postalveolar rounded: (apico-)… (not lam.) ‘[􄀎ʷ, 􄀏ʷ]’"	"[󰛱, ]²󰡿	圆唇舌尖龈后狭音（不用舌叶） ‘[􄀎ʷ, 􄀏ʷ]’"
+M1340	MAIN_112_1914	MAIN_112_1914	112	3	"[󰅛, ʝ]²󰢀	palatal ‘[󰅛, 󰏣]’ (=, ≠)"	"[󰅛, ʝ]²󰢀	硬腭狭音 ‘[󰅛, 󰏣]’ (=, ≠)"
+M1341	MAIN_112_1945	MAIN_112_1945	112	2	"[, ]²󰢆	palatal rounded ‘[󰅛ʷ, 󰏣ʷ]’"	"[, ]²󰢆	圆唇硬腭狭音 ‘[󰅛ʷ, 󰏣ʷ]’"
+M1342	MAIN_112_1979	MAIN_112_1979	112	3	"[[󰣏, 󰣐]]²󰢇	[󰜝, ] uvularized palatal ‘[󰅛􄀐, 󰏣􄀑]’"	"[[󰣏, 󰣐]]²󰢇	[󰜝, ] 小舌化硬腭狭音 ‘[󰅛􄀐, 󰏣􄀑]’"
+M1343	MAIN_112_2026	MAIN_112_2026	112	3	"[[󰜟, ]]²󰤅	[󰅛, ʝ] postpalatal (= retracted palatal or advanced prevelar) ‘[􄀒, 􄀓]’"	"[[󰜟, ]]²󰤅	[󰅛, ʝ] 后腭狭音（硬腭音后移，或前软腭音前移） ‘[􄀒, 􄀓]’"
+M1344	MAIN_112_2108	MAIN_112_2108	112	3	"[[󰜡, ]]²󰤆	[x, ɣ] prevelar ‘[x̟, 􄀔]’"	"[[󰜡, ]]²󰤆	[x, ɣ] 前软腭狭音 ‘[x̟, 􄀔]’"
+M1345	MAIN_112_2144	MAIN_112_2144	112	3	"[x, ɣ]³󰣾	velar ‘[x, ɣ]’ (=, ≡)"	"[x, ɣ]³󰣾	软腭狭音 ‘[x, ɣ]’ (=, ≡)"
+M1346	MAIN_112_2173	MAIN_112_2173	112	3	"[, 󰖖]³¹	velar rounded (or [󰛸, 󰛹], cf § 9.14) ‘[xʷ, ɣʷ]’"	"[, 󰖖]³¹	圆唇软腭狭音（或 [󰛸, 󰛹]，参看 §9.14） ‘[xʷ, ɣʷ]’"
+M1347	MAIN_112_2226	MAIN_112_2226	112	3	"[[󰧃, 󰧄]]³²	[χ, ʁ] preuvular ‘[􄀕, ʁ̟]’"	"[[󰧃, 󰧄]]³²	[χ, ʁ] 前小舌狭音 ‘[􄀕, ʁ̟]’"
+M1348	MAIN_112_2263	MAIN_112_2263	112	3	"[[󰧅, 󰧆]]³³	[χ, ʁ] preuvular rounded ‘[􄀖ʷ, ʁ̟ʷ]’"	"[[󰧅, 󰧆]]³³	[χ, ʁ] 圆唇前小舌狭音 ‘[􄀖ʷ, ʁ̟ʷ]’"
+M1349	MAIN_112_2310	MAIN_112_2310	112	3	"[χ, ʁ]³󰡿	uvular ‘[χ, ʁ]’ (=)"	"[χ, ʁ]³󰡿	小舌狭音 ‘[χ, ʁ]’ (=)"
+M1350	MAIN_112_2337	MAIN_112_2337	112	2	"[, 󰖗]³󰢀	uvular rounded ‘[χʷ, ʁʷ]’"	"[, 󰖗]³󰢀	圆唇小舌狭音 ‘[χʷ, ʁʷ]’"
+M1351	MAIN_112_2370	MAIN_112_2370	112	2	"[ʞ, ]³󰢆	pharyngealized uvular ‘[χˤ, ʁˤ]’"	"[ʞ, ]³󰢆	咽化小舌狭音 ‘[χˤ, ʁˤ]’"
+M1352	MAIN_113_30	MAIN_113_30	113	2	"[, ]³󰢇	pharyngealized uvular rounded ‘[χˤʷ, ʁˤʷ]’"	"[, ]³󰢇	圆唇咽化小舌狭音 ‘[χˤʷ, ʁˤʷ]’"
+M1353	MAIN_113_80	MAIN_113_80	113	3	"[ʜ, ]³󰤅	prepharyngeal (= between the upper pharynx and root of the tongue) ‘[ħ, ʕ]’ (≠)"	"[ʜ, ]³󰤅	前咽狭音（舌根和咽上部之间） ‘[ħ, ʕ]’ (≠)"
+M1354	MAIN_113_166	MAIN_113_166	113	3	"[ħ, 󰐴]³󰤆	pharyngeal (= betw. the lower phar. and the root of the t., ‘epiglottal’) ‘[ʜ, ʢ]’ (≠)"	"[ħ, 󰐴]³󰤆	咽狭音（舌根和咽下部之间，即所谓“会厌音”） ‘[ʜ, ʢ]’ (≠)"
+M1355	MAIN_113_259	MAIN_113_259	113	2	"[󰜨, 󰜩]󰡿󰣾	pharyngeal rounded (‘epiglottal’ rounded) ‘[ʜʷ, ʕʷ]’."	"[󰜨, 󰜩]󰡿󰣾	圆唇咽狭音（圆唇的“会厌音”） ‘[ʜʷ, ʕʷ]’。"
+M1356	MAIN_113_964	MAIN_113_964	113	0	fig 10.5.1. Constrictive orograms (40).	图 10.5.1　狭音的口腔剖面图（40 种）。
+M1358	MAIN_113_320	MAIN_113_483	113	4	10.5.2. Laryngeal constrictives [󰦶] & semi-constrictives [󰧇] (or ‘glottal’, (in International English pronunciation: [󰄟əˈɹɩʤ󰡖, 󰄟æ-, -ʤi󰡖, ˌ󰄟æɹəˈʤii󰡖], or laryngal [󰄟əˈɹɩ󰆄ɡ󰡖, 󰄟æ-], 12 – cf § 10.13, too).	10.5.2 喉狭音 [󰦶] 和喉半狭音 [󰧇]（喉音也叫“声门音”）。国际英语里，laryngeal 读作 [󰄟əˈɹɩʤ󰡖, 󰄟æ-, -ʤi󰡖, ˌ󰄟æɹəˈʤii󰡖]，另一种拼法 laryngal 读作 [󰄟əˈɹɩ󰆄ɡ󰡖, 󰄟æ-]。共 12 种，另参看 §10.13。
+M1359	MAIN_113_517	MAIN_113_517	113	3	"[[, 󰋄]]󰡿¹-󰡿²	[h, ɦ] laryngeal (= between vocal folds, including arytenoid cartilages) ‘[h, ɦ]’"	"[[, 󰋄]]󰡿¹-󰡿²	[h, ɦ] 喉狭音（两声襞之间，包括杓状软骨在内） ‘[h, ɦ]’"
+M1360	MAIN_113_610	MAIN_113_610	113	3	"[[󰜪, 󰜫]]󰡿³-󰡿󰡿	[h, ɦ] laryngeal rounded (with lip rounding) ‘[hʷ, ɦʷ]’"	"[[󰜪, 󰜫]]󰡿³-󰡿󰡿	[h, ɦ] 圆唇喉狭音（双唇收圆） ‘[hʷ, ɦʷ]’"
+M1361	MAIN_113_677	MAIN_113_677	113	3	"[[󰧈, 󰧉]]󰡿󰢀-󰡿󰢆	[h, ɦ] palatalized laryngeal ‘[hʲ, ɦʲ]’"	"[[󰧈, 󰧉]]󰡿󰢀-󰡿󰢆	[h, ɦ] 硬腭化喉狭音 ‘[hʲ, ɦʲ]’"
+M1362	MAIN_113_728	MAIN_113_728	113	3	"[[󰧊, 󰧋]]󰡿󰢇-󰡿󰤅	[h, ɦ] laryngeal (semiconstrictive, with less energy and expiratory air) ‘[h̞, ɦ̞]’"	"[[󰧊, 󰧋]]󰡿󰢇-󰡿󰤅	[h, ɦ] 喉半狭音（半狭音，用力较小，呼出的气量较少） ‘[h̞, ɦ̞]’"
+M1363	MAIN_113_823	MAIN_113_823	113	3	"[[󰧌, 󰧍]]󰡿󰤆-󰢀󰣾	[h, ɦ] laryngeal rounded (semiconstrictive) ‘[h̞ʷ, ɦ̞ʷ]’"	"[[󰧌, 󰧍]]󰡿󰤆-󰢀󰣾	[h, ɦ] 圆唇喉半狭音（半狭音） ‘[h̞ʷ, ɦ̞ʷ]’"
+M1364	MAIN_113_891	MAIN_113_891	113	3	"[[󰧎, 󰧏]]󰢀¹-󰢀²	[h, ɦ] palatalized laryngeal (semiconstrictive) ‘[h̞ʲ, ɦ̞ʲ]’."	"[[󰧎, 󰧏]]󰢀¹-󰢀²	[h, ɦ] 硬腭化喉半狭音（半狭音） ‘[h̞ʲ, ɦ̞ʲ]’。"
+M1365	MAIN_114_1932	MAIN_114_1932	114	2	fig 10.5.2. Constrictive (󰡿¹-󰡿󰢆) and semi-constrictive (󰡿󰢇-󰢀²) laryngograms (12).	图 10.5.2　喉狭音（󰡿¹-󰡿󰢆）和喉半狭音（󰡿󰢇-󰢀²）的喉部示意图（12 种）。
+M1367	MAIN_114_30	MAIN_114_30	114	1	10.5.3. Grooved constrictives [S] (45).	10.5.3 有沟狭音 [S]（45 种）。
+M1368	MAIN_114_67	MAIN_114_67	114	2	"[󰢄, 󰢅]󰢀³	prodental ‘[􄠀, 􄠁]’"	"[󰢄, 󰢅]󰢀³	有沟齿前狭音 ‘[􄠀, 􄠁]’"
+M1369	MAIN_114_96	MAIN_114_96	114	2	"[s, z]󰢀󰡿	dental (with a lowered tip) ‘[s̪, z̪]’"	"[s, z]󰢀󰡿	有沟齿狭音（舌尖放低） ‘[s̪, z̪]’"
+M1370	MAIN_114_140	MAIN_114_140	114	2	"[, 󰐫]󰢀󰢀	dental rounded (with a lowered tip) ‘[s̪ʷ, z̪ʷ]’"	"[, 󰐫]󰢀󰢀	有沟圆唇齿狭音（舌尖放低） ‘[s̪ʷ, z̪ʷ]’"
+M1371	MAIN_114_194	MAIN_114_194	114	2	"[󰛳, 󰛴]󰢀󰢆	labiodentalized dental (with a lowered tip) ‘[s󰤇, z󰤇]’"	"[󰛳, 󰛴]󰢀󰢆	有沟唇齿化齿狭音（舌尖放低） ‘[s󰤇, z󰤇]’"
+M1372	MAIN_114_255	MAIN_114_255	114	3	"[[󰉫, 󰒸]]󰢀󰢇	[s, z] denti-alveolar (with a raised tip) ‘[􄠂, 􄠃]’"	"[[󰉫, 󰒸]]󰢀󰢇	[s, z] 有沟齿龈交界狭音（舌尖抬高） ‘[􄠂, 􄠃]’"
+M1373	MAIN_114_316	MAIN_114_316	114	3	"[[󰧐, 󰧑]]󰢀󰤅	[, 󰐫] denti-alveolar rounded (with a raised tip) ‘[􄠄ʷ, 􄠅ʷ]’"	"[[󰧐, 󰧑]]󰢀󰤅	[, 󰐫] 有沟圆唇齿龈交界狭音（舌尖抬高） ‘[􄠄ʷ, 􄠅ʷ]’"
+M1374	MAIN_114_387	MAIN_114_387	114	3	"[[󰧒, 󰧓]]󰢀󰤆	[󰛳, 󰛴] labiodentalized denti-alveolar (with a raised tip) ‘[􄠆󰤇, 􄠇󰤇]’"	"[[󰧒, 󰧓]]󰢀󰤆	[󰛳, 󰛴] 有沟唇齿化齿龈交界狭音（舌尖抬高） ‘[􄠆󰤇, 􄠇󰤇]’"
+M1375	MAIN_114_465	MAIN_114_465	114	3	"[[󰧔, 󰧕]]󰢆󰣾	[󰉭, ᵶ] uvular. dental, or denti-alv. (with a raised tip, or more rarely lowered) ‘[􄠈􄠉, 􄠊􄠋]’"	"[[󰧔, 󰧕]]󰢆󰣾	[󰉭, ᵶ] 小舌化齿音或小舌化齿龈交界音（舌尖抬高，较少放低） ‘[􄠈􄠉, 􄠊􄠋]’"
+M1376	MAIN_114_568	MAIN_114_568	114	3	"[[󰧖, 󰧗]]󰢆¹	[󰧘, 󰧙] labiodento-uvularized dental (with a raised tip), or …denti-alveolar ‘[s􄠌󰤇, z􄠍󰤇]’"	"[[󰧖, 󰧗]]󰢆¹	[󰧘, 󰧙] 有沟唇齿化兼小舌化齿狭音（舌尖抬高，也可在齿龈交界处构音） ‘[s􄠌󰤇, z􄠍󰤇]’"
+M1377	MAIN_114_666	MAIN_114_666	114	2	"[, ⱬ]󰢆²	alveolar: (apico-) ‘[s̺, z̺]’"	"[, ⱬ]󰢆²	有沟舌尖齿龈狭音 ‘[s̺, z̺]’"
+M1378	MAIN_114_702	MAIN_114_702	114	2	"[, ]󰢆³	alveolar rounded: (apico-)… ‘[[s̺ʷ, z̺ʷ]’"	"[, ]󰢆³	有沟圆唇舌尖齿龈狭音 ‘[[s̺ʷ, z̺ʷ]’"
+M1379	MAIN_114_750	MAIN_114_750	114	3	"[[󰛶, 󰛷]]󰢆󰡿	[, ] alveolar protruded: (apico-)… ‘[[􄠎, z̺ʷ̟]’"	"[[󰛶, 󰛷]]󰢆󰡿	[, ] 有沟前突唇舌尖齿龈狭音 ‘[[􄠎, z̺ʷ̟]’"
+M1380	MAIN_114_810	MAIN_114_810	114	2	"[󰛻, 󰛼]󰢆󰢀	velarized alveolar: (apico-)… ‘[s̺ˠ, z̺ˠ]’"	"[󰛻, 󰛼]󰢆󰢀	有沟软腭化舌尖齿龈狭音 ‘[s̺ˠ, z̺ˠ]’"
+M1381	MAIN_114_860	MAIN_114_860	114	3	"[[󰢹, 󰢺]]󰢆󰢆	[󰛻, 󰛼] uvularized alveolar: (apico-)… ‘[s̺􄠏, z̺􄠐]’"	"[[󰢹, 󰢺]]󰢆󰢆	[󰛻, 󰛼] 有沟小舌化舌尖齿龈狭音 ‘[s̺􄠏, z̺􄠐]’"
+M1382	MAIN_114_921	MAIN_114_921	114	3	"[[󰧚, 󰧛]]󰢆󰢇	back-alveolar (apico-)… ‘[􄠑, 􄠒]’ or ‘[􄠓, 􄠔]’"	"[[󰧚, 󰧛]]󰢆󰢇	有沟舌尖齿龈偏后狭音 ‘[􄠑, 􄠒]’ 或 ‘[􄠓, 􄠔]’"
+M1383	MAIN_114_981	MAIN_114_981	114	3	"[[󰧜, 󰧝]]󰢆󰤅	back-alveolar rounded (apico-)… ‘[􄠕, 􄠖]’ or ‘[􄠗, 􄠘]’"	"[[󰧜, 󰧝]]󰢆󰤅	有沟圆唇舌尖齿龈偏后狭音 ‘[􄠕, 􄠖]’ 或 ‘[􄠗, 􄠘]’"
+M1384	MAIN_114_1049	MAIN_114_1049	114	3	"[ʂ, ʐ]󰢆󰤆	postalveolar: (apico-)… (not laminal) ‘[ʂ, ʐ]’ (=)"	"[ʂ, ʐ]󰢆󰤆	有沟舌尖龈后狭音（不用舌叶） ‘[ʂ, ʐ]’ (=)"
+M1385	MAIN_114_1107	MAIN_114_1107	114	2	"[, 󰜀]󰢇󰣾	postalveolar rounded: (apico-)… ‘[ʂʷ, ʐʷ]’"	"[, 󰜀]󰢇󰣾	有沟圆唇舌尖龈后狭音 ‘[ʂʷ, ʐʷ]’"
+M1386	MAIN_114_1157	MAIN_114_1157	114	2	"[󰜁, 󰜂]󰢇¹	velarized postalveolar: (apico-)… ‘[ʂˠ, ʐˠ]’"	"[󰜁, 󰜂]󰢇¹	有沟软腭化舌尖龈后狭音 ‘[ʂˠ, ʐˠ]’"
+M1387	MAIN_114_1209	MAIN_114_1209	114	2	"[󰜃, 󰜄]󰢇²	velarized postalveolar rounded: (apico-)… ‘[ʂˠʷ, ʐˠʷ]’"	"[󰜃, 󰜄]󰢇²	有沟圆唇软腭化舌尖龈后狭音 ‘[ʂˠʷ, ʐˠʷ]’"
+M1388	MAIN_114_1271	MAIN_114_1271	114	3	"[[󰧞, 󰧟]]󰢇³	[󰜁, 󰜂] uvularized postalveolar : (apico-)… ‘[ʂ􄠙ʷ, ʐ􄠚ʷ]’"	"[[󰧞, 󰧟]]󰢇³	[󰜁, 󰜂] 有沟小舌化舌尖龈后狭音 ‘[ʂ􄠙ʷ, ʐ􄠚ʷ]’"
+M1389	MAIN_114_1337	MAIN_114_1337	114	3	"[[󰧠, 󰧡]]󰢇󰡿	[󰜃, 󰜄] uvularized postalveolar rounded: (apico-)… ‘[ʂ􄠛ʷ, ʐ􄠜ʷ]’"	"[[󰧠, 󰧡]]󰢇󰡿	[󰜃, 󰜄] 有沟圆唇小舌化舌尖龈后狭音 ‘[ʂ􄠛ʷ, ʐ􄠜ʷ]’"
+M1390	MAIN_114_1410	MAIN_114_1410	114	2	"[󰧢, 󰧣]󰢇󰢀	back-postalveolar: (apico-)… (not laminal) ‘[􄠝, 􄠞]’"	"[󰧢, 󰧣]󰢇󰢀	有沟舌尖龈后偏后狭音（不用舌叶） ‘[􄠝, 􄠞]’"
+M1391	MAIN_114_1473	MAIN_114_1473	114	2	"[, ]󰢇󰢆	apico-palatal (= between the palate and the tip) ‘[􄠟, 􄠠]’"	"[, ]󰢇󰢆	有沟舌尖硬腭狭音（舌尖和硬腭之间） ‘[􄠟, 􄠠]’"
+M1392	MAIN_114_1544	MAIN_114_1544	114	2	"[, 󰜈]󰢇󰢇	apico-palatal rounded ‘[􄠡ʷ, 􄠢ʷ]’"	"[, 󰜈]󰢇󰢇	有沟圆唇舌尖硬腭狭音 ‘[􄠡ʷ, 􄠢ʷ]’"
+M1393	MAIN_114_1588	MAIN_114_1588	114	2	"[ʆ, ʓ]󰢇󰤅	postalveo-palatal: (lamino-)… (with a lowered tip) ‘[ʃ̻ʲ, 󰋷̻ʲ]’"	"[ʆ, ʓ]󰢇󰤅	有沟舌叶龈后硬腭狭音（舌尖放低） ‘[ʃ̻ʲ, 󰋷̻ʲ]’"
+M1394	MAIN_114_1658	MAIN_114_1658	114	2	"[[󰧥, 󰧦]]󰢇󰤆	postalveo-palatal half-protruded: (lamino-)… ‘[ʃ̻󰥽ʷ󰥾, 󰋷̻󰥽ʷ󰥾]’"	"[[󰧥, 󰧦]]󰢇󰤆	有沟半前突唇舌叶龈后硬腭狭音 ‘[ʃ̻󰥽ʷ󰥾, 󰋷̻󰥽ʷ󰥾]’"
+M1395	MAIN_114_1729	MAIN_114_1729	114	2	"[ʃ, 󰋷]󰤅󰣾	postalveo-palatal protruded: (lamino-)… ‘[ʃ̻ʷ, 󰋷̻ʷ]’"	"[ʃ, 󰋷]󰤅󰣾	有沟前突唇舌叶龈后硬腭狭音 ‘[ʃ̻ʷ, 󰋷̻ʷ]’"
+M1396	MAIN_114_1789	MAIN_114_1789	114	2	"[󰋼, ]󰤅¹	postalveo-palatal over-rounded: (lamino-)… ‘[ʃ̻ʷ̹, 󰋷̻ʷ̹]’"	"[󰋼, ]󰤅¹	有沟过度圆唇舌叶龈后硬腭狭音 ‘[ʃ̻ʷ̹, 󰋷̻ʷ̹]’"
+M1397	MAIN_114_1854	MAIN_114_1854	114	3	"[[󰧧, 󰧨]]󰤅²	[ʆ, ʓ] postalveo-palatal: (lamino-)… (with raised tip) ‘[􄠣ʲ, 􄠤ʲ]’"	"[[󰧧, 󰧨]]󰤅²	[ʆ, ʓ] 有沟舌叶龈后硬腭狭音（舌尖抬高） ‘[􄠣ʲ, 􄠤ʲ]’"
+M1398	MAIN_115_579	MAIN_115_579	115	0	fig 10.5.3. Grooved constrictive orograms (45).	图 10.5.3　有沟狭音的口腔剖面图（45 种）。
+M1400	MAIN_115_30	MAIN_115_30	115	3	"[[󰧩, 󰧪]]󰤅³	[ʃ, 󰋷] postalveo-palatal half-protruded: (lamino-)… ‘[􄰀󰥽ʷ󰥾, 􄰁󰥽ʷ󰥾]’"	"[[󰧩, 󰧪]]󰤅³	[ʃ, 󰋷] 有沟半前突唇舌叶龈后硬腭狭音 ‘[􄰀󰥽ʷ󰥾, 􄰁󰥽ʷ󰥾]’"
+M1401	MAIN_115_110	MAIN_115_110	115	3	"[[󰉬, 󰧫]]󰤅󰡿	[ʃ, 󰋷] postalveo-palatal protruded: (lamino-)… ‘[􄰂ʷ, 􄰃ʷ]’"	"[[󰉬, 󰧫]]󰤅󰡿	[ʃ, 󰋷] 有沟前突唇舌叶龈后硬腭狭音 ‘[􄰂ʷ, 􄰃ʷ]’"
+M1402	MAIN_115_181	MAIN_115_181	115	3	"[[󰧬, 󰧭]]󰤅󰢀	[󰋼, ] postalveo-palatal over-rounded: (lamino-)… ‘[􄰄ʷ̹, 􄰅ʷ̹]’"	"[[󰧬, 󰧭]]󰤅󰢀	[󰋼, ] 有沟过度圆唇舌叶龈后硬腭狭音 ‘[􄰄ʷ̹, 􄰅ʷ̹]’"
+M1403	MAIN_115_257	MAIN_115_257	115	2	"[, 󰜎]󰤅󰢆	postalveo-prevelar: (lamino-)… ‘[􄰆ˠ̟, 􄰇ˠ̟]’"	"[, 󰜎]󰤅󰢆	有沟舌叶龈后前软腭狭音 ‘[􄰆ˠ̟, 􄰇ˠ̟]’"
+M1404	MAIN_115_312	MAIN_115_312	115	2	"[[󰧮, 󰧯]]󰤅󰢇	postalveo-prevelar half-protruded: (lamino-)… ‘[􄰈ˠ̟󰥽ʷ󰥾, 􄰉ˠ̟󰥽ʷ󰥾]’"	"[[󰧮, 󰧯]]󰤅󰢇	有沟半前突唇舌叶龈后前软腭狭音 ‘[􄰈ˠ̟󰥽ʷ󰥾, 􄰉ˠ̟󰥽ʷ󰥾]’"
+M1405	MAIN_115_390	MAIN_115_390	115	2	"[, ]󰤅󰤅	postalveo-prevelar protruded: (lamino-)… ‘[􄰊ˠ̟ʷ, 􄰋ˠ̟ʷ]’"	"[, ]󰤅󰤅	有沟前突唇舌叶龈后前软腭狭音 ‘[􄰊ˠ̟ʷ, 􄰋ˠ̟ʷ]’"
+M1406	MAIN_115_457	MAIN_115_457	115	2	"[󰜑, 󰜒]󰤅󰤆	postalveo-prevelar over-rounded: (lamino-)… ‘[􄰌ˠ̟ʷ̹, 􄰍ˠ̟ʷ̹]’"	"[󰜑, 󰜒]󰤅󰤆	有沟过度圆唇舌叶龈后前软腭狭音 ‘[􄰌ˠ̟ʷ̹, 􄰍ˠ̟ʷ̹]’"
+M1407	MAIN_115_529	MAIN_115_529	115	2	"[󰋽, 󰜓]󰤆󰣾	postalveo-velar: (lamino-)… ‘[􄰎ˠ, 􄰏ˠ]’"	"[󰋽, 󰜓]󰤆󰣾	有沟舌叶龈后软腭狭音 ‘[􄰎ˠ, 􄰏ˠ]’"
+M1408	MAIN_116_30	MAIN_116_30	116	2	"[[󰧲, 󰧳]]󰤆¹	postalveo-velar half-protruded: (lamino-)… ‘[􅀀ˠ󰥽ʷ󰥾, 􅀁ˠ󰥽ʷ󰥾]’"	"[[󰧲, 󰧳]]󰤆¹	有沟半前突唇舌叶龈后软腭狭音 ‘[􅀀ˠ󰥽ʷ󰥾, 􅀁ˠ󰥽ʷ󰥾]’"
+M1409	MAIN_116_103	MAIN_116_103	116	2	"[󰉮, 󰜔]󰤆²	postalveo-velar protruded: (lamino-)… ‘[􅀂ˠʷ, 􅀃ˠʷ]’"	"[󰉮, 󰜔]󰤆²	有沟前突唇舌叶龈后软腭狭音 ‘[􅀂ˠʷ, 􅀃ˠʷ]’"
+M1410	MAIN_116_165	MAIN_116_165	116	2	"[󰋾, 󰜕]󰤆³	postalveo-velar over-rounded ‘[􅀄ˠʷ̹, 􅀅ˠʷ̹]’"	"[󰋾, 󰜕]󰤆³	有沟过度圆唇龈后软腭狭音 ‘[􅀄ˠʷ̹, 􅀅ˠʷ̹]’"
+M1411	MAIN_116_220	MAIN_116_220	116	2	"[ş, ]󰤆󰡿	pre-palatal: (lamino-)… ‘[s̻ʲ, z̻ʲ]’"	"[ş, ]󰤆󰡿	有沟舌叶前腭狭音 ‘[s̻ʲ, z̻ʲ]’"
+M1412	MAIN_116_264	MAIN_116_264	116	2	"[ɕ, ʑ]󰤆󰢀	bilabialized pre-palatal: (lamino-… with vertical labialization)… ‘[s̻ʲβ, z̻ʲβ]’"	"[ɕ, ʑ]󰤆󰢀	有沟双唇化前腭狭音（舌叶构音，双唇上下靠拢） ‘[s̻ʲβ, z̻ʲβ]’"
+M1413	MAIN_116_351	MAIN_116_351	116	2	"[, ]󰤆󰢆	pre-palatal rounded: (lamino-)… ‘[s̻ʲʷ, z̻ʲʷ]’"	"[, ]󰤆󰢆	有沟圆唇舌叶前腭狭音 ‘[s̻ʲʷ, z̻ʲʷ]’"
+M1414	MAIN_116_405	MAIN_116_405	116	3	"[󰧰, 󰧱]󰤆󰢇	pro-palatal (= between prepalatal and palatal) ‘[s̻ʲ, z̻ʲ]’ (≠)."	"[󰧰, 󰧱]󰤆󰢇	有沟硬腭前部狭音（介于前腭与硬腭之间） ‘[s̻ʲ, z̻ʲ]’ (≠)。"
+M1415	MAIN_116_476	MAIN_116_476	116	1	10.5.4. Semi-constrictives [󰦷] (18).	10.5.4 半狭音 [󰦷]（18 种）。
+M1416	MAIN_116_509	MAIN_116_509	116	3	"[[󰧴, 󰧵]]󰤆󰤅	[φ, ß] bilabial (= intermediate between constrictive and approximant) ‘[􅀆, β̞]’"	"[[󰧴, 󰧵]]󰤆󰤅	[φ, ß] 双唇半狭音（介乎狭音与近音之间） ‘[􅀆, β̞]’"
+M1417	MAIN_116_598	MAIN_116_598	116	3	"[[󰧶, ]]󰤆󰤆	[f, v] labiodental (= intermediate between constrictive and approximant) ‘[f̞, v̞]’"	"[[󰧶, ]]󰤆󰤆	[f, v] 唇齿半狭音（介乎狭音与近音之间） ‘[f̞, v̞]’"
+M1418	MAIN_116_690	MAIN_116_690	116	3	"[[󰧸, 󰧹]]¹󰣾󰣾	[v] labialized labiodental (= intermediate between constrictive and approx.) ‘[v̞ʷ]’"	"[[󰧸, 󰧹]]¹󰣾󰣾	[v] 唇化唇齿半狭音（介乎狭音与近音之间） ‘[v̞ʷ]’"
+M1419	MAIN_116_784	MAIN_116_784	116	3	"[[󰧺, 󰧻]]¹󰣾¹	[f, v] palatalized labiodental (= intermediate between constr. and approx.) ‘[f̞ʲ, v̞ʲ]’"	"[[󰧺, 󰧻]]¹󰣾¹	[f, v] 硬腭化唇齿半狭音（介乎狭音与近音之间） ‘[f̞ʲ, v̞ʲ]’"
+M1420	MAIN_116_882	MAIN_116_882	116	3	"[[󰜰, ∂]]¹󰣾²	[θ, ð] dental (= intermediate between constrictive and approximant) ‘[θ̞, ð̞]’"	"[[󰜰, ∂]]¹󰣾²	[θ, ð] 齿半狭音（介乎狭音与近音之间） ‘[θ̞, ð̞]’"
+M1421	MAIN_116_970	MAIN_116_970	116	2	"[[󰧼, 󰧽]]¹󰣾³	alveolar (= intermediate between constrictive and approximant) ‘[􅀇, ɹ̝]’"	"[[󰧼, 󰧽]]¹󰣾³	齿龈半狭音（介乎狭音与近音之间） ‘[􅀇, ɹ̝]’"
+M1422	MAIN_116_1055	MAIN_116_1055	116	2	"[[󰧾, 󰧿]]¹󰣾󰡿	postalveolar (= intermediate between constrictive and approximant) ‘[􅀈, 􅀉]’"	"[[󰧾, 󰧿]]¹󰣾󰡿	龈后半狭音（介乎狭音与近音之间） ‘[􅀈, 􅀉]’"
+M1423	MAIN_116_1144	MAIN_116_1144	116	3	"[[󰜲, ]]¹󰣾󰢀	[󰅛, ʝ] palatal (= intermediate between constrictive and approximant) ‘[􅀊, 􅀋]’"	"[[󰜲, ]]¹󰣾󰢀	[󰅛, ʝ] 硬腭半狭音（介乎狭音与近音之间） ‘[􅀊, 􅀋]’"
+M1424	MAIN_116_1233	MAIN_116_1233	116	2	"[/, 󰨁]¹󰣾󰢆	lateralized palatal (with slight friction noise) ‘[ʎ̝]’"	"[/, 󰨁]¹󰣾󰢆	边化硬腭半狭音（有轻微摩擦声） ‘[ʎ̝]’"
+M1425	MAIN_116_1296	MAIN_116_1296	116	3	"[[󰨂, 󰨃]]¹󰣾󰢇	[󰅛, ʝ] postpalatal (= intermediate between constrictive and approximant) ‘[􅀌, 􅀍]’"	"[[󰨂, 󰨃]]¹󰣾󰢇	[󰅛, ʝ] 后腭半狭音（介乎狭音与近音之间） ‘[􅀌, 􅀍]’"
+M1426	MAIN_116_1391	MAIN_116_1391	116	2	"[[/, 󰨄]]¹󰣾󰤅	palatal rounded (= intermediate between constrictive and approximant) ‘[􅀎ʷ]’"	"[[/, 󰨄]]¹󰣾󰤅	圆唇硬腭半狭音（介乎狭音与近音之间） ‘[􅀎ʷ]’"
+M1427	MAIN_116_1479	MAIN_116_1479	116	2	"[[/, ]]¹󰣾󰤆	pospalatal rounded (= intermediate between constrictive and approximant) ‘[􅀏ʷ]’"	"[[/, ]]¹󰣾󰤆	圆唇后腭半狭音（介乎狭音与近音之间） ‘[􅀏ʷ]’"
+M1428	MAIN_116_1571	MAIN_116_1571	116	3	"[[󰨅, 󰜻]]¹¹󰣾	[x, ɣ] prevelar (= intermediate between constrictive and approximant) ‘[􅀐, 􅀑]’"	"[[󰨅, 󰜻]]¹¹󰣾	[x, ɣ] 前软腭半狭音（介乎狭音与近音之间） ‘[􅀐, 􅀑]’"
+M1429	MAIN_116_1663	MAIN_116_1663	116	3	"[[󰜳, ]]¹¹¹	[x, ɣ] velar (= intermediate between constrictive and approximant) ‘[x̞, 􅀒]’"	"[[󰜳, ]]¹¹¹	[x, ɣ] 软腭半狭音（介乎狭音与近音之间） ‘[x̞, 􅀒]’"
+M1430	MAIN_116_1750	MAIN_116_1750	116	2	"[[, ]]¹¹²	velar rounded (= interm. between constrictive and approximant) ‘[x̞ʷ, 􅀓ʷ]’"	"[[, ]]¹¹²	圆唇软腭半狭音（介乎狭音与近音之间） ‘[x̞ʷ, 􅀓ʷ]’"
+M1431	MAIN_116_1836	MAIN_116_1836	116	3	"[[󰨆, 󰨇]]¹¹³	[χ, ʁ] preuvular (= intermediate between constrictive and approximant) ‘[􅀔, ʁ̞]’"	"[[󰨆, 󰨇]]¹¹³	[χ, ʁ] 前小舌半狭音（介乎狭音与近音之间） ‘[􅀔, ʁ̞]’"
+M1432	MAIN_116_1927	MAIN_116_1927	116	3	"[[󰨈, 󰨉]]¹¹󰡿	[χ, ʁ] uvular (= intermediate between constrictive and approximant) ‘[􅀕, ʁ̞]’"	"[[󰨈, 󰨉]]¹¹󰡿	[χ, ʁ] 小舌半狭音（介乎狭音与近音之间） ‘[􅀕, ʁ̞]’"
+M1433	MAIN_116_2015	MAIN_116_2015	116	3	"[[󰨊, /]]¹¹󰢀	[ʜ] prepharyngeal (= intermediate between constrictive and approximant) ‘[̞]’"	"[[󰨊, /]]¹¹󰢀	[ʜ] 前咽半狭音（介乎狭音与近音之间） ‘[̞]’"
+M1434	MAIN_116_2103	MAIN_116_2103	116	3	"[[󰨋, /]]¹¹󰢆	[ħ] pharyngeal (= intermediate between constrictive and approximant) ‘[ʜ̞]’"	"[[󰨋, /]]¹¹󰢆	[ħ] 咽半狭音（介乎狭音与近音之间） ‘[ʜ̞]’"
+M1435	MAIN_116_2188	MAIN_116_2188	116	3	"[[󰨌, /]]¹¹󰢇	[󰜨] pharyngeal rounded (= intermediate between constrictive and approx.) ‘[ʜ̞ʷ]’."	"[[󰨌, /]]¹¹󰢇	[󰜨] 圆唇咽半狭音（介乎狭音与近音之间） ‘[ʜ̞ʷ]’。"
+M1436	MAIN_116_2279	MAIN_116_2279	116	1	fig 10.5.4. Semi-constrictive orograms (number ¹󰣾¹ is also lateralized – 20).	图 10.5.4　半狭音的口腔剖面图（第 ¹󰣾¹ 号还带边化，共 20 种）。
+M1438	MAIN_117_30	MAIN_117_30	117	1	10.5.5. Grooved semi-constrictives [󰦸] (14).	10.5.5 有沟半狭音 [󰦸]（14 种）。
+M1439	MAIN_117_72	MAIN_117_72	117	3	"[[󰨎, 󰨏]]¹¹󰤅	[s, z] prodental (= intermediate between constrictive and approximant) ‘[􅐀, 􅐁]’"	"[[󰨎, 󰨏]]¹¹󰤅	[s, z] 有沟齿前半狭音（介乎狭音与近音之间） ‘[􅐀, 􅐁]’"
+M1440	MAIN_117_165	MAIN_117_165	117	3	"[[󰛽, 󰛾]]¹¹󰤆	[s, z] dental (= intermediate between constrictive and approximant) ‘[􅐂, 􅐃]’"	"[[󰛽, 󰛾]]¹¹󰤆	[s, z] 有沟齿半狭音（介乎狭音与近音之间） ‘[􅐂, 􅐃]’"
+M1441	MAIN_117_255	MAIN_117_255	117	3	"[[󰨐, 󰨑]]¹²󰣾	[s, z] denti-alveolar (= interm. between constrictive and approximant) ‘[􅐄, 􅐅]’"	"[[󰨐, 󰨑]]¹²󰣾	[s, z] 有沟齿龈交界半狭音（介乎狭音与近音之间） ‘[􅐄, 􅐅]’"
+M1442	MAIN_117_350	MAIN_117_350	117	3	"[[󰨒, 󰨓]]¹²¹	[, ⱬ] alveolar (= intermediate between constrictive and approximant) ‘[􅐆, 􅐇]’"	"[[󰨒, 󰨓]]¹²¹	[, ⱬ] 有沟齿龈半狭音（介乎狭音与近音之间） ‘[􅐆, 􅐇]’"
+M1443	MAIN_117_442	MAIN_117_442	117	3	"[[󰨔, 󰨕]]¹²²	[, ⱬ] backalveolar (= intermediate between constrictive and approx.) ‘[􅐈, 􅐉]’"	"[[󰨔, 󰨕]]¹²²	[, ⱬ] 有沟齿龈偏后半狭音（介乎狭音与近音之间） ‘[􅐈, 􅐉]’"
+M1444	MAIN_117_536	MAIN_117_536	117	3	"[[󰜶, 󰜷]]¹²³	[ʂ, ʐ] postalveolar (= intermed. between constric. and approx.) ‘[􅐊, ʐ̺]’"	"[[󰜶, 󰜷]]¹²³	[ʂ, ʐ] 有沟龈后半狭音（介乎狭音与近音之间） ‘[􅐊, ʐ̺]’"
+M1445	MAIN_117_620	MAIN_117_620	117	3	"[[󰨖, 󰨗]]¹²󰡿	[ʂ, ʐ] uvularized postalveolar (= interm. between constric. and approx.) ‘[􅐋ʷ, 􅐌ʷ]’"	"[[󰨖, 󰨗]]¹²󰡿	[ʂ, ʐ] 有沟小舌化龈后半狭音（介乎狭音与近音之间） ‘[􅐋ʷ, 􅐌ʷ]’"
+M1446	MAIN_117_717	MAIN_117_717	117	3	"[[󰨘, 󰨙]]¹²󰢀	[ʂ, ʐ] backpostalveolar (= intermediate between constric. and approx.) ‘[􅐍, 􅐎]’"	"[[󰨘, 󰨙]]¹²󰢀	[ʂ, ʐ] 有沟龈后偏后半狭音（介乎狭音与近音之间） ‘[􅐍, 􅐎]’"
+M1447	MAIN_117_809	MAIN_117_809	117	3	"[[󰨚, 󰨛]]¹²󰢆	[ʂ, ʐ] apicopalatal (= intermediate between constric. and approx.) ‘[􅐏, 􅐐]’"	"[[󰨚, 󰨛]]¹²󰢆	[ʂ, ʐ] 有沟舌尖硬腭半狭音（介乎狭音与近音之间） ‘[􅐏, 􅐐]’"
+M1448	MAIN_117_900	MAIN_117_900	117	3	"[[, ]]¹²󰢇	[ʆ, ʓ] postalveo-palatal: (lamino-)… (= interm. between constr. and appr.) ‘[􅐑ʲ, 􅐒ʲ]’"	"[[, ]]¹²󰢇	[ʆ, ʓ] 有沟舌叶龈后硬腭半狭音（介乎狭音与近音之间） ‘[􅐑ʲ, 􅐒ʲ]’"
+M1449	MAIN_117_999	MAIN_117_999	117	3	"[[, ]]¹²󰤅	[ʃ, 󰋷] postalveo-palatal protruded: (lamino-)… (= int. betw. con. & app.) ‘[􅐓ʷ, 􅐔ʷ]’"	"[[, ]]¹²󰤅	[ʃ, 󰋷] 有沟前突唇舌叶龈后硬腭半狭音（介乎狭音与近音之间） ‘[􅐓ʷ, 􅐔ʷ]’"
+M1450	MAIN_117_1097	MAIN_117_1097	117	3	"[[󰜸, 󰜹]]¹²󰤆	[ş, ] prepalatal (= interm. between constrictive and approximant) ‘[􅐕ʲ, 􅐖ʲ]’"	"[[󰜸, 󰜹]]¹²󰤆	[ş, ] 有沟前腭半狭音（介乎狭音与近音之间） ‘[􅐕ʲ, 􅐖ʲ]’"
+M1451	MAIN_117_1188	MAIN_117_1188	117	3	"[[󰨜, ƹ]]¹³󰣾	palatal (almost [󰅛, ʝ] but grooved & interm. betw. constric. and approx.) ‘[􅐗󰦘, 􅐘󰦙]’"	"[[󰨜, ƹ]]¹³󰣾	有沟硬腭半狭音（近似 [󰅛, ʝ]，舌面有沟，成狭程度介乎狭音与近音之间） ‘[􅐗󰦘, 􅐘󰦙]’"
+M1452	MAIN_117_1284	MAIN_117_1284	117	3	"[[󰨞, 󰨟]]¹³¹	postpalatal (almost [󰅛, ʝ] but retracted, grooved & interm. betw. constr. and appr.) ‘[􅐙󰦘, 􅐚󰦙]’."	"[[󰨞, 󰨟]]¹³¹	有沟后腭半狭音（近似 [󰅛, ʝ]，部位后移，舌面有沟，成狭程度介乎狭音与近音之间） ‘[􅐙󰦘, 􅐚󰦙]’。"
+M1453	MAIN_117_1393	MAIN_117_1393	117	0	fig 10.5.5. Grooved semi-constrictive orograms (14).	图 10.5.5　有沟半狭音的口腔剖面图（14 种）。
+M1456	MAIN_118_30	MAIN_118_30	118	2	Approximants /J/ [J, 󰨠, 󰨡, 󰨢, 󰢌, 󰢌*, 󰨣] (114)	近音 /J/ [J, 󰨠, 󰨡, 󰨢, 󰢌, 󰢌*, 󰨣]（114 种）
+M1457	MAIN_118_75	MAIN_118_312	118	0	10.6. These include six synopses –in addition to those of normal phones– also those of semi-approximants, some nasalized phones (among the various possibilities), laryngeals, and lateralized ones (with structuring differences, which we will see below, as for semi-approximants).	10.6 近音分六组列图。除普通近音以外，还有半近音、从许多可能的鼻化音里挑出的几种、喉音和边化音。边化音在构造上也有分别，跟半近音一样，下文再看。
+M1458	MAIN_118_349	MAIN_118_1548	118	6	10.6.1. (Normal, rather ‘static’) approximants [J] (in addition to ‘dynamic’ ones, shown by a double arrow on their orograms, indicating a tiny, but clear, movement of the dorsum). We also indicate semi-approximant articulations, with greater space between the articulators than for approximants and with a definitely more elusive auditory impression [󰨠]. We put them close to real approximants, for useful comparisons, in order to show their tiny differences better. In addition, to be of further help, the semi-approximant orograms bear a broken line on their bottom. In order to adequately show the difference between constrictives, semi-constrictives, approximants and semi-approximants, within the very poor possibilities of offIPA symbols and diacritics, we would be obliged to use combinations of even four same signs, as [􅠀􅠁􅠂􅠃] – for instance, in order to transcribe our semiapproximant [], it would be necessary to combine [β] with [􅠄]. Therefore, we give up fully trying to indicate the difference between all of these four classes of contoids, especially seen that too often offIPA does not coherently distinguish yet even between constrictives and approximants. The same is true for other nuances (such as for places of articulation) that canIPA, instead, can adequately show.	10.6.1 这里列的是普通的、比较“静态”的近音 [J]，另外还有“动态”的。动态近音的口腔剖面图上画有双箭头，表示舌背有一个很小却很分明的动作。我们还标出了半近音 [󰨠]。发这种音，构音器官之间的空隙比发近音时大，听起来也明显更难捉摸。把半近音放在真正的近音旁边来比，就比较容易看出两者的细微差别。为方便辨认，半近音剖面图的底边还画成了虚线。光靠 offIPA 那么有限的符号和附标，要把狭音、半狭音、近音和半近音区分清楚，就得把多达四个相同的记号合起来用，如 [􅠀􅠁􅠂􅠃]。譬如，要转写我们的半近音 []，就得把 [β] 和 [􅠄] 合在一起。因此，我们也就不再力求用这种办法把这四类辅音音素的差别全标出来，何况 offIPA 连狭音和近音都还常常分得前后不一。其他细微差别，例如构音部位上的差别，也是如此，canIPA 倒是能标得很清楚。
+M1459	MAIN_118_1621	MAIN_118_1786	118	0	As a matter of fact, we are showing these official monstruosities more to insist on their absurdity, rather than to try to guide readers to their more or less (im)probable interpretation (70).	说实在的，我们列出官方标音法的这些怪模样，主要是要强调它们有多荒唐。至于读者有没有可能把它们解读出来，我们倒无意在这里指点一番（70 种）。
+M1460	MAIN_118_1811	MAIN_118_1811	118	2	"[󰌌, β]󰣾¹	bilabial (= vertically) ‘[􅠅, β̞]’"	"[󰌌, β]󰣾¹	双唇近音（上下两唇相向靠拢） ‘[􅠅, β̞]’"
+M1461	MAIN_118_1853	MAIN_118_1853	118	3	"[[󰨤, ]]󰣾²	[β] semi-bilabial (= bilabial, with very wide narrowing) ‘[􅠆]’"	"[[󰨤, ]]󰣾²	[β] 双唇半近音（两唇间的狭缝很宽） ‘[􅠆]’"
+M1462	MAIN_118_1926	MAIN_118_1926	118	2	"[󰟬, 󰟭]󰣾³	bilabial rounded ‘[􅠇ʷ, β̞ʷ]’"	"[󰟬, 󰟭]󰣾³	圆唇双唇近音 ‘[􅠇ʷ, β̞ʷ]’"
+M1463	MAIN_118_1963	MAIN_118_1963	118	2	"[󰟮, ]󰣾󰡿	palatalized bilabial ‘[􅠈ʲ, β̞ʲ]’"	"[󰟮, ]󰣾󰡿	硬腭化双唇近音 ‘[􅠈ʲ, β̞ʲ]’"
+M1464	MAIN_118_2004	MAIN_118_2004	118	2	"[󰟰, 󰟱]󰣾󰢀	velarized bilabial ‘[􅠉ˠ, β̞ˠ]’"	"[󰟰, 󰟱]󰣾󰢀	软腭化双唇近音 ‘[􅠉ˠ, β̞ˠ]’"
+M1465	MAIN_118_2043	MAIN_118_2043	118	3	"[[󰨥, 󰨦]]󰣾󰢆	[󰟰, 󰟱] uvularized bilabial ‘[􅠊ˠ̠, β̞ˠ̠]’"	"[[󰨥, 󰨦]]󰣾󰢆	[󰟰, 󰟱] 小舌化双唇近音 ‘[􅠊ˠ̠, β̞ˠ̠]’"
+M1466	MAIN_118_2093	MAIN_118_2093	118	3	"[, ʋ]󰣾󰢇	labiodental ‘[f̞, ʋ]’ (≠, =)"	"[, ʋ]󰣾󰢇	唇齿近音 ‘[f̞, ʋ]’ (≠, =)"
+M1467	MAIN_118_2129	MAIN_118_2129	118	2	"[/, 󰨧]󰣾󰤅	semi-labiodental ‘[􅠋]’"	"[/, 󰨧]󰣾󰤅	唇齿半近音 ‘[􅠋]’"
+M1468	MAIN_118_2160	MAIN_118_2160	118	2	"[, ]󰣾󰤆	labiodental rounded ‘[f̞ʷ, ʋʷ]’"	"[, ]󰣾󰤆	圆唇唇齿近音 ‘[f̞ʷ, ʋʷ]’"
+M1469	MAIN_118_2199	MAIN_118_2199	118	2	"[/, 󰨨]¹󰣾	semi-labiodental rounded ‘[􅠌ʷ]’"	"[/, 󰨨]¹󰣾	圆唇唇齿半近音 ‘[􅠌ʷ]’"
+M1470	MAIN_118_2239	MAIN_118_2239	118	2	"[󰟵, ]¹¹	palatalized labiodental ‘[f̞ʲ, ʋʲ]’"	"[󰟵, ]¹¹	硬腭化唇齿近音 ‘[f̞ʲ, ʋʲ]’"
+M1471	MAIN_118_2282	MAIN_118_2282	118	3	"[[󰨩, 󰨪]]¹²	[󰟷, ] uvularized labiodental ‘[f̞􅠍, ʋ􅠎]’"	"[[󰨩, 󰨪]]¹²	[󰟷, ] 小舌化唇齿近音 ‘[f̞􅠍, ʋ􅠎]’"
+M1472	MAIN_118_2334	MAIN_118_2334	118	3	"[[/, 󰨫]]¹³	[] semi-uvularized labiodental ‘[􅠏􅠐]’"	"[[/, 󰨫]]¹³	[] 半小舌化唇齿近音 ‘[􅠏􅠐]’"
+M1473	MAIN_118_2383	MAIN_118_2383	118	2	"[ϑ, 󰌒]¹󰡿	dental, or lamino-dental (with raised tip) ‘[􅠑, 􅠒]’"	"[ϑ, 󰌒]¹󰡿	齿近音或舌叶齿近音（舌尖抬高） ‘[􅠑, 􅠒]’"
+M1474	MAIN_118_2444	MAIN_118_2444	118	3	"[[󰨬, ]]¹󰢀	[ϑ, 󰌒] semi-dental (= dental, with very wide narrowing) ‘[􅠓, 􅠔]’"	"[[󰨬, ]]¹󰢀	[ϑ, 󰌒] 齿半近音（齿部的狭缝很宽） ‘[􅠓, 􅠔]’"
+M1475	MAIN_118_2522	MAIN_118_2522	118	3	"[[󰨭, 󰨮]]¹󰢆	[ϑ, 󰌒] denti-alveolar ‘[􅠕,􅠖]’"	"[[󰨭, 󰨮]]¹󰢆	[ϑ, 󰌒] 齿龈交界近音 ‘[􅠕,􅠖]’"
+M1476	MAIN_118_2567	MAIN_118_2567	118	3	"[[󰨯, 󰨰]]¹󰢇	[ϑ, 󰌒] semi-denti-alveolar (with very wide narrowing) ‘[􅠗, 􅠘]’"	"[[󰨯, 󰨰]]¹󰢇	[ϑ, 󰌒] 齿龈交界半近音（狭缝很宽） ‘[􅠗, 􅠘]’"
+M1477	MAIN_118_2645	MAIN_118_2645	118	2	"[󰨱, ]¹󰤅	alveolar ‘[􅠙, 􅠚]’"	"[󰨱, ]¹󰤅	齿龈近音 ‘[􅠙, 􅠚]’"
+M1478	MAIN_118_2674	MAIN_118_2674	118	2	"[, 󰨲]¹󰤆	alveolar semi-grooved ‘[􅠛, 􅠜]’"	"[, 󰨲]¹󰤆	半有沟齿龈近音 ‘[􅠛, 􅠜]’"
+M1479	MAIN_118_2716	MAIN_118_2716	118	2	"[󰨳, 󰨴]²󰣾	semi-alveolar semi-grooved ‘[􅠝, 􅠞]’"	"[󰨳, 󰨴]²󰣾	半有沟齿龈半近音 ‘[􅠝, 􅠞]’"
+M1480	MAIN_119_30	MAIN_119_30	119	2	"[󰨵, 󰨶]²¹	backalveolar semi-grooved ‘[􅰀, 􅰁]’"	"[󰨵, 󰨶]²¹	半有沟齿龈偏后近音 ‘[􅰀, 􅰁]’"
+M1481	MAIN_119_78	MAIN_119_78	119	2	"[󰨷, 󰨸]²²	semi-backalveolar semi-grooved ‘[􅰂, 􅰃]’"	"[󰨷, 󰨸]²²	半有沟齿龈偏后半近音 ‘[􅰂, 􅰃]’"
+M1482	MAIN_119_133	MAIN_119_133	119	2	"[, 󰏻]²³	postalveolar: (apico-)… (not laminal) ‘[􅰄, 􅰅]’"	"[, 󰏻]²³	舌尖龈后近音（不用舌叶） ‘[􅰄, 􅰅]’"
+M1483	MAIN_119_191	MAIN_119_191	119	2	"[󰨹, 󰨺]²󰡿	semi-postalveolar: (apico-)… (not laminal) ‘[􅰆, 􅰇]’"	"[󰨹, 󰨺]²󰡿	舌尖龈后半近音（不用舌叶） ‘[􅰆, 􅰇]’"
+M1484	MAIN_119_256	MAIN_119_256	119	2	"[, ]²󰢀	postalveolar rounded: (apico-)… ‘[􅰈ʷ, 􅰉ʷ]’"	"[, ]²󰢀	圆唇舌尖龈后近音 ‘[􅰈ʷ, 􅰉ʷ]’"
+M1485	MAIN_119_309	MAIN_119_309	119	2	"[, ]²󰢆	apico-palatal ‘[􅰊, 􅰋]’"	"[, ]²󰢆	舌尖硬腭近音 ‘[􅰊, 􅰋]’"
+M1486	MAIN_119_345	MAIN_119_345	119	2	"[, ]²󰢇	apico-palatal rounded ‘[􅰌ʷ, 􅰍ʷ]’"	"[, ]²󰢇	圆唇舌尖硬腭近音 ‘[􅰌ʷ, 􅰍ʷ]’"
+M1487	MAIN_119_391	MAIN_119_391	119	2	"[, ]²󰤅	prepalatal: (lamino-)… ‘[􅰎ʲ, 􅰏ʲ]’"	"[, ]²󰤅	舌叶前腭近音 ‘[􅰎ʲ, 􅰏ʲ]’"
+M1488	MAIN_119_436	MAIN_119_436	119	2	"[󰢿, 󰣀]²󰤆	prepalatal rounded: (lamino-)… ‘[􅰐ʲʷ, 􅰑ʲʷ]’"	"[󰢿, 󰣀]²󰤆	圆唇舌叶前腭近音 ‘[􅰐ʲʷ, 􅰑ʲʷ]’"
+M1489	MAIN_119_491	MAIN_119_491	119	3	"[/, 󰠅]³󰣾	[[󰣒]] uvularized palatal dynamic ‘[ɥˠ̠]’"	"[/, 󰠅]³󰣾	[[󰣒]] 动态小舌化硬腭近音 ‘[ɥˠ̠]’"
+M1490	MAIN_119_956	MAIN_119_956	119	0	fig 10.6.1. Front approximant & semi-approximant orograms (30).	图 10.6.1　前部近音和半近音的口腔剖面图（30 种）。
+M1492	MAIN_119_537	MAIN_119_537	119	0	10.6.2. Dorsal approximants corresponding to some vocoids (43).	10.6.2 与某些元音音素相应的舌背近音（43 种）。
+M1493	MAIN_119_599	MAIN_119_599	119	3	"[ḩ, 󰣈]³¹	palatal ‘[h͡j, ɦ󰤑j]’ (≠)"	"[ḩ, 󰣈]³¹	硬腭近音 ‘[h͡j, ɦ󰤑j]’ (≠)"
+M1494	MAIN_119_631	MAIN_119_631	119	3	"[/, j]³²	palatal dynamic ‘[j]’ (=)"	"[/, j]³²	动态硬腭近音 ‘[j]’ (=)"
+M1495	MAIN_119_663	MAIN_119_663	119	3	"[[󰨻, 󰨼]]³³	[j] semi-palatal (with very wide narrowing) ‘[h̞ʲ, ɦ̞ʲ]’"	"[[󰨻, 󰨼]]³³	[j] 硬腭半近音（狭缝很宽） ‘[h̞ʲ, ɦ̞ʲ]’"
+M1496	MAIN_119_729	MAIN_119_729	119	3	"[[/, ]]³󰡿	[j] semi-palatal dynamic (with very wide narrowing) ‘[􅰒]’"	"[[/, ]]³󰡿	[j] 动态硬腭半近音（狭缝很宽） ‘[􅰒]’"
+M1497	MAIN_119_796	MAIN_119_796	119	3	"[󰨽 󰣇]³󰢀	palatal rounded ‘[h󰏉ɥ, ɦ󰏉ɥ]’ (≠)"	"[󰨽 󰣇]³󰢀	圆唇硬腭近音 ‘[h󰏉ɥ, ɦ󰏉ɥ]’ (≠)"
+M1498	MAIN_119_835	MAIN_119_835	119	2	"[/, ]³󰢆	palatal rounded dynamic ‘[ɥ]’"	"[/, ]³󰢆	动态圆唇硬腭近音 ‘[ɥ]’"
+M1499	MAIN_119_871	MAIN_119_871	119	3	"[󰨾, 󰨿]³󰢇	semi-palatal rounded ‘[h󰏉ɥ, ɦ󰏉ɥ]’ (≠)"	"[󰨾, 󰨿]³󰢇	圆唇硬腭半近音 ‘[h󰏉ɥ, ɦ󰏉ɥ]’ (≠)"
+M1500	MAIN_119_915	MAIN_119_915	119	2	"[/, 󰠃]³󰤅	semi-palatal rounded dynamic ‘[ɥ]’"	"[/, 󰠃]³󰤅	动态圆唇硬腭半近音 ‘[ɥ]’"
+M1501	MAIN_120_30	MAIN_120_30	120	2	"[󰣕, 󰣊]³󰤆	postpalatal ‘[h󰏉􆀀, ɦ󰏉􆀁]’"	"[󰣕, 󰣊]³󰤆	后腭近音 ‘[h󰏉􆀀, ɦ󰏉􆀁]’"
+M1502	MAIN_120_64	MAIN_120_64	120	2	"[/, 󰊟]󰡿󰣾	postpalatal dynamic ‘[􆀂]’"	"[/, 󰊟]󰡿󰣾	动态后腭近音 ‘[􆀂]’"
+M1503	MAIN_120_97	MAIN_120_97	120	2	"[󰩁, 󰩂]󰡿¹	semi-postpalatal ‘[h󰏉􆀃, ɦ󰏉􆀄]’"	"[󰩁, 󰩂]󰡿¹	后腭半近音 ‘[h󰏉􆀃, ɦ󰏉􆀄]’"
+M1504	MAIN_120_136	MAIN_120_136	120	2	"[/, 󰩃]󰡿²	semi-postpalatal dynamic ‘[􆀅]’"	"[/, 󰩃]󰡿²	动态后腭半近音 ‘[􆀅]’"
+M1505	MAIN_120_174	MAIN_120_174	120	2	"[, 󰣹]󰡿³	postpalatal rounded ‘[h󰏉􆀆, ɦ󰏉􆀇]’"	"[, 󰣹]󰡿³	圆唇后腭近音 ‘[h󰏉􆀆, ɦ󰏉􆀇]’"
+M1506	MAIN_120_216	MAIN_120_216	120	2	"[/, ɥ]󰡿󰡿	postpalatal rounded dynamic ‘[􆀈]’"	"[/, ɥ]󰡿󰡿	动态圆唇后腭近音 ‘[􆀈]’"
+M1507	MAIN_120_257	MAIN_120_257	120	3	"[󰩄, 󰩅]]󰡿󰢀	[ɥ] semi-postpalatal rounded (with very wide narrowing) ‘[h󰏉􆀉, ɦ󰏉􆀊]’"	"[󰩄, 󰩅]]󰡿󰢀	[ɥ] 圆唇后腭半近音（狭缝很宽） ‘[h󰏉􆀉, ɦ󰏉􆀊]’"
+M1508	MAIN_120_336	MAIN_120_336	120	3	"[/, ]]󰡿󰢆	[ɥ] semi-postpalatal rounded dynamic (with very wide narrowing) ‘[􆀋]’"	"[/, ]]󰡿󰢆	[ɥ] 动态圆唇后腭半近音（狭缝很宽） ‘[􆀋]’"
+M1509	MAIN_120_415	MAIN_120_415	120	3	"[󰠆, 󰣋]󰡿󰢇	prevelar ‘[h󰏉􆀌, ɦ󰏉􆀍] or [h󰏉ɰ̟, ɦ󰏉ɰ̟]’"	"[󰠆, 󰣋]󰡿󰢇	前软腭近音 ‘[h󰏉􆀌, ɦ󰏉􆀍] 或 [h󰏉ɰ̟, ɦ󰏉ɰ̟]’"
+M1510	MAIN_120_461	MAIN_120_461	120	3	"[/, 󰣖]󰡿󰤅	prevelar dynamic ‘[􆀎] or [􆀏]’"	"[/, 󰣖]󰡿󰤅	动态前软腭近音 ‘[􆀎] 或 [􆀏]’"
+M1511	MAIN_120_500	MAIN_120_500	120	4	"[[󰩆, 󰩇]]󰡿󰤆	[ɰ] semi-prevelar (with very wide narrowing) ‘[􆀐] or [􆀑]’"	"[[󰩆, 󰩇]]󰡿󰤆	[ɰ] 前软腭半近音（狭缝很宽） ‘[􆀐] 或 [􆀑]’"
+M1512	MAIN_120_570	MAIN_120_570	120	0	fig 10.6.2. Dorsal approximant & semi-approximant orograms (including dynamic ones – 44).	图 10.6.2　舌背近音和半近音的口腔剖面图（包括动态的，共 44 种）。
+M1514	MAIN_121_30	MAIN_121_30	121	4	"[[/, ]]󰢀󰣾	[ɰ] semi-prevelar dynamic (with very wide narrowing) ‘[􆐀] or [􆐁]’"	"[[/, ]]󰢀󰣾	[ɰ] 动态前软腭半近音（狭缝很宽） ‘[􆐀] 或 [􆐁]’"
+M1515	MAIN_121_107	MAIN_121_107	121	2	"[󰠈, 󰣌]󰢀¹	prevelar rounded ‘[h󰏉􆐂, ɦ󰏉􆐃]’"	"[󰠈, 󰣌]󰢀¹	圆唇前软腭近音 ‘[h󰏉􆐂, ɦ󰏉􆐃]’"
+M1516	MAIN_121_146	MAIN_121_146	121	2	"[/, 󰠉]󰢀²	prevelar rounded dynamic ‘[􆐄]’"	"[/, 󰠉]󰢀²	动态圆唇前软腭近音 ‘[􆐄]’"
+M1517	MAIN_121_184	MAIN_121_184	121	3	"[[󰩋, 󰩌]]󰢀³	[ɥ] semi-prevelar rounded (= prevel., with very wide narrowing) ‘[h󰏉􆐅, ɦ󰏉􆐆]’"	"[[󰩋, 󰩌]]󰢀³	[ɥ] 圆唇前软腭半近音（前软腭处的狭缝很宽） ‘[h󰏉􆐅, ɦ󰏉􆐆]’"
+M1518	MAIN_121_274	MAIN_121_274	121	3	"[[/, 󰠙]]󰢀󰡿	[ɥ] semi-prevelar rounded dynamic (= prevel., with very wide narrowing) ‘[􆐇]’"	"[[/, 󰠙]]󰢀󰡿	[ɥ] 动态圆唇前软腭半近音（前软腭处的狭缝很宽） ‘[􆐇]’"
+M1519	MAIN_121_362	MAIN_121_362	121	2	"[󰣱, 󰣺]󰢀󰢀	provelar (= between prevelar and velar) ‘[h󰏉􆐈, ɦ󰏉􆐉]’"	"[󰣱, 󰣺]󰢀󰢀	软腭前部近音（介于前软腭与软腭之间） ‘[h󰏉􆐈, ɦ󰏉􆐉]’"
+M1520	MAIN_121_424	MAIN_121_424	121	2	"[/, ɰ]󰢀󰢆	provelar dynamic (= between prevelar and velar) ‘[􆐊]’"	"[/, ɰ]󰢀󰢆	动态软腭前部近音（介于前软腭与软腭之间） ‘[􆐊]’"
+M1521	MAIN_121_485	MAIN_121_485	121	3	"[[󰩍, 󰩎]]󰢀󰢇	[ɰ] semi-provelar (with very wide narrowing) ‘[h󰏉􆐋, ɦ󰏉􆐌]’"	"[[󰩍, 󰩎]]󰢀󰢇	[ɰ] 软腭前部半近音（狭缝很宽） ‘[h󰏉􆐋, ɦ󰏉􆐌]’"
+M1522	MAIN_121_555	MAIN_121_555	121	3	"[[/, ]]󰢀󰤅	[ɰ] semi-provelar dynamic (with very wide narrowing) ‘[􆐍]’"	"[[/, ]]󰢀󰤅	[ɰ] 动态软腭前部半近音（狭缝很宽） ‘[􆐍]’"
+M1523	MAIN_121_624	MAIN_121_624	121	2	"[󰣰, 󰣻]󰢀󰤆	provelar rounded ‘[h󰏉􆐎, ɦ󰏉􆐏]’"	"[󰣰, 󰣻]󰢀󰤆	圆唇软腭前部近音 ‘[h󰏉􆐎, ɦ󰏉􆐏]’"
+M1524	MAIN_121_663	MAIN_121_663	121	2	"[/, ]󰢆󰣾	provelar rounded dynamic ‘[w̟]’"	"[/, ]󰢆󰣾	动态圆唇软腭前部近音 ‘[w̟]’"
+M1525	MAIN_121_701	MAIN_121_701	121	3	"[[󰩐, 󰩑]]󰢆¹	[ɰ] semi-provelar rounded (with very wide narrowing) ‘[h󰏉􆐐, ɦ󰏉􆐑]’"	"[[󰩐, 󰩑]]󰢆¹	[ɰ] 圆唇软腭前部半近音（狭缝很宽） ‘[h󰏉􆐐, ɦ󰏉􆐑]’"
+M1526	MAIN_121_780	MAIN_121_780	121	3	"[[/, 󰩏]]󰢆²	[ɰ] semi-provelar rounded dynamic (with very wide narrowing) ‘[􆐒]’"	"[[/, 󰩏]]󰢆²	[ɰ] 动态圆唇软腭前部半近音（狭缝很宽） ‘[􆐒]’"
+M1527	MAIN_121_857	MAIN_121_857	121	3	"[󰐚, 󰣼]󰢆³	velar ‘[h󰏉ɰ, ɦ󰏉ɰ]’ (≠)"	"[󰐚, 󰣼]󰢆³	软腭近音 ‘[h󰏉ɰ, ɦ󰏉ɰ]’ (≠)"
+M1528	MAIN_121_886	MAIN_121_886	121	3	"[/, ]󰢆󰡿	velar dynamic ‘[ɰ]’ (≠)"	"[/, ]󰢆󰡿	动态软腭近音 ‘[ɰ]’ (≠)"
+M1529	MAIN_121_916	MAIN_121_916	121	3	"[󰩓, 󰩔]󰢆󰢀	semi-velar ‘[h󰏉ɰ, ɦ󰏉ɰ]’ (≠)"	"[󰩓, 󰩔]󰢆󰢀	软腭半近音 ‘[h󰏉ɰ, ɦ󰏉ɰ]’ (≠)"
+M1530	MAIN_121_949	MAIN_121_949	121	3	"[/, 󰩒]󰢆󰢆	semi-velar dynamic ‘[ɰ]’ (≠)"	"[/, 󰩒]󰢆󰢆	动态软腭半近音 ‘[ɰ]’ (≠)"
+M1531	MAIN_121_984	MAIN_121_984	121	3	"[ƕ, 󰣽]󰢆󰢇	velar rounded ‘[h󰏉ʍ, ɦ󰏉w]’ (≠)"	"[ƕ, 󰣽]󰢆󰢇	圆唇软腭近音 ‘[h󰏉ʍ, ɦ󰏉w]’ (≠)"
+M1532	MAIN_121_1021	MAIN_121_1021	121	3	"[/, w]󰢆󰤅	velar rounded dynamic ‘[w]’ (=)"	"[/, w]󰢆󰤅	动态圆唇软腭近音 ‘[w]’ (=)"
+M1533	MAIN_121_1059	MAIN_121_1059	121	3	"[[󰩕, 󰩖]]󰢆󰤆	[w] semi-velar rounded (with very wide narrowing for both points) ‘[h󰏉􆐓, ɦ󰏉􆐔]’"	"[[󰩕, 󰩖]]󰢆󰤆	[w] 圆唇软腭半近音（两处狭缝都很宽） ‘[h󰏉􆐓, ɦ󰏉􆐔]’"
+M1534	MAIN_121_1149	MAIN_121_1149	121	3	"[/, ]󰢇󰣾	[w] semi-velar rounded dynamic (with very wide narrowing for both points) ‘[􆐕]’"	"[/, ]󰢇󰣾	[w] 动态圆唇软腭半近音（两处狭缝都很宽） ‘[􆐕]’"
+M1535	MAIN_121_1236	MAIN_121_1236	121	3	"[, 󰩛]󰢇¹	[[󰩈, 󰩉]] uvularized velar rounded ‘[h󰏉ʍ􆐖, ɦ󰏉w􆐗]’"	"[, 󰩛]󰢇¹	[[󰩈, 󰩉]] 圆唇小舌化软腭近音 ‘[h󰏉ʍ􆐖, ɦ󰏉w􆐗]’"
+M1536	MAIN_121_1293	MAIN_121_1293	121	3	"[/, ]󰢇²	[[󰩊]] uvularized velar rounded dynamic ‘[w􆐘]’"	"[/, ]󰢇²	[[󰩊]] 动态圆唇小舌化软腭近音 ‘[w􆐘]’"
+M1537	MAIN_121_1345	MAIN_121_1345	121	2	"[[󰩘, 󰩙]]󰢇³	uvularized semi-velar rounded dynamic ‘[h󰏉ʍ􆐙, ɦ󰏉w􆐚]’"	"[[󰩘, 󰩙]]󰢇³	动态圆唇小舌化软腭半近音 ‘[h󰏉ʍ􆐙, ɦ󰏉w􆐚]’"
+M1538	MAIN_121_1408	MAIN_121_1408	121	3	"[/, 󰩝]󰢇󰡿	[[󰩗]] uvularized semi-velar rounded dynamic ‘[w􆐛]’."	"[/, 󰩝]󰢇󰡿	[[󰩗]] 动态圆唇小舌化软腭半近音 ‘[w􆐛]’。"
+M1539	MAIN_121_1466	MAIN_121_1466	121	0	10.6.3. Back approximants (8).	10.6.3 后部近音（8 种）。
+M1540	MAIN_121_1495	MAIN_121_1495	121	2	"[󰩞, 󰩟]󰢇󰢀	preuvular ‘[􆐜, 􆐝]’"	"[󰩞, 󰩟]󰢇󰢀	前小舌近音 ‘[􆐜, 􆐝]’"
+M1541	MAIN_121_1525	MAIN_121_1525	121	2	"[𝼐, ᴚ]󰢇󰢆	uvular ‘[􆐞, ʁ̞]’"	"[𝼐, ᴚ]󰢇󰢆	小舌近音 ‘[􆐞, ʁ̞]’"
+M1542	MAIN_121_1550	MAIN_121_1550	121	2	"[, ]󰢇󰢇	uvular rounded ‘[􆐟ʷ, ʁ̞ʷ]’"	"[, ]󰢇󰢇	圆唇小舌近音 ‘[􆐟ʷ, ʁ̞ʷ]’"
+M1543	MAIN_121_1585	MAIN_121_1585	121	2	"[, ᴙ]󰢇󰤅	pharyngealized uvular ‘[􆐠ˤ, ʁ̞ˤ]’"	"[, ᴙ]󰢇󰤅	咽化小舌近音 ‘[􆐠ˤ, ʁ̞ˤ]’"
+M1544	MAIN_121_1627	MAIN_121_1627	121	2	"[, ]󰢇󰤆	pharyngealized uvular rounded ‘[􆐡ˤʷ, ʁ̞ˤʷ]’"	"[, ]󰢇󰤆	圆唇咽化小舌近音 ‘[􆐡ˤʷ, ʁ̞ˤʷ]’"
+M1545	MAIN_121_1679	MAIN_121_1679	121	2	"[, ʕ]󰤅󰣾	prepharyngeal (= between the upper pharynx and the root of the tongue) ‘[ħ̞, ʕ̞]’"	"[, ʕ]󰤅󰣾	前咽近音（舌根和咽上部之间） ‘[ħ̞, ʕ̞]’"
+M1546	MAIN_121_1767	MAIN_121_1767	121	2	"[󰐵, ʢ]󰤅¹	pharyngeal (= between the lower pharynx and root of tongue, ‘epiglottal’) ‘[ʜ̞, ʢ̞]’"	"[󰐵, ʢ]󰤅¹	咽近音（舌根和咽下部之间，即所谓“会厌音”） ‘[ʜ̞, ʢ̞]’"
+M1547	MAIN_121_1858	MAIN_121_1858	121	2	"[󰠑, 󰠒]󰤅²	pharyngeal rounded ‘[ʜ̞ʷ, ʢ̞ʷ]’."	"[󰠑, 󰠒]󰤅²	圆唇咽近音 ‘[ʜ̞ʷ, ʢ̞ʷ]’。"
+M1548	MAIN_121_2056	MAIN_121_2056	121	0	fig 10.6.3. Back approximant & semi-approximant orograms (8).	图 10.6.3　后部近音和半近音的口腔剖面图（8 种）。
+M1550	MAIN_121_1898	MAIN_122_358	121–122	1	10.6.4. Nasalized approximants [󰨡] (4). The difference between these and semi-nasals (in § 10.2.3) lies in the fact that these are normal contoids, with the addition of a lowered velum, whereas the others are nasals with an incomplete contact. In fact, in fig 10.6.1, we have indicated double arrows as well (as in fig 5.1), to show the exact combination of the two articulation manners – by insisting and slightly exaggerating. (The same happens to other contoids –as constrictives, taps, or laterals– with added nasalization.)	10.6.4 鼻化近音 [󰨡]（4 种）。它们跟半鼻音（§10.2.3）的区别在于，鼻化近音是在普通辅音音素的构音上加一个软腭下降的动作，半鼻音则是接触不完全的鼻音。其实在图 10.6.1 里，我们也画了双箭头（同图 5.1），有意把动作稍稍夸大，突出这两种构音方式究竟怎样结合起来。其他辅音音素，例如狭音、轻击音或边音，再加上鼻化，情形也一样。
+M1551	MAIN_122_390	MAIN_122_390	122	2	"[/, 󰚍]󰤅³	palatal dynamic (with a lowered velum) ‘[󰚍]’"	"[/, 󰚍]󰤅³	动态鼻化硬腭近音（软腭下降） ‘[󰚍]’"
+M1552	MAIN_122_440	MAIN_122_440	122	2	"[/, 󰚎]󰤅󰡿	semi-palatal dynamic (with a lowered velum) ‘[􆠀]’"	"[/, 󰚎]󰤅󰡿	动态鼻化硬腭半近音（软腭下降） ‘[􆠀]’"
+M1553	MAIN_122_496	MAIN_122_496	122	2	"[/, 󰩠]󰤅󰢀	velar rounded dynamic (with a lowered velum) ‘[󰩠]’"	"[/, 󰩠]󰤅󰢀	动态鼻化圆唇软腭近音（软腭下降） ‘[󰩠]’"
+M1554	MAIN_122_552	MAIN_122_552	122	2	"[/, 󰩡]󰤅󰢆	semi-velar rounded dynamic (with a lowered velum) ‘[󰩠̞]’."	"[/, 󰩡]󰤅󰢆	动态鼻化圆唇软腭半近音（软腭下降） ‘[󰩠̞]’。"
+M1555	MAIN_122_1383	MAIN_122_1383	122	0	fig 10.6.4. Nasalized approximant & semiapproximant orograms (4).	图 10.6.4　鼻化近音和半近音的口腔剖面图（4 种）。
+M1557	MAIN_122_615	MAIN_122_684	122	1	10.6.5.1. Lenited laryngeal approximants [󰨢] (10, including semi-approximants, which are laxer, using less expiratory air. Others are possible).	10.6.5.1 减弱的喉近音 [󰨢]（10 种，连半近音也算在内。半近音发得更松，呼出的气量也较少。还可以有别的）。
+M1558	MAIN_122_756	MAIN_122_756	122	2	"[h, ɦ]󰤅󰢇	laryngeal (= between the vocal folds, including the arytenoid cartilages) ‘[h̞, ɦ̞]’"	"[h, ɦ]󰤅󰢇	喉近音（两声襞之间，包括杓状软骨在内） ‘[h̞, ɦ̞]’"
+M1559	MAIN_122_848	MAIN_122_848	122	2	"[󰩢, 󰩣]󰤅󰤅	semi-laryngeal (= between the vocal folds, including the arytenoid cartil.) ‘[h̞, ɦ̞]’"	"[󰩢, 󰩣]󰤅󰤅	喉半近音（两声襞之间，包括杓状软骨在内） ‘[h̞, ɦ̞]’"
+M1560	MAIN_122_942	MAIN_122_942	122	2	"[, ]󰤅󰤆	laryngeal rounded (= with lip rounding) ‘[h̞ʷ, ɦ̞ʷ]’"	"[, ]󰤅󰤆	圆唇喉近音（双唇收圆） ‘[h̞ʷ, ɦ̞ʷ]’"
+M1561	MAIN_122_1002	MAIN_122_1002	122	2	"[󰩤, 󰩥]󰤆󰣾	semi-laryngeal rounded (= with lip rounding) ‘[h̞ʷ, ɦ̞ʷ]’"	"[󰩤, 󰩥]󰤆󰣾	圆唇喉半近音（双唇收圆） ‘[h̞ʷ, ɦ̞ʷ]’"
+M1562	MAIN_122_1067	MAIN_122_1067	122	2	"[󰩦, 󰩧]󰤆¹	palatalized laryngeal (= betw. the vocal folds, including the aryten. cartil.) ‘[h̞ʲ, ɦ̞ʲ]’"	"[󰩦, 󰩧]󰤆¹	硬腭化喉近音（两声襞之间，包括杓状软骨在内） ‘[h̞ʲ, ɦ̞ʲ]’"
+M1563	MAIN_122_1166	MAIN_122_1166	122	2	"[󰩨, 󰩩]󰤆²	palatalized semi-laryngeal (= betw. the vocal folds, including aryten. cartil.) ‘[h̞ʲ, ɦ̞ʲ]’"	"[󰩨, 󰩩]󰤆²	硬腭化喉半近音（两声襞之间，包括杓状软骨在内） ‘[h̞ʲ, ɦ̞ʲ]’"
+M1564	MAIN_122_1266	MAIN_122_1266	122	2	"[󰩪, 󰩫]󰤆³	velarized laryngeal (with velarization) ‘[􆠁ˠ]’"	"[󰩪, 󰩫]󰤆³	软腭化喉近音（伴随软腭化） ‘[􆠁ˠ]’"
+M1565	MAIN_122_1322	MAIN_122_1322	122	2	"[󰩬, 󰩭]󰤆󰡿	velarized semi-laryngeal (with velarization) ‘[􆠂ˠ]’"	"[󰩬, 󰩭]󰤆󰡿	软腭化喉半近音（伴随软腭化） ‘[􆠂ˠ]’"
+M1566	MAIN_122_1486	MAIN_122_1486	122	0	fig 10.6.5.1. Lenis voiced & voiceless approximant and semi-approximant laryngograms (4).	图 10.6.5.1　弱浊声和弱清声的近音与半近音的喉部示意图（4 种）。
+M1568	MAIN_122_1585	MAIN_122_1669	122	0	fig 10.6.5.2. Lenis voiced & voiceless approximant and semi-approximant laryngograms (with lip rounding, palatalization, velerization, and rounding & velarization – 8).	图 10.6.5.2　弱浊声和弱清声的近音与半近音的喉部示意图（分别带圆唇、硬腭化、软腭化以及圆唇兼软腭化，共 8 种）。
+M1570	MAIN_123_30	MAIN_123_30	123	2	"[󰩳, 󰩰]󰤆󰢀	velarized laryngeal rounded (with velarization & rounding) ‘[􆰀]’"	"[󰩳, 󰩰]󰤆󰢀	圆唇软腭化喉近音（兼有软腭化和圆唇） ‘[􆰀]’"
+M1571	MAIN_123_104	MAIN_123_104	123	2	"[󰩱, 󰩲]󰤆󰢆	velarized semi-laryngeal rounded (with velarization & rounding) ‘[􆰁]’."	"[󰩱, 󰩲]󰤆󰢆	圆唇软腭化喉半近音（兼有软腭化和圆唇） ‘[􆰁]’。"
+M1572	MAIN_123_184	MAIN_123_260	123	0	10.6.5.2. Laryngeal approximant with intermediate phonation and some coarticulations, as in § 10.6.3.1 (the difference lies in their laryngoid, shown on the right – 5).	10.6.5.2 采用中间发声类型的喉近音，也有像 §10.6.3.1 所说的几种协同构音。区别在于右边所示的喉部简记符号（5 种）。
+M1573	MAIN_123_350	MAIN_123_350	123	2	"[[]]	laryngeal (with intermediate phonation) ‘[􆰂]’"	"[[]]	喉近音（采用中间发声类型） ‘[􆰂]’"
+M1574	MAIN_123_402	MAIN_123_402	123	2	"[[]]	laryngeal rounded (with intermediate phonation) ‘[􆰃ʷ]’"	"[[]]	圆唇喉近音（采用中间发声类型） ‘[􆰃ʷ]’"
+M1575	MAIN_123_463	MAIN_123_463	123	2	"[[]]	palatalized laryngeal (with intermediate phonation) ‘[􆰄ʲ]’"	"[[]]	硬腭化喉近音（采用中间发声类型） ‘[􆰄ʲ]’"
+M1576	MAIN_123_528	MAIN_123_528	123	2	"[[󰋑]]	velarized laryngeal (with intermediate phonation) ‘[􆰅ˠ]’"	"[[󰋑]]	软腭化喉近音（采用中间发声类型） ‘[􆰅ˠ]’"
+M1577	MAIN_123_591	MAIN_123_591	123	2	"[[󰋒]]	velarized laryngeal rounded (with intermediate phonation) ‘[􆰆]’."	"[[󰋒]]	圆唇软腭化喉近音（采用中间发声类型） ‘[􆰆]’。"
+M1579	MAIN_123_662	MAIN_123_1226	123	1	10.6.6. Lateralized apico-laminal approximants, with other coarticulations [󰢌] (some with lip-rounding, as well – 9). Let us make it clear that lateralized does not coincide with lateral (nor with semi-lateral). As the first four linguograms in fig 10.9.9 (that we reproduce here, as fig 10.6.6.1) show, the mechanism is partially different: for (bi)lateral (and semi(bi)lateral) articulations, the lower parts of the sides of the tongue are completely moved away from the side teeth. The difference between them is that (full) laterals have a contact with the upper part of the mouth roof, while semi-laterals do not have it.	10.6.6 边化的舌尖舌叶近音，还带其他协同构音 [󰢌]（有些也圆唇，共 9 种）。我们得说清楚，边化跟边音有别，跟半边音也有别。图 10.9.9 的前四幅舌面接触图在这里重列为图 10.6.6.1，可以看出构音动作有一部分不同。发（双）边音和半（双）边音，舌头两侧的下部都完全离开了两旁的牙齿。两者的区别在于，发完全的边音，舌头会跟口腔顶部的高处接触，发半边音却不接触。
+M1580	MAIN_123_1267	MAIN_123_1586	123	0	Lateralized phones, on the other hand, lack such a consistent space on both sides of the tongue. They have just a smaller space, which normal approximants lack. In addition, to be of greater help, the orograms of (semi)lateral have an arrow (bigger for full laterals), while added lateralization is shown by a simple head of an arrow (which, of course, is not present on normal approximants).	发边化音时，舌头两边没有那么大的空隙，只有一道较小的缝。发普通近音连这道缝也没有。为方便辨认，（半）边音的口腔剖面图上画有箭头，完全的边音箭头大些。附加的边化只画个箭头尖，普通近音当然连这个也没有。
+M1581	MAIN_123_1970	MAIN_123_2065	123	0	fig 10.6.6.1. Linguograms of lateral, semi-lateral, and lateralized articulations in comparison with normal approximant ones.	图 10.6.6.1　边音、半边音、边化音和普通近音的舌面接触图对比。
+M1583	MAIN_123_1840	MAIN_123_1840	123	0	fig 10.6.6.2. Lamino-lateralized approximant orograms (9).	图 10.6.6.2　舌叶边化近音的口腔剖面图（9 种）。
+M1585	MAIN_123_1656	MAIN_123_1656	123	2	"[[/, ]]󰤆󰢆	labiodentalized postalveolar slightly rounded (with lateral contraction) ‘[ʋ󰤀􆰇󰑌ʷ]’"	"[[/, ]]󰤆󰢆	边化略圆唇唇齿化龈后近音（舌侧收缩） ‘[ʋ󰤀􆰇󰑌ʷ]’"
+M1586	MAIN_123_1749	MAIN_123_1749	123	2	"[[/, ]]󰤆󰢇	dental, or lamino-dental (= with a lowered tip and with lateral contraction) ‘[􆰈󰑌]’"	"[[/, ]]󰤆󰢇	边化齿近音或边化舌叶齿近音（舌尖放低，舌侧收缩） ‘[􆰈󰑌]’"
+M1587	MAIN_124_30	MAIN_124_30	124	2	"[[/, ]]󰤆󰤅	alveolar (with lateral contraction) ‘[ɹ̺󰑌]’"	"[[/, ]]󰤆󰤅	边化齿龈近音（舌侧收缩） ‘[ɹ̺󰑌]’"
+M1588	MAIN_124_83	MAIN_124_83	124	2	"[[/, 󰠛]]󰤆󰤆	velarized alveolar (with lateral contraction) ‘[ɹ̺󰑌ˠ]’"	"[[/, 󰠛]]󰤆󰤆	边化软腭化齿龈近音（舌侧收缩） ‘[ɹ̺󰑌ˠ]’"
+M1589	MAIN_124_147	MAIN_124_147	124	3	"[[/, 󰢰]]¹󰣾󰣾	[󰠛] uvularized alveolar (with lateral contraction) ‘[ɹ̺󰑌􇀀]’"	"[[/, 󰢰]]¹󰣾󰣾	[󰠛] 边化小舌化齿龈近音（舌侧收缩） ‘[ɹ̺󰑌􇀀]’"
+M1590	MAIN_124_217	MAIN_124_217	124	2	"[[/, 󰠜]]¹󰣾¹	postalveolar: (apico-)… (with lateral contraction) ‘[􇀁󰑌]’"	"[[/, 󰠜]]¹󰣾¹	边化舌尖龈后近音（舌侧收缩） ‘[􇀁󰑌]’"
+M1591	MAIN_124_286	MAIN_124_286	124	2	"[/, 󰉢]¹󰣾²	postalveolar slightly rounded: (apico-)… (with lateral contraction) ‘[􇀂󰑌ʷ]’"	"[/, 󰉢]¹󰣾²	边化略圆唇舌尖龈后近音（舌侧收缩） ‘[􇀂󰑌ʷ]’"
+M1592	MAIN_124_371	MAIN_124_371	124	2	"[[/, 󰠝]]¹󰣾³	velarized postalveolar: (apico-)… (with lateral contraction) ‘[􇀃󰑌ˠ]’"	"[[/, 󰠝]]¹󰣾³	边化软腭化舌尖龈后近音（舌侧收缩） ‘[􇀃󰑌ˠ]’"
+M1593	MAIN_124_451	MAIN_124_451	124	2	"[[/, 󰏷]]¹󰣾󰡿	velarized postalveolar slightly rounded: (apico-)… (with lateral contract.) ‘[􇀄󰑌ˠʷ]’."	"[[/, 󰏷]]¹󰣾󰡿	边化略圆唇软腭化舌尖龈后近音（舌侧收缩） ‘[􇀄󰑌ˠʷ]’。"
+M1594	MAIN_124_548	MAIN_124_623	124	1	10.6.7. Lateralized approximants and semi-approximants (with postaveolar and labial coarticulations; the last one without the latter) [󰢌*, 󰨣] (5).	10.6.7 边化近音和半近音，兼有龈后和唇部的协同构音，最后一个没有唇部动作 [󰢌*, 󰨣]（5 种）。
+M1595	MAIN_124_691	MAIN_124_691	124	2	"[/, ɹ]¹󰣾󰢀	postalveolarized prevelar slightly rounded (with lateral contraction) ‘[􇀅󰤀􇀆󰑌ʷ]’"	"[/, ɹ]¹󰣾󰢀	边化略圆唇龈后化前软腭近音（舌侧收缩） ‘[􇀅󰤀􇀆󰑌ʷ]’"
+M1596	MAIN_124_781	MAIN_124_874	124	3	"[[/, ]]¹󰣾󰢆	[ɹ] postalveolarized semi-prevelar slightly rounded (with lateral contraction – but with very wide narrowing) ‘[􇀇󰤀􇀈󰑌ʷ]’"	"[[/, ]]¹󰣾󰢆	[ɹ] 边化略圆唇龈后化前软腭半近音（舌侧收缩，狭缝却很宽） ‘[􇀇󰤀􇀈󰑌ʷ]’"
+M1597	MAIN_124_912	MAIN_124_998	124	3	"[[/, 󰩴]]¹󰣾󰢇	[󰏸] uvulo-postalveolarized velar slightly rounded (with lateral contraction) ‘[ɰ󰤀􇀉󰑌􇀊ʷ]’"	"[[/, 󰩴]]¹󰣾󰢇	[󰏸] 边化略圆唇小舌化兼龈后化软腭近音（舌侧收缩） ‘[ɰ󰤀􇀉󰑌􇀊ʷ]’"
+M1598	MAIN_124_1010	MAIN_124_1103	124	4	"[[/, 󰩵]]¹󰣾󰤅	[󰠠] [󰏸] uvulo-postalveolarized semi-velar slightly rounded (with lateral contraction – but with very wide narrowing) ‘[􇀋󰤀􇀌󰑌􇀍ʷ]’."	"[[/, 󰩵]]¹󰣾󰤅	[󰠠] [󰏸] 边化略圆唇小舌化兼龈后化软腭半近音（舌侧收缩，狭缝却很宽） ‘[􇀋󰤀􇀌󰑌􇀍ʷ]’。"
+M1599	MAIN_124_1149	MAIN_124_1149	124	2	"[/, 󰩶]¹󰣾󰤆	semi-provelar (with no labialization) ‘[ɰ󰑌]’"	"[/, 󰩶]¹󰣾󰤆	边化软腭前部半近音（不带唇化） ‘[ɰ󰑌]’"
+M1600	MAIN_124_1211	MAIN_124_1303	124	0	fig 10.6.6.3. Dorso-lateralized approximant and semi-approximant orograms (with slight postalveolarization – 5).	图 10.6.6.3　舌背边化近音和半近音的口腔剖面图（略带龈后化，5 种）。
+M1603	MAIN_125_30	MAIN_125_30	125	2	Trills, taps & flaps /󰢍/ [󰢍, , 󰢏, , 󰩷] (41)	颤音、轻击音和闪音 /󰢍/ [󰢍, , 󰢏, , 󰩷]（41 种）
+M1604	MAIN_125_73	MAIN_125_315	125	0	10.7. These include three synopses for trills, taps, flaps; and two more, for constrictive trills and taps; finally, we find lateralized taps and flaps. The synopses of tapped laterals are with those of laterals. Our orograms clearly show that taps and flaps are two very different contoid categories.	10.7 这里有颤音、轻击音、闪音三组图，另有狭颤音和狭轻击音两组，最后还有边化轻击音和边化闪音。带轻击的边音跟其他边音列在一起。从我们的口腔剖面图上可以清楚地看出，轻击音和闪音是两类很不相同的辅音音素。
+M1605	MAIN_125_360	MAIN_125_360	125	1	10.7.1. Trills [󰢍] (11).	10.7.1 颤音 [󰢍]（11 种）。
+M1606	MAIN_125_381	MAIN_125_381	125	3	"[(), ʙ]󰣾¹	bilabial ‘[ʙ̥, ʙ]’ (≠, =)"	"[(), ʙ]󰣾¹	双唇颤音 ‘[ʙ̥, ʙ]’ (≠, =)"
+M1607	MAIN_125_416	MAIN_125_416	125	2	"([(󰠰), r])󰣾²	dental (with raised tip) ‘[􇐀, r̪]’"	"([(󰠰), r])󰣾²	齿颤音（舌尖抬高） ‘[􇐀, r̪]’"
+M1608	MAIN_125_463	MAIN_125_463	125	2	"[(󰠰), r]󰣾³	alveolar (apical) ‘[􇐁, r̺]’"	"[(󰠰), r]󰣾³	齿龈颤音（用舌尖） ‘[􇐁, r̺]’"
+M1609	MAIN_125_502	MAIN_125_502	125	2	"[/, 󰠤]󰣾󰡿	alveolar rounded ‘[r̺ʷ]’"	"[/, 󰠤]󰣾󰡿	圆唇齿龈颤音 ‘[r̺ʷ]’"
+M1610	MAIN_125_534	MAIN_125_534	125	2	"[/, 󰏹]󰣾󰢀	velarized alveolar ‘[r̺ˠ]’"	"[/, 󰏹]󰣾󰢀	软腭化齿龈颤音 ‘[r̺ˠ]’"
+M1611	MAIN_125_568	MAIN_125_568	125	3	"[[/, 󰢱]]󰣾󰢆	[󰏹] uvularized alveolar ‘[r̺􇐂]’"	"[[/, 󰢱]]󰣾󰢆	[󰏹] 小舌化齿龈颤音 ‘[r̺􇐂]’"
+M1612	MAIN_125_609	MAIN_125_609	125	3	"[(), ɽ]󰣾󰢇	postalveolar: (apico-)… (not laminal) ‘[􇐃, 􇐄]’ (≠)"	"[(), ɽ]󰣾󰢇	舌尖龈后颤音（不用舌叶） ‘[􇐃, 􇐄]’ (≠)"
+M1613	MAIN_125_672	MAIN_125_672	125	3	"[/, ]󰣾󰤅	apico-palatal ‘[ɽ󰤀ɽ]’ (≠)"	"[/, ]󰣾󰤅	舌尖硬腭颤音 ‘[ɽ󰤀ɽ]’ (≠)"
+M1614	MAIN_125_705	MAIN_125_705	125	2	"[(), ]󰣾󰤆	prepalatal: (lamino-)… ‘[􇐅ʲ, r̻ʲ]’"	"[(), ]󰣾󰤆	舌叶前腭颤音 ‘[􇐅ʲ, r̻ʲ]’"
+M1615	MAIN_125_751	MAIN_125_751	125	3	"[(), 󰉦]¹󰣾	uvular ‘[󰉦̥, 󰉦]’ (≠, =)"	"[(), 󰉦]¹󰣾	小舌颤音 ‘[󰉦̥, 󰉦]’ (≠, =)"
+M1616	MAIN_125_784	MAIN_125_784	125	2	"[(󰩹), 󰠥]¹¹	uvular rounded ‘[󰉦̥ʷ, 󰉦ʷ]’."	"[(󰩹), 󰠥]¹¹	圆唇小舌颤音 ‘[󰉦̥ʷ, 󰉦ʷ]’。"
+M1617	MAIN_125_1308	MAIN_125_1308	125	0	fig 10.7.1. Trill orograms (11).	图 10.7.1　颤音的口腔剖面图（11 种）。
+M1619	MAIN_125_821	MAIN_125_821	125	1	10.7.2. Taps [] (11).	10.7.2 轻击音 []（11 种）。
+M1620	MAIN_125_840	MAIN_125_840	125	2	"[/, 󰠫]¹²	bilabial ‘[ʙ̆/w̆]’"	"[/, 󰠫]¹²	双唇轻击音 ‘[ʙ̆/w̆]’"
+M1621	MAIN_125_866	MAIN_125_866	125	3	"[/, ⱱ]¹³	labiodental ‘[ⱱ]’ (=)"	"[/, ⱱ]¹³	唇齿轻击音 ‘[ⱱ]’ (=)"
+M1622	MAIN_125_895	MAIN_125_895	125	2	"([(), 󰉕])¹󰡿	dental (with raised tip) ‘[􇐆, 󰉕̪]’"	"([(), 󰉕])¹󰡿	齿轻击音（舌尖抬高） ‘[􇐆, 󰉕̪]’"
+M1623	MAIN_125_940	MAIN_125_940	125	2	"[(), 󰉕]¹󰢀	alveolar (with raised tip) ‘[􇐇, 󰉕̺]’"	"[(), 󰉕]¹󰢀	齿龈轻击音（舌尖抬高） ‘[􇐇, 󰉕̺]’"
+M1624	MAIN_125_986	MAIN_125_986	125	2	"[/, 󰠨]¹󰢆	alveolar rounded ‘[󰉕̺ʷ]’"	"[/, 󰠨]¹󰢆	圆唇齿龈轻击音 ‘[󰉕̺ʷ]’"
+M1625	MAIN_125_1018	MAIN_125_1018	125	2	"[(󰩺), ᵳ]¹󰢇	velarized alveolar ‘[􇐈ˠ, 󰉕̺ˠ]’"	"[(󰩺), ᵳ]¹󰢇	软腭化齿龈轻击音 ‘[􇐈ˠ, 󰉕̺ˠ]’"
+M1626	MAIN_125_1060	MAIN_125_1060	125	3	"[(󰩺), ᵳ]¹󰤅	[[󰩻, 󰢲]] uvularized alveolar ‘[􇐉􇐊, 󰉕̺􇐋]’"	"[(󰩺), ᵳ]¹󰤅	[[󰩻, 󰢲]] 小舌化齿龈轻击音 ‘[􇐉􇐊, 󰉕̺􇐋]’"
+M1627	MAIN_125_1113	MAIN_125_1113	125	2	"[(), ]¹󰤆	postalveolar: (apico-)… (not laminal) ‘[􇐌, ɽ]’"	"[(), ]¹󰤆	舌尖龈后轻击音（不用舌叶） ‘[􇐌, ɽ]’"
+M1628	MAIN_125_1170	MAIN_125_1170	125	2	"[/, ]²󰣾	apico-palatal (palatal and apical, not laminal) ‘[􇐍]’"	"[/, ]²󰣾	舌尖硬腭轻击音（舌尖对着硬腭，不用舌叶） ‘[􇐍]’"
+M1629	MAIN_125_1233	MAIN_125_1233	125	2	"[(), 󰠪]²¹	prepalatal: (lamino-)… ‘[􇐎ʲ, 󰉕̻ʲ]’"	"[(), 󰠪]²¹	舌叶前腭轻击音 ‘[􇐎ʲ, 󰉕̻ʲ]’"
+M1630	MAIN_125_1279	MAIN_125_1279	125	2	"[(), ]²²	uvular ‘[􇐏, 󰉦̆]’."	"[(), ]²²	小舌轻击音 ‘[􇐏, 󰉦̆]’。"
+M1631	MAIN_126_864	MAIN_126_864	126	0	fig 10.7.2. Tap orograms (11).	图 10.7.2　轻击音的口腔剖面图（11 种）。
+M1633	MAIN_126_30	MAIN_126_30	126	1	10.7.3. Flaps [󰢏] (6).	10.7.3 闪音 [󰢏]（6 种）。
+M1634	MAIN_126_48	MAIN_126_48	126	2	"[/, ]²³	labiodental (= between the lower lip and the upper teeth) ‘[􇠀/v̆/ⱱ]’"	"[/, ]²³	唇齿闪音（下唇和上齿之间） ‘[􇠀/v̆/ⱱ]’"
+M1635	MAIN_126_125	MAIN_126_125	126	2	"[(), ]²󰡿	alveolar ‘[􇠁, 􇠂]’"	"[(), ]²󰡿	齿龈闪音 ‘[􇠁, 􇠂]’"
+M1636	MAIN_126_154	MAIN_126_154	126	2	"[(󰪀), ]²󰢀	velarized alveolar ‘[􇠃ˠ, 􇠄ˠ]’"	"[(󰪀), ]²󰢀	软腭化齿龈闪音 ‘[􇠃ˠ, 􇠄ˠ]’"
+M1637	MAIN_126_195	MAIN_126_195	126	3	"[(󰪀), ]²󰢆	[[󰪁, 󰢾]] uvularized alveolar ‘[􇠅􇠆, 􇠇􇠈]’"	"[(󰪀), ]²󰢆	[[󰪁, 󰢾]] 小舌化齿龈闪音 ‘[􇠅􇠆, 􇠇􇠈]’"
+M1638	MAIN_126_247	MAIN_126_247	126	2	"[/, ʅ]²󰢇	postalveolar: (apico-)… ‘[􇠉]’"	"[/, ʅ]²󰢇	舌尖龈后闪音 ‘[􇠉]’"
+M1639	MAIN_126_285	MAIN_126_285	126	2	"[(), ]²󰤅	apico-palatal (not laminal) ‘[􇠊, 􇠋]’."	"[(), ]²󰤅	舌尖硬腭闪音（不用舌叶） ‘[􇠊, 􇠋]’。"
+M1640	MAIN_126_974	MAIN_126_974	126	0	fig 10.7.3. Flap orograms (6).	图 10.7.3　闪音的口腔剖面图（6 种）。
+M1642	MAIN_126_337	MAIN_126_337	126	1	10.7.4. Constrictive trills [] (7).	10.7.4 狭颤音 []（7 种）。
+M1643	MAIN_126_370	MAIN_126_370	126	2	"[, ]²󰤆	alveolar (with raised tip and narrowing which produces friction noise) ‘[􇠌, 􇠍]’"	"[, ]²󰤆	齿龈狭颤音（舌尖抬高，形成狭缝，产生摩擦声） ‘[􇠌, 􇠍]’"
+M1644	MAIN_126_463	MAIN_126_463	126	3	"[[󰣷, 󰣸]]³󰣾	[x, ɣ] prevelar (with friction noise) ‘[􇠎, 􇠏]’"	"[[󰣷, 󰣸]]³󰣾	[x, ɣ] 前软腭狭颤音（有摩擦声） ‘[􇠎, 􇠏]’"
+M1645	MAIN_126_525	MAIN_126_525	126	3	"[[󰣵, 󰣶]]³󰣾	[x, ɣ] velar (with friction noise) ‘[􇠐, 􇠑]’"	"[[󰣵, 󰣶]]³󰣾	[x, ɣ] 软腭狭颤音（有摩擦声） ‘[􇠐, 􇠑]’"
+M1646	MAIN_126_582	MAIN_126_582	126	3	"[[, ]]³¹	[χ, ʁ] uvular (with friction noise) ‘[􇠒, 􇠓]’"	"[[, ]]³¹	[χ, ʁ] 小舌狭颤音（有摩擦声） ‘[􇠒, 􇠓]’"
+M1647	MAIN_126_639	MAIN_126_639	126	2	"[[, ]]³²	uvular rounded (with friction noise) ‘[􇠔ʷ, 􇠕ʷ]’"	"[[, ]]³²	圆唇小舌狭颤音（有摩擦声） ‘[􇠔ʷ, 􇠕ʷ]’"
+M1648	MAIN_126_699	MAIN_126_699	126	2	"[[󰝂, 󰝃]]³³	pharyngealized uvular (with friction noise) ‘[􇠖ˤ, 􇠗ˤ]’"	"[[󰝂, 󰝃]]³³	咽化小舌狭颤音（有摩擦声） ‘[􇠖ˤ, 􇠗ˤ]’"
+M1649	MAIN_126_767	MAIN_126_767	126	2	"[[, ]]³󰡿	pharyngeal (between the lower phar. & root of t.; with friction noise) ‘[ʜ󰏉􇠘, ʢ󰏉􇠙]’."	"[[, ]]³󰡿	咽狭颤音（舌根与咽下部之间，带摩擦声） ‘[ʜ󰏉􇠘, ʢ󰏉􇠙]’。"
+M1650	MAIN_126_1054	MAIN_126_1054	126	0	fig 10.7.4. Constrictive trill orograms (7).	图 10.7.4　狭颤音的口腔剖面图（7 种）。
+M1652	MAIN_127_30	MAIN_127_30	127	1	10.7.5. Constrictive taps [*] (3).	10.7.5 狭轻击音 [*]（3 种）。
+M1653	MAIN_127_61	MAIN_127_61	127	2	"[, ]³󰢀	alveolar (with raised tip and narrowing which produces friction noise) ‘[􇰀, 􇰁]’"	"[, ]³󰢀	齿龈狭轻击音（舌尖抬高，形成狭缝，产生摩擦声） ‘[􇰀, 􇰁]’"
+M1654	MAIN_127_152	MAIN_127_152	127	2	"[, ]³󰢆	velar (with friction noise) ‘[􇰂, 􇰃]’"	"[, ]³󰢆	软腭狭轻击音（有摩擦声） ‘[􇰂, 􇰃]’"
+M1655	MAIN_127_204	MAIN_127_204	127	2	"[/, ]³󰢇	uvular (with friction noise) ‘[􇰄]’."	"[/, ]³󰢇	小舌狭轻击音（有摩擦声） ‘[􇰄]’。"
+M1656	MAIN_127_544	MAIN_127_544	127	0	fig 10.7.5. Constrictive tap orograms (3).	图 10.7.5　狭轻击音的口腔剖面图（3 种）。
+M1658	MAIN_127_249	MAIN_127_249	127	1	10.7.6. Lateralized taps & flaps [󰩷] (3).	10.7.6 边化轻击音和边化闪音 [󰩷]（3 种）。
+M1659	MAIN_127_286	MAIN_127_286	127	2	"[(), ]³󰤅	alveolar tap (with raised tip) ‘[􇰅󰑌, 󰉕̺󰑌]’"	"[(), ]³󰤅	齿龈边化轻击音（舌尖抬高） ‘[􇰅󰑌, 󰉕̺󰑌]’"
+M1660	MAIN_127_338	MAIN_127_338	127	2	"[(), 󰅺]³󰤆	alveolar flap (with raised tip) ‘[􇰆󰑌, 􇰇󰑌]’"	"[(), 󰅺]³󰤆	齿龈边化闪音（舌尖抬高） ‘[􇰆󰑌, 􇰇󰑌]’"
+M1661	MAIN_127_395	MAIN_127_395	127	2	"[(󰪈), ]󰡿󰣾	velarized alveolar flap (with raised tip) ‘[􇰈󰑌ˠ, 􇰉󰑌ˠ]’."	"[(󰪈), ]󰡿󰣾	软腭化齿龈边化闪音（舌尖抬高） ‘[􇰈󰑌ˠ, 􇰉󰑌ˠ]’。"
+M1662	MAIN_127_466	MAIN_127_466	127	0	fig 10.7.6. Lateralized orograms: tap and flap.	图 10.7.6　边化音的口腔剖面图，含轻击音和闪音。
+M1665	MAIN_128_30	MAIN_128_30	128	2	Laterals /󰢒/ [󰢒, 󰢔, 󰢓, 󰢑, 󰢕] (67)	边音 /󰢒/ [󰢒, 󰢔, 󰢓, 󰢑, 󰢕]（67 种）
+M1666	MAIN_128_62	MAIN_128_311	128	2	10.8. These include five synopses for (bi)laterals, unilaterals, constrictive laterals, lateral taps; semi-laterals; finally, the symbol for a diaphone is added, [󰉗] (which can be called either ‘lateralized tap’ or ‘tapped lateral’, for oscillations between [󰉕, , 󰉙, 󰄟]).	10.8 这里有五组图，分别是（双）边音、单侧边音、狭边音、带轻击的边音和半边音。末尾再加一个统括几种读法的音素符号 [󰉗]。读音在 [󰉕, , 󰉙, 󰄟] 之间游移时，可以把这个音叫作“边化轻击音”，也可以叫作“带轻击的边音”。
+M1667	MAIN_128_331	MAIN_128_331	128	1	10.8.1. Laterals [󰢒] (30).	10.8.1 边音 [󰢒]（30 种）。
+M1668	MAIN_128_354	MAIN_128_354	128	2	"[/, 󰡂]󰣾¹	labial-apical (= between the upper lip and the tip of the tongue) ‘[󰄟̼]’"	"[/, 󰡂]󰣾¹	唇舌尖边音（舌尖和上唇之间） ‘[󰄟̼]’"
+M1669	MAIN_128_434	MAIN_128_434	128	3	"[[/, ]]󰣾²	[󰄟] dental, or predental (with raised tip) ‘[󰄟̪]’"	"[[/, ]]󰣾²	[󰄟] 齿边音或前齿边音（舌尖抬高） ‘[󰄟̪]’"
+M1670	MAIN_128_491	MAIN_128_491	128	3	"[[/, 󰢞]]󰣾³	[] dental rounded ‘[󰄟̪ʷ]’"	"[[/, 󰢞]]󰣾³	[] 圆唇齿边音 ‘[󰄟̪ʷ]’"
+M1671	MAIN_128_527	MAIN_128_527	128	4	"[[/, ]]󰣾󰡿	[󰇡] velarized dental ‘[󰄟̪ˠ] or [󰇡̪]’"	"[[/, ]]󰣾󰡿	[󰇡] 软腭化齿边音 ‘[󰄟̪ˠ] 或 [󰇡̪]’"
+M1672	MAIN_128_572	MAIN_128_572	128	5	"[[/, 󰪊]]󰣾󰢀	(or [󰪋]) [󰇡] uvularized dental ‘[󰄟̪􈀀] or [􈀁]’"	"[[/, 󰪊]]󰣾󰢀	（或 [󰪋]） [󰇡] 小舌化齿边音 ‘[󰄟̪􈀀] 或 [􈀁]’"
+M1673	MAIN_128_629	MAIN_128_629	128	3	"[[/, 󰠽]]󰣾󰢆	[󰄟] denti-alveolar (= intermediate between the teeth and the alveoli) ‘[􈀂]’"	"[[/, 󰠽]]󰣾󰢆	[󰄟] 齿龈交界边音（介于齿和齿龈之间） ‘[􈀂]’"
+M1674	MAIN_128_715	MAIN_128_715	128	2	"[(), 󰄟]󰣾󰢇	alveolar (= between the alveoli and the tip of the tongue) ‘[􈀃, 󰄟̺]’"	"[(), 󰄟]󰣾󰢇	齿龈边音（舌尖和齿龈之间） ‘[􈀃, 󰄟̺]’"
+M1675	MAIN_128_795	MAIN_128_795	128	2	"[/, ]󰣾󰤅	alveolar rounded ‘[󰄟̺ʷ]’"	"[/, ]󰣾󰤅	圆唇齿龈边音 ‘[󰄟̺ʷ]’"
+M1676	MAIN_128_827	MAIN_128_827	128	5	"[(󰪌), 󰇡]󰣾󰤆	velarized alveolar ‘[􈀄ˠ], [󰄟̺ˠ] or [󰇡̺], [􈀅]’"	"[(󰪌), 󰇡]󰣾󰤆	软腭化齿龈边音 ‘[􈀄ˠ]、[󰄟̺ˠ] 或 [󰇡̺]、[􈀅]’"
+M1677	MAIN_128_884	MAIN_128_884	128	3	"[/, 󰡃]¹󰣾	velarized alveolar rounded ‘[󰄟̺ˠʷ] or [󰇡̺ʷ]’"	"[/, 󰡃]¹󰣾	圆唇软腭化齿龈边音 ‘[󰄟̺ˠʷ] 或 [󰇡̺ʷ]’"
+M1678	MAIN_128_934	MAIN_128_934	128	4	"[(), ł]¹¹	semi-velarized alveolar (with reduced velar narrowing than [󰇡]) ‘[􈀆ˠ, 􈀇ˠ] or [􈀈, 􈀉]’"	"[(), ł]¹¹	半软腭化齿龈边音（软腭处的狭缝比 [󰇡] 宽） ‘[􈀆ˠ, 􈀇ˠ] 或 [􈀈, 􈀉]’"
+M1679	MAIN_128_1036	MAIN_128_1036	128	3	"[/, 󰪎]¹²	semi-velarized alveolar rounded ‘[󰄟̺ˠ̞ʷ] or [󰇡̺ʷ̞]’"	"[/, 󰪎]¹²	圆唇半软腭化齿龈边音 ‘[󰄟̺ˠ̞ʷ] 或 [󰇡̺ʷ̞]’"
+M1680	MAIN_128_1093	MAIN_128_1093	128	0	fig 10.8.1. (Bi)lateral orograms (30).	图 10.8.1　（双）边音的口腔剖面图（30 种）。
+M1682	MAIN_129_30	MAIN_129_30	129	5	"[[/, 󰢳]]¹³	(or [ꬸ]) [󰇡] uvularized alveolar ‘[󰄟̺􈐀] or [􈐁]’"	"[[/, 󰢳]]¹³	（或 [ꬸ]） [󰇡] 小舌化齿龈边音 ‘[󰄟̺􈐀] 或 [􈐁]’"
+M1683	MAIN_129_87	MAIN_129_87	129	5	"[[/, 󰪏]]¹󰡿	(or [ꬸ]) [󰡃] uvularized alveolar rounded ‘[󰄟̺􈐂ʷ] or [􈐃ʷ]’"	"[[/, 󰪏]]¹󰡿	（或 [ꬸ]） [󰡃] 圆唇小舌化齿龈边音 ‘[󰄟̺􈐂ʷ] 或 [􈐃ʷ]’"
+M1684	MAIN_129_155	MAIN_129_155	129	3	"[(), ɭ]¹󰢀	postalveolar: (apico-)… (not laminal) ‘[􈐄, ɭ]’ (≠, =)"	"[(), ɭ]¹󰢀	舌尖龈后边音（不用舌叶） ‘[􈐄, ɭ]’ (≠, =)"
+M1685	MAIN_129_218	MAIN_129_218	129	2	"[/, 󰡄]¹󰢆	postalveolar rounded: (apico-)… ‘[ɭʷ]’"	"[/, 󰡄]¹󰢆	圆唇舌尖龈后边音 ‘[ɭʷ]’"
+M1686	MAIN_129_264	MAIN_129_264	129	2	"[/, 󰠿]¹󰢇	velarized postalveolar ‘[ɭˠ]’"	"[/, 󰠿]¹󰢇	软腭化龈后边音 ‘[ɭˠ]’"
+M1687	MAIN_129_301	MAIN_129_301	129	2	"[(), ]¹󰤅	apico-palatal (= between the palate and the tip) ‘[􈐅, 􈐆]’"	"[(), ]¹󰤅	舌尖硬腭边音（舌尖和硬腭之间） ‘[􈐅, 􈐆]’"
+M1688	MAIN_129_371	MAIN_129_371	129	2	"[/, 󰡅]¹󰤆	apico-palatal rounded ‘[􈐇ʷ]’"	"[/, 󰡅]¹󰤆	圆唇舌尖硬腭边音 ‘[􈐇ʷ]’"
+M1689	MAIN_129_408	MAIN_129_408	129	3	"[[󰡁]]²󰣾	[󰏫] postalveo-palatal: (lamino-)… ‘[􈐈ʲ]’"	"[[󰡁]]²󰣾	[󰏫] 舌叶龈后硬腭边音 ‘[􈐈ʲ]’"
+M1690	MAIN_129_457	MAIN_129_457	129	2	"[(), 󰏫]²¹	pre-palatal: (lamino-)… ‘[􈐉ʲ, 󰄟̻ʲ]’"	"[(), 󰏫]²¹	舌叶前腭边音 ‘[􈐉ʲ, 󰄟̻ʲ]’"
+M1691	MAIN_129_504	MAIN_129_504	129	3	"[/, 󰪑]²²	pro-palatal (= between prepalatal and palatal) ‘[ʎ̟]’ (≠)"	"[/, 󰪑]²²	硬腭前部边音（介于前腭与硬腭之间） ‘[ʎ̟]’ (≠)"
+M1692	MAIN_129_568	MAIN_129_568	129	3	"[(), ʎ]²³	palatal ‘[ʎ̥, ʎ]’ (≠, =)"	"[(), ʎ]²³	硬腭边音 ‘[ʎ̥, ʎ]’ (≠, =)"
+M1693	MAIN_129_601	MAIN_129_601	129	2	"[/, 󰪓]²󰡿	postpalatal ‘[􈐊]’"	"[/, 󰪓]²󰡿	后腭边音 ‘[􈐊]’"
+M1694	MAIN_129_627	MAIN_129_627	129	2	"[/, 󰣘]²󰢀	prevelar ‘[ʟ̟]’"	"[/, 󰣘]²󰢀	前软腭边音 ‘[ʟ̟]’"
+M1695	MAIN_129_650	MAIN_129_650	129	3	"[/, 󰏩]²󰢆	velar (= betw. the velum and the back of tongue; not ‘velarized [alveol.]’) ‘[ʟ]’ (≠)"	"[/, 󰏩]²󰢆	软腭边音（舌背与软腭之间，须与“软腭化齿龈音”分清） ‘[ʟ]’ (≠)"
+M1696	MAIN_129_743	MAIN_129_743	129	2	"[/, ]²󰢇	velar rounded ‘[ʟʷ]’"	"[/, ]²󰢇	圆唇软腭边音 ‘[ʟʷ]’"
+M1697	MAIN_129_771	MAIN_129_771	129	2	"[/, 󰣲]²󰤅	velar–alveolar ‘[ʟ󰏉󰄟]’"	"[/, 󰣲]²󰤅	软腭–齿龈边音 ‘[ʟ󰏉󰄟]’"
+M1698	MAIN_129_801	MAIN_129_801	129	2	"[/, 󰪒]²󰤆	preuvular ‘[ʟ]’"	"[/, 󰪒]²󰤆	前小舌边音 ‘[ʟ]’"
+M1699	MAIN_129_824	MAIN_129_824	129	2	"[/, ʟ]³󰣾	uvular ‘[􈐋]’."	"[/, ʟ]³󰣾	小舌边音 ‘[􈐋]’。"
+M1700	MAIN_129_846	MAIN_129_846	129	1	10.8.2. Unilaterals [󰢔] (10).	10.8.2 单侧边音 [󰢔]（10 种）。
+M1701	MAIN_129_872	MAIN_129_872	129	3	"[[/, 󰢠]]³¹	[󰄟] dental: (lamino-)… (air passing only, or mostly, around one side of the tongue) ‘[􈐌]’"	"[[/, 󰢠]]³¹	[󰄟] 舌叶齿单侧边音（气流只从舌头一侧通过，或主要从一侧通过） ‘[􈐌]’"
+M1702	MAIN_129_972	MAIN_129_972	129	3	"[[(󰡐), λ]]³²	[󰄟] alveolar ‘[􈐍, 􈐎]’"	"[[(󰡐), λ]]³²	[󰄟] 齿龈单侧边音 ‘[􈐍, 􈐎]’"
+M1703	MAIN_129_1008	MAIN_129_1008	129	2	"[[/, ƛ]]³³	prevelarized alveolar ‘[􈐏ˠ̟]’"	"[[/, ƛ]]³³	前软腭化齿龈单侧边音 ‘[􈐏ˠ̟]’"
+M1704	MAIN_129_1049	MAIN_129_1049	129	2	"[[/, ]]³󰡿	prevelarized alveolar rounded ‘[􈐐ˠ̟ʷ]’"	"[[/, ]]³󰡿	圆唇前软腭化齿龈单侧边音 ‘[􈐐ˠ̟ʷ]’"
+M1705	MAIN_129_1099	MAIN_129_1099	129	3	"[[/, ]]³󰢀	[󰇡] velarized alveolar ‘[􈐑ˠ]’"	"[[/, ]]³󰢀	[󰇡] 软腭化齿龈单侧边音 ‘[􈐑ˠ]’"
+M1706	MAIN_129_1139	MAIN_129_1139	129	4	"[[/, 󰢻]]³󰢆	(or []) [󰇡] uvularized alveolar ‘[􈐒􈐓]’"	"[[/, 󰢻]]³󰢆	（或 []） [󰇡] 小舌化齿龈单侧边音 ‘[􈐒􈐓]’"
+M1707	MAIN_129_1190	MAIN_129_1190	129	3	"[[/, 󰢭]]³󰢇	[󰏫] postalveo-palatal: (lamino-)… ‘[􈐔ʲ]’"	"[[/, 󰢭]]³󰢇	[󰏫] 舌叶龈后硬腭单侧边音 ‘[􈐔ʲ]’"
+M1708	MAIN_129_1242	MAIN_129_1242	129	3	"[[/, 󰢮]]³󰤅	[󰏫] prepalatal: (lamino-)… ‘[􈐕ʲ]’"	"[[/, 󰢮]]³󰤅	[󰏫] 舌叶前腭单侧边音 ‘[􈐕ʲ]’"
+M1709	MAIN_129_1286	MAIN_129_1286	129	3	"[[/, 󰣂]]³󰤆	[ʎ] palatal: (lamino-)… ‘[ʎ̝]’."	"[[/, 󰣂]]³󰤆	[ʎ] 舌叶硬腭单侧边音 ‘[ʎ̝]’。"
+M1710	MAIN_129_1326	MAIN_129_1326	129	2	"[[/, 󰪕]]󰡿󰣾	postpalatal ‘[􈐖]’."	"[[/, 󰪕]]󰡿󰣾	后腭单侧边音 ‘[􈐖]’。"
+M1711	MAIN_129_1515	MAIN_129_1515	129	0	fig 10.8.2. Unilateral orograms (10).	图 10.8.2　单侧边音的口腔剖面图（10 种）。
+M1713	MAIN_129_1356	MAIN_129_1356	129	1	10.8.3. Constrictive (uni)laterals [󰢓] (11).	10.8.3 （单侧）狭边音 [󰢓]（11 种）。
+M1714	MAIN_129_1398	MAIN_129_1398	129	3	"[[󰝆, 󰝇]]󰡿¹	[ɬ, ] dental, or predental (with friction noise) ‘[ɬ̪, ɮ̪]’"	"[[󰝆, 󰝇]]󰡿¹	[ɬ, ] 齿狭边音或前齿狭边音（有摩擦声） ‘[ɬ̪, ɮ̪]’"
+M1715	MAIN_129_1467	MAIN_129_1467	129	2	"[ɬ, ]󰡿²	alveolar (with friction noise) ‘[ɬ̺, ɮ̺]’"	"[ɬ, ]󰡿²	齿龈狭边音（有摩擦声） ‘[ɬ̺, ɮ̺]’"
+M1716	MAIN_130_30	MAIN_130_30	130	2	"[󰪖, 󰪗]󰡿³	alveolar rounded (with friction noise) ‘[ɬ̺ʷ, ɮ̺ʷ]’"	"[󰪖, 󰪗]󰡿³	圆唇齿龈狭边音（有摩擦声） ‘[ɬ̺ʷ, ɮ̺ʷ]’"
+M1717	MAIN_130_88	MAIN_130_88	130	2	"[󰡤, 󰢬]󰡿󰡿	velarized alveolar (with friction noise) ‘[ɬ̺ˠ, ɮ̺ˠ]’"	"[󰡤, 󰢬]󰡿󰡿	软腭化齿龈狭边音（有摩擦声） ‘[ɬ̺ˠ, ɮ̺ˠ]’"
+M1718	MAIN_130_148	MAIN_130_148	130	2	"[󰪘, 󰪙]󰡿󰢀	velarized alveolar rounded (with friction noise) ‘[ɬ̺ˠʷ, ɮ̺ˠʷ]’"	"[󰪘, 󰪙]󰡿󰢀	圆唇软腭化齿龈狭边音（有摩擦声） ‘[ɬ̺ˠʷ, ɮ̺ˠʷ]’"
+M1719	MAIN_130_217	MAIN_130_217	130	2	"[󰝈, 󰝉]󰡿󰢆	postalveolar: (apico-)… (not laminal – with friction noise) ‘[􈠀, 􈠁]’"	"[󰝈, 󰝉]󰡿󰢆	舌尖龈后狭边音（不用舌叶，有摩擦声） ‘[􈠀, 􈠁]’"
+M1720	MAIN_130_296	MAIN_130_296	130	3	"[[󰝌, 󰝍]]󰡿󰢇	[󰝊, 󰝋] postalveo-palatal: (lamino-)… (with friction noise) ‘[􈠂ʲ, 􈠃ʲ]’"	"[[󰝌, 󰝍]]󰡿󰢇	[󰝊, 󰝋] 舌叶龈后硬腭狭边音（有摩擦声） ‘[􈠂ʲ, 􈠃ʲ]’"
+M1721	MAIN_130_378	MAIN_130_378	130	2	"[󰝊, 󰝋]󰡿󰤅	prepalatal: (lamino-)… (with friction noise) ‘[ɬ̻ʲ, ɮ̻ʲ]’"	"[󰝊, 󰝋]󰡿󰤅	舌叶前腭狭边音（有摩擦声） ‘[ɬ̻ʲ, ɮ̻ʲ]’"
+M1722	MAIN_130_442	MAIN_130_442	130	3	"[, ]󰡿󰤆	palatal (with friction noise) ‘[ɬ󰏉ʎ, ɮ󰤑ʎ] or [􈠄, 􈠅]’"	"[, ]󰡿󰤆	硬腭狭边音（有摩擦声） ‘[ɬ󰏉ʎ, ɮ󰤑ʎ] 或 [􈠄, 􈠅]’"
+M1723	MAIN_130_505	MAIN_130_505	130	3	"[, ]󰢀󰣾	velar (not ‘velarized [alveolar]’ – with friction noise) ‘[ɬ󰏉ʟ, ɮ󰤀ʟ] or [􈠆, 􈠇]’"	"[, ]󰢀󰣾	软腭狭边音（有摩擦声，须与“软腭化齿龈音”分清） ‘[ɬ󰏉ʟ, ɮ󰤀ʟ] 或 [􈠆, 􈠇]’"
+M1724	MAIN_130_595	MAIN_130_595	130	3	"[, ]󰢀¹	uvular (with friction noise) ‘[ɬ󰏉􈠈, ɮ͡􈠉] or [􈠊, 􈠋]’."	"[, ]󰢀¹	小舌狭边音（有摩擦声） ‘[ɬ󰏉􈠈, ɮ͡􈠉] 或 [􈠊, 􈠋]’。"
+M1725	MAIN_130_1681	MAIN_130_1681	130	0	fig 10.8.3. Constrictive (uni)lateral orograms (11).	图 10.8.3　（单侧）狭边音的口腔剖面图（11 种）。
+M1727	MAIN_130_662	MAIN_130_662	130	1	10.8.4. Tapped laterals [󰢑] (3).	10.8.4 带轻击的边音 [󰢑]（3 种）。
+M1728	MAIN_130_691	MAIN_130_691	130	3	"[/, 󰉙]󰢀²	alveolar ‘[󰏬]’ (≡)"	"[/, 󰉙]󰢀²	带轻击的齿龈边音 ‘[󰏬]’ (≡)"
+M1729	MAIN_130_717	MAIN_130_717	130	2	"[/, 󰐀]󰢀³	postalveolar: (apico-)… (not laminal) ‘[􈠌]’"	"[/, 󰐀]󰢀³	带轻击的舌尖龈后边音（不用舌叶） ‘[􈠌]’"
+M1730	MAIN_130_770	MAIN_130_770	130	2	"[/, 󰠬]󰢀󰡿	apico-palatal (= between the [hard] palate and the tip) ‘[􈠍]’."	"[/, 󰠬]󰢀󰡿	带轻击的舌尖硬腭边音（舌尖和硬腭之间） ‘[􈠍]’。"
+M1731	MAIN_130_1818	MAIN_130_1818	130	0	fig 10.8.4. Tapped lateral orograms (3).	图 10.8.4　带轻击的边音的口腔剖面图（3 种）。
+M1733	MAIN_130_842	MAIN_130_842	130	1	10.8.5. Semilaterals (or lateralized approximants) [󰢕] (15).	10.8.5 半边音（或称边化近音）[󰢕]（15 种）。
+M1734	MAIN_130_898	MAIN_130_898	130	3	"[[/, 󰡎]]󰢀󰢀	[󰄟] alveolar (with lateral contraction) ‘[􈠎󰑌]’"	"[[/, 󰡎]]󰢀󰢀	[󰄟] 齿龈半边音（舌侧收缩） ‘[􈠎󰑌]’"
+M1735	MAIN_130_954	MAIN_130_954	130	3	"[[/, ]]󰢀󰢆	[󰇡] velarized alveolar (with lateral contraction) ‘[􈠏󰑌ˠ]’"	"[[/, ]]󰢀󰢆	[󰇡] 软腭化齿龈半边音（舌侧收缩） ‘[􈠏󰑌ˠ]’"
+M1736	MAIN_130_1021	MAIN_130_1021	130	3	"[[/, 󰪚]]󰢀󰢇	[󰇡] semivelarized alveolar (with lateral contraction) ‘[􈠐󰑌ˠ̞]’"	"[[/, 󰪚]]󰢀󰢇	[󰇡] 半软腭化齿龈半边音（舌侧收缩） ‘[􈠐󰑌ˠ̞]’"
+M1737	MAIN_130_1093	MAIN_130_1093	130	3	"[[/, 󰡍]]󰢀󰤅	[󰇡] velarized alveolar rounded (with lateral contraction) ‘[􈠑󰑌ˠʷ]’"	"[[/, 󰡍]]󰢀󰤅	[󰇡] 圆唇软腭化齿龈半边音（舌侧收缩） ‘[􈠑󰑌ˠʷ]’"
+M1738	MAIN_130_1169	MAIN_130_1169	130	3	"[[/, 󰪛]]󰢀󰤆	[󰇡] semivelarized alveolar rounded (with lateral contraction) ‘[􈠒󰑌ˠ̞ʷ]’"	"[[/, 󰪛]]󰢀󰤆	[󰇡] 圆唇半软腭化齿龈半边音（舌侧收缩） ‘[􈠒󰑌ˠ̞ʷ]’"
+M1739	MAIN_130_1250	MAIN_130_1250	130	3	"[[/, 󰪜]]󰢆󰣾	[󰇡] uvularized alveolar (with lateral contraction) ‘[􈠓󰑌􈠔]’"	"[[/, 󰪜]]󰢆󰣾	[󰇡] 小舌化齿龈半边音（舌侧收缩） ‘[􈠓󰑌􈠔]’"
+M1740	MAIN_130_1319	MAIN_130_1319	130	3	"[[/, 󰪝]]󰢆¹	[󰇡] uvularized alveolar rounded (with lateral contraction) ‘[􈠕󰑌􈠖ʷ]’"	"[[/, 󰪝]]󰢆¹	[󰇡] 圆唇小舌化齿龈半边音（舌侧收缩） ‘[􈠕󰑌􈠖ʷ]’"
+M1741	MAIN_130_1397	MAIN_130_1397	130	3	"[[/, 󰢯]]󰢆²	[ɭ] postalveolar (with lateral contraction) ‘[􈠗󰑌]’"	"[[/, 󰢯]]󰢆²	[ɭ] 龈后半边音（舌侧收缩） ‘[􈠗󰑌]’"
+M1742	MAIN_130_1457	MAIN_130_1457	130	3	"[[/, 󰣄]]󰢆³	[󰏫] pre-palatal (with lateral contraction) ‘[􈠘󰑌]’"	"[[/, 󰣄]]󰢆³	[󰏫] 前腭半边音（舌侧收缩） ‘[􈠘󰑌]’"
+M1743	MAIN_130_1516	MAIN_130_1516	130	3	"[[/, 󰪞]]󰢆󰡿	[ʎ] palatal (with lateral contraction) ‘[􈠙󰑌]’"	"[[/, 󰪞]]󰢆󰡿	[ʎ] 硬腭半边音（舌侧收缩） ‘[􈠙󰑌]’"
+M1744	MAIN_130_1571	MAIN_130_1571	130	3	"[[/, 󰡌]]󰢆󰢀	[󰏩] prevelar (with lateral contraction) ‘[􈠚󰑌]’"	"[[/, 󰡌]]󰢆󰢀	[󰏩] 前软腭半边音（舌侧收缩） ‘[􈠚󰑌]’"
+M1745	MAIN_130_1628	MAIN_130_1628	130	3	"[[/, 󰣭]]󰢆󰢆	[󰏩] velar (with lateral contraction) ‘[􈠛󰑌]’"	"[[/, 󰣭]]󰢆󰢆	[󰏩] 软腭半边音（舌侧收缩） ‘[􈠛󰑌]’"
+M1746	MAIN_131_30	MAIN_131_30	131	3	"[[/, 󰣜]]󰢆󰢇	[󰏩] velar rounded (with lateral contraction) ‘[􈰀󰑌ˠʷ]’"	"[[/, 󰣜]]󰢆󰢇	[󰏩] 圆唇软腭半边音（舌侧收缩） ‘[􈰀󰑌ˠʷ]’"
+M1747	MAIN_131_93	MAIN_131_93	131	3	"[[/, 󰣯]]󰢆󰤅	[ʟ] uvular (with lateral contraction) ‘[􈰁󰑌]’"	"[[/, 󰣯]]󰢆󰤅	[ʟ] 小舌半边音（舌侧收缩） ‘[􈰁󰑌]’"
+M1748	MAIN_131_147	MAIN_131_147	131	3	"[[/, 󰣮]]󰢆󰤆	[ʟ] uvular rounded (with lateral contraction) ‘[􈰂󰑌ˠʷ]’."	"[[/, 󰣮]]󰢆󰤆	[ʟ] 圆唇小舌半边音（舌侧收缩） ‘[􈰂󰑌ˠʷ]’。"
+M1749	MAIN_131_806	MAIN_131_806	131	0	fig 10.8.5. Semi-laterals, or lateralized approximants (15).	图 10.8.5　半边音，又称边化近音（15 种）。
+M1751	MAIN_131_212	MAIN_131_629	131	5	10.8.6. As already pre-empted in § 10.8, we also give the ‘diaphone’ [󰉗] (ie either a ‘lateralized tap’ or a ‘tapped lateral’ (or something else), for possible oscillations between [󰉕, ] and [󰉙, 󰄟]). Of course, our symbol is the combination of [󰉕] and [󰄟]. As a matter of fact, it is no easy task to try to show it with a suitable orogram, given its particular nature. We leave the task of devising possible offIPA ‘transcriptions’ to the imagination of careful readers.	10.8.6 正如 §10.8 预先说过的，我们也给出一个统括几种读法的音素 [󰉗]。读音可能在 [󰉕, ] 和 [󰉙, 󰄟] 之间游移，既可以说是“边化轻击音”，也可以说是“带轻击的边音”，还可能有别的说法。我们的符号显然是把 [󰉕] 和 [󰄟] 合起来写成的。这个音性质特殊，要想用一幅合适的口腔剖面图把它画出来，实在不容易。至于用 offIPA 可以怎样“转写”，就留给有心的读者发挥想象了。
+M1752	MAIN_131_682	MAIN_131_757	131	0	fig 10.8.6. Orogram of the alveolar lateralized tap, or tapped lateral, diaphone.	图 10.8.6　齿龈边化轻击音或带轻击的齿龈边音的口腔剖面图，这个音素统括几种读法。
+M1755	MAIN_132_30	MAIN_132_30	132	0	Appendix	附录
+M1756	MAIN_132_38	MAIN_132_38	132	0	Intermediate contoids: semi-grooved	介于两者之间的辅音音素——半有沟音
+M1757	MAIN_132_74	MAIN_132_234	132	0	10.9.1. Semi-grooved constrictives & stop-strictives can also occur. There follows an illustration showing the difference between un-grooved, semi-grooved and grooved dental constrictive contoids, as a necessary exemplification.	10.9.1 狭音和塞狭音也可以是半有沟的。要讲清这一点，还得举个例子。下图画的是齿狭音，比较一下无沟、半有沟和有沟三种发法。
+M1758	MAIN_132_837	MAIN_132_925	132	0	fig 10.9.1. Comparison between plain (un-grooved, or ‘slit’), semi-grooved, and grooved dental contoids.	图 10.9.1　普通（无沟或“缝隙型”）、半有沟和有沟的齿辅音音素对比。
+M1760	MAIN_132_294	MAIN_132_532	132	0	Now, for comparison, we show the orograms of grooved and semi-grooved dental, denti-alveolar, alveolar and postalveolar constrictives. As can beseen, it is no easy job to draw them by hand or in print at reduced dimensions, especially for voiceless ones. However, we can rely on them, if needed.	现在把齿、齿龈交界、齿龈和龈后几个部位的有沟狭音和半有沟狭音的口腔剖面图列在一起，供大家比较。可以看出，这些图要是画得很小，无论手绘还是付印，都很费事，清音尤其如此。不过，有需要时，我们还是有图可查。
+M1761	MAIN_132_980	MAIN_132_980	132	0	fig 10.9.2. Some grooved and semi-grooved constrictive orograms.	图 10.9.2　几种有沟狭音和半有沟狭音的口腔剖面图。
+M1763	MAIN_132_588	MAIN_132_667	132	0	Here, we just show the two most frequent semi-grooved stop-strictives and their correspondent constrictives (but, of course, others are possible).	这里只画两种最常见的半有沟塞狭音和相应的狭音，当然也可以有别的。
+M1764	MAIN_132_733	MAIN_132_811	132	0	In certain societies, semigrooved contoids are often (though not always) associated with gay-male lisp.	在某些社会里，人们常把半有沟辅音音素跟男同性恋者的咬舌音联系起来，不过也并非总是如此。
+M1765	MAIN_132_1071	MAIN_132_1071	132	0	fig 10.9.3. Some semi-grooved constrictive and stop-strictive orograms.	图 10.9.3　几种半有沟狭音和塞狭音的口腔剖面图。
+M1767	MAIN_133_30	MAIN_133_30	133	0	Comparisons between similar contoids	相近辅音音素的比较
+M1768	MAIN_133_67	MAIN_133_883	133	8	10.9.2. For nasals, to closely examine their many articulatory possibilities, we can consider the position of German, as it emerges mainly from § 5.2.1-7 of HPr. We have indicated many coarticulatory combinations, by using both (more) ‘normal’ and (more) ‘special’ symbols. Certainly, this has been done not for the sake of useless pedantry, but rather to fully describe native speakers’ ‘spontaneous and automatic’ phonetic reality, in order to allow even non-native speakers to use what natives actually do. In fact, for the 3 nasal phonemes of German, /m, n, 󰆄/, we have 6 taxophones, [m, ɱ, n, , 󰆄, 󰊓], and some special ones, [[, 󰙱, ᵰ]] (if necessary, [[]], too). For the 2 intense (‘syllabic’) nasals, /, /, we have 6 more normal taxophones, [, 󰪰, , 󰪱, 󰍄, 󰚪], and 9 special ones [[󰪲, 󰪳, 󰪴, , 󰪶, 󰪷, 󰪸, 󰪹, 󰪺]] (if necessary, [[󰪻]], too). They are all given in fig 10.2.1-2 (with others).	10.9.2 说到鼻音，要细看它能有多少种构音，不妨看看德语的情况，主要参照 HPr §5.2.1–7。我们用了不少比较“普通”和比较“特殊”的符号，来表示多种协同构音的组合。这样做当然并非有意卖弄琐碎的学问。母语者说话时自然而然、不假思索就发出这些音，把实际的语音现象描写充分，母语不同的人也就能学着这样发。德语有 3 个鼻音音位 /m, n, 󰆄/，有 6 个条件音素 [m, ɱ, n, , 󰆄, 󰊓]，另有一些特殊的 [[, 󰙱, ᵰ]]（必要时还要加上 [[]]）。两个强鼻音（即“成音节”鼻音）/, / 有 6 个较普通的条件音素 [, 󰪰, , 󰪱, 󰍄, 󰚪]，另有 9 个特殊的 [[󰪲, 󰪳, 󰪴, , 󰪶, 󰪷, 󰪸, 󰪹, 󰪺]]（必要时再加 [[󰪻]]）。这些音都列在图 10.2.1–2 里，图中还有其他音。
+M1769	MAIN_133_952	MAIN_133_1524	133	20	10.9.3. For stops, let us carefully observe the characteristics of some (voiceless) phones, belonging to the apical group (predental, dental, denti-alveolar, alveolar, postalveolar, apico-palatal), [(), t, 󰒼, 󰅙, ʈ, ]. We find the last five respectively in: Spanish tú [ˈtu], German Tod [ˈ󰒼hoː󰒼], English tat [ˈ󰅙hæ󰅙], Hindi 󰒽aa󰒽 [ˈʈaaʈ], and Tamil 󰒽ii [ˈii]. The first orogram in fig 10.9.4 adds the predental articulation which in Malayalam opposes /ʈ/ [] (and, in traditional pronunciation, also /󰅙/ [󰅙], which in modern pronunciation merges into /t/ []; thus, they can both become [t]): mu󰪼󰪼u [ˈmʊːʊ], muttu [ˈmʊ󰅙ːʊ], mu󰒽󰒽u [ˈmʊːʊ]. Others are possible (fig 10.9.4).	10.9.3 再看塞音。请细察舌尖这一组里几个（清）音素的特征。依次为前齿音、齿音、齿龈交界音、齿龈音、龈后音和舌尖硬腭音 [(), t, 󰒼, 󰅙, ʈ, ]。后五个音依次见于西班牙语 tú [ˈtu]、德语 Tod [ˈ󰒼hoː󰒼]、英语 tat [ˈ󰅙hæ󰅙]、印地语 󰒽aa󰒽 [ˈʈaaʈ] 和泰米尔语 󰒽ii [ˈii]。图 10.9.4 第一幅另外画出了前齿音。在马拉雅拉姆语里，它跟 /ʈ/ [] 对立。在传统读法里，它还跟 /󰅙/ [󰅙] 对立，后者在现代读法中并入 /t/ []，因而两者都可能读成 [t]。请比较 mu󰪼󰪼u [ˈmʊːʊ]、muttu [ˈmʊ󰅙ːʊ]、mu󰒽󰒽u [ˈmʊːʊ]。还可以有其他发法，见图 10.9.4。
+M1770	MAIN_133_2740	MAIN_133_2831	133	0	fig 10.9.4. Comparisons between some (voiceless) stops: prodental, dental, denti-alveolar, alveolar, back-alveolar, postalveolar, back-postalveolar, apico-palatal.	图 10.9.4　几种（清）塞音对比。依次为齿前、齿、齿龈交界、齿龈、齿龈偏后、龈后、龈后偏后和舌尖硬腭。
+M1772	MAIN_133_1602	MAIN_133_2096	133	9	10.9.4. For stop-strictives, let us expressly consider some groups, in order to see their nuances well, since too often they are described badly. For simplicity, we will see voiceless phones only. The first three we consider are (prodental, dental, and alveolar) un-grooved contoids, [󰝺, ; ]. We find the first two in regional Italian pronunciations from Trentino (in north-eastern Italy), for /ʦ/: marzo [ˈmɑˑ󰉕󰝺, -] (for neutral Italian [ˈmarːʦo]), and [], in Sicily, for /tr/: tre [ˈᴇ, ˈᴇꞛ] (this is the ‘legendary’ –and ‘phonetic-fiction’– ‘cacuminal’ sequence 󰏧󰒽󰒵’, for [ˈtre]).	10.9.4 塞狭音常常描写得很不准确。我们特地选几组来比较，看清其中的细微差别。为简单起见，只看清音。先看三个无沟音，即齿前音、齿音和齿龈音 [󰝺, ; ]。前两个音见于意大利东北部特伦蒂诺一带的意大利语地方口音。那里的 /ʦ/ 可以这样读，如 marzo [ˈmɑˑ󰉕󰝺, -]（中性意大利语读 [ˈmarːʦo]）。至于 []，西西里人用它来读 /tr/，如 tre [ˈᴇ, ˈᴇꞛ]。这就是那个“传说中”的、堪称“语音学虚构”的“卷舌”音串 󰏧󰒽󰒵’，相当于 [ˈtre]。
+M1773	MAIN_133_2178	MAIN_133_2679	133	17	It is useful to also consider the grooved triple set, with no lip-rounding nor lip-protrusion – postalveo-palatal with a lowered or raised tip, and prepalatal: [], [[󰝚]], [󰊳], as in typical pronunciations in northern Italy, for /󰙢/: cera [ˈeː󰉕a, 󰝚-, 󰊳-], /ˈ󰙢era/. Let us also consider the pair with lip-protrusion: [󰙢], as in neutral Italian [ˈ󰙢eː󰉕a]; [[󰝘]], as in English chain [ˈ󰙢hᴇˑɪn] /ˈ󰙢ɛɪn/ and German deutsch [ˈ󰋪ɔʏ󰙢] /ˈdɔʏ󰙢/. Finally, let us observe [ʨ], as well, with vertical labialization (not rounding or protrusion), as in Chinese j󰓌 [󰆋ʨi] /󰆋ʨi/.	再看一组三个有沟音。双唇既不收圆，也不前突。这三个音是舌尖放低或抬起的两种龈后硬腭音，以及前腭音 []、[[󰝚]]、[󰊳]。意大利北部典型的读音里，/󰙢/ 就有这几种读法，如 cera [ˈeː󰉕a, 󰝚-, 󰊳-]，/ˈ󰙢era/。再看一对双唇前突的音。[󰙢] 见于中性意大利语 [ˈ󰙢eː󰉕a]，[[󰝘]] 见于英语 chain [ˈ󰙢hᴇˑɪn] /ˈ󰙢ɛɪn/ 和德语 deutsch [ˈ󰋪ɔʏ󰙢] /ˈdɔʏ󰙢/。最后还请看 [ʨ]，双唇沿上下方向靠拢，既不收圆也不前突，如汉语的 j󰓌 [󰆋ʨi] /󰆋ʨi/。
+M1774	MAIN_134_641	MAIN_134_641	134	0	fig 10.9.5. Comparisons between some (voiceless) stop-strictives.	图 10.9.5　几种（清）塞狭音对比。
+M1776	MAIN_134_30	MAIN_134_538	134	10	10.9.5. In addition, it is worthwhile considering the set of eight grooved constrictives. For instance, [s, 󰉫, , 󰧚], can occur respectively in neutral Italian, regional Italian (of upper-southern and northern parts), and regional Italian (of other northern parts), as in sí [ˈsi, ˈ󰉫i, ˈi, ˈ󰧚i] /ˈsi/ (or of variants of Spanish; while neutral Castilian Spanish uses [], neutral American Spanish [s]). English speakers can actually use any of these four contoids, but the neutral one is [[󰉫]], although generally transcribed with [s]: sixty [[ˈ󰉫ɩk󰉫󰅙i]] [ˈsɩks󰅙i] /ˈsɪksti/. Look at fig 10.9.6.2-3, too.	10.9.5 还有一组八个有沟狭音，值得一看。譬如 [s, 󰉫, , 󰧚]，依次可见于中性意大利语、意大利南部偏北和北部一些地方的口音，以及北部另一些地方的口音，如 sí [ˈsi, ˈ󰉫i, ˈi, ˈ󰧚i] /ˈsi/。西班牙语各地的读音里也能听到这几个音。中性卡斯蒂利亚西班牙语用 []，美洲的中性西班牙语用 [s]。说英语的人其实四个音都可能用，中性读音是 [[󰉫]]，通常却写作 [s]，如 sixty [[ˈ󰉫ɩk󰉫󰅙i]] [ˈsɩks󰅙i] /ˈsɪksti/。另看图 10.9.6.2–3。
+M1777	MAIN_134_707	MAIN_134_796	134	0	fig 10.9.6.1. Comparisons between some (voiceless) grooved constrictives: prodental, dental, denti-alveolar, alveolar, back-alveolar, postalveolar, back-postalveolar, apico-palatal.	图 10.9.6.1　几种（清）有沟狭音对比。依次为齿前、齿、齿龈交界、齿龈、齿龈偏后、龈后、龈后偏后和舌尖硬腭。
+M1779	MAIN_134_915	MAIN_134_1004	134	0	fig 10.9.6.2. Comparisons between some (voiceless) grooved semi-constrictives: prodental, dental, denti-alveolar, alveolar, back-alveolar, postalveolar, back-postalveolar, apico-palatal.	图 10.9.6.2　几种（清）有沟半狭音对比。依次为齿前、齿、齿龈交界、齿龈、齿龈偏后、龈后、龈后偏后和舌尖硬腭。
+M1781	MAIN_134_1128	MAIN_134_1212	134	0	fig 10.9.6.3. Comparisons between some (voiceless and voiced) approximants and semi-approximants: dental, denti-alveolar, alveolar, back-alveolar.	图 10.9.6.3　几种（清、浊）近音和半近音对比。部位为齿、齿龈交界、齿龈和齿龈偏后。
+M1783	MAIN_135_30	MAIN_135_752	135	0	10.9.6. As far as median approximants are concerned, that is those produced within the phonetic space of vocoids (cf fig 8.1), it is very important to also observe some realizations with greater or lesser space between the dorsum and the palate, up to constrictive phones, by considering the following areas: (prepalatal,) palatal, postpalatal, prevelar, provelar, velar (and uvularized velar, too). We will present the voiced contoids in a synoptic way (whereas their articulations can be found in previous sections). It is to be noted that the median approximants (and semi-approximants) in this table are dynamic contoids (rather than static ones – cf fig 10.9.14-15). Besides, the high vocoids, that we show below the table, are there to help to connect them with the contoids.	10.9.6 中部近音就是在元音音素的语音空间里发出的近音（参看图 8.1）。研究这些音时，有一点也很要紧。要看看舌背与腭之间的空隙大些或小些时，音怎样变化，一直看到狭音为止。我们考察以下几个部位，（前腭、）硬腭、后腭、前软腭、软腭前部、软腭（还包括小舌化软腭）。这里把浊辅音音素汇在一张表里，各音的构音图可以翻到前几节去查。要注意，表里的中部近音和半近音都是动态的，跟静态的有别（参看图 10.9.14–15）。表下还列了高元音音素，方便把两类音联系起来。
+M1784	MAIN_135_2000	MAIN_135_1985	135	0	fig 10.9.7. Comparisons between voiced median approximants (& similar nearby contoids).	图 10.9.7　浊的中部近音及其附近相似的辅音音素对比。
+M1786	MAIN_135_791	MAIN_136_358	135–136	9	10.9.7. It is important to also consider some alveolar contoids, which can be difficult to distinguish. For the speakers of certain languages (mostly spoken in the Far East, as the various Chinese languages, and Japanese and Korean) they are a severe difficulty, since these differences are not present in the phonemic systems of those languages (cf fig 10.13 & § 9.33). Those Spanish accents which (really or presumably) neutralize the patterns /󰉕C, 󰄟C/ can have [󰉕, , 󰉙, 󰄟] (with apical contact, cf § 10.8.6, as well), or [󰪽, , , 󰡎] (with no such contact). The difference between the last three phones (and orograms) is fairly small: [] lacks any lateral contraction, which is present in [] (as an added feature), and in [󰡎] (as a fundamental feature coupled with the lack of any apical contact). It is important to pay careful attention to the size of the arrows, too. The possible alveolar semi-tap, [󰪽] is intermediate between [󰉕] and [], with which it can actually alternate (and might –indeed– work as a diaphone, as well, cf § 10.8.6).	10.9.7 有几个不易区别的齿龈辅音音素，也很值得注意。这些区别在某些语言的音位系统里并不存在，因而说这些语言的人会觉得特别难。这里说的多半是远东的语言，如汉语各语言、日语和朝鲜语（参看图 10.13 和 §9.33）。有些西班牙语口音里，/󰉕C, 󰄟C/ 这两种组合之间的对立确已中和，或被认为已经中和。实际读音可以是 [󰉕, , 󰉙, 󰄟]（舌尖接触，另参看 §10.8.6），也可以是 [󰪽, , , 󰡎]（舌尖不接触）。最后三个音素及其口腔剖面图差别很小。[] 完全没有舌侧收缩。[] 有这个动作，算是附加特征。[󰡎] 也有，却是基本特征，同时舌尖完全不接触。箭头的大小也务必看仔细。还可能有一个齿龈半轻击音 [󰪽]，介乎 [󰉕] 和 [] 之间，实际可以跟这两个音交替出现，甚至也能统括这几种读法（参看 §10.8.6）。
+M1787	MAIN_135_1441	MAIN_135_1441	135	0	fig 10.9.8. Comparisons between trills, taps, flaps, laterals, approximants (& combinations).	图 10.9.8　颤音、轻击音、闪音、边音、近音及其组合的比较。
+M1789	MAIN_136_398	MAIN_136_631	136	0	10.9.8. fig 10.9.9 shows some diagrams of frontal orograms, or linguograms, in order to help to visualize the slight mechanism which contributes to differentiate similar phones. Those in the middle concern the last three phones we have seen; the two on the sides highlight other interesting relations.	10.9.8 图 10.9.9 画了几幅从正面看的口腔剖面图，也就是舌面接触图，便于看清相近的音素靠什么细小的动作区别开来。中间几幅是刚才看到的最后三个音素。两边的两幅还突出了另外几种有意思的关系。
+M1790	MAIN_136_936	MAIN_136_936	136	0	fig 10.9.9. Linguograms (or frontal orograms) showing a different perspective.	图 10.9.9　换个角度看构音的舌面接触图（正面口腔剖面图）。
+M1792	MAIN_136_690	MAIN_136_852	136	0	10.9.9. Here we add some more linguograms to better show the difference between certain (categories of) contoids already dealt with in this chapter. It is very important to accurately connect every linguogram to its articulatory chartacteristics.	10.9.9 这里再添几幅舌面接触图，让大家更容易看出本章讲过的某些辅音音素或某几类辅音音素之间的区别。务必把每一幅图跟它所表示的构音特征准确地联系起来。
+M1793	MAIN_136_1244	MAIN_136_1244	136	0	fig 10.9.10. Further linguograms showing a different perspective for given contoid classes.	图 10.9.10　再从另一个角度看几类辅音音素的舌面接触图。
+M1795	MAIN_137_30	MAIN_137_189	137	0	10.9.10. Palatograms are also very important to help to recognize some articulatory peculiarities which can make a real difference between similar phones. Thus, it is fundamental to accurately inspect all palatograms we are presenting here.	10.9.10 要认出那些足以使相近音素听起来确有区别的构音特点，腭位图也很有帮助。这里列出的每一幅腭位图，都得仔细看。
+M1796	MAIN_137_477	MAIN_137_477	137	0	fig 10.9.11. Further different palatograms to be compared very attentively.	图 10.9.11　另一些不同的腭位图，请格外仔细地比较。
+M1799	MAIN_137_269	MAIN_137_420	137	1	10.9.11. We also show the palatograms of all principal vocoids, because even comparisons between these two categories of phones can be very illuminating. But, first, let us show them in their vocograms (as in 󰫄 8)	10.9.11 我们也列出了所有主要元音音素的腭位图。即便把这两大类音素放在一起比较，也很能说明问题。不过，先在元音图里看一看这些元音音素（同 󰫄 8）。
+M1800	MAIN_138_875	MAIN_138_875	138	0	fig 10.9.12. Vocograms with canIPA vocoids.	图 10.9.12　标有 canIPA 元音音素的元音图。
+M1802	MAIN_138_188	MAIN_138_188	138	0	fig 10.9.13. Palatograms of canIPA vocoids.	图 10.9.13　canIPA 元音音素的腭位图。
+M1804	MAIN_138_30	MAIN_138_180	138	0	10.9.12. Here is an expanded version of fig 9.1, which can complete this overview, to continue making useful comparisons between phones and some of their nuances.	10.9.12 下面是图 9.1 的扩充版。用它给这番概览作个补充，还可以接着比较各个音素和其中一些细微的变体。
+M1805	MAIN_139_1052	MAIN_139_1052	139	0	fig 10.9.14. Contoid labiograms (and seven orograms for the lips again).	图 10.9.14　辅音音素的唇形图，另附七幅显示唇形的口腔剖面图。
+M1807	MAIN_139_30	MAIN_139_30	139	0	‘Aspiration’ & coarticulation	“送气”和协同构音
+M1808	MAIN_139_60	MAIN_139_874	139	11	10.9.13. Certainly, it will not be in vain to also reflect upon different possible degrees of ‘[h]’ in various languages, either as a phoneme, /h/, or as an element of ‘aspiration’, either phonetic, for /C/, or phonemic, for /Ch/. As a matter of fact, it could be very important to be able to adequately distinguish, not only between (voiced or voiceless) laryngeal approximants, [h, ɦ], but also between laryngeal constrictives, [, 󰋄] (cf § 10.6.4 & 10.5.2). And, in addition to a possible intermediate phonation type, [] (cf § 10.6.4.2), we can also find the corresponding semi-constrictive, [[󰧊, 󰧋]] (formerly [[󰜬, 󰜭]]), and semi-approximant, [[󰩢, 󰩣]] (formerly [[󰫈, 󰫉]]), contoids – which are produced by using a lesser amount of air than the respective constrictive or approximant phones. However, the special symbols are not yet in great use.	10.9.13 各种语言里的“[h]”能有多少不同的程度，仔细想想一定会有收获。它可以是一个音位 /h/，也可以是“送气”的一个成分。在 /C/ 的场合，送气属于语音层面，在 /Ch/ 的场合，送气属于音位层面。不仅要能准确分辨清浊两种喉近音 [h, ɦ]，可能还得分辨清浊两种喉狭音 [, 󰋄]（参看 §10.6.4 和 §10.5.2）。除了可能有中间发声类型 []（参看 §10.6.4.2），还可以有相应的半狭音 [[󰧊, 󰧋]]（以前写作 [[󰜬, 󰜭]]）和半近音 [[󰩢, 󰩣]]（以前写作 [[󰫈, 󰫉]]）。发这些音，所用的气量比发相应的狭音或近音少。不过，这些专用符号用得还不多。
+M1809	MAIN_139_895	MAIN_140_83	139–140	0	This reflection can show that the VOT theory (= voice onset time – ie the time that elapses between some articulatory events, mostly the release of a stop and the point at which the vocal folds begin to vibrate) is a very weak one, since not only time, but also tension is important in the transitions from a phone to another.	这样想一想，就能看出起声时间（VOT）这个理论的薄弱之处。起声时间指两个构音事件之间经过的时间，通常指从塞音除阻到声襞开始振动相隔多久。可是从一个音素过渡到另一个音素，时间固然要紧，松紧程度也很要紧。
+M1810	MAIN_140_162	MAIN_140_563	140	5	Unfortunately, as we know quite well, offIPA is nothing more than a phonemic alphabet (in spite of its official name: ‘International Phonetic Alphabet’, with some vague and curious definitions, too. It only has two voiceless and voiced ‘fricative’ (meaning approximant) sounds, /h, ɦ/ (beside oldfashioned, or provincial, ‘/ʍ/’ –ie [ƕw, hw]– mostly for English wh-). In addition, let us notice that generally offIPA indicates any kind of ‘aspiration’ as /Ch/ – and also [Ch], even for voiced ‘aspiration’.	遗憾的是，大家很清楚，offIPA 尽管正式名称叫“国际音标”，其实只是一套音位字母，有些定义也含糊而古怪。它只有一清一浊两个“擦音”（这里指近音）/h, ɦ/。此外还有一种旧式或地方性的写法“/ʍ/”，也就是 [ƕw, hw]，主要用来标英语的 wh-。还要注意，offIPA 通常把各式各样的“送气”都写成 /Ch/，甚至在音素转写中也写成 [Ch]，连浊的“送气”也照样这样写。
+M1811	MAIN_140_681	MAIN_140_763	140	0	fig 10.9.15. Orograms of some unrounded vocoids and their corresponding dynamic & (more) static approximants & semi-approximants.	图 10.9.15　一些不圆唇元音音素，以及与它们相应的动态和较静态的近音、半近音的口腔剖面图。
+M1813	MAIN_141_30	MAIN_141_189	141	8	10.9.14. What corresponds to /h/ [h] & /Ch/ [Ch]? Is it correct to represent the ‘aspirate’ /h/ as [h]? In fact, the offIPA current representation –/h/ [h]– is quite phonemic, but generally a satisfactory one, indeed.	10.9.14 /h/ [h] 和 /Ch/ [Ch] 实际对应什么音？把“送气音”/h/ 写作 [h] 对吗？offIPA 现在的写法 /h/ [h]，音位转写的意味确实很浓，不过一般也很够用。
+M1814	MAIN_141_240	MAIN_141_560	141	0	The same is true for a general canIPA representation. As a matter of fact, even within canIPA, this is more than sufficient, due to normal automatic coarticulation. Of course, when the effect of coarticulation is stronger, canIPA shows it adequately (taking particular aims into consideration, as well), as we will see below, for more or less important nuances.	canIPA 的概略写法也一样。其实，即便采用 canIPA，由于通常自然而然就会发生协同构音，这么写也已经绰绰有余。当然，遇到协同构音的影响较强时，canIPA 也能把它恰当地标出来，还可以顾及标音的具体目的。下文就会看到一些轻重不等的细微差别。
+M1815	MAIN_141_595	MAIN_142_837	141–142	18	It would not be convenient to continuously notate expressly that we have (prevelar) [ꝁ] /k/ before front vowels. But –if we want to be realistic– we have to indicate a palatal [c] (or a pospalatal []) realization, when it realizes the (velar) /k/ phoneme, either before front vowels, or at the end of a word, as it happens in neutral French pronunciation: [ˈci, ˈmɛc] qui, mec. Of course, strictly speaking, a transcription like [[ki]] would not represent a natural /ki/ sequence in any real language. That is, a true velar stop, [[k]], would not be possible in any human language, in front of a true palatal vocoid like [[i]], because –by assimilation– the actual articulation of /k/ necessarily becomes prevelar, [ꝁ]. In fact, if we actually find something like [[ki]], the only possible natural phonemic sequence is /qi/, as in Arabic [qɪˈʃꞛːni] q󰓌󰏦ān󰓌, which would rather be [[kɪˈʃꞛːni]]. But, again, even in canIPA Natural Phonetics, it is better to simply transcribe [qɪ], because assimilation does the rest properly.	每逢前元音就特地标明前面发的是（前软腭音）[ꝁ]，所对应的音位为 /k/，未免太不方便。可是，真要如实描写，当硬腭音 [c]（或后腭音 []）实现的是（软腭）音位 /k/ 时，就得标出来。中性法语在前元音前或词尾就有这种情形，如 [ˈci, ˈmɛc]，qui、mec。严格说来，像 [[ki]] 这样的转写，在哪一种实际存在的语言里都代表不了自然的 /ki/ 音串。换句话说，任何人类语言里，真正的软腭塞音 [[k]] 都不可能出现在真正的硬腭元音音素如 [[i]] 前面。受同化作用影响，/k/ 的实际构音必然移到前软腭，成为 [ꝁ]。要是真遇到近似 [[ki]] 的读法，唯一自然的音位组合就是 /qi/，如阿拉伯语的 [qɪˈʃꞛːni] q󰓌󰏦ān󰓌，细写应当是 [[kɪˈʃꞛːni]]。不过，即使用 canIPA 自然语音学的记法，还是简写成 [qɪ] 为好，余下的交给同化作用就行了。
+M1816	MAIN_141_755	MAIN_141_835	141	0	fig 10.9.16. Orograms of some rounded vocoids and their corresponding dynamic & (more) static approximants & semi-approximants.	图 10.9.16　一些圆唇元音音素，以及与它们相应的动态和较静态的近音、半近音的口腔剖面图。
+M1818	MAIN_142_855	MAIN_143_207	142–143	13	10.9.15. Going back to /hV/ sequences, we have (using examples for international-English pronunciation): [ˈhii󰅙] heat, [ˈhɩ󰅙] hit, [ˈhæ󰅙] hat, [ˈhɐ󰅙] hut, [ˈhɒ󰅙] hot, [ˈhuu󰅙] hoot, [ˈhəˑ󰅙] hurt. These transcriptions are quite sufficient for any human being. However, they would not be enough for a talking machine, unless a suitable adaptation is used, simply to take account of (natural) assimilation. In fact, to be true, in any /hV/ sequence, /h/ is realized as a voiceless (non-intense, or ‘non-syllabic’, [[󰫎]]) contoid, perfectly corresponding to the vocoid that follows /h/, [[􋰀]]. These are all canIPA conventions that go far beyond poor offIPA.	10.9.15 回到 /hV/ 这样的音串。用国际英语的读音举例，有 [ˈhii󰅙] heat、[ˈhɩ󰅙] hit、[ˈhæ󰅙] hat、[ˈhɐ󰅙] hut、[ˈhɒ󰅙] hot、[ˈhuu󰅙] hoot、[ˈhəˑ󰅙] hurt。人看这样的转写，已经完全够用了。换成会说话的机器，还得作适当调整，把自然发生的同化考虑进去。说确切些，在任何 /hV/ 音串里，/h/ 都实现为一个清的、非强的（即“不成音节”的，[[󰫎]]）辅音音素。它跟紧接在 /h/ 后面的元音音素完全相应，写作 [[􋰀]]。这一整套 canIPA 约定，简陋的 offIPA 远远赶不上。
+M1819	MAIN_142_1342	MAIN_142_1530	142	0	fig 10.9.17. Palatal, postpalatal, prevelar, velar & laryngeal possible taxophones (with bilabial rounding, too). They can belong to the constrictive, semi-constrictive, approximant or semi-approximant classes (according to our Natural Phonetics conventions).	图 10.9.17　硬腭、后腭、前软腭、软腭和喉部可能出现的条件音素，也包括双唇收圆的读法。按我们的自然语音学约定，可分为狭音、半狭音、近音和半近音四类。
+M1821	MAIN_143_259	MAIN_143_857	143	8	This distinction between contoids and vocoids is fundamental, so the ‘proper’ canIPA transcription of the above examples would, then, be: [[ˈ􋰁ii󰅙, ˈ􋰂ɩ󰅙, ˈ􋰃æ󰅙, ˈ􋰄ɐ󰅙, ˈ􋰅ɒ󰅙, ˈ􋰆uu󰅙, ˈ􋰇əˑ󰅙]] (or perhaps, by convention, [[󰫏]]: [[ˈ󰫐ii󰅙, ˈ􋰈ɩ󰅙, ˈ􋰉æ󰅙, ˈ􋰊ɐ󰅙, ˈ􋰋ɒ󰅙, ˈ􋰌uu󰅙, ˈ􋰍əˑ󰅙]]). And so on, for any further vocoids (and in any other languages). But it is perfectly clear that a notation like [h] is not only sufficient, but also remarkably simpler. In fact, otherwise, we should have further systematic symbols even for /hC/ sequences, like Burmese /hm, hn, h󰌟, h󰆄, hw, h󰄟/ [hm, hn, h󰌟, h󰆄, hw, h󰄟], ie [[m, n, 󰌟, 󰆄, ƕw, 󰄟]].	辅音音素和元音音素的区别至关重要。这样说来，上面的例子用 canIPA “严格”转写，就该写成 [[ˈ􋰁ii󰅙, ˈ􋰂ɩ󰅙, ˈ􋰃æ󰅙, ˈ􋰄ɐ󰅙, ˈ􋰅ɒ󰅙, ˈ􋰆uu󰅙, ˈ􋰇əˑ󰅙]]。也许还可以约定用 [[󰫏]]，写成 [[ˈ󰫐ii󰅙, ˈ􋰈ɩ󰅙, ˈ􋰉æ󰅙, ˈ􋰊ɐ󰅙, ˈ􋰋ɒ󰅙, ˈ􋰌uu󰅙, ˈ􋰍əˑ󰅙]]。换了其他元音音素或别的语言，也都可以照此类推。不过很清楚，写个 [h] 就够了，而且省事得多。否则，连 /hC/ 这样的音串也得另备一整套符号。譬如缅甸语的 /hm, hn, h󰌟, h󰆄, hw, h󰄟/ [hm, hn, h󰌟, h󰆄, hw, h󰄟]，细写便是 [[m, n, 󰌟, 󰆄, ƕw, 󰄟]]。
+M1822	MAIN_143_885	MAIN_143_1363	143	8	10.9.16. Furthermore, many languages have phonemic sequences like /Ch/, or at least phonetic ones, [Ch]. Let us see a few (international-English) examples: [ˈph󰄟iˑi󰈳] please, [ˈkhɹuˑu] crue, [ˈ󰅙hwaᴇs] twice, which should be rendered as: [[ˈp􋰎󰄟iˑi󰈳, ˈk􋰏ɹuˑu, ˈ󰅙􋰐waᴇs]] (and other more cumbersome combinations). Thus, it is very clear that the notation with [h] is the more convenient (and even natural) one: [hV, hC, Ch]. This is a serious problem only for talking machines, not for human speakers (and hearers).	10.9.16 还有许多语言有 /Ch/ 这样的音位组合，至少也有 [Ch] 这样的语音组合。看几个国际英语的例子，[ˈph󰄟iˑi󰈳] please、[ˈkhɹuˑu] crue、[ˈ󰅙hwaᴇs] twice，本该写作 [[ˈp􋰎󰄟iˑi󰈳, ˈk􋰏ɹuˑu, ˈ󰅙􋰐waᴇs]]，或者还要用更繁琐的组合。由此可见，用 [h] 来写最方便，甚至也最自然，如 [hV, hC, Ch]。只有会说话的机器才真需要解决这个难题，人说话、听话都不成问题。
+M1823	MAIN_143_1390	MAIN_143_1706	143	7	In German, ‘aspiration’ is generally stronger than in English, cf: [ˈph󰫑aʦ] ([[ˈp􋰑󰫑aʦ]]) Platz, as compared with [ˈph󰄟æn] [[ˈp􋰒󰄟æˑn]] plan. This can be indicated –and even more clearly, indeed– while keeping the [h]-notation, as we have just seen. In Danish, an even stronger ‘aspiration’ occurs for /ˈ󰅙h/, which shows its strength changing a stop into a stop-strictive: [ˈ󰑺h].	德语的“送气”一般比英语强。可以把德语的 [ˈph󰫑aʦ]（[[ˈp􋰑󰫑aʦ]]）Platz，跟英语的 [ˈph󰄟æn] [[ˈp􋰒󰄟æˑn]] plan 比一比。沿用刚才的 [h] 写法，也能标明这种差别，而且还更清楚。丹麦语的 /ˈ󰅙h/ “送气”更强，强到能把塞音变成塞狭音 [ˈ󰑺h]。
+M1824	MAIN_143_1760	MAIN_143_2175	143	8	10.9.17. In Mandarine Chinese, ‘aspiration’ is distinctive and still somehow stronger. In fact, according to stress, we find, for instance: /ph/ [ˈp, ˌph, 󰋫p]; while the ‘un-aspirated’ counterpart is: /p/ [ˈ󰌑, ˌ󰋩, 󰋫b], and so on. As can be seen, we have /ˈph/ [p] (a sequence of a stop and a true constrictive laryngeal contoid), while, in completely unstressed syllables, we find /󰋫ph/ [p], ie a non-aspirated taxophone for an ‘aspirated’ phoneme.	10.9.17 汉语官话的“送气”能区别意义，程度还要强一些。随重音而变，譬如 /ph/ 有 [ˈp, ˌph, 󰋫p] 这些读法，跟它相对的“不送气”音则是 /p/ [ˈ󰌑, ˌ󰋩, 󰋫b]，其他各组也一样。可以看出，/ˈph/ 读成 [p]，是一个塞音后接一个真正的喉狭音。到了完全不带重音的音节里，/󰋫ph/ 读成 [p]，也就是“送气”音位有了一个不送气的条件音素。
+M1825	MAIN_143_2202	MAIN_143_2598	143	14	Other languages, mostly Indian ones, such as Hindi, can oppose voiceless /Ch/ sequences to voiced ones: /󰫎h, 󰫒ɦ/. On the other hand, in Mandarin Chinese, the ‘aspirate’ /h/ has three different ‘normal’ voiceless taxophones: [ˈ󰨈, ˌ𝼐, 󰋫󰐚] (respectively: uvular semiconstrictive, uvular approximant, and velar approximant). In Korean, both /h/ and /Ch/ have [ḩ] + /i, j/, [ƕ] + /u, w/, [󰐚] + /ɯ/. Guarani has tautosyllabic /Vh/ sequences as [iḩ, ɯ󰐚, uƕ].	还有些语言，主要是印度的语言，例如印地语，清的 /Ch/ 音串可以跟浊的相对立，如 /󰫎h, 󰫒ɦ/。再看汉语官话，“送气音”/h/ 有三个不同的“普通”清条件音素 [ˈ󰨈, ˌ𝼐, 󰋫󰐚]，依次是小舌半狭音、小舌近音和软腭近音。朝鲜语的 /h/ 和 /Ch/ 都有以下搭配，[ḩ] 加 /i, j/，[ƕ] 加 /u, w/，[󰐚] 加 /ɯ/。瓜拉尼语有同音节的 /Vh/ 音串，如 [iḩ, ɯ󰐚, uƕ]。
+M1826	MAIN_143_2642	MAIN_143_2880	143	0	10.9.18. Even without having to invent all possible (‘un-diacritical’) symbols for the assimilatory taxophones seen above (and their possible extensions), canIPA has a number of phones and symbols to adequately account both for coarticulation assimilation and for gradation tension.	10.9.18 即使不为上面这些经同化而产生的条件音素及其可能的扩展一一另造不带附标的符号，canIPA 也已经有相当多的音素和符号，足以标明协同构音造成的同化以及松紧程度的逐级变化。
+M1827	MAIN_143_2923	MAIN_144_187	143–144	8	In fact, not only the ‘aspirate’ /h/, but also ‘aspirated’ consonants (such as /kh, ʧh, sh/) can vary, first of all, because of differences in their tension. Thus, any /h/ (alone or in combinations) can range from true constrictives [, 󰋄] (and semi-contrictives [󰧊, 󰧋], formerly shown as [󰜬, 󰜭]) to true approximants [h, ɦ] (and semi-approximants [󰩢, 󰩣]) – including voicing lenition, with voiced phones (and half-voiced ones, too).	其实，无论是“送气音”/h/，还是“带送气”的辅音，如 /kh, ʧh, sh/，发生变化的首要原因都是松紧程度不同。任何 /h/，无论单独出现还是跟别的音组合，都可以从真正的狭音 [, 󰋄]（以及半狭音 [󰧊, 󰧋]，以前写作 [󰜬, 󰜭]）一直变到真正的近音 [h, ɦ]（以及半近音 [󰩢, 󰩣]）。其中还包括浊声减弱的情形，可以有浊音，也可以有半浊音。
+M1828	MAIN_144_210	MAIN_144_771	144	1	Besides, in addition to plain laryngeal phones /h, ɦ/, a number of assimilatory coarticulations can be added to them, especially in correspondence to vocoidal phones. As a matter of fact, such coarticulations are quite peculiar, so that they are easily noticed (sometimes even by laymen). In particular, fig 10.9.15-16 show 20 (and 20 further voiced) approximants (and semi-approximants), corresponding to as many high and higher-mid vocoids (and to their matching dynamic contoids, too). Their points of articulation are: palatal, postpalatal, prevelar, provelar and velar (including bilabial rounding, too).	此外，普通的喉音 /h, ɦ/ 还可以加上多种同化性的协同构音，尤其在跟元音音素相应时。这些协同构音颇有特点，很容易听出来，有时连外行也听得出。图 10.9.15–16 特别画了 20 个近音和半近音，另有 20 个相应的浊音。它们一一对应于同样数目的高元音音素和半高元音音素，也对应于各自的动态辅音音素。构音部位有硬腭、后腭、前软腭、软腭前部和软腭，还包括双唇收圆的情形。
+M1829	MAIN_144_809	MAIN_144_1219	144	5	The ‘color’ of /h/, then, depends mostly on the phone that follows it. In the case of /VhV/, of course, the ‘color’ can be determined also by the vocoid that precedes /h/, according to languages and accents. The influence of two vocoids alike, or similar, is necessarily stronger than that caused by very different, or opposit, vocoids. Thus, just showing very general, and extreme sequences, we might consider: [ihi, aha, uhu] or else [iha, ihu, uhi, uha, ahi, ahu].	因此，/h/ 的“色彩”主要取决于后面的音素。在 /VhV/ 这样的组合中，前一个元音音素当然也能决定 /h/ 的“色彩”，要看是哪种语言、哪种口音。前后两个元音音素相同或相近，影响必然比两者相差很大乃至恰好相反时强。只举几个最概括、最极端的音串，可以比较 [ihi, aha, uhu] 和 [iha, ihu, uhi, uha, ahi, ahu]。
+M1830	MAIN_144_1267	MAIN_144_1673	144	2	10.9.19. Frequently, however, this assimilatory strength derives not only from a following vocoid (or a sonant contoid). In fact, also a preceding vocoid can determine their (places of) articulation. fig 10.9.17 shows further contoidal orograms (including some approximants and semi-approximants already seen in fig 10.9.15-16). They belong to the four classes of (semi-)constrictives and (semi-)approximants, and can be used by several languages, both for /hV/ and /Ch/ sequences.	10.9.19 不过，这种同化的力量常常不光来自后面的元音音素或响辅音音素，前面的元音音素也能决定它们怎样构音、在哪里构音。图 10.9.17 又列出一些辅音音素的口腔剖面图，其中也有图 10.9.15–16 里见过的近音和半近音。它们属于狭音、半狭音、近音和半近音四类，在好些语言中，/hV/ 和 /Ch/ 两种组合里都用得上。
+M1831	MAIN_144_1739	MAIN_144_2237	144	11	They can also represent the taxophonic realizations of other phonemes, such as Spanish /s/, mostly in /sC/ and /s/ sequences (but also, in /sV/ sequences; more rarely so for /VsV/). For instance, some accents of Spanish can have /s/ [ḩ, h, 󰐚, , ƕ], respectively, in sequences of /i, e, a, o, u/ + /sC/, depending on the preceding vowel; or they can have [󰌌p, ϑt, 󰐚k], depending on the following consonant, and so on. Sometimes, they are even (unprecisely) represented as ‘/hC/’ (and defined as ‘aspiration’, too).	它们也可以是其他音位的条件音素。譬如西班牙语的 /s/，主要见于 /sC/ 和 /s/ 这样的音串里，/sV/ 里也有，/VsV/ 里就少些。有些西班牙语口音里，/s/ 随前面的元音而读成 [ḩ, h, 󰐚, , ƕ]，分别对应 /i, e, a, o, u/ 加 /sC/ 的五种组合。也有随后的辅音而变的，如 [󰌌p, ϑt, 󰐚k]，等等。有时人们甚至笼统地把这类音写成“/hC/”，也称为“送气”。
+M1832	MAIN_144_2249	MAIN_144_2761	144	22	10.9.20. In fig 10.9.15-16 (and related sections) we saw that various [h]-type contoids could be shown as certain unsyllabic (or loose) vocoids: generically [[􌀀]]. Now, to help to connect phonic things more completely, we will briefly show how given vocoids (using some of the same) could be rendered as intense (or ‘syllabic’) types of voiced [h]: generically [[ɦ̩]], thus gaining a full-voice status, just as normal vocoids (although starting from a lenis-voice situation). For instance: [i] ≡ [[󰣈̩]], [y] ≡ [[󰣹̩]], [ɯ] ≡ [[󰣺̩]], [u] ≡ [[󰣽̩]]; [e] ≡ [[󰨼̩]], [ø] ≡ [[󰩅̩]], [ə] ≡ [[󰣋̩]], [ɤ] ≡ [[󰩎̩]], [o] ≡ [[󰩖̩]].	10.9.20 在图 10.9.15–16 和有关章节里，我们看到，各种 [h] 一类的辅音音素可以写成某些不成音节的（或称松的）元音音素，通写作 [[􌀀]]。现在倒过来看，让各种语音现象联系得更完整些。仍用其中几个元音音素，略举几例，说明怎样把它们写成强的（或称“成音节”的）浊 [h]，通写作 [[ɦ̩]]。这样就从弱浊声出发，取得跟普通元音音素一样的全浊声。譬如 [i] ≡ [[󰣈̩]]，[y] ≡ [[󰣹̩]]，[ɯ] ≡ [[󰣺̩]]，[u] ≡ [[󰣽̩]]。又如 [e] ≡ [[󰨼̩]]，[ø] ≡ [[󰩅̩]]，[ə] ≡ [[󰣋̩]]，[ɤ] ≡ [[󰩎̩]]，[o] ≡ [[󰩖̩]]。
+M1833	MAIN_144_2851	MAIN_144_3015	144	0	Of course, this is just a mere reflection, to deepen the subject, as a useful articulatory and auditory introspection. In fact, nobody would ever suggest using such loose vocoids, or intense contoids, in transcribing current texts.	当然，这番思考只是为了把问题看得更深些，不妨当作一次有用的构音和听觉内省。真要转写一般的连续语篇，谁也不会主张用上这些松元音音素或强辅音音素。
+M1834	MAIN_145_0	MAIN_145_0	145	0	An intermediate lip position for some grooved contoids: half-protrusion	有些有沟辅音音素的中间唇形——双唇半前突
+M1835	MAIN_145_71	MAIN_145_475	145	0	10.9.21. Sometimes, it might be important, or even necessary, to distinguish not only between protruded and non-protuded (or spread) lip positions for some grooved stop-strictives or constrictives. In fact, in addition to the over-rounded lip position, also a half-protruded position is possible (and recognizable, too, in spite of complex coarticulation adjustments, due to rounded or spread vocoids that may occur in contact with these contoids).	10.9.21 对有些有沟塞狭音或狭音，有时光分双唇前突和不前突（或展唇）还不够。除了过度圆唇，还可以有半前突这一档，把它分出来可能很要紧，甚至是必需的。邻接的圆唇或展唇元音音素会引起复杂的协同构音调整，即便如此，半前突仍然可以辨认。
+M1836	MAIN_145_513	MAIN_145_679	145	8	They can be seen in fig 10.4.2 and fig 10.5.3, by a lucky chance lined up, set by set, for a more useful comparison: 47-51-55-59, 46-50-54-58, 45-49-53-57, 44-48-52-56, and: 81-85-89-93, 80-84-88-92, 79-83-87-91, 78-82-86-90.	在图 10.4.2 和图 10.5.3 里可以看到这些唇形。碰巧一组组都排成了直线，正好用来比较。前一图看 47-51-55-59、46-50-54-58、45-49-53-57、44-48-52-56，后一图看 81-85-89-93、80-84-88-92、79-83-87-91、78-82-86-90。
+M1837	MAIN_145_730	MAIN_145_1057	145	8	Thus, fig 10.9.18 shows these four lip positions, which are the only articulatory difference between the diphonic pairs that we show, here, through their appropriate symbols: [󰙝, ; 󰙢, ʤ; 󰥻, 󰥼; , ], [󰝜, 󰝝; 󰝘, 󰝙; 󰥿, 󰦀; 󰝚, ], [󰞝, 󰞞; 󰞛, 󰞜; 󰦁, 󰦂; 󰞙, 󰞚], [󰞟, 󰞠; 󰝔, 󰝕; 󰦃, 󰦄; 󰝖, 󰝗] & [󰋼, ; ʃ, 󰋷; 󰧥, 󰧦; ʆ, ʓ], [󰧬, 󰧭; 󰉬, 󰧫; 󰧩, 󰧪; 󰧧, 󰧨], [󰜑, 󰜒; , ; 󰧮, 󰧯; , 󰜎], [󰋾, 󰜕; 󰉮, 󰜔; 󰧲, 󰧳; 󰋽, 󰜓].	于是我们在图 10.9.18 里画出了这四种唇形。下面把各对清浊音用相应的符号写出来。每组里，各对音之间的构音差别就只在唇形。先看 [󰙝, ; 󰙢, ʤ; 󰥻, 󰥼; , ]、[󰝜, 󰝝; 󰝘, 󰝙; 󰥿, 󰦀; 󰝚, ]、[󰞝, 󰞞; 󰞛, 󰞜; 󰦁, 󰦂; 󰞙, 󰞚]、[󰞟, 󰞠; 󰝔, 󰝕; 󰦃, 󰦄; 󰝖, 󰝗]，再看 [󰋼, ; ʃ, 󰋷; 󰧥, 󰧦; ʆ, ʓ]、[󰧬, 󰧭; 󰉬, 󰧫; 󰧩, 󰧪; 󰧧, 󰧨]、[󰜑, 󰜒; , ; 󰧮, 󰧯; , 󰜎]、[󰋾, 󰜕; 󰉮, 󰜔; 󰧲, 󰧳; 󰋽, 󰜓]。
+M1838	MAIN_145_1108	MAIN_145_1434	145	2	Of course, the same is true –at least for three positions– of the stop-semi-strictive and semi-constrictive contoids (not shown in fig 10.4.6 and fig 10.5.5): [󰞥, ; 󰫓, 󰫔; 󰞣, ], [, ; 󰫕, 󰫖; , ]. Let us also note that only some among the most frequent symbols are indicated below the labiograms in fig 10.9.18. Arguably, further contoids are possible, as well.	当然，塞半狭音和半狭音也一样，至少可以分出三种唇形，图 10.4.6 和图 10.5.5 里没有全画出来，如 [󰞥, ; 󰫓, 󰫔; 󰞣, ]、[, ; 󰫕, 󰫖; , ]。还要注意，图 10.9.18 的唇形图下面只标了几个最常见的符号。想来还可以有别的辅音音素。
+M1839	MAIN_145_2301	MAIN_145_2301	145	0	fig 10.9.18. Comparison between four important lip positions.	图 10.9.18　四种重要唇形的比较。
+M1841	MAIN_145_1465	MAIN_145_1465	145	0	A couple of semiconstrictive laterals (& an alveolar semi-uni-lateral)	两对半狭边音和一个齿龈半单侧边音
+M1842	MAIN_145_1535	MAIN_145_2195	145	12	10.9.22. As we know, constrictive laterals, like [ɬ, ], can be used even as phonemes, for instance in Zulu and (only the voiceless one) in Welsh. They are also frequently used as a well-known speech defect, for /s, z/ (and, sometimes, for /ʃ, 󰋷/, and possible connected stop-strictives). They are generally realized as alveolar and palatal, [ɬ, ], [, ]. Sometimes, the defect is milder, perhaps, in an attempt to solve the problem and avoid the broader realizations, by trying to form the necessary groove on the lamina. In fact, we can hear semiconstrictive contoids: [󰫂, 󰫃], [󰫗, 󰫘] (cf fig 10.9.10-12). For instance, Miss [ˈmɩ󰫂], cash [ˈkhæ󰫗]; Italian passo [ˈpa󰫂ː󰫂o], pesce [ˈpe󰫗ː󰫗e]. An alveolar voiced semi-uni-lateral can also be found, [󰫁].	10.9.22 我们知道，狭边音如 [ɬ, ] 也能用作音位，比如祖鲁语就有，威尔士语只有其中的清音。人们熟知的一种发音偏差也常用到这些音，拿来代替 /s, z/，有时还代替 /ʃ, 󰋷/ 以及可能与之相关的塞狭音。通常发成齿龈音和硬腭音 [ɬ, ]、[, ]。有时偏差小些，或许是说话人想纠正发音，试着让舌叶形成所需的沟，好避免发得太过。这样我们就能听到半狭音 [󰫂, 󰫃]、[󰫗, 󰫘]（参看图 10.9.10–12）。譬如英语 Miss [ˈmɩ󰫂]、cash [ˈkhæ󰫗]，意大利语 passo [ˈpa󰫂ː󰫂o]、pesce [ˈpe󰫗ː󰫗e]。另外还可以听到一个浊的齿龈半单侧边音 [󰫁]。
