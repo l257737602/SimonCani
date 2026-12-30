@@ -1,0 +1,2189 @@
+﻿doc	font_object	byte	slot_id	shape_id	font	extracted_as	paints	first_page	first_seq	style	use	text_codes	feature	display_code
+0	13	0x4E	0	0	Arial-BoldMT	U+004E	2	1	0	封面	Arial 字体样式	U+004E		
+0	13	0x61	1	1	Arial-BoldMT	U+0061	3	1	1	封面	Arial 字体样式	U+0061		
+0	13	0x74	2	2	Arial-BoldMT	U+0074	4	1	2	封面	Arial 字体样式	U+0074		
+0	13	0x75	3	3	Arial-BoldMT	U+0075	2	1	3	封面	Arial 字体样式	U+0075		
+0	13	0x72	4	4	Arial-BoldMT	U+0072	1	1	4	封面	Arial 字体样式	U+0072		
+0	13	0x6C	5	5	Arial-BoldMT	U+006C	1	1	6	封面	Arial 字体样式	U+006C		
+0	13	0x50	6	6	Arial-BoldMT	U+0050	1	1	7	封面	Arial 字体样式	U+0050		
+0	13	0x68	7	7	Arial-BoldMT	U+0068	1	1	8	封面	Arial 字体样式	U+0068		
+0	13	0x6F	8	8	Arial-BoldMT	U+006F	2	1	9	封面	Arial 字体样式	U+006F		
+0	13	0x6E	9	9	Arial-BoldMT	U+006E	2	1	10	封面	Arial 字体样式	U+006E		
+0	13	0x65	10	10	Arial-BoldMT	U+0065	4	1	11	封面	Arial 字体样式	U+0065		
+0	13	0x69	11	11	Arial-BoldMT	U+0069	2	1	13	封面	Arial 字体样式	U+0069		
+0	13	0x63	12	12	Arial-BoldMT	U+0063	3	1	14	封面	Arial 字体样式	U+0063		
+0	13	0x73	13	13	Arial-BoldMT	U+0073	2	1	15	封面	Arial 字体样式	U+0073		
+0	13	0x26	14	14	Arial-BoldMT	U+0026	1	1	16	封面	Arial 字体样式	U+0026		
+0	13	0x54	16	16	Arial-BoldMT	U+0054	1	1	18	封面	Arial 字体样式	U+0054		
+0	14	0x41	17	17	ArialMT	U+0041	2	1	26	封面	Arial 字体样式	U+0041		
+0	14	0x72	18	18	ArialMT	U+0072	3	1	27	封面	Arial 字体样式	U+0072		
+0	14	0x74	19	19	ArialMT	U+0074	4	1	28	封面	Arial 字体样式	U+0074		
+0	14	0x69	20	20	ArialMT	U+0069	3	1	29	封面	Arial 字体样式	U+0069		
+0	14	0x63	21	21	ArialMT	U+0063	2	1	30	封面	Arial 字体样式	U+0063		
+0	14	0x75	22	22	ArialMT	U+0075	3	1	31	封面	Arial 字体样式	U+0075		
+0	14	0x6C	23	23	ArialMT	U+006C	2	1	32	封面	Arial 字体样式	U+006C		
+0	14	0x61	24	24	ArialMT	U+0061	2	1	33	封面	Arial 字体样式	U+0061		
+0	14	0x6F	25	25	ArialMT	U+006F	3	1	35	封面	Arial 字体样式	U+006F		
+0	14	0x79	26	26	ArialMT	U+0079	2	1	37	封面	Arial 字体样式	U+0079		
+0	14	0x2C	27	27	ArialMT	U+002C	1	1	38	封面	Arial 字体样式	U+002C		
+0	14	0x64	29	28	ArialMT	U+0064	1	1	42	封面	Arial 字体样式	U+0064		
+0	14	0x26	30	29	ArialMT	U+0026	1	1	49	封面	Arial 字体样式	U+0026		
+0	14	0x46	31	30	ArialMT	U+0046	1	1	51	封面	Arial 字体样式	U+0046		
+0	14	0x6E	32	31	ArialMT	U+006E	2	1	53	封面	Arial 字体样式	U+006E		
+0	15	0x4C	33	32	Arial-BoldItalicMT	U+004C	1	1	61	封面	Arial 字体样式	U+004C		
+0	15	0x75	34	33	Arial-BoldItalicMT	U+0075	1	1	62	封面	Arial 字体样式	U+0075		
+0	15	0x63	35	34	Arial-BoldItalicMT	U+0063	2	1	63	封面	Arial 字体样式	U+0063		
+0	15	0x69	36	35	Arial-BoldItalicMT	U+0069	5	1	64	封面	Arial 字体样式	U+0069		
+0	15	0x61	37	36	Arial-BoldItalicMT	U+0061	4	1	65	封面	Arial 字体样式	U+0061		
+0	15	0x6E	38	37	Arial-BoldItalicMT	U+006E	4	1	66	封面	Arial 字体样式	U+006E		
+0	15	0x6F	39	38	Arial-BoldItalicMT	U+006F	2	1	67	封面	Arial 字体样式	U+006F		
+0	15	0x43	41	39	Arial-BoldItalicMT	U+0043	1	1	69	封面	Arial 字体样式	U+0043		
+0	15	0x65	42	40	Arial-BoldItalicMT	U+0065	4	1	72	封面	Arial 字体样式	U+0065		
+0	15	0x70	43	41	Arial-BoldItalicMT	U+0070	1	1	73	封面	Arial 字体样式	U+0070		
+0	15	0x72	44	42	Arial-BoldItalicMT	U+0072	2	1	75	封面	Arial 字体样式	U+0072		
+0	15	0x55	45	43	Arial-BoldItalicMT	U+0055	1	1	77	封面	Arial 字体样式	U+0055		
+0	15	0x76	46	44	Arial-BoldItalicMT	U+0076	1	1	80	封面	Arial 字体样式	U+0076		
+0	15	0x73	47	45	Arial-BoldItalicMT	U+0073	1	1	83	封面	Arial 字体样式	U+0073		
+0	15	0x74	48	46	Arial-BoldItalicMT	U+0074	2	1	85	封面	Arial 字体样式	U+0074		
+0	15	0x79	49	47	Arial-BoldItalicMT	U+0079	2	1	86	封面	Arial 字体样式	U+0079		
+0	15	0x66	50	48	Arial-BoldItalicMT	U+0066	1	1	89	封面	Arial 字体样式	U+0066		
+0	15	0x56	51	49	Arial-BoldItalicMT	U+0056	1	1	91	封面	Arial 字体样式	U+0056		
+0	15	0x2C	52	50	Arial-BoldItalicMT	U+002C	1	1	97	封面	Arial 字体样式	U+002C		
+0	15	0x49	53	51	Arial-BoldItalicMT	U+0049	1	1	99	封面	Arial 字体样式	U+0049		
+0	15	0x6C	54	52	Arial-BoldItalicMT	U+006C	1	1	102	封面	Arial 字体样式	U+006C		
+0	13	0x32	55	53	Arial-BoldMT	U+0032	2	1	104	封面	Arial 字体样式	U+0032		
+0	13	0x30	56	54	Arial-BoldMT	U+0030	4	1	105	封面	Arial 字体样式	U+0030		
+0	13	0x37	57	55	Arial-BoldMT	U+0037	1	1	107	封面	Arial 字体样式	U+0037		
+0	13	0x28	58	56	Arial-BoldMT	U+0028	1	1	109	封面	Arial 字体样式	U+0028		
+0	13	0x70	59	57	Arial-BoldMT	U+0070	1	1	111	封面	Arial 字体样式	U+0070		
+0	13	0x64	60	58	Arial-BoldMT	U+0064	2	1	112	封面	Arial 字体样式	U+0064		
+0	13	0x44	61	59	Arial-BoldMT	U+0044	1	1	118	封面	Arial 字体样式	U+0044		
+0	13	0x2E	62	60	Arial-BoldMT	U+002E	1	1	121	封面	Arial 字体样式	U+002E		
+0	13	0x38	63	61	Arial-BoldMT	U+0038	1	1	126	封面	Arial 字体样式	U+0038		
+0	13	0x29	64	62	Arial-BoldMT	U+0029	1	1	127	封面	Arial 字体样式	U+0029		
+0	13	0x4C	65	63	Arial-BoldMT	U+004C	1	1	128	封面	Arial 字体样式	U+004C		
+0	13	0x49	66	64	Arial-BoldMT	U+0049	1	1	129	封面	Arial 字体样式	U+0049		
+0	13	0x43	67	65	Arial-BoldMT	U+0043	1	1	131	封面	Arial 字体样式	U+0043		
+0	13	0x4F	68	66	Arial-BoldMT	U+004F	1	1	132	封面	Arial 字体样式	U+004F		
+0	13	0x4D	69	67	Arial-BoldMT	U+004D	1	1	133	封面	Arial 字体样式	U+004D		
+0	12	0x4E	70	68	Arial-ItalicMT	U+004E	1	1	135	封面	Arial 字体样式	U+004E		
+0	12	0x69	71	69	Arial-ItalicMT	U+0069	17	1	136	封面	Arial 字体样式	U+0069		
+0	12	0x68	72	70	Arial-ItalicMT	U+0068	7	1	137	封面	Arial 字体样式	U+0068		
+0	12	0x6C	73	71	Arial-ItalicMT	U+006C	5	1	139	封面	Arial 字体样式	U+006C		
+0	12	0x6E	75	72	Arial-ItalicMT	U+006E	8	1	141	封面	Arial 字体样式	U+006E		
+0	12	0x6F	76	73	Arial-ItalicMT	U+006F	2	1	146	封面	Arial 字体样式	U+006F		
+0	12	0x85	77	74	Arial-ItalicMT	U+2013	6	1	148	封面	Arial 字体样式	U+2013		
+0	12	0x71	78	75	Arial-ItalicMT	U+0071	1	1	149	封面	Arial 字体样式	U+0071		
+0	12	0x75	79	76	Arial-ItalicMT	U+0075	9	1	150	封面	Arial 字体样式	U+0075		
+0	12	0x70	80	77	Arial-ItalicMT	U+0070	3	1	152	封面	Arial 字体样式	U+0070		
+0	12	0x65	81	78	Arial-ItalicMT	U+0065	5	1	154	封面	Arial 字体样式	U+0065		
+0	12	0x73	82	79	Arial-ItalicMT	U+0073	5	1	163	封面	Arial 字体样式	U+0073		
+0	12	0x2C	83	80	Arial-ItalicMT	U+002C	2	1	164	封面	Arial 字体样式	U+002C		
+0	12	0x6D	84	81	Arial-ItalicMT	U+006D	2	1	173	封面	Arial 字体样式	U+006D		
+0	12	0x62	85	82	Arial-ItalicMT	U+0062	2	1	177	封面	Arial 字体样式	U+0062		
+0	12	0x76	86	83	Arial-ItalicMT	U+0076	1	1	186	封面	Arial 字体样式	U+0076		
+0	12	0x61	87	84	Arial-ItalicMT	U+0061	1	1	187	封面	Arial 字体样式	U+0061		
+0	12	0x64	88	85	Arial-ItalicMT	U+0064	1	1	215	封面	Arial 字体样式	U+0064		
+0	12	0x74	89	86	Arial-ItalicMT	U+0074	1	1	217	封面	Arial 字体样式	U+0074		
+0	12	0x72	90	87	Arial-ItalicMT	U+0072	1	1	219	封面	Arial 字体样式	U+0072		
+0	12	0x2E	91	88	Arial-ItalicMT	U+002E	1	1	223	封面	Arial 字体样式	U+002E		
+0	70	0x76	95	92	AlibiItalic	U+0076	3	2	3	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+0	203	0x76	786	92	AlibiItalic	U+0076	3	20	2107	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+0	458	0x76	972	92	AlibiItalic	U+0076	2	28	593	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+0	593	0x76	1492	92	AlibiItalic	U+0076	3	48	1396	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+0	757	0x76	1655	92	AlibiItalic	U+0076	31	56	1925	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+0	752	0x01	1657	92	AbileAbile	U+221A	3	56	1937	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+0	897	0x76	1998	92	AlibiItalic	U+0076	5	69	570	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+0	946	0x76	2230	92	AlibiItalic	U+0076	21	73	745	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	249	0x76	2579	92	AlibiItalic	U+0076	36	1	487	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	237	0x03	2656	92	AbileAbile	U+221A	4	2	86	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	301	0x76	3802	92	AlibiItalic	U+0076	49	31	196	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	649	0x76	4649	92	AlibiItalic	U+0076	6	69	1147	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	913	0x03	5848	92	AbileAbile	U+221A	7	92	619	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	888	0x76	7288	92	AlibiItalic	U+0076	1	139	927	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	1391	0x76	7799	92	AlibiItalic	U+0076	4	153	2352	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	1627	0x02	8467	92	AbileAbile	U+221A	1	171	1837	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	1622	0x76	8682	92	AlibiItalic	U+0076	3	174	2821	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	1930	0x76	9416	92	AlibiItalic	U+0076	3	211	2832	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	1975	0x76	9454	92	AddeAdde	U+0076	1	213	2386	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+1	2120	0x76	9547	92	AlibiItalic	U+0076	2	218	894	小型大写	字母与样式集	U+0056	ss17=1	U+F005C
+0	70	0x69	96	93	AlibiItalic	U+0069	8	2	4	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+0	123	0x69	362	93	AlibiItalic	U+0069	9	6	3233	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+0	203	0x69	619	93	AlibiItalic	U+0069	27	12	424	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+0	458	0x69	971	93	AlibiItalic	U+0069	44	28	592	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+0	593	0x69	1378	93	AlibiItalic	U+0069	85	45	71	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+0	757	0x69	1617	93	AlibiItalic	U+0069	67	56	251	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+0	752	0xA4	1806	93	AbileAbile	U+00A4	2	61	2136	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+0	897	0x69	2012	93	AlibiItalic	U+0069	15	69	719	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+0	946	0x69	2205	93	AlibiItalic	U+0069	89	73	611	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	249	0x69	2594	93	AlibiItalic	U+0069	120	1	785	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	237	0xA4	2701	93	AbileAbile	U+00A4	16	2	439	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	301	0x69	3805	93	AlibiItalic	U+0069	103	31	200	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	306	0xA4	3942	93	AbileAbile	U+00A4	2	35	2316	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	649	0x69	4560	93	AlibiItalic	U+0069	54	68	121	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	888	0x69	5689	93	AlibiItalic	U+0069	81	92	17	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	913	0xA4	5699	93	AbileAbile	U+00A4	20	92	59	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	1391	0x69	7652	93	AlibiItalic	U+0069	74	147	773	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	1622	0x69	8420	93	AlibiItalic	U+0069	50	169	1643	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	1627	0xA4	8472	93	AbileAbile	U+00A4	4	171	1842	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	1930	0x69	9106	93	AlibiItalic	U+0069	49	194	148	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	1935	0xA4	9280	93	AbileAbile	U+00A4	2	195	2730	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	2120	0x69	9549	93	AlibiItalic	U+0069	13	218	896	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+1	2130	0xA4	9865	93	AbileAbile	U+00A4	6	224	1310	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+2	76	0x69	10057	93	AlibiItalic	U+0069	26	2	3474	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+2	183	0xA4	10064	93	AbileAbile	U+00A4	35	3	23	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+3	142	0x69	10662	93	AlibiItalic	U+0069	18	2	736	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+3	122	0xA4	10683	93	AbileAbile	U+00A4	14	3	114	小型大写	字母与样式集	U+0049	ss17=1	U+F005D
+0	65	0x46	97	94	AbileItalic	U+0046	1	2	7	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+0	463	0x46	1107	94	AbileItalic	U+0046	2	32	440	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+0	951	0x46	2326	94	AbileItalic	U+0046	2	74	698	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+1	235	0x46	3003	94	AbileItalic	U+0046	5	4	2616	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+1	908	0x46	6380	94	AngloItalic	U+0046	2	96	167	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+1	989	0x46	6445	94	AbileItalic	U+0046	2	97	762	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+1	1426	0x46	7883	94	AbileItalic	U+0046	1	154	1680	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+1	1681	0x46	8482	94	AbileItalic	U+0046	1	171	2221	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+1	1951	0x46	9423	94	AbileItalic	U+0046	2	212	2281	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+1	2115	0x46	9567	94	AbileItalic	U+0046	1	218	1165	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+2	198	0x46	10228	94	AbileItalic	U+0046	3	6	361	斜体	字母与样式集	U+0046	ss16=1	U+F005E
+0	91	0x4E	103	100	AzzurroAzzurro	U+004E	1	2	15	书名	字母与样式集	U+004E	ss19=1	U+F0064
+1	1898	0x4E	8327	100	AddeItalic	U+004E	1	168	241	书名	字母与样式集	U+004E	ss19=1	U+F0064
+0	91	0x61	104	101	AzzurroAzzurro	U+0061	5	2	16	书名	字母与样式集	U+0061	ss19=1	U+F0065
+0	151	0x61	445	101	AzzurroAzzurro	U+0061	1	8	1576	书名	字母与样式集	U+0061	ss19=1	U+F0065
+1	1898	0x61	8328	101	AddeItalic	U+0061	2	168	242	书名	字母与样式集	U+0061	ss19=1	U+F0065
+0	91	0x74	105	102	AzzurroAzzurro	U+0074	7	2	17	书名	字母与样式集	U+0074	ss19=1	U+F0066
+0	151	0x74	444	102	AzzurroAzzurro	U+0074	1	8	1575	书名	字母与样式集	U+0074	ss19=1	U+F0066
+1	1898	0x74	8329	102	AddeItalic	U+0074	3	168	243	书名	字母与样式集	U+0074	ss19=1	U+F0066
+0	91	0x75	106	103	AzzurroAzzurro	U+0075	4	2	18	书名	字母与样式集	U+0075	ss19=1	U+F0067
+1	1898	0x75	8330	103	AddeItalic	U+0075	1	168	244	书名	字母与样式集	U+0075	ss19=1	U+F0067
+0	91	0x72	107	104	AzzurroAzzurro	U+0072	4	2	19	书名	字母与样式集	U+0072	ss19=1	U+F0068
+1	1898	0x72	8331	104	AddeItalic	U+0072	1	168	245	书名	字母与样式集	U+0072	ss19=1	U+F0068
+0	91	0x6C	108	105	AzzurroAzzurro	U+006C	3	2	21	书名	字母与样式集	U+006C	ss19=1	U+F0069
+0	151	0x6C	440	105	AzzurroAzzurro	U+006C	2	8	1571	书名	字母与样式集	U+006C	ss19=1	U+F0069
+0	91	0x50	110	107	AzzurroAzzurro	U+0050	1	2	23	书名	字母与样式集	U+0050	ss19=1	U+F006B
+1	232	0x50	2524	107	AzzurroAzzurro	U+0050	10	1	13	书名	字母与样式集	U+0050	ss19=1	U+F006B
+1	1898	0x50	8334	107	AddeItalic	U+0050	1	168	249	书名	字母与样式集	U+0050	ss19=1	U+F006B
+0	91	0x68	111	108	AzzurroAzzurro	U+0068	1	2	24	书名	字母与样式集	U+0068	ss19=1	U+F006C
+1	1898	0x68	8335	108	AddeItalic	U+0068	1	168	250	书名	字母与样式集	U+0068	ss19=1	U+F006C
+0	91	0x6F	112	109	AzzurroAzzurro	U+006F	5	2	25	书名	字母与样式集	U+006F	ss19=1	U+F006D
+0	151	0x6F	439	109	AzzurroAzzurro	U+006F	1	8	1570	书名	字母与样式集	U+006F	ss19=1	U+F006D
+1	1898	0x6F	8336	109	AddeItalic	U+006F	2	168	251	书名	字母与样式集	U+006F	ss19=1	U+F006D
+0	91	0x6E	113	110	AzzurroAzzurro	U+006E	4	2	26	书名	字母与样式集	U+006E	ss19=1	U+F006E
+1	1898	0x6E	8337	110	AddeItalic	U+006E	2	168	252	书名	字母与样式集	U+006E	ss19=1	U+F006E
+0	91	0x65	114	111	AzzurroAzzurro	U+0065	2	2	27	书名	字母与样式集	U+0065	ss19=1	U+F006F
+1	1898	0x65	8338	111	AddeItalic	U+0065	2	168	253	书名	字母与样式集	U+0065	ss19=1	U+F006F
+0	91	0x69	115	112	AzzurroAzzurro	U+0069	5	2	29	书名	字母与样式集	U+0069	ss19=1	U+F0070
+0	151	0x69	443	112	AzzurroAzzurro	U+0069	2	8	1574	书名	字母与样式集	U+0069	ss19=1	U+F0070
+0	91	0x63	116	113	AzzurroAzzurro	U+0063	4	2	30	书名	字母与样式集	U+0063	ss19=1	U+F0071
+0	151	0x63	446	113	AzzurroAzzurro	U+0063	1	8	1579	书名	字母与样式集	U+0063	ss19=1	U+F0071
+1	1898	0x63	8340	113	AddeItalic	U+0063	2	168	256	书名	字母与样式集	U+0063	ss19=1	U+F0071
+0	91	0x73	117	114	AzzurroAzzurro	U+0073	2	2	31	书名	字母与样式集	U+0073	ss19=1	U+F0072
+0	151	0x73	447	114	AzzurroAzzurro	U+0073	1	8	1580	书名	字母与样式集	U+0073	ss19=1	U+F0072
+1	1898	0x73	8341	114	AddeItalic	U+0073	2	168	257	书名	字母与样式集	U+0073	ss19=1	U+F0072
+0	91	0x8D	118	115	AzzurroAzzurro	U+201C	2	2	33	书名	字母与样式集	U+0026	ss19=1	U+F0073
+1	1898	0x8D	8342	115	AddeItalic	U+201C	1	168	259	书名	字母与样式集	U+0026	ss19=1	U+F0073
+0	91	0x54	119	116	AzzurroAzzurro	U+0054	1	2	35	书名	字母与样式集	U+0054	ss19=1	U+F0074
+1	1898	0x54	8343	116	AddeItalic	U+0054	1	168	261	书名	字母与样式集	U+0054	ss19=1	U+F0074
+0	91	0x41	120	117	AzzurroAzzurro	U+0041	1	2	43	书名	字母与样式集	U+0041	ss19=1	U+F0075
+1	232	0x41	2525	117	AzzurroAzzurro	U+0041	10	1	14	书名	字母与样式集	U+0041	ss19=1	U+F0075
+0	91	0x79	121	118	AzzurroAzzurro	U+0079	2	2	54	书名	字母与样式集	U+0079	ss19=1	U+F0076
+0	91	0x2C	122	119	AzzurroAzzurro	U+002C	2	2	55	书名	字母与样式集	U+002C	ss19=1	U+F0077
+0	91	0x64	123	120	AzzurroAzzurro	U+0064	1	2	59	书名	字母与样式集	U+0064	ss19=1	U+F0078
+0	151	0x64	441	120	AzzurroAzzurro	U+0064	1	8	1572	书名	字母与样式集	U+0064	ss19=1	U+F0078
+0	91	0x66	124	121	AzzurroAzzurro	U+0066	1	2	69	书名	字母与样式集	U+0066	ss19=1	U+F0079
+0	75	0x72	127	124	AbileAbile	U+0072	126	2	83	正文	字母与样式集	U+0072	ss15=1	U+F007C
+0	143	0x72	262	124	AbileAbile	U+0072	792	5	26	正文	字母与样式集	U+0072	ss15=1	U+F007C
+0	228	0x72	496	124	AbileAbile	U+0072	2235	11	17	正文	字母与样式集	U+0072	ss15=1	U+F007C
+0	478	0x72	888	124	AbileAbile	U+0072	2295	27	47	正文	字母与样式集	U+0072	ss15=1	U+F007C
+0	598	0x72	1366	124	AbileAbile	U+0072	1610	45	53	正文	字母与样式集	U+0072	ss15=1	U+F007C
+0	752	0x72	1596	124	AbileAbile	U+0072	1508	56	53	正文	字母与样式集	U+0072	ss15=1	U+F007C
+0	892	0x72	1980	124	AbileAbile	U+0072	515	69	57	正文	字母与样式集	U+0072	ss15=1	U+F007C
+0	961	0x72	2174	124	AbileAbile	U+0072	1626	73	35	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	237	0x72	2543	124	AbileAbile	U+0072	3602	1	55	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	306	0x72	3751	124	AbileAbile	U+0072	3651	31	24	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	296	0x72	4429	124	AngloAnglo	U+0072	132	64	927	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	654	0x72	4547	124	AbileAbile	U+0072	2709	68	45	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	913	0x72	5620	124	AbileAbile	U+0072	2779	91	119	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	893	0x72	7302	124	AngloAnglo	U+0072	424	139	996	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	1431	0x72	7474	124	AbileAbile	U+0072	2296	146	62	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	1627	0x72	8314	124	AbileAbile	U+0072	2607	168	204	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	1640	0x72	8835	124	AngloAnglo	U+0072	168	180	1732	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	1935	0x72	9085	124	AbileAbile	U+0072	2436	194	58	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	1980	0x72	9434	124	AngloAnglo	U+0072	4	213	2327	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	2130	0x72	9503	124	AbileAbile	U+0072	564	218	72	正文	字母与样式集	U+0072	ss15=1	U+F007C
+1	2090	0x72	9824	124	AngloAnglo	U+0072	244	224	884	正文	字母与样式集	U+0072	ss15=1	U+F007C
+2	183	0x72	9960	124	AbileAbile	U+0072	969	1	28	正文	字母与样式集	U+0072	ss15=1	U+F007C
+3	122	0x72	10504	124	AbileAbile	U+0072	432	1	17	正文	字母与样式集	U+0072	ss15=1	U+F007C
+0	75	0x6C	129	126	AbileAbile	U+006C	80	2	85	正文	字母与样式集	U+006C	ss15=1	U+F007E
+0	143	0x6C	261	126	AbileAbile	U+006C	609	5	22	正文	字母与样式集	U+006C	ss15=1	U+F007E
+0	228	0x6C	501	126	AbileAbile	U+006C	1640	11	24	正文	字母与样式集	U+006C	ss15=1	U+F007E
+0	478	0x6C	889	126	AbileAbile	U+006C	1658	27	50	正文	字母与样式集	U+006C	ss15=1	U+F007E
+0	598	0x6C	1386	126	AbileAbile	U+006C	1160	45	123	正文	字母与样式集	U+006C	ss15=1	U+F007E
+0	752	0x6C	1604	126	AbileAbile	U+006C	1146	56	85	正文	字母与样式集	U+006C	ss15=1	U+F007E
+0	892	0x6C	1977	126	AbileAbile	U+006C	398	69	48	正文	字母与样式集	U+006C	ss15=1	U+F007E
+0	961	0x6C	2185	126	AbileAbile	U+006C	1361	73	59	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	237	0x6C	2541	126	AbileAbile	U+006C	2792	1	51	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	306	0x6C	3798	126	AbileAbile	U+006C	2731	31	124	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	296	0x6C	4424	126	AngloAnglo	U+006C	130	64	915	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	654	0x6C	4549	126	AbileAbile	U+006C	2126	68	52	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	913	0x6C	5624	126	AbileAbile	U+006C	3059	91	157	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	893	0x6C	7295	126	AngloAnglo	U+006C	317	139	975	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	1431	0x6C	7479	126	AbileAbile	U+006C	1845	146	67	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	1627	0x6C	8315	126	AbileAbile	U+006C	2217	168	206	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	1640	0x6C	8830	126	AngloAnglo	U+006C	95	180	1724	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	1935	0x6C	9094	126	AbileAbile	U+006C	1711	194	75	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	2130	0x6C	9497	126	AbileAbile	U+006C	385	218	65	正文	字母与样式集	U+006C	ss15=1	U+F007E
+1	2090	0x6C	9817	126	AngloAnglo	U+006C	159	224	854	正文	字母与样式集	U+006C	ss15=1	U+F007E
+2	183	0x6C	9972	126	AbileAbile	U+006C	730	1	60	正文	字母与样式集	U+006C	ss15=1	U+F007E
+3	122	0x6C	10521	126	AbileAbile	U+006C	270	1	55	正文	字母与样式集	U+006C	ss15=1	U+F007E
+0	75	0x61	134	131	AbileAbile	U+0061	164	2	92	正文	字母与样式集	U+0061	ss15=1	U+F0083
+0	143	0x61	255	131	AbileAbile	U+0061	1065	5	15	正文	字母与样式集	U+0061	ss15=1	U+F0083
+0	228	0x61	499	131	AbileAbile	U+0061	2847	11	21	正文	字母与样式集	U+0061	ss15=1	U+F0083
+0	478	0x61	873	131	AbileAbile	U+0061	2825	27	22	正文	字母与样式集	U+0061	ss15=1	U+F0083
+0	598	0x61	1367	131	AbileAbile	U+0061	1958	45	55	正文	字母与样式集	U+0061	ss15=1	U+F0083
+0	752	0x61	1600	131	AbileAbile	U+0061	2005	56	60	正文	字母与样式集	U+0061	ss15=1	U+F0083
+0	892	0x61	1979	131	AbileAbile	U+0061	660	69	56	正文	字母与样式集	U+0061	ss15=1	U+F0083
+0	961	0x61	2180	131	AbileAbile	U+0061	2282	73	47	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	237	0x61	2551	131	AbileAbile	U+0061	4776	1	73	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	306	0x61	3769	131	AbileAbile	U+0061	4575	31	44	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	296	0x61	4428	131	AngloAnglo	U+0061	231	64	926	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	654	0x61	4544	131	AbileAbile	U+0061	3765	68	41	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	913	0x61	5595	131	AbileAbile	U+0061	4355	91	56	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	893	0x61	7294	131	AngloAnglo	U+0061	611	139	971	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	1431	0x61	7473	131	AbileAbile	U+0061	3078	146	61	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	1627	0x61	8286	131	AbileAbile	U+0061	3248	168	166	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	1640	0x61	8838	131	AngloAnglo	U+0061	174	180	1738	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	1935	0x61	9091	131	AbileAbile	U+0061	3261	194	71	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	1980	0x61	9433	131	AngloAnglo	U+0061	5	213	2326	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	2130	0x61	9508	131	AbileAbile	U+0061	753	218	89	正文	字母与样式集	U+0061	ss15=1	U+F0083
+1	2090	0x61	9816	131	AngloAnglo	U+0061	340	224	853	正文	字母与样式集	U+0061	ss15=1	U+F0083
+2	183	0x61	9974	131	AbileAbile	U+0061	1309	1	63	正文	字母与样式集	U+0061	ss15=1	U+F0083
+3	122	0x61	10509	131	AbileAbile	U+0061	569	1	23	正文	字母与样式集	U+0061	ss15=1	U+F0083
+0	75	0x63	137	134	AbileAbile	U+0063	128	2	95	正文	字母与样式集	U+0063	ss15=1	U+F0086
+0	143	0x63	263	134	AbileAbile	U+0063	445	5	29	正文	字母与样式集	U+0063	ss15=1	U+F0086
+0	228	0x63	510	134	AbileAbile	U+0063	1406	11	49	正文	字母与样式集	U+0063	ss15=1	U+F0086
+0	478	0x63	886	134	AbileAbile	U+0063	1471	27	44	正文	字母与样式集	U+0063	ss15=1	U+F0086
+0	598	0x63	1395	134	AbileAbile	U+0063	973	45	191	正文	字母与样式集	U+0063	ss15=1	U+F0086
+0	752	0x63	1598	134	AbileAbile	U+0063	902	56	58	正文	字母与样式集	U+0063	ss15=1	U+F0086
+0	892	0x63	1990	134	AbileAbile	U+0063	339	69	155	正文	字母与样式集	U+0063	ss15=1	U+F0086
+0	961	0x63	2178	134	AbileAbile	U+0063	1002	73	39	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	237	0x63	2556	134	AbileAbile	U+0063	2113	1	95	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	306	0x63	3746	134	AbileAbile	U+0063	2265	31	19	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	296	0x63	4432	134	AngloAnglo	U+0063	90	64	935	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	654	0x63	4543	134	AbileAbile	U+0063	1614	68	39	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	913	0x63	5606	134	AbileAbile	U+0063	1078	91	71	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	893	0x63	7303	134	AngloAnglo	U+0063	307	139	999	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	1431	0x63	7477	134	AbileAbile	U+0063	1615	146	65	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	1627	0x63	8318	134	AbileAbile	U+0063	1596	168	214	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	1640	0x63	8840	134	AngloAnglo	U+0063	103	180	1741	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	1935	0x63	9090	134	AbileAbile	U+0063	1496	194	68	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	1980	0x63	9440	134	AngloAnglo	U+0063	3	213	2334	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	2130	0x63	9505	134	AbileAbile	U+0063	437	218	77	正文	字母与样式集	U+0063	ss15=1	U+F0086
+1	2090	0x63	9819	134	AngloAnglo	U+0063	127	224	859	正文	字母与样式集	U+0063	ss15=1	U+F0086
+2	183	0x63	9967	134	AbileAbile	U+0063	496	1	37	正文	字母与样式集	U+0063	ss15=1	U+F0086
+3	122	0x63	10511	134	AbileAbile	U+0063	225	1	26	正文	字母与样式集	U+0063	ss15=1	U+F0086
+0	75	0x69	138	135	AbileAbile	U+0069	196	2	97	正文	字母与样式集	U+0069	ss15=1	U+F0087
+0	143	0x69	266	135	AbileAbile	U+0069	991	5	33	正文	字母与样式集	U+0069	ss15=1	U+F0087
+0	228	0x69	505	135	AbileAbile	U+0069	2914	11	28	正文	字母与样式集	U+0069	ss15=1	U+F0087
+0	478	0x69	881	135	AbileAbile	U+0069	2983	27	33	正文	字母与样式集	U+0069	ss15=1	U+F0087
+0	598	0x69	1364	135	AbileAbile	U+0069	2010	45	49	正文	字母与样式集	U+0069	ss15=1	U+F0087
+0	752	0x69	1599	135	AbileAbile	U+0069	1995	56	59	正文	字母与样式集	U+0069	ss15=1	U+F0087
+0	892	0x69	1971	135	AbileAbile	U+0069	661	69	35	正文	字母与样式集	U+0069	ss15=1	U+F0087
+0	961	0x69	2172	135	AbileAbile	U+0069	2185	73	29	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	237	0x69	2540	135	AbileAbile	U+0069	4393	1	50	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	306	0x69	3770	135	AbileAbile	U+0069	4496	31	46	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	296	0x69	4422	135	AngloAnglo	U+0069	199	64	912	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	654	0x69	4541	135	AbileAbile	U+0069	3443	68	36	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	913	0x69	5596	135	AbileAbile	U+0069	2905	91	58	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	893	0x69	7292	135	AngloAnglo	U+0069	547	139	966	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	1431	0x69	7476	135	AbileAbile	U+0069	3056	146	64	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	1627	0x69	8288	135	AbileAbile	U+0069	3137	168	168	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	1640	0x69	8829	135	AngloAnglo	U+0069	167	180	1723	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	1935	0x69	9086	135	AbileAbile	U+0069	3161	194	62	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	1980	0x69	9439	135	AngloAnglo	U+0069	7	213	2333	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	2130	0x69	9514	135	AbileAbile	U+0069	741	218	120	正文	字母与样式集	U+0069	ss15=1	U+F0087
+1	2090	0x69	9813	135	AngloAnglo	U+0069	269	224	848	正文	字母与样式集	U+0069	ss15=1	U+F0087
+2	183	0x69	9964	135	AbileAbile	U+0069	1213	1	32	正文	字母与样式集	U+0069	ss15=1	U+F0087
+3	122	0x69	10508	135	AbileAbile	U+0069	523	1	22	正文	字母与样式集	U+0069	ss15=1	U+F0087
+0	83	0x1D	142	139	AiutoItalic	U+02DB	9	2	105	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+0	138	0x1D	279	139	AiutoItalic	U+02DB	19	5	168	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+0	218	0x1D	534	139	AiutoItalic	U+02DB	88	11	646	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+0	473	0x1D	922	139	AiutoItalic	U+02DB	72	27	418	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+0	588	0x1D	1398	139	AiutoItalic	U+02DB	64	45	237	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+0	747	0x1D	1632	139	AiutoItalic	U+02DB	82	56	736	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+0	887	0x1D	2008	139	AiutoItalic	U+02DB	20	69	592	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+0	956	0x1D	2191	139	AiutoItalic	U+02DB	74	73	160	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	256	0x1D	2629	139	AiutoItalic	U+02DB	78	1	1691	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	371	0x1D	3830	139	AiutoItalic	U+02DB	122	31	773	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	296	0x3C	4452	139	AngloAnglo	U+003C	13	64	1141	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	639	0x1D	4604	139	AiutoItalic	U+02DB	87	68	1121	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	903	0x1D	5639	139	AiutoItalic	U+02DB	36	91	542	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	893	0x3C	7350	139	AngloAnglo	U+003C	20	141	240	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	1421	0x1D	7504	139	AiutoItalic	U+02DB	92	146	189	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	1699	0x1D	8358	139	AiutoItalic	U+02DB	87	169	70	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	1640	0x3C	9021	139	AngloAnglo	U+003C	3	191	1367	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	1956	0x1D	9080	139	AiutoItalic	U+02DB	73	194	52	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	2125	0x1D	9534	139	AiutoItalic	U+02DB	18	218	526	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+1	2090	0x3C	9870	139	AngloAnglo	U+003C	3	225	10	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+2	199	0x1D	9999	139	AiutoItalic	U+02DB	24	1	1193	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+2	82	0x3C	10129	139	AngloAnglo	U+003C	1	3	1156	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+3	130	0x1D	10559	139	AiutoItalic	U+02DB	12	1	491	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+3	55	0x3C	10688	139	AngloAnglo	U+003C	1	3	288	正文	字母与样式集	U+0054 U+0068	ss15=1	U+F008B
+0	75	0x66	143	140	AbileAbile	U+0066	23	2	118	正文	字母与样式集	U+0066	ss15=1	U+F008C
+0	143	0x66	271	140	AbileAbile	U+0066	218	5	63	正文	字母与样式集	U+0066	ss15=1	U+F008C
+0	228	0x66	494	140	AbileAbile	U+0066	632	11	15	正文	字母与样式集	U+0066	ss15=1	U+F008C
+0	478	0x66	896	140	AbileAbile	U+0066	573	27	77	正文	字母与样式集	U+0066	ss15=1	U+F008C
+0	598	0x66	1359	140	AbileAbile	U+0066	449	45	38	正文	字母与样式集	U+0066	ss15=1	U+F008C
+0	752	0x66	1601	140	AbileAbile	U+0066	414	56	67	正文	字母与样式集	U+0066	ss15=1	U+F008C
+0	892	0x66	1982	140	AbileAbile	U+0066	141	69	85	正文	字母与样式集	U+0066	ss15=1	U+F008C
+0	961	0x66	2186	140	AbileAbile	U+0066	439	73	74	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	237	0x66	2548	140	AbileAbile	U+0066	909	1	63	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	306	0x66	3773	140	AbileAbile	U+0066	1082	31	51	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	296	0x66	4435	140	AngloAnglo	U+0066	51	64	949	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	654	0x66	4564	140	AbileAbile	U+0066	732	68	146	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	913	0x66	5599	140	AbileAbile	U+0066	296	91	63	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	893	0x66	7308	140	AngloAnglo	U+0066	114	139	1036	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	1431	0x66	7492	140	AbileAbile	U+0066	587	146	131	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	1627	0x66	8292	140	AbileAbile	U+0066	678	168	173	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	1640	0x66	8861	140	AngloAnglo	U+0066	37	180	1813	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	1935	0x66	9112	140	AbileAbile	U+0066	664	194	195	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	1980	0x66	9446	140	AngloAnglo	U+0066	1	213	2348	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	2130	0x66	9533	140	AbileAbile	U+0066	165	218	454	正文	字母与样式集	U+0066	ss15=1	U+F008C
+1	2090	0x66	9846	140	AngloAnglo	U+0066	56	224	984	正文	字母与样式集	U+0066	ss15=1	U+F008C
+2	183	0x66	9983	140	AbileAbile	U+0066	266	1	184	正文	字母与样式集	U+0066	ss15=1	U+F008C
+3	122	0x66	10503	140	AbileAbile	U+0066	109	1	16	正文	字母与样式集	U+0066	ss15=1	U+F008C
+0	65	0x4E	144	141	AbileItalic	U+004E	1	2	120	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+0	128	0x4E	353	141	AbileItalic	U+004E	8	6	2135	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+0	223	0x4E	764	141	AbileItalic	U+004E	6	16	2617	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+0	463	0x4E	1005	141	AbileItalic	U+004E	5	29	3120	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+0	579	0x4E	1558	141	AbileItalic	U+004E	1	54	2819	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+0	951	0x4E	2440	141	AbileItalic	U+004E	2	80	1520	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+1	235	0x4E	3088	141	AbileItalic	U+004E	2	9	3201	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+1	376	0x4E	3781	141	AbileItalic	U+004E	2	31	70	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+1	908	0x4E	5607	141	AngloItalic	U+004E	4	91	83	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+1	1426	0x4E	7941	141	AbileItalic	U+004E	1	158	1282	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+1	1681	0x4E	8903	141	AbileItalic	U+004E	4	184	492	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+1	1951	0x4E	9299	141	AbileItalic	U+004E	8	197	1327	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+1	2115	0x4E	9711	141	AbileItalic	U+004E	3	221	573	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+2	198	0x4E	10075	141	AbileItalic	U+004E	11	3	111	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+3	117	0x4E	10902	141	AbileItalic	U+004E	2	17	129	斜体	字母与样式集	U+004E	ss16=1	U+F008D
+0	65	0x50	145	142	AbileItalic	U+0050	18	2	121	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+0	128	0x50	328	142	AbileItalic	U+0050	23	5	1879	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+0	223	0x50	653	142	AbileItalic	U+0050	30	12	2772	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+0	463	0x50	949	142	AbileItalic	U+0050	32	27	2552	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+0	579	0x50	1544	142	AbileItalic	U+0050	3	54	2504	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+0	737	0x50	1839	142	AbileItalic	U+0050	4	62	1257	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+0	878	0x50	2146	142	AbileItalic	U+0050	2	72	602	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+0	951	0x50	2313	142	AbileItalic	U+0050	24	74	85	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	235	0x50	2558	142	AbileItalic	U+0050	101	1	101	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	376	0x50	3778	142	AbileItalic	U+0050	44	31	57	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	286	0x50	4500	142	AngloItalic	U+0050	4	66	1691	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	644	0x50	4774	142	AbileItalic	U+0050	22	72	2390	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	908	0x50	5604	142	AngloItalic	U+0050	27	91	69	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	989	0x50	5720	142	AbileItalic	U+0050	4	92	93	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	1426	0x50	7803	142	AbileItalic	U+0050	11	153	2772	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	1681	0x50	8311	142	AbileItalic	U+0050	27	168	198	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	1951	0x50	9310	142	AbileItalic	U+0050	17	198	1451	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	2115	0x50	9717	142	AbileItalic	U+0050	2	221	665	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+1	2080	0x50	9934	142	AngloItalic	U+0050	1	226	1365	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+2	198	0x50	9996	142	AbileItalic	U+0050	14	1	1069	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+3	117	0x50	10690	142	AbileItalic	U+0050	13	3	347	斜体	字母与样式集	U+0050	ss16=1	U+F008E
+0	65	0x54	146	143	AbileItalic	U+0054	1	2	122	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+0	128	0x54	398	143	AbileItalic	U+0054	5	7	1552	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+0	223	0x54	765	143	AbileItalic	U+0054	6	16	2619	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+0	463	0x54	1006	143	AbileItalic	U+0054	6	29	3122	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+0	579	0x54	1559	143	AbileItalic	U+0054	1	54	2821	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+0	951	0x54	2286	143	AbileItalic	U+0054	2	73	2159	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+1	235	0x54	3089	143	AbileItalic	U+0054	3	9	3203	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+1	376	0x54	3791	143	AbileItalic	U+0054	2	31	90	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+1	908	0x54	5617	143	AngloItalic	U+0054	7	91	103	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+1	1426	0x54	7942	143	AbileItalic	U+0054	1	158	1284	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+1	1681	0x54	8953	143	AbileItalic	U+0054	1	190	2835	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+1	1951	0x54	9350	143	AbileItalic	U+0054	10	202	2384	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+1	2080	0x54	9904	143	AngloItalic	U+0054	1	225	1008	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+3	117	0x54	10843	143	AbileItalic	U+0054	4	10	730	斜体	字母与样式集	U+0054	ss16=1	U+F008F
+0	65	0x48	148	145	AbileItalic	U+0048	2	2	124	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+0	128	0x48	321	145	AbileItalic	U+0048	9	5	1594	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+0	223	0x48	652	145	AbileItalic	U+0048	19	12	2771	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+0	463	0x48	1008	145	AbileItalic	U+0048	17	29	3124	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+0	579	0x48	1543	145	AbileItalic	U+0048	2	54	2503	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+0	737	0x48	1838	145	AbileItalic	U+0048	3	62	1256	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+0	878	0x48	2145	145	AbileItalic	U+0048	2	72	601	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+0	951	0x48	2312	145	AbileItalic	U+0048	15	74	84	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+1	235	0x48	3072	145	AbileItalic	U+0048	6	8	1787	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+1	376	0x48	4035	145	AbileItalic	U+0048	11	40	920	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+1	644	0x48	4773	145	AbileItalic	U+0048	8	72	2389	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+1	908	0x48	7132	145	AngloItalic	U+0048	1	133	222	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+1	1426	0x48	7802	145	AbileItalic	U+0048	7	153	2771	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+1	1681	0x48	8374	145	AbileItalic	U+0048	21	169	432	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+1	1951	0x48	9286	145	AbileItalic	U+0048	22	196	516	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+1	2115	0x48	9636	145	AbileItalic	U+0048	3	220	806	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+2	198	0x48	9995	145	AbileItalic	U+0048	6	1	1068	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+3	117	0x48	10567	145	AbileItalic	U+0048	4	1	694	斜体	字母与样式集	U+0048	ss16=1	U+F0091
+0	75	0x8D	152	148	AbileAbile	U+201C	21	2	129	正文	字母与样式集	U+0026	ss15=1	U+F0094
+0	228	0x8D	647	148	AbileAbile	U+201C	12	12	2735	正文	字母与样式集	U+0026	ss15=1	U+F0094
+0	478	0x8D	995	148	AbileAbile	U+201C	17	28	3322	正文	字母与样式集	U+0026	ss15=1	U+F0094
+0	598	0x8D	1473	148	AbileAbile	U+201C	10	46	3397	正文	字母与样式集	U+0026	ss15=1	U+F0094
+0	752	0x8D	1650	148	AbileAbile	U+201C	18	56	1813	正文	字母与样式集	U+0026	ss15=1	U+F0094
+0	892	0x8D	2086	148	AbileAbile	U+201C	4	70	855	正文	字母与样式集	U+0026	ss15=1	U+F0094
+0	961	0x8D	2338	148	AbileAbile	U+201C	17	74	1223	正文	字母与样式集	U+0026	ss15=1	U+F0094
+1	237	0x8D	2641	148	AbileAbile	U+201C	36	2	20	正文	字母与样式集	U+0026	ss15=1	U+F0094
+1	306	0x8D	3856	148	AbileAbile	U+201C	42	32	21	正文	字母与样式集	U+0026	ss15=1	U+F0094
+1	296	0x8D	4468	148	AngloAnglo	U+201C	1	64	1323	正文	字母与样式集	U+0026	ss15=1	U+F0094
+1	654	0x8D	4674	148	AbileAbile	U+201C	25	69	3125	正文	字母与样式集	U+0026	ss15=1	U+F0094
+1	913	0x8D	5692	148	AbileAbile	U+201C	93	92	21	正文	字母与样式集	U+0026	ss15=1	U+F0094
+1	893	0x8D	7348	148	AngloAnglo	U+201C	3	141	67	正文	字母与样式集	U+0026	ss15=1	U+F0094
+1	1431	0x8D	7520	148	AbileAbile	U+201C	20	146	1031	正文	字母与样式集	U+0026	ss15=1	U+F0094
+1	1627	0x8D	8460	148	AbileAbile	U+201C	20	171	19	正文	字母与样式集	U+0026	ss15=1	U+F0094
+1	1935	0x8D	9180	148	AbileAbile	U+201C	17	195	20	正文	字母与样式集	U+0026	ss15=1	U+F0094
+1	2130	0x8D	9622	148	AbileAbile	U+201C	5	219	2950	正文	字母与样式集	U+0026	ss15=1	U+F0094
+2	183	0x8D	10060	148	AbileAbile	U+201C	15	2	3478	正文	字母与样式集	U+0026	ss15=1	U+F0094
+3	122	0x8D	10664	148	AbileAbile	U+201C	9	2	740	正文	字母与样式集	U+0026	ss15=1	U+F0094
+0	75	0x37	161	157	AbileAbile	U+0037	26	2	177	正文	字母与样式集	U+0037	ss15=1	U+F009D
+0	143	0x37	349	157	AbileAbile	U+0037	4	6	1883	正文	字母与样式集	U+0037	ss15=1	U+F009D
+0	228	0x37	734	157	AbileAbile	U+0037	9	16	330	正文	字母与样式集	U+0037	ss15=1	U+F009D
+0	478	0x37	953	157	AbileAbile	U+0037	12	27	2718	正文	字母与样式集	U+0037	ss15=1	U+F009D
+0	598	0x37	1474	157	AbileAbile	U+0037	3	47	27	正文	字母与样式集	U+0037	ss15=1	U+F009D
+0	752	0x37	1656	157	AbileAbile	U+0037	13	56	1934	正文	字母与样式集	U+0037	ss15=1	U+F009D
+0	892	0x37	2148	157	AbileAbile	U+0037	1	72	1081	正文	字母与样式集	U+0037	ss15=1	U+F009D
+0	961	0x37	2344	157	AbileAbile	U+0037	23	74	2135	正文	字母与样式集	U+0037	ss15=1	U+F009D
+1	237	0x37	2533	157	AbileAbile	U+0037	100	1	42	正文	字母与样式集	U+0037	ss15=1	U+F009D
+1	306	0x37	3910	157	AbileAbile	U+0037	34	34	2777	正文	字母与样式集	U+0037	ss15=1	U+F009D
+1	654	0x37	4665	157	AbileAbile	U+0037	27	69	2483	正文	字母与样式集	U+0037	ss15=1	U+F009D
+1	913	0x37	5650	157	AbileAbile	U+0037	53	91	1481	正文	字母与样式集	U+0037	ss15=1	U+F009D
+1	1431	0x37	7677	157	AbileAbile	U+0037	14	147	3299	正文	字母与样式集	U+0037	ss15=1	U+F009D
+1	1627	0x37	8645	157	AbileAbile	U+0037	11	173	858	正文	字母与样式集	U+0037	ss15=1	U+F009D
+1	1935	0x37	9261	157	AbileAbile	U+0037	14	195	1610	正文	字母与样式集	U+0037	ss15=1	U+F009D
+1	2130	0x37	9660	157	AbileAbile	U+0037	6	220	1570	正文	字母与样式集	U+0037	ss15=1	U+F009D
+2	183	0x37	10029	157	AbileAbile	U+0037	7	2	2462	正文	字母与样式集	U+0037	ss15=1	U+F009D
+3	122	0x37	10545	157	AbileAbile	U+0037	27	1	277	正文	字母与样式集	U+0037	ss15=1	U+F009D
+0	75	0x52	171	167	AbileAbile	U+0052	4	2	383	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+0	143	0x52	455	167	AbileAbile	U+0052	10	8	3016	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+0	228	0x52	772	167	AbileAbile	U+0052	2	18	953	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+0	478	0x52	1093	167	AbileAbile	U+0052	3	31	2194	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+0	598	0x52	1503	167	AbileAbile	U+0052	1	50	102	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+0	752	0x52	1706	167	AbileAbile	U+0052	4	57	1565	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+0	961	0x52	2304	167	AbileAbile	U+0052	8	73	2698	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+1	237	0x52	2669	167	AbileAbile	U+0052	19	2	175	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+1	306	0x52	3896	167	AbileAbile	U+0052	8	34	398	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+1	654	0x52	4704	167	AbileAbile	U+0052	3	71	103	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+1	1431	0x52	7882	167	AbileAbile	U+0052	3	154	1673	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+1	1627	0x52	8594	167	AbileAbile	U+0052	8	172	646	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+1	1935	0x52	9188	167	AbileAbile	U+0052	5	195	387	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+1	2130	0x52	9495	167	AbileAbile	U+0052	4	218	63	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+1	2090	0x52	9855	167	AngloAnglo	U+0052	5	224	1271	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+2	183	0x52	10259	167	AbileAbile	U+0052	5	8	518	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+3	122	0x52	10650	167	AbileAbile	U+0052	1	2	497	正文	字母与样式集	U+0052	ss15=1	U+F00A7
+0	75	0x56	174	170	AbileAbile	U+0056	7	2	488	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+0	143	0x56	458	170	AbileAbile	U+0056	2	8	3089	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+0	478	0x56	1120	170	AbileAbile	U+0056	2	33	1146	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+0	752	0x56	1894	170	AbileAbile	U+0056	2	64	1630	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+0	961	0x56	2359	170	AbileAbile	U+0056	5	75	286	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+1	237	0x56	2704	170	AbileAbile	U+0056	20	2	513	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+1	306	0x56	3868	170	AbileAbile	U+0056	6	32	2243	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+1	913	0x56	5697	170	AbileAbile	U+0056	13	92	57	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+1	1431	0x56	8049	170	AbileAbile	U+0056	2	161	2777	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+1	1627	0x56	8940	170	AbileAbile	U+0056	1	190	593	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+1	1935	0x56	9186	170	AbileAbile	U+0056	2	195	232	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+1	2130	0x56	9803	170	AbileAbile	U+0056	1	224	287	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+2	183	0x56	10279	170	AbileAbile	U+0056	14	10	380	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+3	122	0x56	10848	170	AbileAbile	U+0056	1	11	696	正文	字母与样式集	U+0056	ss15=1	U+F00AA
+0	75	0x43	176	172	AbileAbile	U+0043	12	2	505	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+0	143	0x43	454	172	AbileAbile	U+0043	4	8	2986	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+0	228	0x43	544	172	AbileAbile	U+0043	10	11	1363	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+0	478	0x43	936	172	AbileAbile	U+0043	5	27	1234	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+0	598	0x43	1471	172	AbileAbile	U+0043	6	46	2683	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+0	752	0x43	1644	172	AbileAbile	U+0043	6	56	1372	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+0	892	0x43	2048	172	AbileAbile	U+0043	2	69	2458	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+0	961	0x43	2218	172	AbileAbile	U+0043	17	73	636	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	237	0x43	2643	172	AbileAbile	U+0043	22	2	48	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	306	0x43	3906	172	AbileAbile	U+0043	20	34	1895	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	296	0x43	4510	172	AngloAnglo	U+0043	1	67	51	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	654	0x43	4653	172	AbileAbile	U+0043	15	69	1771	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	913	0x43	5882	172	AbileAbile	U+0043	22	92	865	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	893	0x43	7400	172	AngloAnglo	U+0043	2	143	1783	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	1431	0x43	7605	172	AbileAbile	U+0043	16	146	1505	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	1627	0x43	8452	172	AbileAbile	U+0043	15	170	1680	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	1640	0x43	8867	172	AngloAnglo	U+0043	1	180	1881	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	1935	0x43	9183	172	AbileAbile	U+0043	12	195	189	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	2130	0x43	9576	172	AbileAbile	U+0043	3	218	2317	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+1	2090	0x43	9909	172	AngloAnglo	U+0043	12	225	1030	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+2	183	0x43	10174	172	AbileAbile	U+0043	14	4	599	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+3	122	0x43	10712	172	AbileAbile	U+0043	3	5	363	正文	字母与样式集	U+0043	ss15=1	U+F00AC
+0	75	0x53	179	175	AbileAbile	U+0053	15	2	585	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+0	143	0x53	284	175	AbileAbile	U+0053	22	5	320	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+0	228	0x53	536	175	AbileAbile	U+0053	20	11	711	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+0	478	0x53	955	175	AbileAbile	U+0053	20	28	91	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+0	598	0x53	1483	175	AbileAbile	U+0053	6	48	993	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+0	752	0x53	1643	175	AbileAbile	U+0053	11	56	1329	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+0	892	0x53	2049	175	AbileAbile	U+0053	7	69	2533	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+0	961	0x53	2256	175	AbileAbile	U+0053	31	73	1836	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	237	0x53	2677	175	AbileAbile	U+0053	39	2	277	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	306	0x53	3838	175	AbileAbile	U+0053	31	31	896	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	654	0x53	4645	175	AbileAbile	U+0053	36	69	805	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	913	0x53	5853	175	AbileAbile	U+0053	20	92	647	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	893	0x53	7427	175	AngloAnglo	U+0053	5	144	1816	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	1431	0x53	7509	175	AbileAbile	U+0053	20	146	424	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	1627	0x53	8378	175	AbileAbile	U+0053	36	169	566	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	1640	0x53	9001	175	AngloAnglo	U+0053	3	191	736	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	1935	0x53	9181	175	AbileAbile	U+0053	10	195	142	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	2130	0x53	9690	175	AbileAbile	U+0053	2	221	6	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+1	2090	0x53	9921	175	AngloAnglo	U+0053	5	225	1319	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+2	183	0x53	10011	175	AbileAbile	U+0053	7	1	2949	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+3	122	0x53	10564	175	AbileAbile	U+0053	5	1	622	正文	字母与样式集	U+0053	ss15=1	U+F00AF
+0	65	0x49	182	178	AbileItalic	U+0049	17	2	641	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+0	128	0x49	425	178	AbileItalic	U+0049	8	8	1221	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+0	223	0x49	714	178	AbileItalic	U+0049	7	15	1542	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+0	463	0x49	948	178	AbileItalic	U+0049	11	27	2551	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+0	737	0x49	1760	178	AbileItalic	U+0049	3	61	151	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+0	951	0x49	2317	178	AbileItalic	U+0049	16	74	130	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	235	0x49	2557	178	AbileItalic	U+0049	92	1	100	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	376	0x49	3777	178	AbileItalic	U+0049	32	31	56	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	286	0x49	4508	178	AngloItalic	U+0049	1	66	1837	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	644	0x49	5159	178	AbileItalic	U+0049	14	79	3182	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	908	0x49	5603	178	AngloItalic	U+0049	22	91	68	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	989	0x49	5719	178	AbileItalic	U+0049	4	92	92	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	1426	0x49	7570	178	AbileItalic	U+0049	5	146	1181	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	1681	0x49	8310	178	AbileItalic	U+0049	10	168	197	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	1645	0x49	9003	178	AngloItalic	U+0049	3	191	970	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	1951	0x49	9227	178	AbileItalic	U+0049	48	195	566	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+1	2115	0x49	9642	178	AbileItalic	U+0049	12	220	1273	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+2	198	0x49	10210	178	AbileItalic	U+0049	4	5	313	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+3	117	0x49	10734	178	AbileItalic	U+0049	3	6	716	斜体	字母与样式集	U+0049	ss16=1	U+F00B2
+0	65	0x41	183	179	AbileItalic	U+0041	16	2	643	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+0	128	0x41	400	179	AbileItalic	U+0041	4	7	1628	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+0	223	0x41	654	179	AbileItalic	U+0041	9	12	2776	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+0	463	0x41	950	179	AbileItalic	U+0041	4	27	2553	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+0	737	0x41	1909	179	AbileItalic	U+0041	1	67	1079	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+0	951	0x41	2356	179	AbileItalic	U+0041	11	75	154	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	235	0x41	2559	179	AbileItalic	U+0041	88	1	102	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	376	0x41	3779	179	AbileItalic	U+0041	33	31	58	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	286	0x41	4509	179	AngloItalic	U+0041	1	66	1839	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	644	0x41	5160	179	AbileItalic	U+0041	14	79	3184	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	908	0x41	5605	179	AngloItalic	U+0041	22	91	70	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	989	0x41	5721	179	AbileItalic	U+0041	4	92	94	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	1426	0x41	7688	179	AbileItalic	U+0041	4	148	1023	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	1681	0x41	8312	179	AbileItalic	U+0041	4	168	199	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	1951	0x41	9190	179	AbileItalic	U+0041	11	195	463	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	2115	0x41	9629	179	AbileItalic	U+0041	1	220	634	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+1	2080	0x41	9930	179	AngloItalic	U+0041	1	226	756	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+2	198	0x41	10018	179	AbileItalic	U+0041	9	2	2292	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+3	117	0x41	10495	179	AbileItalic	U+0041	11	1	6	斜体	字母与样式集	U+0041	ss16=1	U+F00B3
+0	96	0x43	193	189	AlibiAlibi	U+0043	1	2	816	粗体	字母与样式集	U+0043	ss18=1	U+F00BD
+0	1008	0x43	2405	189	AlibiAlibi	U+0043	1	76	1094	粗体	字母与样式集	U+0043	ss18=1	U+F00BD
+1	242	0x43	2601	189	AlibiAlibi	U+0043	2	1	1075	粗体	字母与样式集	U+0043	ss18=1	U+F00BD
+1	677	0x43	4519	189	AlibiAlibi	U+0043	2	68	2	粗体	字母与样式集	U+0043	ss18=1	U+F00BD
+1	918	0x43	5562	189	AlibiAlibi	U+0043	3	91	5	粗体	字母与样式集	U+0043	ss18=1	U+F00BD
+1	1467	0x43	7641	189	AlibiAlibi	U+0043	2	146	1925	粗体	字母与样式集	U+0043	ss18=1	U+F00BD
+1	1964	0x43	9407	189	AlibiAlibi	U+0043	2	210	1639	粗体	字母与样式集	U+0043	ss18=1	U+F00BD
+0	96	0x6F	194	190	AlibiAlibi	U+006F	1	2	817	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+0	164	0x6F	246	190	AlibiAlibi	U+006F	3	5	3	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+0	285	0x6F	614	190	AlibiAlibi	U+006F	9	12	11	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+0	483	0x6F	858	190	AlibiAlibi	U+006F	6	27	3	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+0	663	0x6F	1338	190	AlibiAlibi	U+006F	5	45	4	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+0	773	0x6F	1570	190	AlibiAlibi	U+006F	10	56	7	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+0	923	0x6F	1960	190	AlibiAlibi	U+006F	3	69	16	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+0	1008	0x6F	2161	190	AlibiAlibi	U+006F	14	73	16	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+1	242	0x6F	2517	190	AlibiAlibi	U+006F	49	1	5	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+1	333	0x6F	3734	190	AlibiAlibi	U+006F	48	31	3	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+1	677	0x6F	4520	190	AlibiAlibi	U+006F	10	68	3	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+1	918	0x6F	5563	190	AlibiAlibi	U+006F	41	91	6	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+1	1467	0x6F	7449	190	AlibiAlibi	U+006F	47	146	5	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+1	1686	0x6F	8247	190	AlibiAlibi	U+006F	18	168	9	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+1	1964	0x6F	9063	190	AlibiAlibi	U+006F	33	194	7	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+1	2162	0x6F	9484	190	AlibiAlibi	U+006F	11	218	31	粗体	字母与样式集	U+006F	ss18=1	U+F00BE
+0	96	0x6E	195	191	AlibiAlibi	U+006E	2	2	818	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+0	285	0x6E	608	191	AlibiAlibi	U+006E	8	12	3	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+0	483	0x6E	860	191	AlibiAlibi	U+006E	8	27	5	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+0	663	0x6E	1339	191	AlibiAlibi	U+006E	5	45	5	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+0	773	0x6E	1571	191	AlibiAlibi	U+006E	3	56	8	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+0	923	0x6E	1961	191	AlibiAlibi	U+006E	2	69	17	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+0	1008	0x6E	2358	191	AlibiAlibi	U+006E	15	75	278	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+1	242	0x6E	2530	191	AlibiAlibi	U+006E	39	1	23	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+1	333	0x6E	4017	191	AlibiAlibi	U+006E	15	36	2002	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+1	677	0x6E	4521	191	AlibiAlibi	U+006E	7	68	4	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+1	918	0x6E	5564	191	AlibiAlibi	U+006E	29	91	7	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+1	1467	0x6E	7450	191	AlibiAlibi	U+006E	39	146	6	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+1	1686	0x6E	8248	191	AlibiAlibi	U+006E	16	168	10	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+1	1964	0x6E	9074	191	AlibiAlibi	U+006E	37	194	27	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+1	2162	0x6E	9485	191	AlibiAlibi	U+006E	12	218	32	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+2	189	0x6E	9950	191	AlibiAlibi	U+006E	1	1	12	粗体	字母与样式集	U+006E	ss18=1	U+F00BF
+0	96	0x74	196	192	AlibiAlibi	U+0074	2	2	819	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+0	285	0x74	613	192	AlibiAlibi	U+0074	6	12	9	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+0	483	0x74	866	192	AlibiAlibi	U+0074	8	27	13	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+0	663	0x74	1344	192	AlibiAlibi	U+0074	4	45	11	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+0	773	0x74	1575	192	AlibiAlibi	U+0074	7	56	13	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+0	923	0x74	1959	192	AlibiAlibi	U+0074	1	69	14	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+0	1008	0x74	2406	192	AlibiAlibi	U+0074	11	76	1102	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+1	242	0x74	2527	192	AlibiAlibi	U+0074	42	1	18	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+1	333	0x74	4010	192	AlibiAlibi	U+0074	18	36	1973	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+1	677	0x74	4524	192	AlibiAlibi	U+0074	14	68	10	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+1	918	0x74	5567	192	AlibiAlibi	U+0074	34	91	13	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+1	1467	0x74	7460	192	AlibiAlibi	U+0074	29	146	19	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+1	1686	0x74	8241	192	AlibiAlibi	U+0074	26	168	2	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+1	1964	0x74	9065	192	AlibiAlibi	U+0074	32	194	9	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+1	2162	0x74	9475	192	AlibiAlibi	U+0074	14	218	9	粗体	字母与样式集	U+0074	ss18=1	U+F00C0
+0	96	0x65	197	193	AlibiAlibi	U+0065	1	2	820	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+0	164	0x65	248	193	AlibiAlibi	U+0065	1	5	5	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+0	285	0x65	486	193	AlibiAlibi	U+0065	7	11	4	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+0	483	0x65	865	193	AlibiAlibi	U+0065	8	27	12	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+0	663	0x65	1349	193	AlibiAlibi	U+0065	4	45	22	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+0	773	0x65	1566	193	AlibiAlibi	U+0065	5	56	3	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+0	923	0x65	1951	193	AlibiAlibi	U+0065	1	69	3	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+0	1008	0x65	2199	193	AlibiAlibi	U+0065	12	73	495	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+1	242	0x65	2515	193	AlibiAlibi	U+0065	42	1	3	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+1	333	0x65	3736	193	AlibiAlibi	U+0065	35	31	5	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+1	677	0x65	4967	193	AlibiAlibi	U+0065	5	75	2813	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+1	918	0x65	5655	193	AlibiAlibi	U+0065	28	91	1634	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+1	1467	0x65	7455	193	AlibiAlibi	U+0065	26	146	11	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+1	1686	0x65	8249	193	AlibiAlibi	U+0065	27	168	11	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+1	1964	0x65	9067	193	AlibiAlibi	U+0065	20	194	16	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+1	2162	0x65	9472	193	AlibiAlibi	U+0065	10	218	6	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+2	189	0x65	9946	193	AlibiAlibi	U+0065	2	1	6	粗体	字母与样式集	U+0065	ss18=1	U+F00C1
+0	96	0x73	198	194	AlibiAlibi	U+0073	1	2	823	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+0	285	0x73	609	194	AlibiAlibi	U+0073	5	12	4	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+0	483	0x73	868	194	AlibiAlibi	U+0073	6	27	16	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+0	663	0x73	1350	194	AlibiAlibi	U+0073	1	45	26	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+0	773	0x73	1581	194	AlibiAlibi	U+0073	6	56	32	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+0	923	0x73	1956	194	AlibiAlibi	U+0073	4	69	8	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+0	1008	0x73	2200	194	AlibiAlibi	U+0073	13	73	497	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+1	242	0x73	2531	194	AlibiAlibi	U+0073	37	1	31	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+1	333	0x73	3738	194	AlibiAlibi	U+0073	28	31	7	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+1	677	0x73	4522	194	AlibiAlibi	U+0073	15	68	5	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+1	918	0x73	5565	194	AlibiAlibi	U+0073	34	91	8	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+1	1467	0x73	7461	194	AlibiAlibi	U+0073	34	146	22	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+1	1686	0x73	8252	194	AlibiAlibi	U+0073	35	168	15	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+1	1964	0x73	9064	194	AlibiAlibi	U+0073	25	194	8	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+1	2162	0x73	9474	194	AlibiAlibi	U+0073	10	218	8	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+2	189	0x73	9953	194	AlibiAlibi	U+0073	1	1	18	粗体	字母与样式集	U+0073	ss18=1	U+F00C2
+0	65	0x4C	202	198	AbileItalic	U+004C	2	3	332	斜体	字母与样式集	U+004C	ss16=1	U+F00C6
+0	463	0x4C	1216	198	AbileItalic	U+004C	1	38	1071	斜体	字母与样式集	U+004C	ss16=1	U+F00C6
+0	951	0x4C	2296	198	AbileItalic	U+004C	2	73	2233	斜体	字母与样式集	U+004C	ss16=1	U+F00C6
+1	235	0x4C	3015	198	AbileItalic	U+004C	4	5	165	斜体	字母与样式集	U+004C	ss16=1	U+F00C6
+1	376	0x4C	4138	198	AbileItalic	U+004C	4	47	3091	斜体	字母与样式集	U+004C	ss16=1	U+F00C6
+1	989	0x4C	6555	198	AbileItalic	U+004C	1	104	1117	斜体	字母与样式集	U+004C	ss16=1	U+F00C6
+1	1681	0x4C	8293	198	AbileItalic	U+004C	3	168	176	斜体	字母与样式集	U+004C	ss16=1	U+F00C6
+1	1951	0x4C	9252	198	AbileItalic	U+004C	7	195	983	斜体	字母与样式集	U+004C	ss16=1	U+F00C6
+2	198	0x4C	10063	198	AbileItalic	U+004C	9	3	8	斜体	字母与样式集	U+004C	ss16=1	U+F00C6
+3	117	0x4C	10681	198	AbileItalic	U+004C	4	3	107	斜体	字母与样式集	U+004C	ss16=1	U+F00C6
+0	75	0x4E	212	208	AbileAbile	U+004E	4	3	682	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+0	143	0x4E	462	208	AbileAbile	U+004E	2	9	131	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+0	228	0x4E	682	208	AbileAbile	U+004E	5	13	2802	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+0	478	0x4E	938	208	AbileAbile	U+004E	6	27	1355	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+0	598	0x4E	1529	208	AbileAbile	U+004E	2	51	240	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+0	752	0x4E	1840	208	AbileAbile	U+004E	2	62	1761	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+0	892	0x4E	2092	208	AbileAbile	U+004E	3	70	1019	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+0	961	0x4E	2281	208	AbileAbile	U+004E	8	73	2137	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	237	0x4E	2716	208	AbileAbile	U+004E	23	2	625	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	306	0x4E	4022	208	AbileAbile	U+004E	16	38	958	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	296	0x4E	4516	208	AngloAnglo	U+004E	1	67	875	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	654	0x4E	4920	208	AbileAbile	U+004E	5	75	1303	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	913	0x4E	5851	208	AbileAbile	U+004E	4	92	638	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	893	0x4E	7378	208	AngloAnglo	U+004E	2	142	1569	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	1431	0x4E	7881	208	AbileAbile	U+004E	5	154	1664	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	1627	0x4E	8313	208	AbileAbile	U+004E	9	168	200	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	1935	0x4E	9304	208	AbileAbile	U+004E	11	198	118	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	2130	0x4E	9628	208	AbileAbile	U+004E	3	220	521	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+1	2090	0x4E	9851	208	AngloAnglo	U+004E	7	224	1240	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+2	183	0x4E	10014	208	AbileAbile	U+004E	2	2	1078	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+3	122	0x4E	10648	208	AbileAbile	U+004E	1	2	461	正文	字母与样式集	U+004E	ss15=1	U+F00D0
+0	75	0x4C	214	210	AbileAbile	U+004C	3	3	797	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+0	143	0x4C	254	210	AbileAbile	U+004C	9	5	14	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+0	228	0x4C	601	210	AbileAbile	U+004C	4	11	2633	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+0	478	0x4C	958	210	AbileAbile	U+004C	5	28	140	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+0	598	0x4C	1478	210	AbileAbile	U+004C	4	47	2003	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+0	961	0x4C	2335	210	AbileAbile	U+004C	9	74	788	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+1	237	0x4C	2662	210	AbileAbile	U+004C	36	2	113	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+1	306	0x4C	3994	210	AbileAbile	U+004C	13	36	1233	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+1	654	0x4C	4873	210	AbileAbile	U+004C	11	74	2475	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+1	913	0x4C	5794	210	AbileAbile	U+004C	24	92	339	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+1	1431	0x4C	7737	210	AbileAbile	U+004C	12	150	417	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+1	1627	0x4C	8607	210	AbileAbile	U+004C	11	172	1407	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+1	1935	0x4C	9187	210	AbileAbile	U+004C	9	195	354	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+1	2130	0x4C	9645	210	AbileAbile	U+004C	6	220	1464	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+2	183	0x4C	9991	210	AbileAbile	U+004C	8	1	675	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+3	122	0x4C	10879	210	AbileAbile	U+004C	1	14	481	正文	字母与样式集	U+004C	ss15=1	U+F00D2
+0	75	0x6A	220	216	AbileAbile	U+006A	3	3	1338	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+0	143	0x6A	287	216	AbileAbile	U+006A	7	5	450	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+0	228	0x6A	618	216	AbileAbile	U+006A	16	12	380	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+0	478	0x6A	942	216	AbileAbile	U+006A	25	27	2212	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+0	598	0x6A	1433	216	AbileAbile	U+006A	10	45	754	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+0	752	0x6A	1628	216	AbileAbile	U+006A	13	56	375	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+0	892	0x6A	2026	216	AbileAbile	U+006A	9	69	1765	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+0	961	0x6A	2196	216	AbileAbile	U+006A	10	73	487	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	237	0x6A	2597	216	AbileAbile	U+006A	52	1	900	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	306	0x6A	3841	216	AbileAbile	U+006A	37	31	1151	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	296	0x6A	4482	216	AngloAnglo	U+006A	3	66	849	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	654	0x6A	4656	216	AbileAbile	U+006A	16	69	1981	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	913	0x6A	5633	216	AbileAbile	U+006A	5	91	283	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	893	0x6A	7397	216	AngloAnglo	U+006A	6	143	1622	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	1431	0x6A	7514	216	AbileAbile	U+006A	52	146	897	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	1627	0x6A	8457	216	AbileAbile	U+006A	26	170	2210	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	1640	0x6A	8963	216	AngloAnglo	U+006A	1	191	214	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	1935	0x6A	9100	216	AbileAbile	U+006A	25	194	101	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	2130	0x6A	9532	216	AbileAbile	U+006A	13	218	448	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+1	2090	0x6A	9887	216	AngloAnglo	U+006A	1	225	732	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+2	183	0x6A	9992	216	AbileAbile	U+006A	15	1	772	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+3	122	0x6A	10561	216	AbileAbile	U+006A	8	1	596	正文	字母与样式集	U+006A	ss15=1	U+F00D8
+0	70	0x6E	221	217	AlibiItalic	U+006E	5	3	1439	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+0	123	0x6E	408	217	AlibiItalic	U+006E	4	7	3320	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+0	203	0x6E	620	217	AlibiItalic	U+006E	35	12	425	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+0	458	0x6E	973	217	AlibiItalic	U+006E	54	28	595	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+0	593	0x6E	1374	217	AlibiItalic	U+006E	99	45	67	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+0	757	0x6E	1612	217	AlibiItalic	U+006E	66	56	245	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+0	897	0x6E	2005	217	AlibiItalic	U+006E	16	69	582	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+0	946	0x6E	2238	217	AlibiItalic	U+006E	118	73	1180	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	249	0x6E	2585	217	AlibiItalic	U+006E	129	1	498	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	237	0x7E	2647	217	AbileAbile	U+007E	20	2	65	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	301	0x6E	3823	217	AlibiItalic	U+006E	101	31	552	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	306	0x7E	3945	217	AbileAbile	U+007E	2	35	2322	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	649	0x6E	4558	217	AlibiItalic	U+006E	96	68	118	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	888	0x6E	5678	217	AlibiItalic	U+006E	189	92	3	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	913	0x7E	5701	217	AbileAbile	U+007E	13	92	62	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	1391	0x6E	7655	217	AlibiItalic	U+006E	50	147	781	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	1431	0x7E	7891	217	AbileAbile	U+007E	3	154	2009	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	1622	0x6E	8421	217	AlibiItalic	U+006E	55	169	1644	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	1627	0x7E	8477	217	AbileAbile	U+007E	9	171	1975	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	1930	0x6E	9107	217	AlibiItalic	U+006E	65	194	149	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	2120	0x6E	9604	217	AlibiItalic	U+006E	16	219	24	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+1	2130	0x7E	9863	217	AbileAbile	U+007E	12	224	1298	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+2	76	0x6E	10046	217	AlibiItalic	U+006E	51	2	3460	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+3	142	0x6E	10579	217	AlibiItalic	U+006E	36	1	845	小型大写	字母与样式集	U+004E	ss17=1	U+F00D9
+0	70	0x61	222	218	AlibiItalic	U+0061	2	3	1440	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+0	123	0x61	406	218	AlibiItalic	U+0061	4	7	3316	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+0	143	0xE5	473	218	AbileAbile	U+00E5	1	10	392	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+0	203	0x61	623	218	AlibiItalic	U+0061	24	12	428	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+0	458	0x61	975	218	AlibiItalic	U+0061	24	28	598	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+0	593	0x61	1373	218	AlibiItalic	U+0061	78	45	66	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+0	757	0x61	1614	218	AlibiItalic	U+0061	170	56	248	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+0	752	0xE5	1646	218	AbileAbile	U+00E5	6	56	1487	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+0	897	0x61	2006	218	AlibiItalic	U+0061	8	69	586	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+0	946	0x61	2213	218	AlibiItalic	U+0061	156	73	626	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	249	0x61	2587	218	AlibiItalic	U+0061	163	1	502	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	237	0xE5	2653	218	AbileAbile	U+00E5	19	2	76	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	301	0x61	3832	218	AlibiItalic	U+0061	87	31	846	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	306	0xE5	3935	218	AbileAbile	U+00E5	8	35	2307	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	649	0x61	4578	218	AlibiItalic	U+0061	62	68	306	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	654	0xE5	4818	218	AbileAbile	U+00E5	3	73	2977	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	888	0x61	5679	218	AlibiItalic	U+0061	81	92	4	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	913	0xE5	5739	218	AbileAbile	U+00E5	33	92	216	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	1391	0x61	7649	218	AlibiItalic	U+0061	37	147	770	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	1431	0xE5	7892	218	AbileAbile	U+00E5	4	154	2010	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	1622	0x61	8362	218	AlibiItalic	U+0061	38	169	77	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	1627	0xE5	8470	218	AbileAbile	U+00E5	5	171	1840	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	1930	0x61	9179	218	AlibiItalic	U+0061	50	195	3	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	1935	0xE5	9316	218	AbileAbile	U+00E5	2	198	2211	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	1975	0x61	9428	218	AddeAdde	U+0061	2	213	2315	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	2120	0x61	9550	218	AlibiItalic	U+0061	13	218	963	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	2130	0xE5	9761	218	AbileAbile	U+00E5	8	222	2582	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+1	2085	0x61	9868	218	AddeAdde	U+0061	1	224	1323	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+2	76	0x61	10047	218	AlibiItalic	U+0061	62	2	3461	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+3	142	0x61	10576	218	AlibiItalic	U+0061	45	1	840	小型大写	字母与样式集	U+0041	ss17=1	U+F00DA
+0	70	0x74	223	219	AlibiItalic	U+0074	6	3	1441	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+0	123	0x74	412	219	AlibiItalic	U+0074	2	7	3335	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+0	203	0x74	621	219	AlibiItalic	U+0074	44	12	426	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+0	458	0x74	982	219	AlibiItalic	U+0074	51	28	607	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+0	478	0x81	1274	219	AbileAbile	U+2020	9	43	2480	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+0	593	0x74	1390	219	AlibiItalic	U+0074	88	45	155	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+0	757	0x74	1616	219	AlibiItalic	U+0074	107	56	250	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+0	752	0x81	1654	219	AbileAbile	U+2020	2	56	1910	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+0	897	0x74	2007	219	AlibiItalic	U+0074	14	69	588	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+0	946	0x74	2239	219	AlibiItalic	U+0074	123	73	1181	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	249	0x74	2588	219	AlibiItalic	U+0074	161	1	504	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	237	0x81	2645	219	AbileAbile	U+2020	20	2	63	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	301	0x74	3835	219	AlibiItalic	U+0074	113	31	849	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	649	0x74	4559	219	AlibiItalic	U+0074	101	68	119	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	888	0x74	5680	219	AlibiItalic	U+0074	163	92	5	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	913	0x81	5797	219	AbileAbile	U+2020	19	92	363	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	1391	0x74	7651	219	AlibiItalic	U+0074	59	147	772	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	1622	0x74	8413	219	AlibiItalic	U+0074	86	169	1567	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	1627	0x81	8478	219	AbileAbile	U+2020	3	171	1978	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	1782	0x74	8876	219	AddeAdde	U+0074	4	180	2063	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	1930	0x74	9119	219	AlibiItalic	U+0074	100	194	292	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	1975	0x74	9453	219	AddeAdde	U+0074	1	213	2385	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	2120	0x74	9545	219	AlibiItalic	U+0074	29	218	892	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+1	2130	0x81	9866	219	AbileAbile	U+2020	6	224	1312	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+2	76	0x74	10048	219	AlibiItalic	U+0074	52	2	3462	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+3	142	0x74	10657	219	AlibiItalic	U+0074	36	2	724	小型大写	字母与样式集	U+0054	ss17=1	U+F00DB
+0	70	0x75	224	220	AlibiItalic	U+0075	1	3	1442	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+0	203	0x75	626	220	AlibiItalic	U+0075	17	12	433	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+0	458	0x75	983	220	AlibiItalic	U+0075	15	28	614	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+0	593	0x75	1371	220	AlibiItalic	U+0075	48	45	64	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+0	757	0x75	1619	220	AlibiItalic	U+0075	57	56	253	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+0	752	0xA8	1659	220	AbileAbile	U+00A8	3	56	1954	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+0	897	0x75	2010	220	AlibiItalic	U+0075	4	69	714	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+0	946	0x75	2252	220	AlibiItalic	U+0075	39	73	1647	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	249	0x75	2636	220	AlibiItalic	U+0075	37	2	5	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	237	0xA8	2665	220	AbileAbile	U+00A8	4	2	166	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	301	0x75	3822	220	AlibiItalic	U+0075	38	31	551	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	649	0x75	4590	220	AlibiItalic	U+0075	14	68	564	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	888	0x75	5681	220	AlibiItalic	U+0075	27	92	6	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	913	0xA8	6255	220	AbileAbile	U+00A8	1	94	515	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	1391	0x75	7653	220	AlibiItalic	U+0075	24	147	775	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	1431	0xA8	8051	220	AbileAbile	U+00A8	1	162	396	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	1622	0x75	8417	220	AlibiItalic	U+0075	44	169	1573	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	1627	0xA8	8941	220	AbileAbile	U+00A8	2	190	638	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	1930	0x75	9165	220	AlibiItalic	U+0075	44	194	1625	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+1	2120	0x75	9620	220	AlibiItalic	U+0075	17	219	2935	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+2	76	0x75	10049	220	AlibiItalic	U+0075	25	2	3463	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+3	142	0x75	10581	220	AlibiItalic	U+0075	18	1	847	小型大写	字母与样式集	U+0055	ss17=1	U+F00DC
+0	70	0x72	225	221	AlibiItalic	U+0072	1	3	1443	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+0	143	0xAE	344	221	AbileAbile	U+00AE	1	6	1771	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+0	123	0x72	358	221	AlibiItalic	U+0072	6	6	3227	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+0	203	0x72	622	221	AlibiItalic	U+0072	20	12	427	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+0	458	0x72	988	221	AlibiItalic	U+0072	15	28	835	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+0	593	0x72	1400	221	AlibiItalic	U+0072	59	45	275	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+0	757	0x72	1615	221	AlibiItalic	U+0072	98	56	249	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+0	897	0x72	2119	221	AlibiItalic	U+0072	2	70	3331	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+0	946	0x72	2212	221	AlibiItalic	U+0072	102	73	624	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	249	0x72	2637	221	AlibiItalic	U+0072	93	2	6	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	237	0xAE	2651	221	AbileAbile	U+00AE	11	2	73	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	301	0x72	3833	221	AlibiItalic	U+0072	69	31	847	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	649	0x72	4589	221	AlibiItalic	U+0072	28	68	560	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	888	0x72	5682	221	AlibiItalic	U+0072	27	92	7	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	913	0xAE	5849	221	AbileAbile	U+00AE	13	92	624	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	1391	0x72	7650	221	AlibiItalic	U+0072	23	147	771	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	1431	0xAE	7896	221	AbileAbile	U+00AE	1	154	2107	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	1622	0x72	8411	221	AlibiItalic	U+0072	65	169	1564	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	1930	0x72	9103	221	AlibiItalic	U+0072	61	194	145	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	2120	0x72	9603	221	AlibiItalic	U+0072	18	219	19	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+1	2130	0xAE	9859	221	AbileAbile	U+00AE	18	224	1294	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+2	76	0x72	10050	221	AlibiItalic	U+0072	13	2	3464	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+3	142	0x72	10658	221	AlibiItalic	U+0072	9	2	726	小型大写	字母与样式集	U+0052	ss17=1	U+F00DD
+0	70	0x6C	226	222	AlibiItalic	U+006C	1	3	1445	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+0	203	0x6C	624	222	AlibiItalic	U+006C	16	12	429	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+0	458	0x6C	981	222	AlibiItalic	U+006C	13	28	605	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+0	593	0x6C	1384	222	AlibiItalic	U+006C	40	45	99	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+0	757	0x6C	1620	222	AlibiItalic	U+006C	110	56	254	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+0	897	0x6C	2002	222	AlibiItalic	U+006C	5	69	574	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+0	946	0x6C	2208	222	AlibiItalic	U+006C	81	73	615	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+1	249	0x6C	2583	222	AlibiItalic	U+006C	118	1	491	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+1	301	0x6C	3816	222	AlibiItalic	U+006C	71	31	386	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+1	649	0x6C	4591	222	AlibiItalic	U+006C	33	68	565	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+1	888	0x6C	5683	222	AlibiItalic	U+006C	27	92	9	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+1	1391	0x6C	7654	222	AlibiItalic	U+006C	30	147	776	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+1	1622	0x6C	8361	222	AlibiItalic	U+006C	30	169	75	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+1	1930	0x6C	9142	222	AlibiItalic	U+006C	16	194	479	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+1	2120	0x6C	9621	222	AlibiItalic	U+006C	5	219	2938	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+2	76	0x6C	10051	222	AlibiItalic	U+006C	25	2	3466	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+3	142	0x6C	10578	222	AlibiItalic	U+006C	18	1	843	小型大写	字母与样式集	U+004C	ss17=1	U+F00DE
+0	70	0x70	228	223	AlibiItalic	U+0070	1	3	1447	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	123	0x70	411	223	AlibiItalic	U+0070	2	7	3330	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	143	0x02	448	223	AbileAbile	U+03C0	1	8	1884	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	203	0x70	642	223	AlibiItalic	U+0070	23	12	2329	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	458	0x70	986	223	AlibiItalic	U+0070	23	28	833	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	478	0x01	1279	223	AbileAbile	U+03C0	2	43	2654	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	593	0x70	1402	223	AlibiItalic	U+0070	38	45	287	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	757	0x70	1609	223	AlibiItalic	U+0070	88	56	242	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	752	0x02	1662	223	AbileAbile	U+03C0	3	56	1977	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	897	0x70	2014	223	AlibiItalic	U+0070	3	69	725	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	946	0x70	2254	223	AlibiItalic	U+0070	69	73	1772	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	249	0x70	2639	223	AlibiItalic	U+0070	61	2	10	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	237	0x04	2672	223	AbileAbile	U+03C0	9	2	248	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	301	0x70	3826	223	AlibiItalic	U+0070	33	31	573	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	306	0x02	3944	223	AbileAbile	U+03C0	2	35	2320	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	649	0x70	4613	223	AlibiItalic	U+0070	25	68	1791	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	888	0x70	5685	223	AlibiItalic	U+0070	27	92	11	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	913	0x04	5855	223	AbileAbile	U+03C0	8	92	664	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	1391	0x70	7671	223	AlibiItalic	U+0070	36	147	3277	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	1622	0x70	8418	223	AlibiItalic	U+0070	19	169	1574	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	1930	0x70	9102	223	AlibiItalic	U+0070	23	194	144	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+1	2120	0x70	9602	223	AlibiItalic	U+0070	11	219	17	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+2	76	0x70	10053	223	AlibiItalic	U+0070	13	2	3468	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+3	142	0x70	10659	223	AlibiItalic	U+0070	9	2	730	小型大写	字母与样式集	U+0050	ss17=1	U+F00DF
+0	70	0x68	229	224	AlibiItalic	U+0068	1	3	1448	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+0	123	0x68	407	224	AlibiItalic	U+0068	4	7	3318	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+0	203	0x68	643	224	AlibiItalic	U+0068	15	12	2330	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+0	458	0x68	990	224	AlibiItalic	U+0068	21	28	897	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+0	478	0x02	1280	224	AbileAbile	U+2206	2	43	2655	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+0	593	0x68	1370	224	AlibiItalic	U+0068	27	45	63	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+0	757	0x68	1610	224	AlibiItalic	U+0068	24	56	243	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+0	752	0x05	1803	224	AbileAbile	U+2206	2	61	2113	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+0	897	0x68	2015	224	AlibiItalic	U+0068	3	69	726	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+0	946	0x68	2204	224	AlibiItalic	U+0068	40	73	610	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+1	249	0x68	2640	224	AlibiItalic	U+0068	23	2	11	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+1	237	0x06	2866	224	AbileAbile	U+2206	2	2	1673	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+1	301	0x68	3827	224	AlibiItalic	U+0068	38	31	574	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+1	649	0x68	4615	224	AlibiItalic	U+0068	18	68	2125	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+1	888	0x68	5686	224	AlibiItalic	U+0068	27	92	12	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+1	913	0x06	6274	224	AbileAbile	U+2206	1	94	643	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+1	1391	0x68	7672	224	AlibiItalic	U+0068	22	147	3278	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+1	1622	0x68	8412	224	AlibiItalic	U+0068	20	169	1565	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+1	1930	0x68	9140	224	AlibiItalic	U+0068	21	194	473	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+1	2120	0x68	9542	224	AlibiItalic	U+0068	8	218	889	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+2	76	0x68	10054	224	AlibiItalic	U+0068	13	2	3469	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+3	142	0x68	10660	224	AlibiItalic	U+0068	9	2	731	小型大写	字母与样式集	U+0048	ss17=1	U+F00E0
+0	70	0x6F	230	225	AlibiItalic	U+006F	3	3	1449	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+0	143	0xF8	345	225	AbileAbile	U+00F8	1	6	1772	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+0	123	0x6F	357	225	AlibiItalic	U+006F	14	6	3226	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+0	203	0x6F	644	225	AlibiItalic	U+006F	28	12	2331	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+0	458	0x6F	980	225	AlibiItalic	U+006F	46	28	604	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+0	593	0x6F	1391	225	AlibiItalic	U+006F	93	45	159	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+0	757	0x6F	1611	225	AlibiItalic	U+006F	104	56	244	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+0	897	0x6F	1999	225	AlibiItalic	U+006F	24	69	571	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+0	946	0x6F	2209	225	AlibiItalic	U+006F	119	73	616	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	249	0x6F	2580	225	AlibiItalic	U+006F	163	1	488	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	237	0xF8	2646	225	AbileAbile	U+00F8	21	2	64	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	301	0x6F	3803	225	AlibiItalic	U+006F	153	31	197	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	306	0xF8	3938	225	AbileAbile	U+00F8	4	35	2311	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	649	0x6F	4557	225	AlibiItalic	U+006F	94	68	117	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	888	0x6F	5687	225	AlibiItalic	U+006F	163	92	13	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	913	0xF8	5698	225	AbileAbile	U+00F8	23	92	58	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	1391	0x6F	7648	225	AlibiItalic	U+006F	43	147	769	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	1622	0x6F	8416	225	AlibiItalic	U+006F	51	169	1572	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	1627	0xF8	8468	225	AbileAbile	U+00F8	6	171	1838	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	1930	0x6F	9104	225	AlibiItalic	U+006F	57	194	146	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	2120	0x6F	9548	225	AlibiItalic	U+006F	13	218	895	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+1	2130	0xF8	9862	225	AbileAbile	U+00F8	6	224	1297	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+2	76	0x6F	10055	225	AlibiItalic	U+006F	26	2	3470	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+3	142	0x6F	10661	225	AlibiItalic	U+006F	18	2	732	小型大写	字母与样式集	U+004F	ss17=1	U+F00E1
+0	70	0x65	231	226	AlibiItalic	U+0065	3	3	1451	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	123	0x65	359	226	AlibiItalic	U+0065	5	6	3228	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	143	0x92	476	226	AbileAbile	U+2122	1	10	1324	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	203	0x65	641	226	AlibiItalic	U+0065	44	12	2327	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	458	0x65	987	226	AlibiItalic	U+0065	38	28	834	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	593	0x65	1377	226	AlibiItalic	U+0065	74	45	70	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	598	0x92	1541	226	AbileAbile	U+2122	2	53	229	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	757	0x65	1652	226	AlibiItalic	U+0065	115	56	1830	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	752	0x92	1777	226	AbileAbile	U+2122	4	61	1365	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	897	0x65	2001	226	AlibiItalic	U+0065	7	69	573	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	946	0x65	2237	226	AlibiItalic	U+0065	127	73	1179	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	249	0x65	2582	226	AlibiItalic	U+0065	140	1	490	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	237	0x92	2648	226	AbileAbile	U+2122	20	2	66	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	301	0x65	3815	226	AlibiItalic	U+0065	107	31	385	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	306	0x92	3940	226	AbileAbile	U+2122	6	35	2313	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	649	0x65	4611	226	AlibiItalic	U+0065	47	68	1539	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	888	0x65	5688	226	AlibiItalic	U+0065	54	92	15	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	913	0x92	5796	226	AbileAbile	U+2122	16	92	361	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	1391	0x65	7674	226	AlibiItalic	U+0065	54	147	3285	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	1622	0x65	8364	226	AlibiItalic	U+0065	69	169	80	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	1930	0x65	9108	226	AlibiItalic	U+0065	58	194	150	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	2120	0x65	9543	226	AlibiItalic	U+0065	22	218	890	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+1	2130	0x92	9860	226	AbileAbile	U+2122	24	224	1295	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+2	76	0x65	10056	226	AlibiItalic	U+0065	50	2	3472	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+2	183	0x92	10065	226	AbileAbile	U+2122	35	3	24	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+3	142	0x65	10575	226	AlibiItalic	U+0065	36	1	839	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+3	122	0x92	10684	226	AbileAbile	U+2122	14	3	115	小型大写	字母与样式集	U+0045	ss17=1	U+F00E2
+0	70	0x63	232	227	AlibiItalic	U+0063	3	3	1454	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+0	143	0xA9	342	227	AbileAbile	U+00A9	5	6	1768	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+0	123	0x63	413	227	AlibiItalic	U+0063	2	7	3337	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+0	203	0x63	628	227	AlibiItalic	U+0063	21	12	438	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+0	458	0x63	989	227	AlibiItalic	U+0063	32	28	836	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+0	593	0x63	1393	227	AlibiItalic	U+0063	56	45	162	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+0	757	0x63	1618	227	AlibiItalic	U+0063	38	56	252	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+0	752	0xA9	1702	227	AbileAbile	U+00A9	11	57	1295	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+0	897	0x63	2004	227	AlibiItalic	U+0063	15	69	580	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+0	946	0x63	2216	227	AlibiItalic	U+0063	69	73	632	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	249	0x63	2584	227	AlibiItalic	U+0063	77	1	496	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	237	0xA9	2654	227	AbileAbile	U+00A9	17	2	77	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	301	0x63	3804	227	AlibiItalic	U+0063	98	31	198	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	306	0xA9	3936	227	AbileAbile	U+00A9	6	35	2309	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	649	0x63	4556	227	AlibiItalic	U+0063	59	68	116	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	654	0xA9	5557	227	AbileAbile	U+00A9	2	90	2845	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	888	0x63	5690	227	AlibiItalic	U+0063	108	92	18	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	913	0xA9	5700	227	AbileAbile	U+00A9	11	92	60	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	1391	0x63	7647	227	AlibiItalic	U+0063	49	147	768	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	1622	0x63	8422	227	AlibiItalic	U+0063	59	169	1647	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	1627	0xA9	8469	227	AbileAbile	U+00A9	6	171	1839	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	1930	0x63	9109	227	AlibiItalic	U+0063	58	194	152	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	1935	0xA9	9318	227	AbileAbile	U+00A9	3	198	2217	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	1975	0x63	9430	227	AddeAdde	U+0063	2	213	2317	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	2120	0x63	9541	227	AlibiItalic	U+0063	18	218	888	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	2130	0xA9	9763	227	AbileAbile	U+00A9	8	222	2586	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+1	2085	0x63	9936	227	AddeAdde	U+0063	2	226	1646	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+2	76	0x63	10058	227	AlibiItalic	U+0063	26	2	3475	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+3	142	0x63	10663	227	AlibiItalic	U+0063	18	2	737	小型大写	字母与样式集	U+0043	ss17=1	U+F00E3
+0	70	0x73	233	228	AlibiItalic	U+0073	3	3	1455	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+0	123	0x73	414	228	AlibiItalic	U+0073	2	7	3338	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+0	203	0x73	627	228	AlibiItalic	U+0073	22	12	435	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+0	458	0x73	976	228	AlibiItalic	U+0073	31	28	600	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+0	593	0x73	1380	228	AlibiItalic	U+0073	63	45	74	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+0	757	0x73	1624	228	AlibiItalic	U+0073	58	56	266	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+0	897	0x73	2003	228	AlibiItalic	U+0073	18	69	575	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+0	946	0x73	2251	228	AlibiItalic	U+0073	96	73	1639	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	249	0x73	2586	228	AlibiItalic	U+0073	88	1	499	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	237	0xDF	2649	228	AbileAbile	U+00DF	15	2	67	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	301	0x73	3807	228	AlibiItalic	U+0073	105	31	202	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	306	0xDF	3939	228	AbileAbile	U+00DF	2	35	2312	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	649	0x73	4562	228	AlibiItalic	U+0073	76	68	123	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	888	0x73	5691	228	AlibiItalic	U+0073	135	92	19	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	913	0xDF	5850	228	AbileAbile	U+00DF	9	92	633	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	1391	0x73	7675	228	AlibiItalic	U+0073	36	147	3296	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	1431	0xDF	8052	228	AbileAbile	U+00DF	1	162	397	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	1622	0x73	8359	228	AlibiItalic	U+0073	68	169	73	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	1627	0xDF	8476	228	AbileAbile	U+00DF	4	171	1973	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	1930	0x73	9134	228	AlibiItalic	U+0073	60	194	425	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	2120	0x73	9544	228	AlibiItalic	U+0073	24	218	891	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+1	2130	0xDF	9861	228	AbileAbile	U+00DF	12	224	1296	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+2	76	0x73	10059	228	AlibiItalic	U+0073	38	2	3476	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+3	142	0x73	10582	228	AlibiItalic	U+0073	27	1	851	小型大写	字母与样式集	U+0053	ss17=1	U+F00E4
+0	75	0x71	234	229	AbileAbile	U+0071	1	4	568	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+0	143	0x71	289	229	AbileAbile	U+0071	12	5	487	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+0	228	0x71	537	229	AbileAbile	U+0071	40	11	1066	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+0	478	0x71	940	229	AbileAbile	U+0071	32	27	2053	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+0	598	0x71	1438	229	AbileAbile	U+0071	35	45	1271	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+0	752	0x71	1704	229	AbileAbile	U+0071	17	57	1533	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+0	892	0x71	1992	229	AbileAbile	U+0071	10	69	262	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+0	961	0x71	2219	229	AbileAbile	U+0071	36	73	641	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	237	0x71	2927	229	AbileAbile	U+0071	50	3	1050	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	306	0x71	3831	229	AbileAbile	U+0071	64	31	791	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	296	0x71	4484	229	AngloAnglo	U+0071	4	66	1178	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	654	0x71	4587	229	AbileAbile	U+0071	39	68	481	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	913	0x71	5670	229	AbileAbile	U+0071	11	91	1931	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	893	0x71	7318	229	AngloAnglo	U+0071	23	140	188	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	1431	0x71	7625	229	AbileAbile	U+0071	42	146	1619	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	1627	0x71	8410	229	AbileAbile	U+0071	47	169	1478	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	1640	0x71	9002	229	AngloAnglo	U+0071	4	191	964	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	1935	0x71	9163	229	AbileAbile	U+0071	99	194	1248	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	2130	0x71	9536	229	AbileAbile	U+0071	15	218	661	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+1	2090	0x71	9850	229	AngloAnglo	U+0071	6	224	1147	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+2	183	0x71	9979	229	AbileAbile	U+0071	28	1	109	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+3	122	0x71	10687	229	AbileAbile	U+0071	16	3	194	正文	字母与样式集	U+0071	ss15=1	U+F00E5
+0	65	0x55	235	230	AbileItalic	U+0055	1	4	891	斜体	字母与样式集	U+0055	ss16=1	U+F00E6
+0	951	0x55	2482	230	AbileItalic	U+0055	1	87	1812	斜体	字母与样式集	U+0055	ss16=1	U+F00E6
+1	644	0x55	5465	230	AbileItalic	U+0055	1	84	2147	斜体	字母与样式集	U+0055	ss16=1	U+F00E6
+1	908	0x55	7096	230	AngloItalic	U+0055	1	129	853	斜体	字母与样式集	U+0055	ss16=1	U+F00E6
+2	198	0x55	10022	230	AbileItalic	U+0055	2	2	2407	斜体	字母与样式集	U+0055	ss16=1	U+F00E6
+3	117	0x55	10725	230	AbileItalic	U+0055	1	6	95	斜体	字母与样式集	U+0055	ss16=1	U+F00E6
+0	164	0x30	243	238	AlibiAlibi	U+0030	1	5	0	粗体	字母与样式集	U+0030	ss18=1	U+F00EE
+1	918	0x30	5559	238	AlibiAlibi	U+0030	1	91	1	粗体	字母与样式集	U+0030	ss18=1	U+F00EE
+0	164	0x2E	244	239	AlibiAlibi	U+002E	1	5	1	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+0	285	0x2E	483	239	AlibiAlibi	U+002E	1	11	1	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+0	483	0x2E	856	239	AlibiAlibi	U+002E	1	27	1	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+0	663	0x2E	1335	239	AlibiAlibi	U+002E	1	45	1	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+0	773	0x2E	1564	239	AlibiAlibi	U+002E	1	56	1	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+0	923	0x2E	1949	239	AlibiAlibi	U+002E	1	69	1	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+0	1008	0x2E	2151	239	AlibiAlibi	U+002E	1	73	1	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+1	242	0x2E	2513	239	AlibiAlibi	U+002E	1	1	1	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+1	333	0x2E	3732	239	AlibiAlibi	U+002E	1	31	1	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+1	677	0x2E	4518	239	AlibiAlibi	U+002E	1	68	1	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+1	918	0x2E	5560	239	AlibiAlibi	U+002E	1	91	2	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+1	1467	0x2E	7446	239	AlibiAlibi	U+002E	1	146	2	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+1	1686	0x2E	8346	239	AlibiAlibi	U+002E	1	169	2	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+1	1964	0x2E	9058	239	AlibiAlibi	U+002E	1	194	2	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+1	2162	0x2E	9468	239	AlibiAlibi	U+002E	1	218	2	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+2	189	0x2E	9943	239	AlibiAlibi	U+002E	1	1	2	粗体	字母与样式集	U+002E	ss18=1	U+F00EF
+0	164	0x46	245	240	AlibiAlibi	U+0046	1	5	2	粗体	字母与样式集	U+0046	ss18=1	U+F00F0
+1	242	0x46	3647	240	AlibiAlibi	U+0046	1	25	718	粗体	字母与样式集	U+0046	ss18=1	U+F00F0
+0	164	0x72	247	241	AlibiAlibi	U+0072	2	5	4	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+0	285	0x72	485	241	AlibiAlibi	U+0072	5	11	3	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+0	483	0x72	1117	241	AlibiAlibi	U+0072	6	32	2010	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+0	663	0x72	1337	241	AlibiAlibi	U+0072	1	45	3	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+0	773	0x72	1574	241	AlibiAlibi	U+0072	6	56	12	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+0	1008	0x72	2155	241	AlibiAlibi	U+0072	8	73	5	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+1	242	0x72	2529	241	AlibiAlibi	U+0072	19	1	21	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+1	333	0x72	4012	241	AlibiAlibi	U+0072	18	36	1976	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+1	677	0x72	4965	241	AlibiAlibi	U+0072	9	75	2807	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+1	918	0x72	5673	241	AlibiAlibi	U+0072	23	91	2141	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+1	1467	0x72	7459	241	AlibiAlibi	U+0072	16	146	17	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+1	1686	0x72	8243	241	AlibiAlibi	U+0072	13	168	4	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+1	1964	0x72	9062	241	AlibiAlibi	U+0072	20	194	6	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+1	2162	0x72	9473	241	AlibiAlibi	U+0072	10	218	7	粗体	字母与样式集	U+0072	ss18=1	U+F00F1
+0	164	0x77	249	242	AlibiAlibi	U+0077	1	5	6	粗体	字母与样式集	U+0077	ss18=1	U+F00F2
+0	1008	0x77	2198	242	AlibiAlibi	U+0077	1	73	494	粗体	字母与样式集	U+0077	ss18=1	U+F00F2
+1	242	0x77	3068	242	AlibiAlibi	U+0077	6	7	1042	粗体	字母与样式集	U+0077	ss18=1	U+F00F2
+1	333	0x77	3735	242	AlibiAlibi	U+0077	5	31	4	粗体	字母与样式集	U+0077	ss18=1	U+F00F2
+1	918	0x77	7131	242	AlibiAlibi	U+0077	1	133	45	粗体	字母与样式集	U+0077	ss18=1	U+F00F2
+1	1467	0x77	7748	242	AlibiAlibi	U+0077	1	150	618	粗体	字母与样式集	U+0077	ss18=1	U+F00F2
+1	1686	0x77	8926	242	AlibiAlibi	U+0077	3	188	1552	粗体	字母与样式集	U+0077	ss18=1	U+F00F2
+1	2162	0x77	9478	242	AlibiAlibi	U+0077	2	218	19	粗体	字母与样式集	U+0077	ss18=1	U+F00F2
+0	164	0x64	250	243	AlibiAlibi	U+0064	2	5	9	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+0	285	0x64	489	243	AlibiAlibi	U+0064	1	11	7	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+0	483	0x64	1115	243	AlibiAlibi	U+0064	4	32	1997	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+0	663	0x64	1481	243	AlibiAlibi	U+0064	1	48	17	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+0	773	0x64	1752	243	AlibiAlibi	U+0064	1	60	1491	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+0	923	0x64	1964	243	AlibiAlibi	U+0064	1	69	26	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+0	1008	0x64	2157	243	AlibiAlibi	U+0064	2	73	7	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+1	242	0x64	3087	243	AlibiAlibi	U+0064	12	9	2179	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+1	333	0x64	3744	243	AlibiAlibi	U+0064	25	31	16	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+1	677	0x64	4529	243	AlibiAlibi	U+0064	1	68	21	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+1	918	0x64	5571	243	AlibiAlibi	U+0064	14	91	24	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+1	1467	0x64	7469	243	AlibiAlibi	U+0064	9	146	53	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+1	1686	0x64	8354	243	AlibiAlibi	U+0064	3	169	47	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+1	1964	0x64	9382	243	AlibiAlibi	U+0064	3	206	1692	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+1	2162	0x64	9808	243	AlibiAlibi	U+0064	2	224	824	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+2	189	0x64	9948	243	AlibiAlibi	U+0064	1	1	8	粗体	字母与样式集	U+0064	ss18=1	U+F00F3
+0	128	0x5D	316	250	AbileItalic	U+005D	2	5	1462	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+0	223	0x5D	616	250	AbileItalic	U+005D	6	12	205	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+0	463	0x5D	1262	250	AbileItalic	U+005D	1	42	2440	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+0	579	0x5D	1459	250	AbileItalic	U+005D	2	45	2683	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+0	737	0x5D	1919	250	AbileItalic	U+005D	1	68	908	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+0	878	0x5D	2055	250	AbileItalic	U+005D	1	69	2560	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+0	951	0x5D	2299	250	AbileItalic	U+005D	13	73	2466	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+1	235	0x5D	2963	250	AbileItalic	U+005D	11	4	933	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+1	376	0x5D	4019	250	AbileItalic	U+005D	7	37	1187	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+1	644	0x5D	4782	250	AbileItalic	U+005D	6	73	70	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+1	908	0x5D	7026	250	AngloItalic	U+005D	5	123	866	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+1	1426	0x5D	7698	250	AbileItalic	U+005D	15	148	1291	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+1	1681	0x5D	8681	250	AbileItalic	U+005D	8	174	2625	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+1	1951	0x5D	9170	250	AbileItalic	U+005D	19	194	1788	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+1	2115	0x5D	9796	250	AbileItalic	U+005D	1	223	2027	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+2	198	0x5D	10433	250	AbileItalic	U+005D	7	20	614	斜体	字母与样式集	U+0029	ss16=1	U+F00FA
+0	128	0x45	325	253	AbileItalic	U+0045	1	5	1871	斜体	字母与样式集	U+0045	ss16=1	U+F00FD
+0	223	0x45	588	253	AbileItalic	U+0045	2	11	1908	斜体	字母与样式集	U+0045	ss16=1	U+F00FD
+0	463	0x45	1225	253	AbileItalic	U+0045	1	39	950	斜体	字母与样式集	U+0045	ss16=1	U+F00FD
+1	376	0x45	4279	253	AbileItalic	U+0045	1	59	1370	斜体	字母与样式集	U+0045	ss16=1	U+F00FD
+1	1426	0x45	7598	253	AbileItalic	U+0045	2	146	1476	斜体	字母与样式集	U+0045	ss16=1	U+F00FD
+1	1681	0x45	8589	253	AbileItalic	U+0045	5	172	324	斜体	字母与样式集	U+0045	ss16=1	U+F00FD
+1	1951	0x45	9238	253	AbileItalic	U+0045	1	195	873	斜体	字母与样式集	U+0045	ss16=1	U+F00FD
+1	2115	0x45	9742	253	AbileItalic	U+0045	1	222	1695	斜体	字母与样式集	U+0045	ss16=1	U+F00FD
+2	198	0x45	10172	253	AbileItalic	U+0045	11	4	359	斜体	字母与样式集	U+0045	ss16=1	U+F00FD
+3	117	0x45	10689	253	AbileItalic	U+0045	5	3	341	斜体	字母与样式集	U+0045	ss16=1	U+F00FD
+0	123	0xD3	330	254	AlibiItalic	U+00D3	1	5	1892	书名	保留文字，另用原形码对照	U+0073		U+F00FE
+0	143	0x01	343	256	AbileAbile	U+2202	4	6	1769	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+0	123	0x64	361	256	AlibiItalic	U+0064	5	6	3232	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+0	203	0x64	673	256	AlibiItalic	U+0064	10	13	1763	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+0	458	0x64	984	256	AlibiItalic	U+0064	13	28	616	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+0	593	0x64	1401	256	AlibiItalic	U+0064	25	45	284	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+0	757	0x64	1668	256	AlibiItalic	U+0064	40	57	354	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+0	752	0x04	1705	256	AbileAbile	U+2202	4	57	1555	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+0	897	0x64	2020	256	AlibiItalic	U+0064	7	69	1023	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+0	946	0x64	2214	256	AlibiItalic	U+0064	34	73	628	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	249	0x64	2595	256	AlibiItalic	U+0064	30	1	786	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	237	0x02	2652	256	AbileAbile	U+2202	6	2	74	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	301	0x64	3806	256	AlibiItalic	U+0064	50	31	201	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	306	0x01	3943	256	AbileAbile	U+2202	4	35	2317	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	649	0x64	4561	256	AlibiItalic	U+0064	19	68	122	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	913	0x02	5795	256	AbileAbile	U+2202	6	92	360	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	888	0x64	5961	256	AlibiItalic	U+0064	27	93	21	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	1391	0x64	7753	256	AlibiItalic	U+0064	2	150	1192	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	1622	0x64	8648	256	AlibiItalic	U+0064	13	173	1342	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	1935	0x02	9319	256	AbileAbile	U+2202	3	198	2219	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	1930	0x64	9385	256	AlibiItalic	U+0064	4	206	2240	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	1975	0x64	9431	256	AddeAdde	U+0064	2	213	2318	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+1	2120	0x64	9551	256	AlibiItalic	U+0064	1	218	964	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+2	76	0x64	10130	256	AlibiItalic	U+0064	24	3	1200	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+3	142	0x64	10574	256	AlibiItalic	U+0064	18	1	838	小型大写	字母与样式集	U+0044	ss17=1	U+F0100
+0	143	0xB5	346	257	AbileAbile	U+00B5	1	6	1773	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+0	203	0x6D	645	257	AlibiItalic	U+006D	7	12	2334	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+0	458	0x6D	978	257	AlibiItalic	U+006D	5	28	602	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+0	478	0xB5	1276	257	AbileAbile	U+00B5	7	43	2536	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+0	593	0x6D	1372	257	AlibiItalic	U+006D	24	45	65	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+0	757	0x6D	1645	257	AlibiItalic	U+006D	15	56	1404	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+0	946	0x6D	2231	257	AlibiItalic	U+006D	34	73	752	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	237	0xB5	2674	257	AbileAbile	U+00B5	6	2	254	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	249	0x6D	2973	257	AlibiItalic	U+006D	10	4	1336	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	301	0x6D	3854	257	AlibiItalic	U+006D	20	31	2494	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	306	0xB5	3941	257	AbileAbile	U+00B5	2	35	2315	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	649	0x6D	4610	257	AlibiItalic	U+006D	7	68	1535	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	913	0xB5	5861	257	AbileAbile	U+00B5	2	92	697	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	1431	0xB5	7897	257	AbileAbile	U+00B5	1	154	2108	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	1391	0x6D	7904	257	AlibiItalic	U+006D	2	155	678	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	1622	0x6D	8414	257	AlibiItalic	U+006D	25	169	1569	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	1930	0x6D	9105	257	AlibiItalic	U+006D	17	194	147	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+1	1935	0xB5	9278	257	AbileAbile	U+00B5	2	195	2705	小型大写	字母与样式集	U+004D	ss17=1	U+F0101
+0	143	0x7B	350	260	AbileAbile	U+007B	2	6	1984	正文	字母与样式集	U+005B	ss15=1	U+F0104
+0	228	0x7B	650	260	AbileAbile	U+007B	12	12	2769	正文	字母与样式集	U+005B	ss15=1	U+F0104
+0	478	0x7B	943	260	AbileAbile	U+007B	3	27	2259	正文	字母与样式集	U+005B	ss15=1	U+F0104
+0	598	0x7B	1494	260	AbileAbile	U+007B	1	48	1872	正文	字母与样式集	U+005B	ss15=1	U+F0104
+0	752	0x7B	1694	260	AbileAbile	U+007B	6	57	1077	正文	字母与样式集	U+005B	ss15=1	U+F0104
+0	961	0x7B	2433	260	AbileAbile	U+007B	1	78	2383	正文	字母与样式集	U+005B	ss15=1	U+F0104
+1	237	0x7B	2985	260	AbileAbile	U+007B	9	4	1934	正文	字母与样式集	U+005B	ss15=1	U+F0104
+1	306	0x7B	3898	260	AbileAbile	U+007B	2	34	826	正文	字母与样式集	U+005B	ss15=1	U+F0104
+1	654	0x7B	4671	260	AbileAbile	U+007B	8	69	2775	正文	字母与样式集	U+005B	ss15=1	U+F0104
+1	913	0x7B	6036	260	AbileAbile	U+007B	27	93	380	正文	字母与样式集	U+005B	ss15=1	U+F0104
+1	1431	0x7B	7832	260	AbileAbile	U+007B	5	154	731	正文	字母与样式集	U+005B	ss15=1	U+F0104
+1	1627	0x7B	8649	260	AbileAbile	U+007B	10	173	2607	正文	字母与样式集	U+005B	ss15=1	U+F0104
+1	1935	0x7B	9362	260	AbileAbile	U+007B	5	203	2636	正文	字母与样式集	U+005B	ss15=1	U+F0104
+2	183	0x7B	10016	260	AbileAbile	U+007B	1	2	1906	正文	字母与样式集	U+005B	ss15=1	U+F0104
+3	122	0x7B	10727	260	AbileAbile	U+007B	1	6	219	正文	字母与样式集	U+005B	ss15=1	U+F0104
+0	123	0x66	356	264	AlibiItalic	U+0066	5	6	3225	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+0	458	0x66	999	264	AlibiItalic	U+0066	3	29	1555	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+0	593	0x66	1392	264	AlibiItalic	U+0066	11	45	160	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+0	757	0x66	1651	264	AlibiItalic	U+0066	8	56	1823	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+0	752	0x86	1664	264	AbileAbile	U+0192	7	56	2038	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+0	897	0x66	2009	264	AlibiItalic	U+0066	3	69	713	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+0	946	0x66	2211	264	AlibiItalic	U+0066	12	73	622	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+1	249	0x66	2915	264	AlibiItalic	U+0066	28	3	6	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+1	237	0x86	3156	264	AbileAbile	U+0192	8	13	1522	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+1	301	0x66	3851	264	AlibiItalic	U+0066	14	31	2475	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+1	306	0x86	3947	264	AbileAbile	U+0192	3	35	2383	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+1	649	0x66	4612	264	AlibiItalic	U+0066	5	68	1543	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+1	913	0x86	7280	264	AbileAbile	U+0192	1	138	553	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+1	1391	0x66	7752	264	AlibiItalic	U+0066	2	150	1102	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+1	1622	0x66	8679	264	AlibiItalic	U+0066	2	174	2230	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+1	1935	0x86	9279	264	AbileAbile	U+0192	2	195	2716	小型大写	字母与样式集	U+0046	ss17=1	U+F0108
+0	123	0x77	360	265	AlibiItalic	U+0077	3	6	3229	小型大写	字母与样式集	U+0057	ss17=1	U+F0109
+0	593	0x77	1437	265	AlibiItalic	U+0077	4	45	1164	小型大写	字母与样式集	U+0057	ss17=1	U+F0109
+0	757	0x77	1897	265	AlibiItalic	U+0077	3	65	55	小型大写	字母与样式集	U+0057	ss17=1	U+F0109
+0	897	0x77	2000	265	AlibiItalic	U+0077	1	69	572	小型大写	字母与样式集	U+0057	ss17=1	U+F0109
+0	946	0x77	2210	265	AlibiItalic	U+0077	3	73	617	小型大写	字母与样式集	U+0057	ss17=1	U+F0109
+1	249	0x77	2581	265	AlibiItalic	U+0077	2	1	489	小型大写	字母与样式集	U+0057	ss17=1	U+F0109
+1	237	0x01	2650	265	AbileAbile	U+2211	2	2	71	小型大写	字母与样式集	U+0057	ss17=1	U+F0109
+1	301	0x77	3814	265	AlibiItalic	U+0077	28	31	384	小型大写	字母与样式集	U+0057	ss17=1	U+F0109
+0	123	0x78	363	266	AlibiItalic	U+0078	5	6	3234	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+0	203	0x78	658	266	AlibiItalic	U+0078	1	12	3064	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+0	593	0x78	1410	266	AlibiItalic	U+0078	1	45	490	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+0	757	0x78	1660	266	AlibiItalic	U+0078	2	56	1972	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+0	946	0x78	2445	266	AlibiItalic	U+0078	2	82	2905	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+1	249	0x78	3042	266	AlibiItalic	U+0078	2	5	1880	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+1	237	0x07	3216	266	AbileAbile	U+2248	1	16	1317	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+1	649	0x78	4650	266	AlibiItalic	U+0078	1	69	1233	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+1	913	0x05	5860	266	AbileAbile	U+2248	1	92	695	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+1	1391	0x78	7773	266	AlibiItalic	U+0078	2	151	1556	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+1	1930	0x78	9293	266	AlibiItalic	U+0078	4	196	1373	小型大写	字母与样式集	U+0058	ss17=1	U+F010A
+0	128	0x2E	384	284	AbileItalic	U+002E	5	7	1161	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+0	223	0x2E	701	284	AbileItalic	U+002E	1	14	1605	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+0	463	0x2E	1212	284	AbileItalic	U+002E	2	38	623	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+0	878	0x2E	2132	284	AbileItalic	U+002E	2	71	774	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+0	951	0x2E	2509	284	AbileItalic	U+002E	3	89	2495	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+1	235	0x2E	3199	284	AbileItalic	U+002E	2	14	1022	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+1	376	0x2E	4023	284	AbileItalic	U+002E	2	38	1112	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+1	644	0x2E	5496	284	AbileItalic	U+002E	1	86	688	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+1	989	0x2E	5819	284	AbileItalic	U+002E	9	92	414	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+1	908	0x2E	6415	284	AngloItalic	U+002E	13	96	1110	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+1	1645	0x2E	8995	284	AngloItalic	U+002E	1	191	393	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+1	1951	0x2E	9274	284	AbileItalic	U+002E	16	195	2527	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+1	2115	0x2E	9771	284	AbileItalic	U+002E	1	223	141	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+2	198	0x2E	10167	284	AbileItalic	U+002E	2	4	191	斜体	字母与样式集	U+002E	ss16=1	U+F011C
+0	128	0x24	397	291	AbileItalic	U+0024	1	7	1550	斜体	字母与样式集	U+0026	ss16=1	U+F0123
+1	235	0x24	2618	291	AbileItalic	U+0024	1	1	1486	斜体	字母与样式集	U+0026	ss16=1	U+F0123
+1	908	0x8D	5616	291	AngloItalic	U+201C	1	91	101	斜体	字母与样式集	U+0026	ss16=1	U+F0123
+0	128	0x5B	399	292	AbileItalic	U+005B	1	7	1561	斜体	字母与样式集	U+0028	ss16=1	U+F0124
+0	579	0x5B	1458	292	AbileItalic	U+005B	2	45	2678	斜体	字母与样式集	U+0028	ss16=1	U+F0124
+0	951	0x5B	2502	292	AbileItalic	U+005B	6	88	2309	斜体	字母与样式集	U+0028	ss16=1	U+F0124
+1	235	0x5B	2951	292	AbileItalic	U+005B	8	4	919	斜体	字母与样式集	U+0028	ss16=1	U+F0124
+1	376	0x5B	4057	292	AbileItalic	U+005B	3	40	3018	斜体	字母与样式集	U+0028	ss16=1	U+F0124
+1	644	0x5B	5513	292	AbileItalic	U+005B	2	86	3071	斜体	字母与样式集	U+0028	ss16=1	U+F0124
+1	908	0x5B	7179	292	AngloItalic	U+005B	1	135	329	斜体	字母与样式集	U+0028	ss16=1	U+F0124
+1	1681	0x5B	8680	292	AbileItalic	U+005B	4	174	2621	斜体	字母与样式集	U+0028	ss16=1	U+F0124
+1	1951	0x5B	9168	292	AbileItalic	U+005B	16	194	1782	斜体	字母与样式集	U+0028	ss16=1	U+F0124
+2	198	0x5B	10432	292	AbileItalic	U+005B	6	20	611	斜体	字母与样式集	U+0028	ss16=1	U+F0124
+0	138	0x88	402	293	AiutoItalic	U+2039	2	7	2230	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+0	218	0x88	836	293	AiutoItalic	U+2039	1	24	2697	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+0	473	0x88	872	293	AiutoItalic	U+2039	8	27	21	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+0	588	0x88	1444	293	AiutoItalic	U+2039	3	45	1983	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+0	747	0x88	1765	293	AiutoItalic	U+2039	7	61	427	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+0	956	0x88	2342	293	AiutoItalic	U+2039	5	74	1504	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	256	0x88	2865	293	AiutoItalic	U+2039	8	2	1468	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	371	0x88	4036	293	AiutoItalic	U+2039	6	40	924	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	639	0x88	4582	293	AiutoItalic	U+2039	3	68	335	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	903	0x88	6368	293	AiutoItalic	U+2039	1	95	327	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	893	0x8C	7347	293	AngloAnglo	U+201E	1	141	40	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	1421	0x88	7645	293	AiutoItalic	U+2039	5	146	2327	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	1699	0x88	8601	293	AiutoItalic	U+2039	3	172	675	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	1640	0x8C	8828	293	AngloAnglo	U+201E	1	180	1722	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	1956	0x88	9284	293	AiutoItalic	U+2039	10	196	186	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	2125	0x88	9538	293	AiutoItalic	U+2039	1	218	791	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+1	2090	0x8C	9918	293	AngloAnglo	U+201E	1	225	1189	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+2	199	0x88	10462	293	AiutoItalic	U+2039	1	20	2244	正文	字母与样式集	U+0057 U+0068	ss15=1	U+F0125
+0	123	0x62	409	296	AlibiItalic	U+0062	2	7	3322	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+0	143	0x03	474	296	AbileAbile	U+222B	1	10	765	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+0	458	0x62	979	296	AlibiItalic	U+0062	2	28	603	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+0	593	0x62	1376	296	AlibiItalic	U+0062	5	45	69	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+0	757	0x62	1689	296	AlibiItalic	U+0062	13	57	847	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+0	752	0x03	1701	296	AbileAbile	U+222B	7	57	1293	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+0	946	0x62	2215	296	AlibiItalic	U+0062	7	73	630	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	237	0x05	2863	296	AbileAbile	U+222B	5	2	1400	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	249	0x62	2974	296	AlibiItalic	U+0062	6	4	1433	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	301	0x62	3852	296	AlibiItalic	U+0062	12	31	2484	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	306	0x03	3946	296	AbileAbile	U+222B	9	35	2335	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	654	0x01	5556	296	AbileAbile	U+222B	2	90	2533	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	913	0x01	5740	296	AbileAbile	U+222B	4	92	217	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	1622	0x62	8363	296	AlibiItalic	U+0062	3	169	78	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	1930	0x62	9120	296	AlibiItalic	U+0062	2	194	295	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	1935	0x01	9317	296	AbileAbile	U+222B	2	198	2215	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	1975	0x62	9429	296	AddeAdde	U+0062	2	213	2316	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	2130	0x01	9762	296	AbileAbile	U+222B	2	222	2584	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+1	2085	0x62	9924	296	AddeAdde	U+0062	2	225	1621	小型大写	字母与样式集	U+0042	ss17=1	U+F0128
+0	123	0x6B	410	297	AlibiItalic	U+006B	2	7	3325	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+0	458	0x6B	1229	297	AlibiItalic	U+006B	1	40	871	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+0	593	0x6B	1442	297	AlibiItalic	U+006B	2	45	1565	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+0	757	0x6B	1711	297	AlibiItalic	U+006B	4	58	888	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+0	752	0xBA	1812	297	AbileAbile	U+00BA	2	61	2183	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+0	946	0x6B	2217	297	AlibiItalic	U+006B	5	73	633	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+1	301	0x6B	3853	297	AlibiItalic	U+006B	9	31	2487	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+1	649	0x6B	4772	297	AlibiItalic	U+006B	1	72	1821	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+1	1622	0x6B	8647	297	AlibiItalic	U+006B	6	173	1340	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+1	1627	0xBA	8948	297	AbileAbile	U+00BA	1	190	1231	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+1	1930	0x6B	9417	297	AlibiItalic	U+006B	2	211	3098	小型大写	字母与样式集	U+004B	ss17=1	U+F0129
+0	128	0x4D	416	298	AbileItalic	U+004D	5	8	1054	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+0	223	0x4D	775	298	AbileItalic	U+004D	2	18	1505	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+0	463	0x4D	1109	298	AbileItalic	U+004D	6	32	1709	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+0	951	0x4D	2315	298	AbileItalic	U+004D	6	74	127	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+1	235	0x4D	3090	298	AbileItalic	U+004D	3	10	40	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+1	376	0x4D	4271	298	AbileItalic	U+004D	1	57	2729	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+1	644	0x4D	5538	298	AbileItalic	U+004D	1	87	2807	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+1	908	0x4D	7444	298	AngloItalic	U+004D	1	145	2147	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+1	1426	0x4D	7601	298	AbileItalic	U+004D	2	146	1490	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+1	1645	0x4D	8253	298	AngloItalic	U+004D	2	168	16	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+1	1681	0x4D	8898	298	AbileItalic	U+004D	5	182	3187	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+1	1951	0x4D	9391	298	AbileItalic	U+004D	1	208	26	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+1	2115	0x4D	9720	298	AbileItalic	U+004D	1	221	690	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+2	198	0x4D	10272	298	AbileItalic	U+004D	5	9	427	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+3	117	0x4D	10802	298	AbileItalic	U+004D	6	7	649	斜体	字母与样式集	U+004D	ss16=1	U+F012A
+0	133	0xA9	417	299	AxyzAxyz	U+00A9	1	8	1096	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+0	208	0xA9	839	299	AxyzAxyz	U+00A9	1	24	3090	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+0	468	0xA9	1207	299	AxyzAxyz	U+00A9	1	37	1486	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+0	732	0xA9	1827	299	AxyzAxyz	U+00A9	1	62	501	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+0	932	0xA9	2408	299	AxyzAxyz	U+00A9	2	76	1400	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+1	265	0xA9	3671	299	AxyzAxyz	U+00A9	2	25	1540	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+1	455	0xA9	3859	299	AxyzAxyz	U+00A9	4	32	985	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+1	695	0xA9	4786	299	AxyzAxyz	U+00A9	1	73	472	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+1	1526	0xA9	7766	299	AxyzAxyz	U+00A9	4	151	238	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+1	1802	0xA9	8448	299	AxyzAxyz	U+00A9	3	170	1234	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+1	1640	0x23	9039	299	AngloAnglo	U+0023	1	191	2331	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+1	1943	0xA9	9374	299	AxyzAxyz	U+00A9	3	204	1205	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+1	2175	0xA9	9619	299	AxyzAxyz	U+00A9	3	219	2853	正文	字母与样式集	U+0057 U+0069	ss15=1	U+F012B
+0	128	0x57	418	300	AbileItalic	U+0057	3	8	1115	斜体	字母与样式集	U+0057	ss16=1	U+F012C
+0	951	0x57	2293	300	AbileItalic	U+0057	2	73	2218	斜体	字母与样式集	U+0057	ss16=1	U+F012C
+1	1951	0x57	9303	300	AbileItalic	U+0057	2	197	2141	斜体	字母与样式集	U+0057	ss16=1	U+F012C
+1	2115	0x57	9792	300	AbileItalic	U+0057	1	223	1672	斜体	字母与样式集	U+0057	ss16=1	U+F012C
+2	198	0x57	10170	300	AbileItalic	U+0057	1	4	337	斜体	字母与样式集	U+0057	ss16=1	U+F012C
+0	128	0x35	419	301	AbileItalic	U+0035	1	8	1120	斜体	字母与样式集	U+0035	ss16=1	U+F012D
+0	878	0x35	2131	301	AbileItalic	U+0035	2	71	773	斜体	字母与样式集	U+0035	ss16=1	U+F012D
+0	128	0x31	420	302	AbileItalic	U+0031	1	8	1122	斜体	字母与样式集	U+0031	ss16=1	U+F012E
+0	223	0x31	777	302	AbileItalic	U+0031	1	18	2921	斜体	字母与样式集	U+0031	ss16=1	U+F012E
+1	376	0x31	3995	302	AbileItalic	U+0031	2	36	1626	斜体	字母与样式集	U+0031	ss16=1	U+F012E
+0	128	0x53	427	307	AbileItalic	U+0053	2	8	1321	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+0	463	0x53	1097	307	AbileItalic	U+0053	7	31	2822	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+0	951	0x53	2340	307	AbileItalic	U+0053	13	74	1460	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+1	235	0x53	3078	307	AbileItalic	U+0053	3	8	2870	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+1	376	0x53	4229	307	AbileItalic	U+0053	2	56	1674	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+1	644	0x53	5553	307	AbileItalic	U+0053	1	89	207	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+1	908	0x53	6453	307	AngloItalic	U+0053	5	98	701	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+1	989	0x53	6557	307	AbileItalic	U+0053	3	104	1169	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+1	1645	0x53	8273	307	AngloItalic	U+0053	1	168	104	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+1	1681	0x53	8475	307	AbileItalic	U+0053	10	171	1959	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+1	1951	0x53	9302	307	AbileItalic	U+0053	18	197	2102	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+1	2080	0x53	9926	307	AngloItalic	U+0053	1	226	601	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+2	198	0x53	10171	307	AbileItalic	U+0053	9	4	350	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+3	117	0x53	10676	307	AbileItalic	U+0053	2	3	6	斜体	字母与样式集	U+0053	ss16=1	U+F0133
+0	164	0x62	436	316	AlibiAlibi	U+0062	1	8	1559	粗体	字母与样式集	U+0062	ss18=1	U+F013C
+0	285	0x62	804	316	AlibiAlibi	U+0062	1	22	2352	粗体	字母与样式集	U+0062	ss18=1	U+F013C
+0	483	0x62	1289	316	AlibiAlibi	U+0062	2	44	8	粗体	字母与样式集	U+0062	ss18=1	U+F013C
+1	242	0x62	3101	316	AlibiAlibi	U+0062	8	10	711	粗体	字母与样式集	U+0062	ss18=1	U+F013C
+1	333	0x62	4030	316	AlibiAlibi	U+0062	3	39	2426	粗体	字母与样式集	U+0062	ss18=1	U+F013C
+1	918	0x62	5653	316	AlibiAlibi	U+0062	2	91	1632	粗体	字母与样式集	U+0062	ss18=1	U+F013C
+1	1467	0x62	7466	316	AlibiAlibi	U+0062	4	146	41	粗体	字母与样式集	U+0062	ss18=1	U+F013C
+1	1686	0x62	8352	316	AlibiAlibi	U+0062	7	169	32	粗体	字母与样式集	U+0062	ss18=1	U+F013C
+0	164	0x6C	437	317	AlibiAlibi	U+006C	1	8	1561	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+0	285	0x6C	487	317	AlibiAlibi	U+006C	2	11	5	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+0	773	0x6C	1579	317	AlibiAlibi	U+006C	5	56	17	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+0	923	0x6C	1954	317	AlibiAlibi	U+006C	1	69	6	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+0	1008	0x6C	2159	317	AlibiAlibi	U+006C	6	73	10	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+1	242	0x6C	2522	317	AlibiAlibi	U+006C	18	1	10	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+1	333	0x6C	3737	317	AlibiAlibi	U+006C	18	31	6	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+1	677	0x6C	4779	317	AlibiAlibi	U+006C	5	73	4	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+1	918	0x6C	5654	317	AlibiAlibi	U+006C	18	91	1633	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+1	1467	0x6C	7457	317	AlibiAlibi	U+006C	14	146	14	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+1	1686	0x6C	8244	317	AlibiAlibi	U+006C	27	168	6	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+1	1964	0x6C	9070	317	AlibiAlibi	U+006C	3	194	23	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+1	2162	0x6C	9488	317	AlibiAlibi	U+006C	6	218	54	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+2	189	0x6C	9949	317	AlibiAlibi	U+006C	1	1	10	粗体	字母与样式集	U+006C	ss18=1	U+F013D
+0	151	0x62	438	318	AzzurroAzzurro	U+0062	1	8	1569	书名	字母与样式集	U+0062	ss19=1	U+F013E
+0	151	0x01	451	320	AzzurroAzzurro	U+2248	3	8	2892	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+0	293	0x01	706	320	AzzurroAzzurro	U+2248	2	14	2311	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+0	439	0x01	985	320	AzzurroAzzurro	U+2248	4	28	776	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+0	627	0x01	1466	320	AzzurroAzzurro	U+2248	2	46	1017	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+0	769	0x01	1756	320	AzzurroAzzurro	U+2248	2	60	1817	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+1	232	0x01	2933	320	AzzurroAzzurro	U+2248	4	3	1677	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+1	753	0x01	4614	320	AzzurroAzzurro	U+2248	5	68	2097	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+1	1089	0x01	6372	320	AzzurroAzzurro	U+2248	2	95	937	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+1	1487	0x01	7932	320	AzzurroAzzurro	U+2248	3	157	1961	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+1	1826	0x01	8651	320	AzzurroAzzurro	U+2248	5	173	2783	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+1	1947	0x01	9329	320	AzzurroAzzurro	U+2248	2	199	1864	正文	字母与样式集	U+0046 U+0069	ss15=1	U+F0140
+0	113	0x01	456	322	AzzurroItalic	U+222B	2	8	3029	正文	字母与样式集	U+0046 U+006C	ss20=1	U+F0142
+1	97	0x01	2864	322	AzzurroItalic	U+222B	1	2	1422	正文	字母与样式集	U+0046 U+006C	ss20=1	U+F0142
+1	341	0x01	4189	322	AzzurroItalic	U+222B	3	51	179	正文	字母与样式集	U+0046 U+006C	ss20=1	U+F0142
+1	1153	0x02	7064	322	AzzurroItalic	U+222B	1	126	985	正文	字母与样式集	U+0046 U+006C	ss20=1	U+F0142
+0	133	0x63	459	324	AxyzAxyz	U+0063	3	8	3110	正文	字母与样式集	U+0056 U+0069	ss15=1	U+F0144
+0	208	0x63	838	324	AxyzAxyz	U+0063	1	24	3084	正文	字母与样式集	U+0056 U+0069	ss15=1	U+F0144
+1	265	0x63	3018	324	AxyzAxyz	U+0063	1	5	206	正文	字母与样式集	U+0056 U+0069	ss15=1	U+F0144
+1	455	0x63	4278	324	AxyzAxyz	U+0063	3	59	905	正文	字母与样式集	U+0056 U+0069	ss15=1	U+F0144
+1	1526	0x63	7769	324	AxyzAxyz	U+0063	2	151	1091	正文	字母与样式集	U+0056 U+0069	ss15=1	U+F0144
+1	1802	0x63	8782	324	AxyzAxyz	U+0063	1	180	20	正文	字母与样式集	U+0056 U+0069	ss15=1	U+F0144
+0	143	0x4A	461	325	AbileAbile	U+004A	4	9	109	正文	字母与样式集	U+004A	ss15=1	U+F0145
+0	228	0x4A	670	325	AbileAbile	U+004A	5	13	1540	正文	字母与样式集	U+004A	ss15=1	U+F0145
+0	478	0x4A	959	325	AbileAbile	U+004A	2	28	152	正文	字母与样式集	U+004A	ss15=1	U+F0145
+0	961	0x4A	2308	325	AbileAbile	U+004A	2	74	35	正文	字母与样式集	U+004A	ss15=1	U+F0145
+1	306	0x4A	3909	325	AbileAbile	U+004A	15	34	2489	正文	字母与样式集	U+004A	ss15=1	U+F0145
+1	296	0x4A	4515	325	AngloAnglo	U+004A	1	67	763	正文	字母与样式集	U+004A	ss15=1	U+F0145
+1	654	0x4A	4836	325	AbileAbile	U+004A	4	74	868	正文	字母与样式集	U+004A	ss15=1	U+F0145
+1	913	0x4A	7180	325	AbileAbile	U+004A	1	135	1000	正文	字母与样式集	U+004A	ss15=1	U+F0145
+1	1431	0x4A	7627	325	AbileAbile	U+004A	5	146	1648	正文	字母与样式集	U+004A	ss15=1	U+F0145
+1	1627	0x4A	8624	325	AbileAbile	U+004A	10	172	3291	正文	字母与样式集	U+004A	ss15=1	U+F0145
+1	1935	0x4A	9185	325	AbileAbile	U+004A	3	195	222	正文	字母与样式集	U+004A	ss15=1	U+F0145
+1	2090	0x4A	9917	325	AngloAnglo	U+004A	12	225	1159	正文	字母与样式集	U+004A	ss15=1	U+F0145
+3	122	0x4A	10866	325	AbileAbile	U+004A	2	13	765	正文	字母与样式集	U+004A	ss15=1	U+F0145
+0	128	0x28	466	329	AbileItalic	U+0028	1	9	1013	斜体	保留文字，另用原形码对照	U+0028		U+F0149
+0	463	0x28	1143	329	AbileItalic	U+0028	2	34	327	斜体	保留文字，另用原形码对照	U+0028		U+F0149
+1	376	0x28	4204	329	AbileItalic	U+0028	3	52	1919	斜体	保留文字，另用原形码对照	U+0028		U+F0149
+1	644	0x28	4814	329	AbileItalic	U+0028	30	73	2786	斜体	保留文字，另用原形码对照	U+0028		U+F0149
+1	908	0x28	7028	329	AngloItalic	U+0028	3	123	994	斜体	保留文字，另用原形码对照	U+0028		U+F0149
+1	1645	0x28	8263	329	AngloItalic	U+0028	3	168	32	斜体	保留文字，另用原形码对照	U+0028		U+F0149
+1	1681	0x28	8430	329	AbileItalic	U+0028	14	170	0	斜体	保留文字，另用原形码对照	U+0028		U+F0149
+1	1951	0x28	9327	329	AbileItalic	U+0028	5	199	1499	斜体	保留文字，另用原形码对照	U+0028		U+F0149
+2	198	0x28	10370	329	AbileItalic	U+0028	2	18	269	斜体	保留文字，另用原形码对照	U+0028		U+F0149
+0	128	0x44	468	330	AbileItalic	U+0044	4	9	1228	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+0	223	0x44	776	330	AbileItalic	U+0044	1	18	1579	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+0	463	0x44	1111	330	AbileItalic	U+0044	5	32	1989	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+0	878	0x44	2112	330	AbileItalic	U+0044	1	70	2891	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+0	951	0x44	2318	330	AbileItalic	U+0044	9	74	135	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+1	235	0x44	3092	330	AbileItalic	U+0044	1	10	48	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+1	376	0x44	4054	330	AbileItalic	U+0044	1	40	2662	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+1	286	0x44	4497	330	AngloItalic	U+0044	3	66	1677	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+1	644	0x44	5493	330	AbileItalic	U+0044	1	85	2535	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+1	1426	0x44	7757	330	AbileItalic	U+0044	2	150	2930	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+1	1681	0x44	8907	330	AbileItalic	U+0044	1	186	810	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+1	1951	0x44	9358	330	AbileItalic	U+0044	5	203	2410	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+1	2115	0x44	9633	330	AbileItalic	U+0044	1	220	677	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+2	198	0x44	10268	330	AbileItalic	U+0044	2	9	234	斜体	字母与样式集	U+0044	ss16=1	U+F014A
+0	138	0x81	472	334	AiutoItalic	U+2020	1	9	2289	斜体	字母与样式集	U+0054 U+0068	ss16=1	U+F014E
+0	956	0x81	2463	334	AiutoItalic	U+2020	4	85	2852	斜体	字母与样式集	U+0054 U+0068	ss16=1	U+F014E
+1	286	0x3C	4492	334	AngloItalic	U+003C	2	66	1667	斜体	字母与样式集	U+0054 U+0068	ss16=1	U+F014E
+1	639	0x81	5541	334	AiutoItalic	U+2020	1	87	3195	斜体	字母与样式集	U+0054 U+0068	ss16=1	U+F014E
+1	1699	0x81	8481	334	AiutoItalic	U+2020	1	171	2094	斜体	字母与样式集	U+0054 U+0068	ss16=1	U+F014E
+1	1645	0x3C	8969	334	AngloItalic	U+003C	3	191	313	斜体	字母与样式集	U+0054 U+0068	ss16=1	U+F014E
+1	1956	0x81	9415	334	AiutoItalic	U+2020	2	211	2726	斜体	字母与样式集	U+0054 U+0068	ss16=1	U+F014E
+1	2125	0x81	9752	334	AiutoItalic	U+2020	2	222	2044	斜体	字母与样式集	U+0054 U+0068	ss16=1	U+F014E
+2	199	0x81	10169	334	AiutoItalic	U+2020	1	4	329	斜体	字母与样式集	U+0054 U+0068	ss16=1	U+F014E
+0	285	0x31	482	338	AlibiAlibi	U+0031	1	11	0	粗体	字母与样式集	U+0031	ss18=1	U+F0152
+1	242	0x31	3208	338	AlibiAlibi	U+0031	1	16	775	粗体	字母与样式集	U+0031	ss18=1	U+F0152
+1	677	0x31	4531	338	AlibiAlibi	U+0031	1	68	25	粗体	字母与样式集	U+0031	ss18=1	U+F0152
+1	918	0x31	5558	338	AlibiAlibi	U+0031	1	91	0	粗体	字母与样式集	U+0031	ss18=1	U+F0152
+1	1467	0x31	7445	338	AlibiAlibi	U+0031	2	146	0	粗体	字母与样式集	U+0031	ss18=1	U+F0152
+1	1686	0x31	8344	338	AlibiAlibi	U+0031	1	169	0	粗体	字母与样式集	U+0031	ss18=1	U+F0152
+1	1964	0x31	9056	338	AlibiAlibi	U+0031	1	194	0	粗体	字母与样式集	U+0031	ss18=1	U+F0152
+1	2162	0x31	9466	338	AlibiAlibi	U+0031	1	218	0	粗体	字母与样式集	U+0031	ss18=1	U+F0152
+0	285	0x50	484	339	AlibiAlibi	U+0050	1	11	2	粗体	字母与样式集	U+0050	ss18=1	U+F0153
+0	663	0x50	1336	339	AlibiAlibi	U+0050	1	45	2	粗体	字母与样式集	U+0050	ss18=1	U+F0153
+0	1008	0x50	2425	339	AlibiAlibi	U+0050	2	77	755	粗体	字母与样式集	U+0050	ss18=1	U+F0153
+1	242	0x50	3086	339	AlibiAlibi	U+0050	1	9	2174	粗体	字母与样式集	U+0050	ss18=1	U+F0153
+1	333	0x50	4470	339	AlibiAlibi	U+0050	1	65	0	粗体	字母与样式集	U+0050	ss18=1	U+F0153
+1	1467	0x50	7447	339	AlibiAlibi	U+0050	2	146	3	粗体	字母与样式集	U+0050	ss18=1	U+F0153
+1	1686	0x50	8724	339	AlibiAlibi	U+0050	1	178	1361	粗体	字母与样式集	U+0050	ss18=1	U+F0153
+1	1964	0x50	9076	339	AlibiAlibi	U+0050	6	194	37	粗体	字母与样式集	U+0050	ss18=1	U+F0153
+1	2162	0x50	9537	339	AlibiAlibi	U+0050	3	218	775	粗体	字母与样式集	U+0050	ss18=1	U+F0153
+0	285	0x75	488	340	AlibiAlibi	U+0075	1	11	6	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+0	483	0x75	1114	340	AlibiAlibi	U+0075	3	32	1995	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+0	663	0x75	1340	340	AlibiAlibi	U+0075	1	45	6	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+0	773	0x75	1578	340	AlibiAlibi	U+0075	3	56	16	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+0	923	0x75	1963	340	AlibiAlibi	U+0075	1	69	24	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+0	1008	0x75	2158	340	AlibiAlibi	U+0075	3	73	8	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+1	242	0x75	3100	340	AlibiAlibi	U+0075	8	10	706	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+1	333	0x75	4013	340	AlibiAlibi	U+0075	5	36	1983	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+1	677	0x75	5551	340	AlibiAlibi	U+0075	1	89	5	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+1	918	0x75	5675	340	AlibiAlibi	U+0075	5	91	2155	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+1	1467	0x75	7456	340	AlibiAlibi	U+0075	5	146	13	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+1	1686	0x75	8242	340	AlibiAlibi	U+0075	3	168	3	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+1	1964	0x75	9066	340	AlibiAlibi	U+0075	16	194	11	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+1	2162	0x75	9470	340	AlibiAlibi	U+0075	6	218	4	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+2	189	0x75	9952	340	AlibiAlibi	U+0075	1	1	14	粗体	字母与样式集	U+0075	ss18=1	U+F0154
+0	223	0x7B	603	354	AbileItalic	U+007B	3	11	2687	斜体	字母与样式集	U+005B	ss16=1	U+F0162
+0	737	0x7B	1718	354	AbileItalic	U+007B	1	59	1284	斜体	字母与样式集	U+005B	ss16=1	U+F0162
+0	951	0x7B	2420	354	AbileItalic	U+007B	1	76	2139	斜体	字母与样式集	U+005B	ss16=1	U+F0162
+1	376	0x7B	4059	354	AbileItalic	U+007B	5	40	3455	斜体	字母与样式集	U+005B	ss16=1	U+F0162
+0	223	0x7D	604	355	AbileItalic	U+007D	3	11	2689	斜体	字母与样式集	U+005D	ss16=1	U+F0163
+0	737	0x7D	1719	355	AbileItalic	U+007D	1	59	1291	斜体	字母与样式集	U+005D	ss16=1	U+F0163
+1	376	0x7D	4063	355	AbileItalic	U+007D	5	40	3478	斜体	字母与样式集	U+005D	ss16=1	U+F0163
+0	285	0x54	606	357	AlibiAlibi	U+0054	1	12	0	粗体	字母与样式集	U+0054	ss18=1	U+F0165
+0	483	0x54	1288	357	AlibiAlibi	U+0054	1	44	0	粗体	字母与样式集	U+0054	ss18=1	U+F0165
+0	1008	0x54	2470	357	AlibiAlibi	U+0054	1	86	3123	粗体	字母与样式集	U+0054	ss18=1	U+F0165
+1	677	0x54	5407	357	AlibiAlibi	U+0054	1	83	1873	粗体	字母与样式集	U+0054	ss18=1	U+F0165
+1	918	0x54	5652	357	AlibiAlibi	U+0054	2	91	1630	粗体	字母与样式集	U+0054	ss18=1	U+F0165
+1	1686	0x54	8246	357	AlibiAlibi	U+0054	2	168	8	粗体	字母与样式集	U+0054	ss18=1	U+F0165
+1	1964	0x54	9335	357	AlibiAlibi	U+0054	3	200	733	粗体	字母与样式集	U+0054	ss18=1	U+F0165
+0	285	0x61	607	358	AlibiAlibi	U+0061	2	12	2	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+0	483	0x61	1238	358	AlibiAlibi	U+0061	3	41	681	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+0	663	0x61	1343	358	AlibiAlibi	U+0061	1	45	10	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+0	773	0x61	1573	358	AlibiAlibi	U+0061	10	56	11	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+0	923	0x61	1955	358	AlibiAlibi	U+0061	2	69	7	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+0	1008	0x61	2156	358	AlibiAlibi	U+0061	12	73	6	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+1	242	0x61	2521	358	AlibiAlibi	U+0061	35	1	9	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+1	333	0x61	4015	358	AlibiAlibi	U+0061	24	36	1992	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+1	677	0x61	4523	358	AlibiAlibi	U+0061	10	68	8	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+1	918	0x61	5566	358	AlibiAlibi	U+0061	30	91	11	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+1	1467	0x61	7458	358	AlibiAlibi	U+0061	23	146	16	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+1	1686	0x61	8240	358	AlibiAlibi	U+0061	17	168	1	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+1	1964	0x61	9060	358	AlibiAlibi	U+0061	19	194	4	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+1	2162	0x61	9483	358	AlibiAlibi	U+0061	15	218	26	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+2	189	0x61	9947	358	AlibiAlibi	U+0061	3	1	7	粗体	字母与样式集	U+0061	ss18=1	U+F0166
+0	285	0x63	610	359	AlibiAlibi	U+0063	3	12	5	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+0	483	0x63	867	359	AlibiAlibi	U+0063	3	27	15	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+0	663	0x63	1341	359	AlibiAlibi	U+0063	3	45	8	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+0	773	0x63	1577	359	AlibiAlibi	U+0063	4	56	15	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+0	923	0x63	1953	359	AlibiAlibi	U+0063	2	69	5	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+0	1008	0x63	2162	359	AlibiAlibi	U+0063	7	73	18	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+1	242	0x63	2519	359	AlibiAlibi	U+0063	25	1	7	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+1	333	0x63	3742	359	AlibiAlibi	U+0063	23	31	13	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+1	677	0x63	4527	359	AlibiAlibi	U+0063	6	68	15	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+1	918	0x63	5569	359	AlibiAlibi	U+0063	16	91	18	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+1	1467	0x63	7452	359	AlibiAlibi	U+0063	28	146	8	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+1	1686	0x63	8251	359	AlibiAlibi	U+0063	14	168	14	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+1	1964	0x63	9061	359	AlibiAlibi	U+0063	8	194	5	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+1	2162	0x63	9476	359	AlibiAlibi	U+0063	10	218	12	粗体	字母与样式集	U+0063	ss18=1	U+F0167
+0	285	0x69	611	360	AlibiAlibi	U+0069	5	12	7	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+0	483	0x69	859	360	AlibiAlibi	U+0069	9	27	4	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+0	663	0x69	1342	360	AlibiAlibi	U+0069	4	45	9	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+0	773	0x69	1576	360	AlibiAlibi	U+0069	5	56	14	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+0	923	0x69	1957	360	AlibiAlibi	U+0069	2	69	10	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+0	1008	0x69	2357	360	AlibiAlibi	U+0069	8	75	275	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+1	242	0x69	2520	360	AlibiAlibi	U+0069	44	1	8	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+1	333	0x69	3743	360	AlibiAlibi	U+0069	32	31	15	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+1	677	0x69	4528	360	AlibiAlibi	U+0069	11	68	20	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+1	918	0x69	5570	360	AlibiAlibi	U+0069	38	91	23	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+1	1467	0x69	7451	360	AlibiAlibi	U+0069	42	146	7	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+1	1686	0x69	8250	360	AlibiAlibi	U+0069	20	168	13	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+1	1964	0x69	9073	360	AlibiAlibi	U+0069	25	194	26	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+1	2162	0x69	9479	360	AlibiAlibi	U+0069	16	218	20	粗体	字母与样式集	U+0069	ss18=1	U+F0168
+0	285	0x70	612	361	AlibiAlibi	U+0070	2	12	8	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+0	483	0x70	863	361	AlibiAlibi	U+0070	3	27	8	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+0	663	0x70	1347	361	AlibiAlibi	U+0070	2	45	18	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+0	773	0x70	1568	361	AlibiAlibi	U+0070	5	56	5	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+0	1008	0x70	2160	361	AlibiAlibi	U+0070	2	73	13	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+1	242	0x70	3149	361	AlibiAlibi	U+0070	10	13	43	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+1	333	0x70	4227	361	AlibiAlibi	U+0070	7	54	890	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+1	677	0x70	4893	361	AlibiAlibi	U+0070	7	74	2876	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+1	918	0x70	5671	361	AlibiAlibi	U+0070	15	91	2130	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+1	1467	0x70	7454	361	AlibiAlibi	U+0070	6	146	10	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+1	1686	0x70	8642	361	AlibiAlibi	U+0070	5	173	840	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+1	1964	0x70	9156	361	AlibiAlibi	U+0070	4	194	603	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+1	2162	0x70	9471	361	AlibiAlibi	U+0070	7	218	5	粗体	字母与样式集	U+0070	ss18=1	U+F0169
+0	223	0x18	617	362	AbileItalic	U+02D8	2	12	206	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+0	463	0x18	1263	362	AbileItalic	U+02D8	2	42	2441	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+0	951	0x18	2314	362	AbileItalic	U+02D8	6	74	87	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+1	235	0x18	2626	362	AbileItalic	U+02D8	3	1	1559	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+1	376	0x18	3900	362	AbileItalic	U+02D8	3	34	1115	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+1	644	0x18	4972	362	AbileItalic	U+02D8	2	76	1813	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+1	908	0x18	7027	362	AngloItalic	U+02D8	6	123	867	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+1	1426	0x18	7640	362	AbileItalic	U+02D8	3	146	1924	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+1	1681	0x18	8639	362	AbileItalic	U+02D8	8	173	790	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+1	1645	0x18	9020	362	AngloItalic	U+02D8	3	191	1366	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+1	1951	0x18	9174	362	AbileItalic	U+02D8	12	194	1828	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+1	2115	0x18	9789	362	AbileItalic	U+02D8	1	223	545	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+1	2080	0x18	9841	362	AngloItalic	U+02D8	2	224	930	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+2	198	0x18	10357	362	AbileItalic	U+02D8	4	15	123	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+3	117	0x18	10544	362	AbileItalic	U+02D8	1	1	272	斜体	保留文字，另用原形码对照	U+002E		U+F016A
+0	203	0x67	625	363	AlibiItalic	U+0067	1	12	432	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+0	458	0x67	970	363	AlibiItalic	U+0067	13	28	591	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+0	593	0x67	1379	363	AlibiItalic	U+0067	31	45	73	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+0	757	0x67	1623	363	AlibiItalic	U+0067	19	56	263	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+0	752	0x98	1788	363	AbileAbile	U+0178	3	61	1661	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+0	946	0x67	2206	363	AlibiItalic	U+0067	31	73	612	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+1	237	0x98	2673	363	AbileAbile	U+0178	1	2	253	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+1	249	0x67	2972	363	AlibiItalic	U+0067	10	4	1051	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+1	301	0x67	3845	363	AlibiItalic	U+0067	15	31	1938	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+1	649	0x67	5004	363	AlibiItalic	U+0067	3	76	3135	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+1	913	0x98	5702	363	AbileAbile	U+0178	5	92	63	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+1	1622	0x67	8415	363	AlibiItalic	U+0067	7	169	1570	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+1	1930	0x67	9143	363	AlibiItalic	U+0067	8	194	482	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+1	2130	0x98	9864	363	AbileAbile	U+0178	6	224	1309	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+2	76	0x67	10131	363	AlibiItalic	U+0067	24	3	1208	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+3	142	0x67	10580	363	AlibiItalic	U+0067	18	1	846	小型大写	字母与样式集	U+0047	ss17=1	U+F016B
+0	223	0x93	702	389	AbileItalic	U+FB01	3	14	1647	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+0	463	0x93	1106	389	AbileItalic	U+FB01	4	32	111	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+0	579	0x93	1497	389	AbileItalic	U+FB01	2	48	2666	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+0	737	0x93	1714	389	AbileItalic	U+FB01	3	58	1731	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+0	878	0x93	2125	389	AbileItalic	U+FB01	1	71	285	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+0	951	0x93	2380	389	AbileItalic	U+FB01	7	75	1126	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+1	235	0x93	3218	389	AbileItalic	U+FB01	2	17	626	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+1	376	0x93	3997	389	AbileItalic	U+FB01	3	36	1803	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+1	286	0x93	4485	389	AngloItalic	U+FB01	2	66	1208	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+1	644	0x93	5505	389	AbileItalic	U+FB01	1	86	2153	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+1	1426	0x93	7746	389	AbileItalic	U+FB01	2	150	596	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+1	1681	0x93	8586	389	AbileItalic	U+FB01	14	172	231	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+1	1951	0x93	9386	389	AbileItalic	U+FB01	3	206	2530	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+2	198	0x93	10175	389	AbileItalic	U+FB01	1	4	716	斜体	字母与样式集	U+0066 U+0069	ss16=1	U+F0185
+0	351	0x6F	708	391	ManojManoj	U+006F	1	14	2904	Manoj	字母与样式集	U+006F	ss11=1	U+F0187
+0	555	0x6F	1031	391	ManojManoj	U+006F	5	30	2357	Manoj	字母与样式集	U+006F	ss11=1	U+F0187
+0	346	0x6F	709	392	CarolCarol	U+006F	1	14	2907	Carol	字母与样式集	U+006F	ss12=1	U+F0188
+0	550	0x6F	1043	392	CarolCarol	U+006F	4	30	2613	Carol	字母与样式集	U+006F	ss12=1	U+F0188
+0	341	0x6F	710	393	ColtoColto	U+006F	1	14	2910	Colto	字母与样式集	U+006F	ss13=1	U+F0189
+0	540	0x6F	1027	393	ColtoColto	U+006F	5	30	2352	Colto	字母与样式集	U+006F	ss13=1	U+F0189
+0	336	0x6F	711	394	FridaFrida	U+006F	1	14	2913	Frida	字母与样式集	U+006F	ss14=1	U+F018A
+0	545	0x6F	1020	394	FridaFrida	U+006F	5	30	2341	Frida	字母与样式集	U+006F	ss14=1	U+F018A
+0	203	0x1D	750	415	AlibiItalic	U+02DB	1	16	2581	粗体	字母与样式集	U+0054 U+0068	ss18=1	U+F019F
+0	593	0x1D	1479	415	AlibiItalic	U+02DB	1	48	0	粗体	字母与样式集	U+0054 U+0068	ss18=1	U+F019F
+0	757	0x1D	1565	415	AlibiItalic	U+02DB	3	56	2	粗体	字母与样式集	U+0054 U+0068	ss18=1	U+F019F
+0	897	0x1D	1950	415	AlibiItalic	U+02DB	1	69	2	粗体	字母与样式集	U+0054 U+0068	ss18=1	U+F019F
+1	249	0x1D	2514	415	AlibiItalic	U+02DB	3	1	2	粗体	字母与样式集	U+0054 U+0068	ss18=1	U+F019F
+0	285	0x66	752	416	AlibiAlibi	U+0066	2	16	2594	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+0	483	0x66	1237	416	AlibiAlibi	U+0066	1	41	677	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+0	773	0x66	1751	416	AlibiAlibi	U+0066	1	60	1488	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+0	923	0x66	1962	416	AlibiAlibi	U+0066	1	69	20	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+0	1008	0x66	2426	416	AlibiAlibi	U+0066	2	77	763	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+1	242	0x66	3206	416	AlibiAlibi	U+0066	6	16	765	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+1	333	0x66	4014	416	AlibiAlibi	U+0066	5	36	1986	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+1	918	0x66	5656	416	AlibiAlibi	U+0066	4	91	1637	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+1	1467	0x66	8013	416	AlibiAlibi	U+0066	4	160	827	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+1	1686	0x66	8447	416	AlibiAlibi	U+0066	1	170	1216	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+1	2162	0x66	9807	416	AlibiAlibi	U+0066	1	224	820	粗体	字母与样式集	U+0066	ss18=1	U+F01A0
+0	319	0x4E	753	417	AzzurroItalic	U+004E	1	16	2596	标题	字母与样式集	U+004E	ss20=1	U+F01A1
+0	319	0x50	754	418	AzzurroItalic	U+0050	3	16	2597	标题	字母与样式集	U+0050	ss20=1	U+F01A2
+1	341	0x50	4151	418	AzzurroItalic	U+0050	4	48	2786	标题	字母与样式集	U+0050	ss20=1	U+F01A2
+1	1153	0x50	5663	418	AzzurroItalic	U+0050	2	91	1652	标题	字母与样式集	U+0050	ss20=1	U+F01A2
+0	319	0x54	755	419	AzzurroItalic	U+0054	1	16	2598	标题	字母与样式集	U+0054	ss20=1	U+F01A3
+0	319	0x2F	756	420	AzzurroItalic	U+002F	1	16	2599	标题	字母与样式集	U+002F	ss20=1	U+F01A4
+0	319	0x48	757	421	AzzurroItalic	U+0048	2	16	2600	标题	字母与样式集	U+0048	ss20=1	U+F01A5
+0	319	0x68	758	422	AzzurroItalic	U+0068	1	16	2602	标题	字母与样式集	U+0068	ss20=1	U+F01A6
+0	285	0x8D	760	424	AlibiAlibi	U+201C	1	16	2604	粗体	字母与样式集	U+0026	ss18=1	U+F01A8
+0	663	0x8D	1346	424	AlibiAlibi	U+201C	1	45	16	粗体	字母与样式集	U+0026	ss18=1	U+F01A8
+1	242	0x8D	2526	424	AlibiAlibi	U+201C	5	1	15	粗体	字母与样式集	U+0026	ss18=1	U+F01A8
+1	333	0x8D	3740	424	AlibiAlibi	U+201C	3	31	9	粗体	字母与样式集	U+0026	ss18=1	U+F01A8
+1	677	0x8D	4526	424	AlibiAlibi	U+201C	2	68	13	粗体	字母与样式集	U+0026	ss18=1	U+F01A8
+1	918	0x8D	5568	424	AlibiAlibi	U+201C	4	91	16	粗体	字母与样式集	U+0026	ss18=1	U+F01A8
+1	1686	0x8D	8685	424	AlibiAlibi	U+201C	2	174	3022	粗体	字母与样式集	U+0026	ss18=1	U+F01A8
+1	1964	0x8D	9154	424	AlibiAlibi	U+201C	5	194	590	粗体	字母与样式集	U+0026	ss18=1	U+F01A8
+0	319	0x72	761	425	AzzurroItalic	U+0072	1	16	2611	标题	字母与样式集	U+0072	ss20=1	U+F01A9
+0	223	0x85	768	427	AbileItalic	U+2013	4	17	1832	斜体	字母与样式集	U+2013	ss16=1	U+F01AB
+0	463	0x85	1258	427	AbileItalic	U+2013	2	42	1007	斜体	字母与样式集	U+2013	ss16=1	U+F01AB
+0	737	0x85	1928	427	AbileItalic	U+2013	1	68	1937	斜体	字母与样式集	U+2013	ss16=1	U+F01AB
+0	951	0x85	2495	427	AbileItalic	U+2013	1	88	1148	斜体	字母与样式集	U+2013	ss16=1	U+F01AB
+1	235	0x85	2922	427	AbileItalic	U+2013	1	3	204	斜体	字母与样式集	U+2013	ss16=1	U+F01AB
+1	644	0x85	4800	427	AbileItalic	U+2013	10	73	2013	斜体	字母与样式集	U+2013	ss16=1	U+F01AB
+1	1426	0x85	7960	427	AbileItalic	U+2013	3	159	621	斜体	字母与样式集	U+2013	ss16=1	U+F01AB
+1	1681	0x85	8636	427	AbileItalic	U+2013	5	173	740	斜体	字母与样式集	U+2013	ss16=1	U+F01AB
+1	1951	0x85	9295	427	AbileItalic	U+2013	13	196	1753	斜体	字母与样式集	U+2013	ss16=1	U+F01AB
+1	2115	0x85	9743	427	AbileItalic	U+2013	1	222	1704	斜体	字母与样式集	U+2013	ss16=1	U+F01AB
+0	223	0x56	769	428	AbileItalic	U+0056	12	17	2284	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+0	463	0x56	1141	428	AbileItalic	U+0056	1	34	226	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+0	737	0x56	1758	428	AbileItalic	U+0056	1	61	52	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+0	951	0x56	2501	428	AbileItalic	U+0056	2	88	1996	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+1	235	0x56	3005	428	AbileItalic	U+0056	3	4	2630	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+1	376	0x56	4028	428	AbileItalic	U+0056	6	39	1490	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+1	644	0x56	4849	428	AbileItalic	U+0056	1	74	1857	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+1	1426	0x56	7701	428	AbileItalic	U+0056	35	148	1532	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+1	1681	0x56	8910	428	AbileItalic	U+0056	1	187	1826	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+1	1951	0x56	9334	428	AbileItalic	U+0056	5	200	646	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+2	198	0x56	10066	428	AbileItalic	U+0056	108	3	35	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+3	117	0x56	10517	428	AbileItalic	U+0056	50	1	38	斜体	字母与样式集	U+0056	ss16=1	U+F01AC
+0	223	0x43	770	429	AbileItalic	U+0043	6	17	2296	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+0	463	0x43	1208	429	AbileItalic	U+0043	2	37	2036	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+0	579	0x43	1460	429	AbileItalic	U+0043	1	45	2689	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+0	737	0x43	1918	429	AbileItalic	U+0043	3	67	2897	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+0	951	0x43	2442	429	AbileItalic	U+0043	8	81	589	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+1	235	0x43	3394	429	AbileItalic	U+0043	1	22	1703	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+1	376	0x43	3757	429	AbileItalic	U+0043	3	31	31	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+1	286	0x43	4502	429	AngloItalic	U+0043	2	66	1709	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+1	644	0x43	4872	429	AbileItalic	U+0043	1	74	2451	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+1	908	0x43	5585	429	AngloItalic	U+0043	4	91	42	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+1	1426	0x43	7885	429	AbileItalic	U+0043	78	154	1734	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+1	1681	0x43	8301	429	AbileItalic	U+0043	10	168	184	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+1	1951	0x43	9297	429	AbileItalic	U+0043	8	197	115	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+1	2115	0x43	9713	429	AbileItalic	U+0043	3	221	583	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+2	198	0x43	10076	429	AbileItalic	U+0043	84	3	112	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+3	117	0x43	10537	429	AbileItalic	U+0043	70	1	237	斜体	字母与样式集	U+0043	ss16=1	U+F01AD
+0	223	0x4F	773	430	AbileItalic	U+004F	1	18	1076	斜体	字母与样式集	U+004F	ss16=1	U+F01AE
+0	951	0x4F	2452	430	AbileItalic	U+004F	1	84	522	斜体	字母与样式集	U+004F	ss16=1	U+F01AE
+1	286	0x4F	4494	430	AngloItalic	U+004F	1	66	1670	斜体	字母与样式集	U+004F	ss16=1	U+F01AE
+1	1681	0x4F	8637	430	AbileItalic	U+004F	1	173	742	斜体	字母与样式集	U+004F	ss16=1	U+F01AE
+1	1951	0x4F	9325	430	AbileItalic	U+004F	4	199	1424	斜体	字母与样式集	U+004F	ss16=1	U+F01AE
+1	2115	0x4F	9638	430	AbileItalic	U+004F	2	220	954	斜体	字母与样式集	U+004F	ss16=1	U+F01AE
+2	198	0x4F	10061	430	AbileItalic	U+004F	16	3	5	斜体	字母与样式集	U+004F	ss16=1	U+F01AE
+3	117	0x4F	10546	430	AbileItalic	U+004F	10	1	279	斜体	字母与样式集	U+004F	ss16=1	U+F01AE
+0	223	0x32	778	431	AbileItalic	U+0032	1	18	2922	斜体	字母与样式集	U+0032	ss16=1	U+F01AF
+1	376	0x32	4092	431	AbileItalic	U+0032	1	42	1642	斜体	字母与样式集	U+0032	ss16=1	U+F01AF
+0	223	0x91	780	432	AbileItalic	U+201A	1	19	245	斜体	字母与样式集	U+0066 U+0066 U+0069	ss16=1	U+F01B0
+0	579	0x91	1498	432	AbileItalic	U+201A	5	48	2673	斜体	字母与样式集	U+0066 U+0066 U+0069	ss16=1	U+F01B0
+1	376	0x91	4056	432	AbileItalic	U+201A	1	40	2972	斜体	字母与样式集	U+0066 U+0066 U+0069	ss16=1	U+F01B0
+0	208	0xE8	783	433	AxyzAxyz	U+00E8	2	19	2733	正文	字母与样式集	U+2039	ss15=1	U+F01B1
+1	455	0xE8	4126	433	AxyzAxyz	U+00E8	1	46	253	正文	字母与样式集	U+2039	ss15=1	U+F01B1
+1	695	0xE8	5383	433	AxyzAxyz	U+00E8	1	82	1897	正文	字母与样式集	U+2039	ss15=1	U+F01B1
+2	204	0xE8	10211	433	AxyzAxyz	U+00E8	2	5	347	正文	字母与样式集	U+2039	ss15=1	U+F01B1
+0	208	0xB6	784	434	AxyzAxyz	U+00B6	2	19	2738	正文	字母与样式集	U+203A	ss15=1	U+F01B2
+1	455	0xB6	4127	434	AxyzAxyz	U+00B6	1	46	262	正文	字母与样式集	U+203A	ss15=1	U+F01B2
+1	695	0xB6	5384	434	AxyzAxyz	U+00B6	1	82	1904	正文	字母与样式集	U+203A	ss15=1	U+F01B2
+2	204	0xB6	10212	434	AxyzAxyz	U+00B6	2	5	356	正文	字母与样式集	U+203A	ss15=1	U+F01B2
+0	223	0x82	785	435	AbileItalic	U+2021	1	20	1385	斜体	字母与样式集	U+0066 U+0066	ss16=1	U+F01B3
+0	463	0x82	1009	435	AbileItalic	U+2021	2	30	12	斜体	字母与样式集	U+0066 U+0066	ss16=1	U+F01B3
+0	951	0x82	2400	435	AbileItalic	U+2021	2	76	676	斜体	字母与样式集	U+0066 U+0066	ss16=1	U+F01B3
+1	235	0x82	2942	435	AbileItalic	U+2021	5	4	619	斜体	字母与样式集	U+0066 U+0066	ss16=1	U+F01B3
+1	1426	0x82	7751	435	AbileItalic	U+2021	4	150	1015	斜体	字母与样式集	U+0066 U+0066	ss16=1	U+F01B3
+1	1951	0x82	9422	435	AbileItalic	U+2021	1	212	2009	斜体	字母与样式集	U+0066 U+0066	ss16=1	U+F01B3
+1	2115	0x82	9753	435	AbileItalic	U+2021	3	222	2050	斜体	字母与样式集	U+0066 U+0066	ss16=1	U+F01B3
+0	285	0x4F	803	450	AlibiAlibi	U+004F	1	22	2351	粗体	字母与样式集	U+004F	ss18=1	U+F01C2
+1	242	0x4F	2532	450	AlibiAlibi	U+004F	4	1	32	粗体	字母与样式集	U+004F	ss18=1	U+F01C2
+1	333	0x4F	4009	450	AlibiAlibi	U+004F	1	36	1972	粗体	字母与样式集	U+004F	ss18=1	U+F01C2
+1	2162	0x4F	9724	450	AlibiAlibi	U+004F	1	222	276	粗体	字母与样式集	U+004F	ss18=1	U+F01C2
+0	285	0x76	805	451	AlibiAlibi	U+0076	1	22	2356	粗体	字母与样式集	U+0076	ss18=1	U+F01C3
+0	773	0x76	1750	451	AlibiAlibi	U+0076	2	60	1482	粗体	字母与样式集	U+0076	ss18=1	U+F01C3
+1	242	0x76	3103	451	AlibiAlibi	U+0076	3	10	715	粗体	字母与样式集	U+0076	ss18=1	U+F01C3
+1	333	0x76	3741	451	AlibiAlibi	U+0076	16	31	11	粗体	字母与样式集	U+0076	ss18=1	U+F01C3
+1	677	0x76	4966	451	AlibiAlibi	U+0076	2	75	2812	粗体	字母与样式集	U+0076	ss18=1	U+F01C3
+1	918	0x76	6560	451	AlibiAlibi	U+0076	6	105	42	粗体	字母与样式集	U+0076	ss18=1	U+F01C3
+1	1467	0x76	7908	451	AlibiAlibi	U+0076	6	155	850	粗体	字母与样式集	U+0076	ss18=1	U+F01C3
+1	1686	0x76	8641	451	AlibiAlibi	U+0076	1	173	828	粗体	字母与样式集	U+0076	ss18=1	U+F01C3
+1	1964	0x76	9408	451	AlibiAlibi	U+0076	1	210	1668	粗体	字母与样式集	U+0076	ss18=1	U+F01C3
+1	2162	0x76	9809	451	AlibiAlibi	U+0076	2	224	826	粗体	字母与样式集	U+0076	ss18=1	U+F01C3
+0	285	0x68	806	452	AlibiAlibi	U+0068	1	22	2368	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+0	483	0x68	864	452	AlibiAlibi	U+0068	3	27	9	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+0	663	0x68	1348	452	AlibiAlibi	U+0068	3	45	19	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+0	773	0x68	1569	452	AlibiAlibi	U+0068	2	56	6	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+0	1008	0x68	2163	452	AlibiAlibi	U+0068	1	73	19	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+1	242	0x68	2528	452	AlibiAlibi	U+0068	11	1	19	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+1	333	0x68	4011	452	AlibiAlibi	U+0068	7	36	1974	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+1	918	0x68	5657	452	AlibiAlibi	U+0068	2	91	1640	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+1	1467	0x68	7448	452	AlibiAlibi	U+0068	4	146	4	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+1	1686	0x68	8643	452	AlibiAlibi	U+0068	10	173	841	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+1	1964	0x68	9153	452	AlibiAlibi	U+0068	7	194	584	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+1	2162	0x68	9480	452	AlibiAlibi	U+0068	7	218	22	粗体	字母与样式集	U+0068	ss18=1	U+F01C4
+0	285	0x6D	807	453	AlibiAlibi	U+006D	1	22	2379	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+0	663	0x6D	1480	453	AlibiAlibi	U+006D	1	48	12	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+0	1008	0x6D	2449	453	AlibiAlibi	U+006D	1	84	41	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+1	242	0x6D	3099	453	AlibiAlibi	U+006D	14	10	689	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+1	333	0x6D	4234	453	AlibiAlibi	U+006D	7	57	464	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+1	677	0x6D	5311	453	AlibiAlibi	U+006D	2	81	2151	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+1	918	0x6D	5658	453	AlibiAlibi	U+006D	11	91	1643	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+1	1467	0x6D	7903	453	AlibiAlibi	U+006D	3	155	412	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+1	1686	0x6D	8349	453	AlibiAlibi	U+006D	5	169	19	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+1	1964	0x6D	9069	453	AlibiAlibi	U+006D	7	194	19	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+1	2162	0x6D	9725	453	AlibiAlibi	U+006D	1	222	296	粗体	字母与样式集	U+006D	ss18=1	U+F01C5
+0	285	0x67	808	454	AlibiAlibi	U+0067	1	22	2385	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+0	483	0x67	861	454	AlibiAlibi	U+0067	3	27	6	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+0	1008	0x67	2154	454	AlibiAlibi	U+0067	2	73	4	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+1	242	0x67	3243	454	AlibiAlibi	U+0067	3	19	36	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+1	333	0x67	4232	454	AlibiAlibi	U+0067	4	57	451	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+1	677	0x67	5485	454	AlibiAlibi	U+0067	1	85	211	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+1	918	0x67	5674	454	AlibiAlibi	U+0067	3	91	2145	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+1	1467	0x67	8050	454	AlibiAlibi	U+0067	4	162	38	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+1	1686	0x67	8698	454	AlibiAlibi	U+0067	3	176	1646	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+1	1964	0x67	9155	454	AlibiAlibi	U+0067	7	194	599	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+1	2162	0x67	9692	454	AlibiAlibi	U+0067	2	221	82	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+2	189	0x67	9951	454	AlibiAlibi	U+0067	2	1	13	粗体	字母与样式集	U+0067	ss18=1	U+F01C6
+0	285	0x79	809	455	AlibiAlibi	U+0079	1	22	2386	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+0	483	0x79	1236	455	AlibiAlibi	U+0079	2	41	671	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+0	773	0x79	1580	455	AlibiAlibi	U+0079	2	56	22	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+1	242	0x79	3102	455	AlibiAlibi	U+0079	6	10	712	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+1	333	0x79	4226	455	AlibiAlibi	U+0079	3	54	888	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+1	677	0x79	5552	455	AlibiAlibi	U+0079	1	89	11	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+1	918	0x79	5672	455	AlibiAlibi	U+0079	1	91	2133	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+1	1467	0x79	7465	455	AlibiAlibi	U+0079	3	146	37	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+1	1686	0x79	8350	455	AlibiAlibi	U+0079	11	169	24	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+1	1964	0x79	9071	455	AlibiAlibi	U+0079	3	194	24	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+1	2162	0x79	9691	455	AlibiAlibi	U+0079	1	221	77	粗体	字母与样式集	U+0079	ss18=1	U+F01C7
+0	259	0x6E	816	462	DianaItalic	U+006E	3	24	693	希腊文	标准码位	U+03BD		U+03BD
+1	104	0x6E	2959	462	DianaItalic	U+006E	3	4	928	希腊文	标准码位	U+03BD		U+03BD
+1	1729	0x6E	8915	462	DianaItalic	U+006E	1	187	2525	希腊文	标准码位	U+03BD		U+03BD
+2	81	0x6E	10390	462	DianaItalic	U+006E	7	20	36	希腊文	标准码位	U+03BD		U+03BD
+0	259	0xD2	817	463	DianaItalic	U+00D2	1	24	694	希腊文	标准码位	U+03CC		U+03CC
+0	654	0xD2	1489	463	DianaItalic	U+00D2	1	48	1106	希腊文	标准码位	U+03CC		U+03CC
+1	104	0xD2	3026	463	DianaItalic	U+00D2	1	5	288	希腊文	标准码位	U+03CC		U+03CC
+1	1729	0xD2	8717	463	DianaItalic	U+00D2	1	177	2797	希腊文	标准码位	U+03CC		U+03CC
+2	81	0xD2	10463	463	DianaItalic	U+00D2	1	21	130	希腊文	标准码位	U+03CC		U+03CC
+0	259	0x6D	818	464	DianaItalic	U+006D	1	24	695	希腊文	字母与样式集	U+03BC	ss09=1	U+F01D0
+1	1729	0x6D	8716	464	DianaItalic	U+006D	2	177	2796	希腊文	字母与样式集	U+03BC	ss09=1	U+F01D0
+2	81	0x6D	10387	464	DianaItalic	U+006D	5	20	9	希腊文	字母与样式集	U+03BC	ss09=1	U+F01D0
+0	259	0x6F	819	465	DianaItalic	U+006F	2	24	696	希腊文	标准码位	U+03BF		U+03BF
+1	104	0x6F	2956	465	DianaItalic	U+006F	2	4	924	希腊文	标准码位	U+03BF		U+03BF
+2	81	0x6F	10399	465	DianaItalic	U+006F	15	20	151	希腊文	标准码位	U+03BF		U+03BF
+0	259	0x77	820	466	DianaItalic	U+0077	2	24	697	希腊文	标准码位	U+03C2		U+03C2
+0	654	0x77	1490	466	DianaItalic	U+0077	1	48	1107	希腊文	标准码位	U+03C2		U+03C2
+1	104	0x77	2957	466	DianaItalic	U+0077	1	4	925	希腊文	标准码位	U+03C2		U+03C2
+1	1729	0x77	8917	466	DianaItalic	U+0077	1	187	2529	希腊文	标准码位	U+03C2		U+03C2
+2	81	0x77	10403	466	DianaItalic	U+0077	9	20	163	希腊文	标准码位	U+03C2		U+03C2
+0	259	0x6B	822	468	DianaItalic	U+006B	1	24	724	希腊文	标准码位	U+03BA		U+03BA
+0	817	0x6B	1743	468	DianaItalic	U+006B	2	60	1197	希腊文	标准码位	U+03BA		U+03BA
+1	104	0x6B	2952	468	DianaItalic	U+006B	2	4	920	希腊文	标准码位	U+03BA		U+03BA
+2	81	0x6B	10417	468	DianaItalic	U+006B	3	20	404	希腊文	标准码位	U+03BA		U+03BA
+0	259	0x61	823	469	DianaItalic	U+0061	1	24	725	希腊文	字母与样式集	U+03B1	ss09=1	U+F01D5
+1	104	0x61	2958	469	DianaItalic	U+0061	5	4	927	希腊文	字母与样式集	U+03B1	ss09=1	U+F01D5
+1	1729	0x61	8719	469	DianaItalic	U+0061	2	177	2799	希腊文	字母与样式集	U+03B1	ss09=1	U+F01D5
+2	81	0x61	10386	469	DianaItalic	U+0061	10	20	0	希腊文	字母与样式集	U+03B1	ss09=1	U+F01D5
+0	259	0x01	824	470	DianaItalic	U+2248	1	24	727	希腊文	标准码位	U+03CE		U+03CE
+0	259	0x64	826	472	DianaItalic	U+0064	1	24	764	希腊文	字母与样式集	U+03B4	ss09=1	U+F01D8
+0	817	0x64	1746	472	DianaItalic	U+0064	1	60	1201	希腊文	字母与样式集	U+03B4	ss09=1	U+F01D8
+1	1729	0x64	8913	472	DianaItalic	U+0064	1	187	2523	希腊文	字母与样式集	U+03B4	ss09=1	U+F01D8
+2	81	0x64	10407	472	DianaItalic	U+0064	3	20	219	希腊文	字母与样式集	U+03B4	ss09=1	U+F01D8
+0	259	0x02	827	473	DianaItalic	U+221E	1	24	765	希腊文	标准码位	U+1FC6		U+1FC6
+0	259	0x6C	828	474	DianaItalic	U+006C	1	24	766	希腊文	字母与样式集	U+03BB	ss09=1	U+F01DA
+1	104	0x6C	3030	474	DianaItalic	U+006C	2	5	381	希腊文	字母与样式集	U+03BB	ss09=1	U+F01DA
+2	81	0x6C	10411	474	DianaItalic	U+006C	8	20	247	希腊文	字母与样式集	U+03BB	ss09=1	U+F01DA
+0	223	0xF7	837	482	AbileItalic	U+00F7	1	24	2960	斜体	字母与样式集	U+003B	ss16=1	U+F01E2
+0	463	0xF7	1166	482	AbileItalic	U+00F7	1	35	687	斜体	字母与样式集	U+003B	ss16=1	U+F01E2
+0	951	0xF7	2441	482	AbileItalic	U+00F7	2	81	237	斜体	字母与样式集	U+003B	ss16=1	U+F01E2
+1	235	0xF7	2938	482	AbileItalic	U+00F7	1	3	3130	斜体	字母与样式集	U+003B	ss16=1	U+F01E2
+1	376	0xF7	4073	482	AbileItalic	U+00F7	2	41	159	斜体	字母与样式集	U+003B	ss16=1	U+F01E2
+1	1681	0xF7	8930	482	AbileItalic	U+00F7	5	189	261	斜体	字母与样式集	U+003B	ss16=1	U+F01E2
+1	1951	0xF7	9421	482	AbileItalic	U+00F7	4	212	2002	斜体	字母与样式集	U+003B	ss16=1	U+F01E2
+1	2080	0xF7	9929	482	AngloItalic	U+00F7	1	226	671	斜体	字母与样式集	U+003B	ss16=1	U+F01E2
+2	198	0xF7	10348	482	AbileItalic	U+00F7	1	14	587	斜体	字母与样式集	U+003B	ss16=1	U+F01E2
+0	223	0x94	842	484	AbileItalic	U+FB02	1	25	733	斜体	字母与样式集	U+0066 U+006C	ss16=1	U+F01E4
+0	463	0x94	1213	484	AbileItalic	U+FB02	3	38	642	斜体	字母与样式集	U+0066 U+006C	ss16=1	U+F01E4
+1	235	0x94	2619	484	AbileItalic	U+FB02	4	1	1487	斜体	字母与样式集	U+0066 U+006C	ss16=1	U+F01E4
+1	376	0x94	4128	484	AbileItalic	U+FB02	3	47	1032	斜体	字母与样式集	U+0066 U+006C	ss16=1	U+F01E4
+1	644	0x94	4766	484	AbileItalic	U+FB02	2	72	382	斜体	字母与样式集	U+0066 U+006C	ss16=1	U+F01E4
+1	908	0x94	7042	484	AngloItalic	U+FB02	1	125	315	斜体	字母与样式集	U+0066 U+006C	ss16=1	U+F01E4
+1	1426	0x94	7578	484	AbileItalic	U+FB02	5	146	1210	斜体	字母与样式集	U+0066 U+006C	ss16=1	U+F01E4
+1	1951	0x94	9424	484	AbileItalic	U+FB02	2	212	3173	斜体	字母与样式集	U+0066 U+006C	ss16=1	U+F01E4
+2	198	0x94	10090	484	AbileItalic	U+FB02	2	3	387	斜体	字母与样式集	U+0066 U+006C	ss16=1	U+F01E4
+0	483	0x32	855	497	AlibiAlibi	U+0032	1	27	0	粗体	字母与样式集	U+0032	ss18=1	U+F01F1
+1	918	0x32	5573	497	AlibiAlibi	U+0032	1	91	28	粗体	字母与样式集	U+0032	ss18=1	U+F01F1
+1	1686	0x32	8345	497	AlibiAlibi	U+0032	1	169	1	粗体	字母与样式集	U+0032	ss18=1	U+F01F1
+2	189	0x32	9942	497	AlibiAlibi	U+0032	2	1	0	粗体	字母与样式集	U+0032	ss18=1	U+F01F1
+0	483	0x44	857	498	AlibiAlibi	U+0044	1	27	2	粗体	字母与样式集	U+0044	ss18=1	U+F01F2
+1	333	0x44	4231	498	AlibiAlibi	U+0044	2	57	443	粗体	字母与样式集	U+0044	ss18=1	U+F01F2
+1	1467	0x44	7929	498	AlibiAlibi	U+0044	2	157	599	粗体	字母与样式集	U+0044	ss18=1	U+F01F2
+2	189	0x44	9945	498	AlibiAlibi	U+0044	1	1	5	粗体	字母与样式集	U+0044	ss18=1	U+F01F2
+0	458	0x79	977	499	AlibiItalic	U+0079	2	28	601	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+0	593	0x79	1389	499	AlibiItalic	U+0079	8	45	153	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+0	757	0x79	1621	499	AlibiItalic	U+0079	20	56	259	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+0	946	0x79	2361	499	AlibiItalic	U+0079	7	75	512	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+1	237	0xA5	2862	499	AbileAbile	U+00A5	1	2	1398	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+1	249	0x79	2971	499	AlibiItalic	U+0079	8	4	1049	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+1	301	0x79	3836	499	AlibiItalic	U+0079	3	31	858	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+1	649	0x79	4592	499	AlibiItalic	U+0079	3	68	570	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+1	913	0xA5	6275	499	AbileAbile	U+00A5	2	94	646	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+1	1622	0x79	8360	499	AlibiItalic	U+0079	7	169	74	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+1	1930	0x79	9158	499	AlibiItalic	U+0079	3	194	723	小型大写	字母与样式集	U+0059	ss17=1	U+F01F3
+0	458	0x7A	993	500	AlibiItalic	U+007A	1	28	2052	小型大写	字母与样式集	U+005A	ss17=1	U+F01F4
+0	757	0x7A	1939	500	AlibiItalic	U+007A	1	68	2326	小型大写	字母与样式集	U+005A	ss17=1	U+F01F4
+1	249	0x7A	3045	500	AlibiItalic	U+007A	3	6	533	小型大写	字母与样式集	U+005A	ss17=1	U+F01F4
+1	1930	0x7A	9414	500	AlibiItalic	U+007A	1	211	1034	小型大写	字母与样式集	U+005A	ss17=1	U+F01F4
+0	555	0x66	1015	501	ManojManoj	U+0066	2	30	2334	Manoj	字母与样式集	U+0066	ss11=1	U+F01F5
+0	550	0x61	1016	502	CarolCarol	U+0061	3	30	2335	Carol	字母与样式集	U+0061	ss12=1	U+F01F6
+0	545	0x6C	1017	503	FridaFrida	U+006C	4	30	2336	Frida	字母与样式集	U+006C	ss14=1	U+F01F7
+0	540	0x6C	1018	504	ColtoColto	U+006C	4	30	2337	Colto	字母与样式集	U+006C	ss13=1	U+F01F8
+0	540	0x64	1019	505	ColtoColto	U+0064	2	30	2340	Colto	字母与样式集	U+0064	ss13=1	U+F01F9
+0	550	0x67	1021	506	CarolCarol	U+0067	2	30	2342	Carol	字母与样式集	U+0067	ss12=1	U+F01FA
+0	555	0x70	1022	507	ManojManoj	U+0070	2	30	2345	Manoj	字母与样式集	U+0070	ss11=1	U+F01FB
+0	550	0x6C	1023	508	CarolCarol	U+006C	4	30	2346	Carol	字母与样式集	U+006C	ss12=1	U+F01FC
+0	540	0x61	1024	509	ColtoColto	U+0061	3	30	2347	Colto	字母与样式集	U+0061	ss13=1	U+F01FD
+0	545	0x79	1025	510	FridaFrida	U+0079	2	30	2348	Frida	字母与样式集	U+0079	ss14=1	U+F01FE
+0	550	0x74	1026	511	CarolCarol	U+0074	2	30	2351	Carol	字母与样式集	U+0074	ss12=1	U+F01FF
+0	555	0x6D	1028	512	ManojManoj	U+006D	2	30	2353	Manoj	字母与样式集	U+006D	ss11=1	U+F0200
+0	545	0x72	1029	513	FridaFrida	U+0072	3	30	2355	Frida	字母与样式集	U+0072	ss14=1	U+F0201
+0	540	0x72	1030	514	ColtoColto	U+0072	3	30	2356	Colto	字母与样式集	U+0072	ss13=1	U+F0202
+0	550	0x77	1032	515	CarolCarol	U+0077	2	30	2358	Carol	字母与样式集	U+0077	ss12=1	U+F0203
+0	555	0x61	1033	516	ManojManoj	U+0061	2	30	2578	Manoj	字母与样式集	U+0061	ss11=1	U+F0204
+0	555	0x6C	1034	517	ManojManoj	U+006C	3	30	2579	Manoj	字母与样式集	U+006C	ss11=1	U+F0205
+0	555	0x64	1035	518	ManojManoj	U+0064	1	30	2583	Manoj	字母与样式集	U+0064	ss11=1	U+F0206
+0	555	0x67	1036	519	ManojManoj	U+0067	1	30	2585	Manoj	字母与样式集	U+0067	ss11=1	U+F0207
+0	555	0x79	1037	520	ManojManoj	U+0079	1	30	2591	Manoj	字母与样式集	U+0079	ss11=1	U+F0208
+0	555	0x74	1038	521	ManojManoj	U+0074	1	30	2594	Manoj	字母与样式集	U+0074	ss11=1	U+F0209
+0	555	0x72	1039	522	ManojManoj	U+0072	2	30	2598	Manoj	字母与样式集	U+0072	ss11=1	U+F020A
+0	555	0x77	1040	523	ManojManoj	U+0077	1	30	2601	Manoj	字母与样式集	U+0077	ss11=1	U+F020B
+0	550	0x66	1041	524	CarolCarol	U+0066	1	30	2606	Carol	字母与样式集	U+0066	ss12=1	U+F020C
+0	550	0x64	1042	525	CarolCarol	U+0064	1	30	2612	Carol	字母与样式集	U+0064	ss12=1	U+F020D
+0	550	0x70	1044	526	CarolCarol	U+0070	1	30	2617	Carol	字母与样式集	U+0070	ss12=1	U+F020E
+0	550	0x79	1045	527	CarolCarol	U+0079	1	30	2620	Carol	字母与样式集	U+0079	ss12=1	U+F020F
+0	550	0x6D	1046	528	CarolCarol	U+006D	1	30	2625	Carol	字母与样式集	U+006D	ss12=1	U+F0210
+0	550	0x72	1047	529	CarolCarol	U+0072	2	30	2627	Carol	字母与样式集	U+0072	ss12=1	U+F0211
+0	540	0x66	1048	530	ColtoColto	U+0066	1	30	2635	Colto	字母与样式集	U+0066	ss13=1	U+F0212
+0	540	0x67	1049	531	ColtoColto	U+0067	1	30	2643	Colto	字母与样式集	U+0067	ss13=1	U+F0213
+0	540	0x70	1050	532	ColtoColto	U+0070	1	30	2645	Colto	字母与样式集	U+0070	ss13=1	U+F0214
+0	540	0x79	1051	533	ColtoColto	U+0079	1	30	2648	Colto	字母与样式集	U+0079	ss13=1	U+F0215
+0	540	0x74	1052	534	ColtoColto	U+0074	1	30	2651	Colto	字母与样式集	U+0074	ss13=1	U+F0216
+0	540	0x6D	1053	535	ColtoColto	U+006D	1	30	2653	Colto	字母与样式集	U+006D	ss13=1	U+F0217
+0	540	0x77	1054	536	ColtoColto	U+0077	1	30	2658	Colto	字母与样式集	U+0077	ss13=1	U+F0218
+0	545	0x66	1055	537	FridaFrida	U+0066	1	30	2663	Frida	字母与样式集	U+0066	ss14=1	U+F0219
+0	545	0x61	1056	538	FridaFrida	U+0061	2	30	2664	Frida	字母与样式集	U+0061	ss14=1	U+F021A
+0	545	0x64	1057	539	FridaFrida	U+0064	1	30	2669	Frida	字母与样式集	U+0064	ss14=1	U+F021B
+0	545	0x67	1058	540	FridaFrida	U+0067	1	30	2671	Frida	字母与样式集	U+0067	ss14=1	U+F021C
+0	545	0x70	1059	541	FridaFrida	U+0070	1	30	2674	Frida	字母与样式集	U+0070	ss14=1	U+F021D
+0	545	0x74	1060	542	FridaFrida	U+0074	1	30	2680	Frida	字母与样式集	U+0074	ss14=1	U+F021E
+0	545	0x6D	1061	543	FridaFrida	U+006D	1	30	2682	Frida	字母与样式集	U+006D	ss14=1	U+F021F
+0	545	0x77	1062	544	FridaFrida	U+0077	1	30	2687	Frida	字母与样式集	U+0077	ss14=1	U+F0220
+0	483	0x93	1116	561	AlibiAlibi	U+FB01	1	32	2007	粗体	字母与样式集	U+0066 U+0069	ss18=1	U+F0231
+0	923	0x93	1958	561	AlibiAlibi	U+FB01	1	69	11	粗体	字母与样式集	U+0066 U+0069	ss18=1	U+F0231
+1	333	0x93	4016	561	AlibiAlibi	U+FB01	1	36	1996	粗体	字母与样式集	U+0066 U+0069	ss18=1	U+F0231
+1	1467	0x93	7658	561	AlibiAlibi	U+FB01	1	147	1351	粗体	字母与样式集	U+0066 U+0069	ss18=1	U+F0231
+1	1686	0x93	8640	561	AlibiAlibi	U+FB01	1	173	816	粗体	字母与样式集	U+0066 U+0069	ss18=1	U+F0231
+1	1964	0x93	9383	561	AlibiAlibi	U+FB01	1	206	1694	粗体	字母与样式集	U+0066 U+0069	ss18=1	U+F0231
+1	2162	0x93	9806	561	AlibiAlibi	U+FB01	1	224	811	粗体	字母与样式集	U+0066 U+0069	ss18=1	U+F0231
+0	463	0x52	1121	562	AbileItalic	U+0052	1	33	1798	斜体	字母与样式集	U+0052	ss16=1	U+F0232
+0	951	0x52	2446	562	AbileItalic	U+0052	5	83	1360	斜体	字母与样式集	U+0052	ss16=1	U+F0232
+1	235	0x52	3165	562	AbileItalic	U+0052	2	14	375	斜体	字母与样式集	U+0052	ss16=1	U+F0232
+1	644	0x52	5524	562	AbileItalic	U+0052	1	87	157	斜体	字母与样式集	U+0052	ss16=1	U+F0232
+1	1681	0x52	8691	562	AbileItalic	U+0052	2	175	2162	斜体	字母与样式集	U+0052	ss16=1	U+F0232
+1	1645	0x52	9030	562	AngloItalic	U+0052	3	191	1869	斜体	字母与样式集	U+0052	ss16=1	U+F0232
+1	1951	0x52	9333	562	AbileItalic	U+0052	2	200	295	斜体	字母与样式集	U+0052	ss16=1	U+F0232
+1	2115	0x52	9715	562	AbileItalic	U+0052	3	221	651	斜体	字母与样式集	U+0052	ss16=1	U+F0232
+2	198	0x52	10213	562	AbileItalic	U+0052	2	5	452	斜体	字母与样式集	U+0052	ss16=1	U+F0232
+0	473	0x01	1142	569	AiutoItalic	U+2211	1	34	316	斜体	字母与样式集	U+0057 U+0068	ss16=1	U+F0239
+0	956	0x01	2511	569	AiutoItalic	U+2211	2	90	1647	斜体	字母与样式集	U+0057 U+0068	ss16=1	U+F0239
+1	256	0x01	3399	569	AiutoItalic	U+2211	1	23	920	斜体	字母与样式集	U+0057 U+0068	ss16=1	U+F0239
+1	1956	0x01	9291	569	AiutoItalic	U+2211	19	196	1286	斜体	字母与样式集	U+0057 U+0068	ss16=1	U+F0239
+1	2125	0x02	9727	569	AiutoItalic	U+2211	1	222	512	斜体	字母与样式集	U+0057 U+0068	ss16=1	U+F0239
+0	463	0x29	1181	575	AbileItalic	U+0029	1	36	1200	斜体	保留文字，另用原形码对照	U+0029		U+F023F
+1	376	0x29	4205	575	AbileItalic	U+0029	3	52	1929	斜体	保留文字，另用原形码对照	U+0029		U+F023F
+1	644	0x29	4815	575	AbileItalic	U+0029	30	73	2790	斜体	保留文字，另用原形码对照	U+0029		U+F023F
+1	908	0x29	7029	575	AngloItalic	U+0029	3	123	997	斜体	保留文字，另用原形码对照	U+0029		U+F023F
+1	1645	0x29	8272	575	AngloItalic	U+0029	4	168	68	斜体	保留文字，另用原形码对照	U+0029		U+F023F
+1	1681	0x29	8676	575	AbileItalic	U+0029	13	174	2170	斜体	保留文字，另用原形码对照	U+0029		U+F023F
+1	1951	0x29	9328	575	AbileItalic	U+0029	5	199	1506	斜体	保留文字，另用原形码对照	U+0029		U+F023F
+2	198	0x29	10371	575	AbileItalic	U+0029	2	18	273	斜体	保留文字，另用原形码对照	U+0029		U+F023F
+0	463	0x47	1223	604	AbileItalic	U+0047	2	39	245	斜体	字母与样式集	U+0047	ss16=1	U+F025C
+0	951	0x47	2481	604	AbileItalic	U+0047	4	87	1799	斜体	字母与样式集	U+0047	ss16=1	U+F025C
+1	235	0x47	3166	604	AbileItalic	U+0047	1	14	419	斜体	字母与样式集	U+0047	ss16=1	U+F025C
+1	376	0x47	4201	604	AbileItalic	U+0047	2	51	1731	斜体	字母与样式集	U+0047	ss16=1	U+F025C
+1	908	0x47	6583	604	AngloItalic	U+0047	6	106	37	斜体	字母与样式集	U+0047	ss16=1	U+F025C
+1	989	0x47	6730	604	AbileItalic	U+0047	2	110	1012	斜体	字母与样式集	U+0047	ss16=1	U+F025C
+1	1426	0x47	7884	604	AbileItalic	U+0047	1	154	1715	斜体	字母与样式集	U+0047	ss16=1	U+F025C
+1	1951	0x47	9275	604	AbileItalic	U+0047	3	195	2529	斜体	字母与样式集	U+0047	ss16=1	U+F025C
+2	198	0x47	10258	604	AbileItalic	U+0047	13	8	499	斜体	字母与样式集	U+0047	ss16=1	U+F025C
+3	117	0x47	10710	604	AbileItalic	U+0047	1	5	353	斜体	字母与样式集	U+0047	ss16=1	U+F025C
+0	483	0x82	1235	609	AlibiAlibi	U+2021	1	41	663	粗体	字母与样式集	U+0066 U+0066	ss18=1	U+F0261
+1	242	0x82	3649	609	AlibiAlibi	U+2021	1	25	751	粗体	字母与样式集	U+0066 U+0066	ss18=1	U+F0261
+1	333	0x82	4474	609	AlibiAlibi	U+2021	1	66	2	粗体	字母与样式集	U+0066 U+0066	ss18=1	U+F0261
+1	1467	0x82	7749	609	AlibiAlibi	U+2021	1	150	635	粗体	字母与样式集	U+0066 U+0066	ss18=1	U+F0261
+0	463	0x42	1264	624	AbileItalic	U+0042	2	42	3083	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+0	737	0x42	1833	624	AbileItalic	U+0042	4	62	1194	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+0	951	0x42	2294	624	AbileItalic	U+0042	7	73	2222	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+1	644	0x42	5549	624	AbileItalic	U+0042	1	88	2500	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+1	908	0x42	6434	624	AngloItalic	U+0042	2	97	7	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+1	989	0x42	6455	624	AbileItalic	U+0042	2	98	1387	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+1	1426	0x42	7690	624	AbileItalic	U+0042	5	148	1041	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+1	1681	0x42	8669	624	AbileItalic	U+0042	2	174	840	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+1	1951	0x42	9392	624	AbileItalic	U+0042	2	208	85	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+2	198	0x42	10365	624	AbileItalic	U+0042	3	17	325	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+3	117	0x42	10566	624	AbileItalic	U+0042	1	1	685	斜体	字母与样式集	U+0042	ss16=1	U+F0270
+0	463	0x3F	1273	628	AbileItalic	U+003F	1	43	2472	斜体	字母与样式集	U+003F	ss16=1	U+F0274
+0	579	0x3F	1538	628	AbileItalic	U+003F	1	52	284	斜体	字母与样式集	U+003F	ss16=1	U+F0274
+0	951	0x3F	2494	628	AbileItalic	U+003F	6	88	1146	斜体	字母与样式集	U+003F	ss16=1	U+F0274
+1	235	0x3F	3095	628	AbileItalic	U+003F	2	10	441	斜体	字母与样式集	U+003F	ss16=1	U+F0274
+1	1426	0x3F	7880	628	AbileItalic	U+003F	1	154	1475	斜体	字母与样式集	U+003F	ss16=1	U+F0274
+1	1681	0x3F	8900	628	AbileItalic	U+003F	1	183	1638	斜体	字母与样式集	U+003F	ss16=1	U+F0274
+1	1951	0x3F	9285	628	AbileItalic	U+003F	55	196	512	斜体	字母与样式集	U+003F	ss16=1	U+F0274
+1	2115	0x3F	9632	628	AbileItalic	U+003F	4	220	649	斜体	字母与样式集	U+003F	ss16=1	U+F0274
+0	463	0xDF	1290	636	AbileItalic	U+00DF	1	44	307	斜体	保留文字，另用原形码对照	U+0053		U+F027C
+0	463	0xB4	1302	647	AbileItalic	U+00B4	1	44	1143	斜体	保留文字，另用原形码对照	U+0064		U+F0287
+0	627	0x24	1441	674	AzzurroAzzurro	U+0024	6	45	1559	小型大写	字母与样式集	U+0054 U+0048	ss17=1	U+F02A2
+0	769	0x24	1653	674	AzzurroAzzurro	U+0024	11	56	1832	小型大写	字母与样式集	U+0054 U+0048	ss17=1	U+F02A2
+0	907	0x24	2140	674	AzzurroAzzurro	U+0024	1	71	2914	小型大写	字母与样式集	U+0054 U+0048	ss17=1	U+F02A2
+0	1004	0x24	2450	674	AzzurroAzzurro	U+0024	9	84	172	小型大写	字母与样式集	U+0054 U+0048	ss17=1	U+F02A2
+1	232	0x24	2861	674	AzzurroAzzurro	U+0024	30	2	1393	小型大写	字母与样式集	U+0054 U+0048	ss17=1	U+F02A2
+1	593	0x24	3857	674	AzzurroAzzurro	U+0024	1	32	821	小型大写	字母与样式集	U+0054 U+0048	ss17=1	U+F02A2
+0	654	0xD9	1487	676	DianaItalic	U+00D9	1	48	1104	希腊文	标准码位	U+1F40		U+1F40
+0	654	0x72	1488	677	DianaItalic	U+0072	1	48	1105	希腊文	标准码位	U+03C1		U+03C1
+1	104	0x72	2954	677	DianaItalic	U+0072	1	4	922	希腊文	标准码位	U+03C1		U+03C1
+1	1729	0x72	8718	677	DianaItalic	U+0072	1	177	2798	希腊文	标准码位	U+03C1		U+03C1
+2	81	0x72	10396	677	DianaItalic	U+0072	4	20	104	希腊文	标准码位	U+03C1		U+03C1
+0	579	0x33	1504	678	AbileItalic	U+0033	1	50	827	斜体	字母与样式集	U+0033	ss16=1	U+F02A6
+0	773	0x34	1563	682	AlibiAlibi	U+0034	1	56	0	粗体	字母与样式集	U+0034	ss18=1	U+F02AA
+1	2162	0x34	9467	682	AlibiAlibi	U+0034	1	218	1	粗体	字母与样式集	U+0034	ss18=1	U+F02AA
+0	752	0x4B	1633	683	AbileAbile	U+004B	1	56	941	正文	字母与样式集	U+004B	ss15=1	U+F02AB
+1	237	0x4B	3387	683	AbileAbile	U+004B	3	22	1138	正文	字母与样式集	U+004B	ss15=1	U+F02AB
+1	654	0x4B	5555	683	AbileAbile	U+004B	1	90	594	正文	字母与样式集	U+004B	ss15=1	U+F02AB
+1	913	0x4B	7181	683	AbileAbile	U+004B	1	135	1013	正文	字母与样式集	U+004B	ss15=1	U+F02AB
+1	893	0x4B	7419	683	AngloAnglo	U+004B	1	143	2522	正文	字母与样式集	U+004B	ss15=1	U+F02AB
+1	1431	0x4B	7767	683	AbileAbile	U+004B	2	151	714	正文	字母与样式集	U+004B	ss15=1	U+F02AB
+1	2090	0x4B	9908	683	AngloAnglo	U+004B	2	225	1026	正文	字母与样式集	U+004B	ss15=1	U+F02AB
+0	828	0x6E	1722	687	CirilItalic	U+006E	1	59	1886	西里尔文	标准码位	U+043D		U+043D
+0	828	0x65	1723	688	CirilItalic	U+0065	1	59	1887	西里尔文	标准码位	U+0435		U+0435
+1	1840	0x65	8597	688	CirilItalic	U+0065	2	172	661	西里尔文	标准码位	U+0435		U+0435
+0	828	0x74	1724	689	CirilItalic	U+0074	1	59	1888	西里尔文	标准码位	U+0442		U+0442
+1	108	0x74	3073	689	CirilItalic	U+0074	1	8	2785	西里尔文	标准码位	U+0442		U+0442
+1	501	0x74	4194	689	CirilItalic	U+0074	1	51	1360	西里尔文	标准码位	U+0442		U+0442
+1	1840	0x74	8598	689	CirilItalic	U+0074	4	172	662	西里尔文	标准码位	U+0442		U+0442
+0	817	0xA4	1745	696	DianaItalic	U+00A4	1	60	1200	希腊文	标准码位	U+03AF		U+03AF
+2	81	0xA4	10464	696	DianaItalic	U+00A4	2	21	170	希腊文	标准码位	U+03AF		U+03AF
+0	817	0x69	1747	697	DianaItalic	U+0069	1	60	1202	希腊文	字母与样式集	U+03B9	ss09=1	U+F02B9
+1	104	0x69	2955	697	DianaItalic	U+0069	5	4	923	希腊文	字母与样式集	U+03B9	ss09=1	U+F02B9
+1	1729	0x69	8916	697	DianaItalic	U+0069	1	187	2528	希腊文	字母与样式集	U+03B9	ss09=1	U+F02B9
+2	81	0x69	10395	697	DianaItalic	U+0069	16	20	95	希腊文	字母与样式集	U+03B9	ss09=1	U+F02B9
+0	737	0x4A	1755	699	AbileItalic	U+004A	1	60	1563	斜体	字母与样式集	U+004A	ss16=1	U+F02BB
+1	235	0x4A	3396	699	AbileItalic	U+004A	3	22	2232	斜体	字母与样式集	U+004A	ss16=1	U+F02BB
+1	376	0x4A	4055	699	AbileItalic	U+004A	1	40	2669	斜体	字母与样式集	U+004A	ss16=1	U+F02BB
+1	1426	0x4A	7763	699	AbileItalic	U+004A	2	151	99	斜体	字母与样式集	U+004A	ss16=1	U+F02BB
+1	1951	0x4A	9361	699	AbileItalic	U+004A	5	203	2614	斜体	字母与样式集	U+004A	ss16=1	U+F02BB
+1	2115	0x4A	9794	699	AbileItalic	U+004A	1	223	1761	斜体	字母与样式集	U+004A	ss16=1	U+F02BB
+3	117	0x4A	10861	699	AbileItalic	U+004A	2	13	315	斜体	字母与样式集	U+004A	ss16=1	U+F02BB
+0	817	0x4C	1759	700	DianaItalic	U+004C	1	61	75	希腊文	标准码位	U+039B		U+039B
+0	752	0xAA	1808	731	AbileAbile	U+00AA	2	61	2157	小型大写	字母与样式集	U+004A	ss17=1	U+F02DB
+0	757	0x6A	1929	731	AlibiItalic	U+006A	1	68	1977	小型大写	字母与样式集	U+004A	ss17=1	U+F02DB
+1	249	0x6A	3057	731	AlibiItalic	U+006A	3	7	72	小型大写	字母与样式集	U+004A	ss17=1	U+F02DB
+1	1391	0x6A	7909	731	AlibiItalic	U+006A	3	155	870	小型大写	字母与样式集	U+004A	ss17=1	U+F02DB
+0	1008	0x36	2150	789	AlibiAlibi	U+0036	1	73	0	粗体	字母与样式集	U+0036	ss18=1	U+F0315
+1	242	0x36	3212	789	AlibiAlibi	U+0036	1	16	781	粗体	字母与样式集	U+0036	ss18=1	U+F0315
+0	1008	0x41	2152	790	AlibiAlibi	U+0041	1	73	2	粗体	字母与样式集	U+0041	ss18=1	U+F0316
+1	242	0x41	3215	790	AlibiAlibi	U+0041	4	16	785	粗体	字母与样式集	U+0041	ss18=1	U+F0316
+1	333	0x41	4225	790	AlibiAlibi	U+0041	2	54	877	粗体	字母与样式集	U+0041	ss18=1	U+F0316
+1	677	0x41	5309	790	AlibiAlibi	U+0041	2	81	2144	粗体	字母与样式集	U+0041	ss18=1	U+F0316
+1	918	0x41	6908	790	AlibiAlibi	U+0041	5	118	30	粗体	字母与样式集	U+0041	ss18=1	U+F0316
+1	1467	0x41	7792	790	AlibiAlibi	U+0041	2	153	151	粗体	字母与样式集	U+0041	ss18=1	U+F0316
+1	2162	0x41	9805	790	AlibiAlibi	U+0041	1	224	803	粗体	字母与样式集	U+0041	ss18=1	U+F0316
+0	1008	0x56	2197	791	AlibiAlibi	U+0056	2	73	492	粗体	字母与样式集	U+0056	ss18=1	U+F0317
+1	242	0x56	3067	791	AlibiAlibi	U+0056	1	7	1040	粗体	字母与样式集	U+0056	ss18=1	U+F0317
+1	333	0x56	3733	791	AlibiAlibi	U+0056	1	31	2	粗体	字母与样式集	U+0056	ss18=1	U+F0317
+1	1467	0x56	7735	791	AlibiAlibi	U+0056	3	149	2451	粗体	字母与样式集	U+0056	ss18=1	U+F0317
+0	946	0x71	2253	792	AlibiItalic	U+0071	3	73	1711	小型大写	字母与样式集	U+0051	ss17=1	U+F0318
+1	301	0x71	4033	792	AlibiItalic	U+0071	1	40	807	小型大写	字母与样式集	U+0051	ss17=1	U+F0318
+0	951	0x80	2328	794	AbileItalic	U+2022	1	74	700	斜体	字母与样式集	U+00DF	ss16=1	U+F031A
+0	951	0xD6	2329	795	AbileItalic	U+00D6	1	74	704	斜体	标准码位	U+00D6		U+00D6
+0	1008	0x4D	2438	806	AlibiAlibi	U+004D	1	80	763	粗体	字母与样式集	U+004D	ss18=1	U+F0326
+1	333	0x4D	4029	806	AlibiAlibi	U+004D	1	39	2420	粗体	字母与样式集	U+004D	ss18=1	U+F0326
+1	677	0x4D	5483	806	AlibiAlibi	U+004D	1	85	202	粗体	字母与样式集	U+004D	ss18=1	U+F0326
+1	1467	0x4D	7657	806	AlibiAlibi	U+004D	1	147	1347	粗体	字母与样式集	U+004D	ss18=1	U+F0326
+1	1686	0x4D	8347	806	AlibiAlibi	U+004D	1	169	3	粗体	字母与样式集	U+004D	ss18=1	U+F0326
+1	1964	0x4D	9059	806	AlibiAlibi	U+004D	1	194	3	粗体	字母与样式集	U+004D	ss18=1	U+F0326
+0	1008	0x53	2457	807	AlibiAlibi	U+0053	2	84	1990	粗体	字母与样式集	U+0053	ss18=1	U+F0327
+1	242	0x53	3242	807	AlibiAlibi	U+0053	2	19	34	粗体	字母与样式集	U+0053	ss18=1	U+F0327
+1	333	0x53	4408	807	AlibiAlibi	U+0053	1	64	869	粗体	字母与样式集	U+0053	ss18=1	U+F0327
+1	677	0x53	4892	807	AlibiAlibi	U+0053	2	74	2873	粗体	字母与样式集	U+0053	ss18=1	U+F0327
+1	918	0x53	6465	807	AlibiAlibi	U+0053	2	101	30	粗体	字母与样式集	U+0053	ss18=1	U+F0327
+1	1686	0x53	8356	807	AlibiAlibi	U+0053	7	169	55	粗体	字母与样式集	U+0053	ss18=1	U+F0327
+1	1964	0x53	9461	807	AlibiAlibi	U+0053	1	215	2305	粗体	字母与样式集	U+0053	ss18=1	U+F0327
+1	2162	0x53	9469	807	AlibiAlibi	U+0053	1	218	3	粗体	字母与样式集	U+0053	ss18=1	U+F0327
+0	951	0x51	2469	811	AbileItalic	U+0051	1	86	1708	斜体	字母与样式集	U+0051	ss16=1	U+F032B
+1	1681	0x51	8897	811	AbileItalic	U+0051	1	182	3085	斜体	字母与样式集	U+0051	ss16=1	U+F032B
+1	1951	0x51	9377	811	AbileItalic	U+0051	4	204	2932	斜体	字母与样式集	U+0051	ss16=1	U+F032B
+1	2115	0x51	9730	811	AbileItalic	U+0051	1	222	581	斜体	字母与样式集	U+0051	ss16=1	U+F032B
+2	198	0x51	10269	811	AbileItalic	U+0051	1	9	359	斜体	字母与样式集	U+0051	ss16=1	U+F032B
+0	1008	0x49	2479	814	AlibiAlibi	U+0049	1	87	1261	粗体	字母与样式集	U+0049	ss18=1	U+F032E
+1	242	0x49	3666	814	AlibiAlibi	U+0049	1	25	1478	粗体	字母与样式集	U+0049	ss18=1	U+F032E
+1	333	0x49	4360	814	AlibiAlibi	U+0049	1	62	8	粗体	字母与样式集	U+0049	ss18=1	U+F032E
+1	918	0x49	7112	814	AlibiAlibi	U+0049	1	132	38	粗体	字母与样式集	U+0049	ss18=1	U+F032E
+1	1467	0x49	7462	814	AlibiAlibi	U+0049	2	146	23	粗体	字母与样式集	U+0049	ss18=1	U+F032E
+1	1964	0x49	9298	814	AlibiAlibi	U+0049	1	197	968	粗体	字母与样式集	U+0049	ss18=1	U+F032E
+1	242	0x37	2512	824	AlibiAlibi	U+0037	1	1	0	粗体	字母与样式集	U+0037	ss18=1	U+F0338
+1	242	0x91	2518	825	AlibiAlibi	U+201A	5	1	6	粗体	字母与样式集	U+0066 U+0066 U+0069	ss18=1	U+F0339
+1	232	0x49	2523	826	AzzurroAzzurro	U+0049	10	1	12	书名	保留文字，另用原形码对照	U+0049		U+F033A
+1	102	0x49	2916	966	AzzurroBold	U+0049	14	3	14	标题异体	保留文字，另用原形码对照	U+0049		U+F03C6
+1	102	0x50	2917	967	AzzurroBold	U+0050	14	3	15	标题异体	保留文字，另用原形码对照	U+0050		U+F03C7
+1	102	0x41	2918	968	AzzurroBold	U+0041	14	3	16	标题异体	保留文字，另用原形码对照	U+0041		U+F03C8
+1	104	0xCA	2953	972	DianaItalic	U+00CA	1	4	921	希腊文	标准码位	U+03CD		U+03CD
+1	1729	0xCA	8914	972	DianaItalic	U+00CA	1	187	2524	希腊文	标准码位	U+03CD		U+03CD
+2	81	0xCA	10460	972	DianaItalic	U+00CA	2	20	2219	希腊文	标准码位	U+03CD		U+03CD
+1	104	0xE3	2960	973	DianaItalic	U+00E3	4	4	929	希腊文	标准码位	U+03AC		U+03AC
+2	81	0xE3	10467	973	DianaItalic	U+00E3	1	21	786	希腊文	标准码位	U+03AC		U+03AC
+1	104	0x67	2961	974	DianaItalic	U+0067	4	4	930	希腊文	字母与样式集	U+03B3	ss09=1	U+F03CE
+2	81	0x67	10406	974	DianaItalic	U+0067	9	20	217	希腊文	字母与样式集	U+03B3	ss09=1	U+F03CE
+1	235	0x5A	2983	978	AbileItalic	U+005A	1	4	1781	斜体	字母与样式集	U+005A	ss16=1	U+F03D2
+1	1681	0x5A	8938	978	AbileItalic	U+005A	1	190	127	斜体	字母与样式集	U+005A	ss16=1	U+F03D2
+1	104	0x7A	3011	990	DianaItalic	U+007A	1	4	3277	希腊文	标准码位	U+03B6		U+03B6
+2	81	0x7A	10111	990	DianaItalic	U+007A	4	3	727	希腊文	标准码位	U+03B6		U+03B6
+1	104	0xB0	3012	991	DianaItalic	U+00B0	1	4	3278	希腊文	标准码位	U+03AD		U+03AD
+1	104	0x73	3013	992	DianaItalic	U+0073	1	4	3279	希腊文	字母与样式集	U+03C3	ss09=1	U+F03E0
+2	81	0x73	10400	992	DianaItalic	U+0073	5	20	160	希腊文	字母与样式集	U+03C3	ss09=1	U+F03E0
+1	104	0x74	3014	993	DianaItalic	U+0074	1	4	3280	希腊文	标准码位	U+03C4		U+03C4
+2	81	0x74	10413	993	DianaItalic	U+0074	5	20	279	希腊文	标准码位	U+03C4		U+03C4
+1	242	0x51	3147	1037	AlibiAlibi	U+0051	1	13	34	粗体	字母与样式集	U+0051	ss18=1	U+F040D
+1	1964	0x51	9356	1037	AlibiAlibi	U+0051	1	203	1836	粗体	字母与样式集	U+0051	ss18=1	U+F040D
+1	242	0x6B	3148	1038	AlibiAlibi	U+006B	1	13	38	粗体	字母与样式集	U+006B	ss18=1	U+F040E
+1	1467	0x6B	7930	1038	AlibiAlibi	U+006B	1	157	629	粗体	字母与样式集	U+006B	ss18=1	U+F040E
+1	242	0x27	3648	1358	AlibiAlibi	U+0027	2	25	738	粗体	字母与样式集	U+2019	ss18=1	U+F054E
+1	918	0x27	7283	1358	AlibiAlibi	U+0027	1	139	41	粗体	字母与样式集	U+2019	ss18=1	U+F054E
+1	1467	0x27	7467	1358	AlibiAlibi	U+0027	4	146	44	粗体	字母与样式集	U+2019	ss18=1	U+F054E
+1	1964	0x27	9410	1358	AlibiAlibi	U+0027	1	210	1677	粗体	字母与样式集	U+2019	ss18=1	U+F054E
+1	2162	0x27	9486	1358	AlibiAlibi	U+0027	1	218	46	粗体	字母与样式集	U+2019	ss18=1	U+F054E
+1	97	0x41	3650	1359	AzzurroItalic	U+0041	1	25	1448	标题	字母与样式集	U+0041	ss20=1	U+F054F
+1	341	0x41	4152	1359	AzzurroItalic	U+0041	4	48	2787	标题	字母与样式集	U+0041	ss20=1	U+F054F
+1	1153	0x41	5664	1359	AzzurroItalic	U+0041	2	91	1653	标题	字母与样式集	U+0041	ss20=1	U+F054F
+1	97	0x74	3651	1360	AzzurroItalic	U+0074	4	25	1449	标题	字母与样式集	U+0074	ss20=1	U+F0550
+1	97	0x6C	3652	1361	AzzurroItalic	U+006C	2	25	1450	标题	字母与样式集	U+006C	ss20=1	U+F0551
+1	97	0x61	3653	1362	AzzurroItalic	U+0061	3	25	1451	标题	字母与样式集	U+0061	ss20=1	U+F0552
+1	97	0x6E	3654	1363	AzzurroItalic	U+006E	3	25	1452	标题	字母与样式集	U+006E	ss20=1	U+F0553
+1	97	0x65	3655	1364	AzzurroItalic	U+0065	1	25	1454	标题	字母与样式集	U+0065	ss20=1	U+F0554
+1	97	0x4C	3657	1365	AzzurroItalic	U+004C	1	25	1456	标题	字母与样式集	U+004C	ss20=1	U+F0555
+1	97	0x69	3658	1366	AzzurroItalic	U+0069	4	25	1457	标题	字母与样式集	U+0069	ss20=1	U+F0556
+1	97	0x67	3659	1367	AzzurroItalic	U+0067	1	25	1459	标题	字母与样式集	U+0067	ss20=1	U+F0557
+1	97	0x75	3660	1368	AzzurroItalic	U+0075	1	25	1460	标题	字母与样式集	U+0075	ss20=1	U+F0558
+1	97	0x73	3661	1369	AzzurroItalic	U+0073	1	25	1462	标题	字母与样式集	U+0073	ss20=1	U+F0559
+1	97	0x63	3662	1370	AzzurroItalic	U+0063	1	25	1465	标题	字母与样式集	U+0063	ss20=1	U+F055A
+1	97	0x6F	3663	1371	AzzurroItalic	U+006F	2	25	1466	标题	字母与样式集	U+006F	ss20=1	U+F055B
+1	97	0x49	3664	1372	AzzurroItalic	U+0049	1	25	1467	标题	字母与样式集	U+0049	ss20=1	U+F055C
+1	341	0x49	4150	1372	AzzurroItalic	U+0049	4	48	2785	标题	字母与样式集	U+0049	ss20=1	U+F055C
+1	1153	0x49	5662	1372	AzzurroItalic	U+0049	2	91	1651	标题	字母与样式集	U+0049	ss20=1	U+F055C
+1	265	0xA3	3665	1373	AxyzAxyz	U+00A3	3	25	1477	粗体	字母与样式集	U+2039	ss18=1	U+F055D
+1	242	0x4C	3667	1374	AlibiAlibi	U+004C	1	25	1486	粗体	字母与样式集	U+004C	ss18=1	U+F055E
+1	333	0x4C	4380	1374	AlibiAlibi	U+004C	2	63	264	粗体	字母与样式集	U+004C	ss18=1	U+F055E
+1	677	0x4C	5446	1374	AlibiAlibi	U+004C	1	84	1186	粗体	字母与样式集	U+004C	ss18=1	U+F055E
+1	918	0x4C	7077	1374	AlibiAlibi	U+004C	1	128	30	粗体	字母与样式集	U+004C	ss18=1	U+F055E
+1	1686	0x4C	8697	1374	AlibiAlibi	U+004C	1	176	1643	粗体	字母与样式集	U+004C	ss18=1	U+F055E
+1	265	0x01	3668	1375	AxyzAxyz	U+221E	3	25	1501	粗体	字母与样式集	U+203A	ss18=1	U+F055F
+1	242	0x78	3669	1376	AlibiAlibi	U+0078	1	25	1514	粗体	字母与样式集	U+0078	ss18=1	U+F0560
+1	333	0x78	4359	1376	AlibiAlibi	U+0078	1	62	7	粗体	字母与样式集	U+0078	ss18=1	U+F0560
+1	677	0x78	5310	1376	AlibiAlibi	U+0078	1	81	2149	粗体	字母与样式集	U+0078	ss18=1	U+F0560
+1	918	0x78	6909	1376	AlibiAlibi	U+0078	2	118	35	粗体	字母与样式集	U+0078	ss18=1	U+F0560
+1	1686	0x78	8929	1376	AlibiAlibi	U+0078	2	188	1587	粗体	字母与样式集	U+0078	ss18=1	U+F0560
+1	1964	0x78	9287	1376	AlibiAlibi	U+0078	1	196	594	粗体	字母与样式集	U+0078	ss18=1	U+F0560
+1	242	0x21	3670	1377	AlibiAlibi	U+0021	1	25	1534	粗体	字母与样式集	U+0021	ss18=1	U+F0561
+1	104	0x65	3680	1383	DianaItalic	U+0065	1	26	1949	希腊文	标准码位	U+03B5		U+03B5
+2	81	0x65	10391	1383	DianaItalic	U+0065	8	20	45	希腊文	标准码位	U+03B5		U+03B5
+1	104	0x76	3681	1384	DianaItalic	U+0076	1	26	1953	希腊文	标准码位	U+03C9		U+03C9
+2	81	0x76	10404	1384	DianaItalic	U+0076	7	20	188	希腊文	标准码位	U+03C9		U+03C9
+1	242	0x7A	3727	1425	AlibiAlibi	U+007A	2	29	1794	粗体	字母与样式集	U+007A	ss18=1	U+F0591
+1	333	0x7A	4379	1425	AlibiAlibi	U+007A	4	63	19	粗体	字母与样式集	U+007A	ss18=1	U+F0591
+1	677	0x7A	5484	1425	AlibiAlibi	U+007A	1	85	208	粗体	字母与样式集	U+007A	ss18=1	U+F0591
+1	1467	0x7A	7785	1425	AlibiAlibi	U+007A	2	152	1194	粗体	字母与样式集	U+007A	ss18=1	U+F0591
+1	1964	0x7A	9462	1425	AlibiAlibi	U+007A	1	215	2326	粗体	字母与样式集	U+007A	ss18=1	U+F0591
+1	376	0x8D	3790	1429	AbileItalic	U+201C	1	31	88	斜体	保留文字，另用原形码对照	U+0026		U+F0595
+1	1951	0x8D	9460	1429	AbileItalic	U+201C	1	215	1594	斜体	保留文字，另用原形码对照	U+0026		U+F0595
+1	376	0x21	4137	1490	AbileItalic	U+0021	2	47	2694	斜体	字母与样式集	U+0021	ss16=1	U+F05D2
+1	644	0x21	4850	1490	AbileItalic	U+0021	1	74	1913	斜体	字母与样式集	U+0021	ss16=1	U+F05D2
+1	1681	0x21	8454	1490	AbileItalic	U+0021	2	170	1937	斜体	字母与样式集	U+0021	ss16=1	U+F05D2
+1	1645	0x21	9054	1490	AngloItalic	U+0021	1	192	450	斜体	字母与样式集	U+0021	ss16=1	U+F05D2
+1	1951	0x21	9300	1490	AbileItalic	U+0021	15	197	1341	斜体	字母与样式集	U+0021	ss16=1	U+F05D2
+1	2115	0x21	9635	1490	AbileItalic	U+0021	21	220	703	斜体	字母与样式集	U+0021	ss16=1	U+F05D2
+1	376	0xEE	4155	1492	AbileItalic	U+00EE	1	49	143	斜体	标准码位	U+00EE		U+00EE
+1	644	0xEE	5539	1492	AbileItalic	U+00EE	1	87	2809	斜体	标准码位	U+00EE		U+00EE
+1	501	0x62	4169	1493	CirilItalic	U+0062	1	49	2147	西里尔文	标准码位	U+0432		U+0432
+1	501	0x6F	4170	1494	CirilItalic	U+006F	1	49	2148	西里尔文	标准码位	U+043E		U+043E
+1	501	0x64	4171	1495	CirilItalic	U+0064	1	49	2149	西里尔文	标准码位	U+0434		U+0434
+1	501	0x6B	4172	1496	CirilItalic	U+006B	1	49	2150	西里尔文	字母与样式集	U+043A	ss09=1	U+F05D8
+1	501	0x61	4173	1497	CirilItalic	U+0061	1	49	2151	西里尔文	标准码位	U+0430		U+0430
+1	1840	0x61	8709	1497	CirilItalic	U+0061	2	177	1392	西里尔文	标准码位	U+0430		U+0430
+1	296	0x8B	4182	1501	AngloAnglo	U+2030	1	50	1388	正文	字母与样式集	U+0046 U+006C	ss15=1	U+F05DD
+1	404	0x19	4361	1587	AxyzItalic	U+02C7	2	62	723	花饰	装饰图形			U+F0633
+1	848	0x19	6374	1587	AxyzItalic	U+02C7	11	95	2343	花饰	装饰图形			U+F0633
+1	1377	0x19	7900	1587	AxyzItalic	U+02C7	2	155	404	花饰	装饰图形			U+F0633
+1	1618	0x19	8277	1587	AxyzItalic	U+02C7	3	168	157	花饰	装饰图形			U+F0633
+1	1911	0x19	9465	1587	AxyzItalic	U+02C7	1	217	0	花饰	装饰图形			U+F0633
+1	2076	0x19	9941	1587	AxyzItalic	U+02C7	1	227	1502	花饰	装饰图形			U+F0633
+1	296	0x4C	4471	1623	AngloAnglo	U+004C	2	65	33	标题异体	保留文字，另用原形码对照	U+004C		U+F0657
+1	893	0x4C	7387	1623	AngloAnglo	U+004C	2	143	990	标题异体	保留文字，另用原形码对照	U+004C		U+F0657
+1	2090	0x4C	9915	1623	AngloAnglo	U+004C	9	225	1134	标题异体	保留文字，另用原形码对照	U+004C		U+F0657
+1	333	0x2C	4475	1625	AlibiAlibi	U+002C	2	66	30	粗体	字母与样式集	U+002C	ss18=1	U+F0659
+1	677	0x2C	5408	1625	AlibiAlibi	U+002C	1	83	1879	粗体	字母与样式集	U+002C	ss18=1	U+F0659
+1	918	0x2C	7039	1625	AlibiAlibi	U+002C	1	125	36	粗体	字母与样式集	U+002C	ss18=1	U+F0659
+1	1686	0x2C	8353	1625	AlibiAlibi	U+002C	1	169	36	粗体	字母与样式集	U+002C	ss18=1	U+F0659
+1	2162	0x2C	9487	1625	AlibiAlibi	U+002C	1	218	47	粗体	字母与样式集	U+002C	ss18=1	U+F0659
+1	333	0x42	4479	1626	AlibiAlibi	U+0042	1	66	599	粗体	字母与样式集	U+0042	ss18=1	U+F065A
+1	286	0x45	4503	1627	AngloItalic	U+0045	2	66	1717	标题异体	保留文字，另用原形码对照	U+0045		U+F065B
+1	286	0x4C	4513	1628	AngloItalic	U+004C	1	67	312	标题异体	保留文字，另用原形码对照	U+004C		U+F065C
+1	908	0x4C	6517	1628	AngloItalic	U+004C	7	103	909	标题异体	保留文字，另用原形码对照	U+004C		U+F065C
+1	731	0x78	5514	2138	DianaItalic	U+0078	1	86	3072	希腊文	待核原文	U+03C7	ss10=1	U+F085A
+1	731	0xB0	5515	2139	DianaItalic	U+00B0	1	86	3073	希腊文	待核原文	U+1FA2		U+1FA2
+1	731	0x72	5516	2140	DianaItalic	U+0072	1	86	3074	希腊文	待核原文	U+03C1	ss10=1	U+F085C
+1	731	0x69	5517	2141	DianaItalic	U+0069	1	86	3075	希腊文	待核原文	U+03B9	ss10=1	U+F085D
+1	731	0x67	5518	2142	DianaItalic	U+0067	1	86	3094	希腊文	待核原文	U+03B3	ss10=1	U+F085E
+1	731	0x65	5519	2143	DianaItalic	U+0065	1	86	3095	希腊文	待核原文	U+03B5	ss10=1	U+F085F
+1	731	0x6F	5521	2144	DianaItalic	U+006F	1	86	3097	希腊文	待核原文	U+03BF	ss10=1	U+F0860
+1	1467	0x45	7906	2819	AlibiAlibi	U+0045	1	155	844	粗体	字母与样式集	U+0045	ss18=1	U+F0B03
+1	1686	0x45	8928	2819	AlibiAlibi	U+0045	2	188	1578	粗体	字母与样式集	U+0045	ss18=1	U+F0B03
+1	1467	0x6A	7907	2820	AlibiAlibi	U+006A	3	155	845	粗体	字母与样式集	U+006A	ss18=1	U+F0B04
+1	1898	0x6C	8332	2919	AddeItalic	U+006C	1	168	247	标题异体	保留文字，另用原形码对照	U+006C		U+F0B67
+1	1898	0x69	8339	2920	AddeItalic	U+0069	2	168	255	标题异体	保留文字，另用原形码对照	U+0069		U+F0B68
+1	1681	0x59	8372	2921	AbileItalic	U+0059	3	169	426	斜体	字母与样式集	U+0059	ss16=1	U+F0B69
+1	1951	0x59	9267	2921	AbileItalic	U+0059	15	195	2396	斜体	字母与样式集	U+0059	ss16=1	U+F0B69
+1	2115	0x59	9578	2921	AbileItalic	U+0059	4	218	2454	斜体	字母与样式集	U+0059	ss16=1	U+F0B69
+1	1826	0x8C	8466	2923	AzzurroAzzurro	U+201E	1	171	1825	斜体	字母与样式集	U+0046 U+0069	ss16=1	U+F0B6B
+1	1947	0x8C	9401	2923	AzzurroAzzurro	U+201E	4	210	514	斜体	字母与样式集	U+0046 U+0069	ss16=1	U+F0B6B
+1	1840	0x01	8596	2931	CirilItalic	U+220F	2	172	660	西里尔文	标准码位	U+041F		U+041F
+1	1840	0x70	8599	2932	CirilItalic	U+0070	2	172	663	西里尔文	标准码位	U+0440		U+0440
+1	1840	0xB5	8708	2945	CirilItalic	U+00B5	2	177	1391	西里尔文	标准码位	U+0436		U+0436
+1	1840	0xEC	8710	2946	CirilItalic	U+00EC	2	177	1394	西里尔文	标准码位	U+044C		U+044C
+1	1840	0x63	8714	2947	CirilItalic	U+0063	1	177	1413	西里尔文	标准码位	U+0441		U+0441
+2	198	0xE7	10276	3103	AbileItalic	U+00E7	1	10	43	斜体	字母与样式集	U+00E7	ss16=1	U+F0C1F
+2	81	0x6A	10392	3111	DianaItalic	U+006A	4	20	54	希腊文	标准码位	U+03BE		U+03BE
+2	81	0x70	10394	3112	DianaItalic	U+0070	5	20	86	希腊文	标准码位	U+03C0		U+03C0
+2	81	0x3D	10398	3113	DianaItalic	U+003D	2	20	131	希腊文	标准码位	U+1FE5		U+1FE5
+2	81	0x2F	10401	3114	DianaItalic	U+002F	1	20	161	希腊文	字母与样式集	U+002F	ss09=1	U+F0C2A
+2	81	0x2D	10402	3115	DianaItalic	U+002D	3	20	162	希腊文	字母与样式集	U+002D	ss09=1	U+F0C2B
+2	81	0x62	10405	3116	DianaItalic	U+0062	7	20	215	希腊文	字母与样式集	U+03B2	ss09=1	U+F0C2C
+2	81	0x75	10408	3117	DianaItalic	U+0075	21	20	221	希腊文	标准码位	U+03C5		U+03C5
+2	81	0x66	10414	3119	DianaItalic	U+0066	4	20	297	希腊文	字母与样式集	U+03C6	ss09=1	U+F0C2F
+2	81	0x63	10416	3120	DianaItalic	U+0063	3	20	376	希腊文	标准码位	U+03C8		U+03C8
+2	81	0x79	10423	3124	DianaItalic	U+0079	4	20	502	希腊文	字母与样式集	U+03B8	ss09=1	U+F0C34
+2	81	0x26	10431	3129	DianaItalic	U+0026	3	20	607	希腊文	标准码位	U+1FB3		U+1FB3
+2	81	0x1B	10434	3130	DianaItalic	U+02D9	3	20	635	希腊文	标准码位	U+1FC3		U+1FC3
+2	81	0x86	10435	3131	DianaItalic	U+0192	3	20	663	希腊文	标准码位	U+1FF3		U+1FF3
+2	81	0x7E	10436	3132	DianaItalic	U+007E	1	20	834	希腊文	标准码位	U+1FB1		U+1FB1
+2	94	0x7A	10437	3133	DianaDiana	U+007A	1	20	1117	希腊文	字母与样式集	U+03B6	ss10=1	U+F0C3D
+2	81	0x41	10439	3135	DianaItalic	U+0041	2	20	1518	希腊文	标准码位	U+0391		U+0391
+2	81	0xFC	10441	3136	DianaItalic	U+00FC	1	20	1526	希腊文	标准码位	U+1F86		U+1F86
+2	81	0x8B	10442	3137	DianaItalic	U+2030	2	20	1544	希腊文	标准码位	U+1F36		U+1F36
+2	81	0xF1	10445	3139	DianaItalic	U+00F1	1	20	1667	希腊文	标准码位	U+1FB4		U+1FB4
+2	81	0x01	10446	3140	DianaItalic	U+03C0	1	20	1695	希腊文	标准码位	U+1FC4		U+1FC4
+2	81	0x8D	10447	3141	DianaItalic	U+201C	2	20	1722	希腊文	标准码位	U+1FF7		U+1FF7
+2	81	0x1A	10448	3142	DianaItalic	U+02C6	1	20	1753	希腊文	标准码位	U+1F44		U+1F44
+2	81	0xDB	10450	3143	DianaItalic	U+00DB	2	20	1799	希腊文	标准码位	U+03CA		U+03CA
+2	81	0x23	10452	3144	DianaItalic	U+0023	2	20	1821	希腊文	标准码位	U+03CB		U+03CB
+2	81	0xE9	10454	3145	DianaItalic	U+00E9	2	20	1876	希腊文	标准码位	U+1F00		U+1F00
+2	81	0x1C	10455	3146	DianaItalic	U+02DD	1	20	1877	希腊文	标准码位	U+0390		U+0390
+2	81	0x94	10456	3147	DianaItalic	U+FB02	1	20	1900	希腊文	标准码位	U+1F31		U+1F31
+2	81	0xC6	10457	3148	DianaItalic	U+00C6	2	20	1902	希腊文	标准码位	U+03AE		U+03AE
+2	81	0x89	10458	3149	DianaItalic	U+203A	1	20	2106	希腊文	标准码位	U+1FD6		U+1FD6
+2	81	0xC2	10465	3150	DianaItalic	U+00C2	1	21	470	希腊文	标准码位	U+1F37		U+1F37
+3	52	0x8B	10646	3154	AxyzAxyz	U+2030	1	2	302	斜体	字母与样式集	U+0054 U+0069	ss16=1	U+F0C52
+3	52	0x01	10852	3156	AxyzAxyz	U+2248	3	12	24	正文	字母与样式集	U+0054 U+0069	ss15=1	U+F0C54
