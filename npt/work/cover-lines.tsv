@@ -1,0 +1,12 @@
+﻿first_seq	last_seq	face	x_pt	y_pt	size_pt	tracking_pt	text	edit	word_spacing_twips
+0	6	Arial-BoldMT	70.075	729.109	37.51	3.128	Natural		63
+7	15	Arial-BoldMT	70.075	684.097	37.51	3.128	Phonetics		63
+16	25	Arial-BoldMT	70.075	639.085	37.51	3.128	& Tonetics		55
+26	60	ArialMT	70.075	594.876	12.1	1.009	Articulatory, Auditory & Functional		20
+61	76	Arial-BoldItalicMT	70.075	537.677	26.62	2.22	Luciano Canepari		45
+77	103	Arial-BoldItalicMT	70.075	516.295	12.1	1.009	University of Venice, Italy		20
+135	164	Arial-ItalicMT	316.22	364.534	14.52	-0.0	Nihil nihilo –quippe– plenius,		0
+165	192	Arial-ItalicMT	316.22	350.014	14.52	-0.0	nihil numinibus –hui– vanius,	space after 185 from 3.025 pt gap	-1
+193	223	Arial-ItalicMT	316.22	335.494	14.52	-0.0	nihil hominibus –heu– deterius.		0
+104	127	Arial-BoldMT	70.075	92.795	14.52	1.211	2007 (updated Dec. 2008)		24
+128	134	Arial-BoldMT	70.075	73.435	14.52	1.211	LINCOM	omit trailing space 134	25

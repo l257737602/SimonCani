@@ -1,0 +1,800 @@
+﻿shape_id	decision	role	shape_code	source	width	dice_500	occurrences	slots	doc	page	seq	slot_id	font_object	subset	byte	extracted_as	input_letter	feature	table_entry
+0	cover	封面字样由封面样式处理			722		2	1	0	1	0	0	13	KDADKK+Arial-BoldMT	0x4E	U+004E			
+1	cover	封面字样由封面样式处理			556		3	1	0	1	1	1	13	KDADKK+Arial-BoldMT	0x61	U+0061			
+2	cover	封面字样由封面样式处理			333		4	1	0	1	2	2	13	KDADKK+Arial-BoldMT	0x74	U+0074			
+3	cover	封面字样由封面样式处理			611		2	1	0	1	3	3	13	KDADKK+Arial-BoldMT	0x75	U+0075			
+4	cover	封面字样由封面样式处理			389		1	1	0	1	4	4	13	KDADKK+Arial-BoldMT	0x72	U+0072			
+5	cover	封面字样由封面样式处理			278		1	1	0	1	6	5	13	KDADKK+Arial-BoldMT	0x6C	U+006C			
+6	cover	封面字样由封面样式处理			667		1	1	0	1	7	6	13	KDADKK+Arial-BoldMT	0x50	U+0050			
+7	cover	封面字样由封面样式处理			611		1	1	0	1	8	7	13	KDADKK+Arial-BoldMT	0x68	U+0068			
+8	cover	封面字样由封面样式处理			611		2	1	0	1	9	8	13	KDADKK+Arial-BoldMT	0x6F	U+006F			
+9	cover	封面字样由封面样式处理			611		2	1	0	1	10	9	13	KDADKK+Arial-BoldMT	0x6E	U+006E			
+10	cover	封面字样由封面样式处理			556		4	1	0	1	11	10	13	KDADKK+Arial-BoldMT	0x65	U+0065			
+11	cover	封面字样由封面样式处理			278		2	1	0	1	13	11	13	KDADKK+Arial-BoldMT	0x69	U+0069			
+12	cover	封面字样由封面样式处理			556		3	1	0	1	14	12	13	KDADKK+Arial-BoldMT	0x63	U+0063			
+13	cover	封面字样由封面样式处理			556		2	1	0	1	15	13	13	KDADKK+Arial-BoldMT	0x73	U+0073			
+14	cover	封面字样由封面样式处理			722		1	1	0	1	16	14	13	KDADKK+Arial-BoldMT	0x26	U+0026			
+16	cover	封面字样由封面样式处理			611		1	1	0	1	18	16	13	KDADKK+Arial-BoldMT	0x54	U+0054			
+17	cover	封面字样由封面样式处理			667		2	1	0	1	26	17	14	KDADLM+ArialMT	0x41	U+0041			
+18	cover	封面字样由封面样式处理			333		3	1	0	1	27	18	14	KDADLM+ArialMT	0x72	U+0072			
+19	cover	封面字样由封面样式处理			278		4	1	0	1	28	19	14	KDADLM+ArialMT	0x74	U+0074			
+20	cover	封面字样由封面样式处理			222		3	1	0	1	29	20	14	KDADLM+ArialMT	0x69	U+0069			
+21	cover	封面字样由封面样式处理			500		2	1	0	1	30	21	14	KDADLM+ArialMT	0x63	U+0063			
+22	cover	封面字样由封面样式处理			556		3	1	0	1	31	22	14	KDADLM+ArialMT	0x75	U+0075			
+23	cover	封面字样由封面样式处理			222		2	1	0	1	32	23	14	KDADLM+ArialMT	0x6C	U+006C			
+24	cover	封面字样由封面样式处理			556		2	1	0	1	33	24	14	KDADLM+ArialMT	0x61	U+0061			
+25	cover	封面字样由封面样式处理			556		3	1	0	1	35	25	14	KDADLM+ArialMT	0x6F	U+006F			
+26	cover	封面字样由封面样式处理			500		2	1	0	1	37	26	14	KDADLM+ArialMT	0x79	U+0079			
+27	cover	封面字样由封面样式处理			278		1	1	0	1	38	27	14	KDADLM+ArialMT	0x2C	U+002C			
+28	cover	封面字样由封面样式处理			556		1	1	0	1	42	29	14	KDADLM+ArialMT	0x64	U+0064			
+29	cover	封面字样由封面样式处理			667		1	1	0	1	49	30	14	KDADLM+ArialMT	0x26	U+0026			
+30	cover	封面字样由封面样式处理			611		1	1	0	1	51	31	14	KDADLM+ArialMT	0x46	U+0046			
+31	cover	封面字样由封面样式处理			556		2	1	0	1	53	32	14	KDADLM+ArialMT	0x6E	U+006E			
+32	cover	封面字样由封面样式处理			611		1	1	0	1	61	33	15	KDADMN+Arial-BoldItalicMT	0x4C	U+004C			
+33	cover	封面字样由封面样式处理			611		1	1	0	1	62	34	15	KDADMN+Arial-BoldItalicMT	0x75	U+0075			
+34	cover	封面字样由封面样式处理			556		2	1	0	1	63	35	15	KDADMN+Arial-BoldItalicMT	0x63	U+0063			
+35	cover	封面字样由封面样式处理			278		5	1	0	1	64	36	15	KDADMN+Arial-BoldItalicMT	0x69	U+0069			
+36	cover	封面字样由封面样式处理			556		4	1	0	1	65	37	15	KDADMN+Arial-BoldItalicMT	0x61	U+0061			
+37	cover	封面字样由封面样式处理			611		4	1	0	1	66	38	15	KDADMN+Arial-BoldItalicMT	0x6E	U+006E			
+38	cover	封面字样由封面样式处理			611		2	1	0	1	67	39	15	KDADMN+Arial-BoldItalicMT	0x6F	U+006F			
+39	cover	封面字样由封面样式处理			722		1	1	0	1	69	41	15	KDADMN+Arial-BoldItalicMT	0x43	U+0043			
+40	cover	封面字样由封面样式处理			556		4	1	0	1	72	42	15	KDADMN+Arial-BoldItalicMT	0x65	U+0065			
+41	cover	封面字样由封面样式处理			611		1	1	0	1	73	43	15	KDADMN+Arial-BoldItalicMT	0x70	U+0070			
+42	cover	封面字样由封面样式处理			389		2	1	0	1	75	44	15	KDADMN+Arial-BoldItalicMT	0x72	U+0072			
+43	cover	封面字样由封面样式处理			722		1	1	0	1	77	45	15	KDADMN+Arial-BoldItalicMT	0x55	U+0055			
+44	cover	封面字样由封面样式处理			556		1	1	0	1	80	46	15	KDADMN+Arial-BoldItalicMT	0x76	U+0076			
+45	cover	封面字样由封面样式处理			556		1	1	0	1	83	47	15	KDADMN+Arial-BoldItalicMT	0x73	U+0073			
+46	cover	封面字样由封面样式处理			333		2	1	0	1	85	48	15	KDADMN+Arial-BoldItalicMT	0x74	U+0074			
+47	cover	封面字样由封面样式处理			556		2	1	0	1	86	49	15	KDADMN+Arial-BoldItalicMT	0x79	U+0079			
+48	cover	封面字样由封面样式处理			333		1	1	0	1	89	50	15	KDADMN+Arial-BoldItalicMT	0x66	U+0066			
+49	cover	封面字样由封面样式处理			667		1	1	0	1	91	51	15	KDADMN+Arial-BoldItalicMT	0x56	U+0056			
+50	cover	封面字样由封面样式处理			278		1	1	0	1	97	52	15	KDADMN+Arial-BoldItalicMT	0x2C	U+002C			
+51	cover	封面字样由封面样式处理			278		1	1	0	1	99	53	15	KDADMN+Arial-BoldItalicMT	0x49	U+0049			
+52	cover	封面字样由封面样式处理			278		1	1	0	1	102	54	15	KDADMN+Arial-BoldItalicMT	0x6C	U+006C			
+53	cover	封面字样由封面样式处理			556		2	1	0	1	104	55	13	KDADKK+Arial-BoldMT	0x32	U+0032			
+54	cover	封面字样由封面样式处理			556		4	1	0	1	105	56	13	KDADKK+Arial-BoldMT	0x30	U+0030			
+55	cover	封面字样由封面样式处理			556		1	1	0	1	107	57	13	KDADKK+Arial-BoldMT	0x37	U+0037			
+56	cover	封面字样由封面样式处理			333		1	1	0	1	109	58	13	KDADKK+Arial-BoldMT	0x28	U+0028			
+57	cover	封面字样由封面样式处理			611		1	1	0	1	111	59	13	KDADKK+Arial-BoldMT	0x70	U+0070			
+58	cover	封面字样由封面样式处理			611		2	1	0	1	112	60	13	KDADKK+Arial-BoldMT	0x64	U+0064			
+59	cover	封面字样由封面样式处理			722		1	1	0	1	118	61	13	KDADKK+Arial-BoldMT	0x44	U+0044			
+60	cover	封面字样由封面样式处理			278		1	1	0	1	121	62	13	KDADKK+Arial-BoldMT	0x2E	U+002E			
+61	cover	封面字样由封面样式处理			556		1	1	0	1	126	63	13	KDADKK+Arial-BoldMT	0x38	U+0038			
+62	cover	封面字样由封面样式处理			333		1	1	0	1	127	64	13	KDADKK+Arial-BoldMT	0x29	U+0029			
+63	cover	封面字样由封面样式处理			611		1	1	0	1	128	65	13	KDADKK+Arial-BoldMT	0x4C	U+004C			
+64	cover	封面字样由封面样式处理			278		1	1	0	1	129	66	13	KDADKK+Arial-BoldMT	0x49	U+0049			
+65	cover	封面字样由封面样式处理			722		1	1	0	1	131	67	13	KDADKK+Arial-BoldMT	0x43	U+0043			
+66	cover	封面字样由封面样式处理			778		1	1	0	1	132	68	13	KDADKK+Arial-BoldMT	0x4F	U+004F			
+67	cover	封面字样由封面样式处理			833		1	1	0	1	133	69	13	KDADKK+Arial-BoldMT	0x4D	U+004D			
+68	cover	封面字样由封面样式处理			722		1	1	0	1	135	70	12	KDADNP+Arial-ItalicMT	0x4E	U+004E			
+69	cover	封面字样由封面样式处理			222		17	1	0	1	136	71	12	KDADNP+Arial-ItalicMT	0x69	U+0069			
+70	cover	封面字样由封面样式处理			556		7	1	0	1	137	72	12	KDADNP+Arial-ItalicMT	0x68	U+0068			
+71	cover	封面字样由封面样式处理			222		5	1	0	1	139	73	12	KDADNP+Arial-ItalicMT	0x6C	U+006C			
+72	cover	封面字样由封面样式处理			556		8	1	0	1	141	75	12	KDADNP+Arial-ItalicMT	0x6E	U+006E			
+73	cover	封面字样由封面样式处理			556		2	1	0	1	146	76	12	KDADNP+Arial-ItalicMT	0x6F	U+006F			
+74	cover	封面字样由封面样式处理			556		6	1	0	1	148	77	12	KDADNP+Arial-ItalicMT	0x85	U+2013			
+75	cover	封面字样由封面样式处理			556		1	1	0	1	149	78	12	KDADNP+Arial-ItalicMT	0x71	U+0071			
+76	cover	封面字样由封面样式处理			556		9	1	0	1	150	79	12	KDADNP+Arial-ItalicMT	0x75	U+0075			
+77	cover	封面字样由封面样式处理			556		3	1	0	1	152	80	12	KDADNP+Arial-ItalicMT	0x70	U+0070			
+78	cover	封面字样由封面样式处理			556		5	1	0	1	154	81	12	KDADNP+Arial-ItalicMT	0x65	U+0065			
+79	cover	封面字样由封面样式处理			500		5	1	0	1	163	82	12	KDADNP+Arial-ItalicMT	0x73	U+0073			
+80	cover	封面字样由封面样式处理			278		2	1	0	1	164	83	12	KDADNP+Arial-ItalicMT	0x2C	U+002C			
+81	cover	封面字样由封面样式处理			833		2	1	0	1	173	84	12	KDADNP+Arial-ItalicMT	0x6D	U+006D			
+82	cover	封面字样由封面样式处理			556		2	1	0	1	177	85	12	KDADNP+Arial-ItalicMT	0x62	U+0062			
+83	cover	封面字样由封面样式处理			500		1	1	0	1	186	86	12	KDADNP+Arial-ItalicMT	0x76	U+0076			
+84	cover	封面字样由封面样式处理			556		1	1	0	1	187	87	12	KDADNP+Arial-ItalicMT	0x61	U+0061			
+85	cover	封面字样由封面样式处理			556		1	1	0	1	215	88	12	KDADNP+Arial-ItalicMT	0x64	U+0064			
+86	cover	封面字样由封面样式处理			278		1	1	0	1	217	89	12	KDADNP+Arial-ItalicMT	0x74	U+0074			
+87	cover	封面字样由封面样式处理			333		1	1	0	1	219	90	12	KDADNP+Arial-ItalicMT	0x72	U+0072			
+88	cover	封面字样由封面样式处理			278		1	1	0	1	223	91	12	KDADNP+Arial-ItalicMT	0x2E	U+002E			
+92	title	由标题、书名或强调样式处理			499		188	20	0	2	3	95	70	BJKLEO+AlibiItalic	0x76	U+0076			
+93	title	由标题、书名或强调样式处理			301		1033	27	0	2	4	96	70	BJKLEO+AlibiItalic	0x69	U+0069			
+94	body	正文、数字及标点由正文样式处理			533		22	11	0	2	7	97	65	BJKLGA+AbileItalic	0x46	U+0046			
+95	add	§7.32 · 双向对照表	U+F005F	002-scope	426	0.99634	3252	22	1	23	1500	2609	235	BFMJKC+AbileItalic	0x6F	U+006F	o	ss04=1	23-045
+96	add	§7.32 · 双向对照表	U+F0060	002-scope	358	0.99592	2681	22	1	23	1583	2616	235	BFMJKC+AbileItalic	0x72	U+0072	r	ss04=1	23-055
+97	add	§7.32 · 双向对照表	U+F0061	002-scope	363	0.99536	4117	22	1	23	1203	2623	235	BFMJKC+AbileItalic	0x65	U+0065	e	ss04=1	23-014
+98	add	斜体小写字母	U+F0062	002-scope	690	0.99539	359	19	0	2	11	101	65	BJKLGA+AbileItalic	0x77	U+0077	w	ss04=1	
+99	add	§7.32 · 双向对照表	U+F0063	002-scope	498	0.99492	1520	22	1	23	1170	2943	235	BFMJKC+AbileItalic	0x64	U+0064	d	ss04=1	23-011
+100	title	由标题、书名或强调样式处理			730		2	2	1	168	241	8327	1898	OAPPCD+AddeItalic	0x4E	U+004E			
+101	title	由标题、书名或强调样式处理			470		8	3	0	2	16	104	91	BJKLIC+AzzurroAzzurro	0x61	U+0061			
+102	title	由标题、书名或强调样式处理			304		11	3	0	2	17	105	91	BJKLIC+AzzurroAzzurro	0x74	U+0074			
+103	title	由标题、书名或强调样式处理			520		5	2	0	2	18	106	91	BJKLIC+AzzurroAzzurro	0x75	U+0075			
+104	title	由标题、书名或强调样式处理			372		5	2	0	2	19	107	91	BJKLIC+AzzurroAzzurro	0x72	U+0072			
+105	title	由标题、书名或强调样式处理			279		5	2	0	2	21	108	91	BJKLIC+AzzurroAzzurro	0x6C	U+006C			
+107	title	由标题、书名或强调样式处理			584		12	3	0	2	23	110	91	BJKLIC+AzzurroAzzurro	0x50	U+0050			
+108	title	由标题、书名或强调样式处理			535		2	2	1	168	250	8335	1898	OAPPCD+AddeItalic	0x68	U+0068			
+109	title	由标题、书名或强调样式处理			436		8	3	0	2	25	112	91	BJKLIC+AzzurroAzzurro	0x6F	U+006F			
+110	title	由标题、书名或强调样式处理			524		6	2	0	2	26	113	91	BJKLIC+AzzurroAzzurro	0x6E	U+006E			
+111	title	由标题、书名或强调样式处理			370		4	2	1	168	253	8338	1898	OAPPCD+AddeItalic	0x65	U+0065			
+112	title	由标题、书名或强调样式处理			296		7	2	0	2	29	115	91	BJKLIC+AzzurroAzzurro	0x69	U+0069			
+113	title	由标题、书名或强调样式处理			360		7	3	0	2	30	116	91	BJKLIC+AzzurroAzzurro	0x63	U+0063			
+114	title	由标题、书名或强调样式处理			290		5	3	0	2	31	117	91	BJKLIC+AzzurroAzzurro	0x73	U+0073			
+115	title	由标题、书名或强调样式处理			788		3	2	0	2	33	118	91	BJKLIC+AzzurroAzzurro	0x8D	U+201C			
+116	title	由标题、书名或强调样式处理			640		2	2	1	168	261	8343	1898	OAPPCD+AddeItalic	0x54	U+0054			
+117	title	由标题、书名或强调样式处理			608		11	2	0	2	43	120	91	BJKLIC+AzzurroAzzurro	0x41	U+0041			
+118	title	由标题、书名或强调样式处理			398		2	1	0	2	54	121	91	BJKLIC+AzzurroAzzurro	0x79	U+0079			
+119	title	由标题、书名或强调样式处理			255		2	1	0	2	55	122	91	BJKLIC+AzzurroAzzurro	0x2C	U+002C			
+120	title	由标题、书名或强调样式处理			499		2	2	0	2	59	123	91	BJKLIC+AzzurroAzzurro	0x64	U+0064			
+121	title	由标题、书名或强调样式处理			304		1	1	0	2	69	124	91	BJKLIC+AzzurroAzzurro	0x66	U+0066			
+124	body	正文、数字及标点由正文样式处理			361		33724	23	0	2	83	127	75	BJKKPK+AbileAbile	0x72	U+0072			
+126	body	正文、数字及标点由正文样式处理			262		26619	22	0	2	85	129	75	BJKKPK+AbileAbile	0x6C	U+006C			
+131	body	正文、数字及标点由正文样式处理			417		44856	23	0	2	92	134	75	BJKKPK+AbileAbile	0x61	U+0061			
+134	body	正文、数字及标点由正文样式处理			415		20231	23	0	2	95	137	75	BJKKPK+AbileAbile	0x63	U+0063			
+135	body	正文、数字及标点由正文样式处理			272		42192	23	0	2	97	138	75	BJKKPK+AbileAbile	0x69	U+0069			
+139	body	正文或标题的连写，保留分写字母			1076		1098	24	0	2	105	142	83	BJKLJE+AiutoItalic	0x1D	U+02DB			
+140	body	正文、数字及标点由正文样式处理			292		8636	23	0	2	118	143	75	BJKKPK+AbileAbile	0x66	U+0066			
+141	body	正文、数字及标点由正文样式处理			739		60	15	0	2	120	144	65	BJKLGA+AbileItalic	0x4E	U+004E			
+142	body	正文、数字及标点由正文样式处理			552		423	21	0	2	121	145	65	BJKLGA+AbileItalic	0x50	U+0050			
+143	body	正文、数字及标点由正文样式处理			634		50	14	0	2	122	146	65	BJKLGA+AbileItalic	0x54	U+0054			
+144	add	§7.32 · 双向对照表	U+F0090	002-scope	243	1.00000	51	8	1	23	1111	3002	235	BFMJKC+AbileItalic	0x2F	U+002F			23-005
+145	body	正文、数字及标点由正文样式处理			761		158	18	0	2	124	148	65	BJKLGA+AbileItalic	0x48	U+0048			
+146	add	§7.32 · 双向对照表	U+F0092	002-scope	476	0.99730	1107	23	1	23	1340	3006	235	BFMJKC+AbileItalic	0x68	U+0068	h	ss04=1	23-027
+148	body	正文标点或 & 形，按原页核对			619		385	19	0	2	129	152	75	BJKKPK+AbileAbile	0x8D	U+201C			
+157	body	正文、数字及标点由正文样式处理			465		384	18	0	2	177	161	75	BJKKPK+AbileAbile	0x37	U+0037			
+160	add	§7.39 · 连写反例	U+FB01	scope-composed	537	0.98874	856	22	0	2	210	164	75	BJKKPK+AbileAbile	0x93	U+FB01			
+162	add	§7.39 · 连写反例	U+FB00	scope-composed	556	0.98278	682	22	0	2	229	166	75	BJKKPK+AbileAbile	0x82	U+2021			
+167	body	正文、数字及标点由正文样式处理			660		93	17	0	2	383	171	75	BJKKPK+AbileAbile	0x52	U+0052			
+170	body	正文、数字及标点由正文样式处理			691		78	14	0	2	488	174	75	BJKKPK+AbileAbile	0x56	U+0056			
+172	body	正文、数字及标点由正文样式处理			711		220	22	0	2	505	176	75	BJKKPK+AbileAbile	0x43	U+0043			
+175	body	正文、数字及标点由正文样式处理			487		351	21	0	2	585	179	75	BJKKPK+AbileAbile	0x53	U+0053			
+177	add	§7.39 · 连写反例	U+FB03	scope-composed	805	0.98712	249	20	0	2	635	181	75	BJKKPK+AbileAbile	0x91	U+201A			
+178	body	正文、数字及标点由正文样式处理			341		312	19	0	2	641	182	65	BJKLGA+AbileItalic	0x49	U+0049			
+179	body	正文、数字及标点由正文样式处理			596		248	19	0	2	643	183	65	BJKLGA+AbileItalic	0x41	U+0041			
+184	add	IPA 缩写中的专用字样	U+F00B8	002-scope	340	0.99372	50	7	0	2	803	188	83	BJKLJE+AiutoItalic	0x6F	U+006F			
+185	add	IPA 缩写中的专用字样	U+F00B9	scope-drawn	445	0.96947	48	7	0	2	804	189	83	BJKLJE+AiutoItalic	0x86	U+0192			
+189	title	由标题、书名或强调样式处理			709		13	7	0	2	816	193	96	BJKLPJ+AlibiAlibi	0x43	U+0043			
+190	title	由标题、书名或强调样式处理			507		308	16	0	2	817	194	96	BJKLPJ+AlibiAlibi	0x6F	U+006F			
+191	title	由标题、书名或强调样式处理			518		238	16	0	2	818	195	96	BJKLPJ+AlibiAlibi	0x6E	U+006E			
+192	title	由标题、书名或强调样式处理			336		248	15	0	2	819	196	96	BJKLPJ+AlibiAlibi	0x74	U+0074			
+193	title	由标题、书名或强调样式处理			424		234	17	0	2	820	197	96	BJKLPJ+AlibiAlibi	0x65	U+0065			
+194	title	由标题、书名或强调样式处理			341		255	16	0	2	823	198	96	BJKLPJ+AlibiAlibi	0x73	U+0073			
+198	body	正文、数字及标点由正文样式处理			546		37	10	0	3	332	202	65	BJKLGA+AbileItalic	0x4C	U+004C			
+203	add	§7.32 · 双向对照表	U+F00CB	002-scope	321	0.99674	3042	22	1	23	1361	2617	235	BFMJKC+AbileItalic	0x69	U+0069	i	ss04=1	23-029
+204	add	§7.32 · 双向对照表	U+F00CC	002-scope	470	0.99798	1306	21	1	23	1566	2610	235	BFMJKC+AbileItalic	0x70	U+0070	p	ss04=1	23-053
+205	add	§7.32 · 双向对照表	U+F00CD	002-scope	466	0.99060	3947	22	1	23	1072	2614	235	BFMJKC+AbileItalic	0x61	U+0061	a	ss04=1	23-001
+207	add	IPA 缩写中的专用字样	U+F00CF	scope-drawn	471	0.97349	3	3	0	3	637	211	83	BJKLJE+AiutoItalic	0x82	U+2021			
+208	body	正文、数字及标点由正文样式处理			798		121	21	0	3	682	212	75	BJKKPK+AbileAbile	0x4E	U+004E			
+209	add	§7.39 · 连写反例	U+FB02	scope-composed	537	0.98973	133	18	0	3	790	213	75	BJKKPK+AbileAbile	0x94	U+FB02			
+210	body	正文、数字及标点由正文样式处理			568		165	16	0	3	797	214	75	BJKKPK+AbileAbile	0x4C	U+004C			
+211	add	§7.32 · 双向对照表	U+F00D3	002-scope	355	0.99400	1405	22	1	24	1688	2621	235	BFMJKC+AbileItalic	0x63	U+0063	c	ss04=1	24-061
+212	add	§7.32 · 双向对照表	U+F00D4	002-scope	526	0.99750	2746	22	1	23	1474	2613	235	BFMJKC+AbileItalic	0x6E	U+006E	n	ss04=1	23-042
+213	add	§7.32 · 双向对照表	U+F00D5	002-scope	318	0.99800	2889	22	1	23	1671	2608	235	BFMJKC+AbileItalic	0x74	U+0074	t	ss04=1	23-064
+214	add	§7.32 · 双向对照表	U+F00D6	002-scope	275	0.99518	2334	23	1	23	1614	2607	235	BFMJKC+AbileItalic	0x73	U+0073	s	ss04=1	23-058
+216	body	正文、数字及标点由正文样式处理			268		353	22	0	3	1338	220	75	BJKKPK+AbileAbile	0x6A	U+006A			
+217	title	由标题、书名或强调样式处理			594		1244	24	0	3	1439	221	70	BJKLEO+AlibiItalic	0x6E	U+006E			
+218	title	由标题、书名或强调样式处理			472		1196	30	0	3	1440	222	70	BJKLEO+AlibiItalic	0x61	U+0061			
+219	title	由标题、书名或强调样式处理			483		1399	26	0	3	1441	223	70	BJKLEO+AlibiItalic	0x74	U+0074			
+220	title	由标题、书名或强调样式处理			565		480	22	0	3	1442	224	70	BJKLEO+AlibiItalic	0x75	U+0075			
+221	title	由标题、书名或强调样式处理			501		753	23	0	3	1443	225	70	BJKLEO+AlibiItalic	0x72	U+0072			
+222	title	由标题、书名或强调样式处理			437		639	17	0	3	1445	226	70	BJKLEO+AlibiItalic	0x6C	U+006C			
+223	title	由标题、书名或强调样式处理			461		529	24	0	3	1447	228	70	BJKLEO+AlibiItalic	0x70	U+0070			
+224	title	由标题、书名或强调样式处理			625		341	22	0	3	1448	229	70	BJKLEO+AlibiItalic	0x68	U+0068			
+225	title	由标题、书名或强调样式处理			581		1273	24	0	3	1449	230	70	BJKLEO+AlibiItalic	0x6F	U+006F			
+226	title	由标题、书名或强调样式处理			463		1172	27	0	3	1451	231	70	BJKLEO+AlibiItalic	0x65	U+0065			
+227	title	由标题、书名或强调样式处理			516		879	29	0	3	1454	232	70	BJKLEO+AlibiItalic	0x63	U+0063			
+228	title	由标题、书名或强调样式处理			375		993	24	0	3	1455	233	70	BJKLEO+AlibiItalic	0x73	U+0073			
+229	body	正文、数字及标点由正文样式处理			512		631	22	0	4	568	234	75	BJKKPK+AbileAbile	0x71	U+0071			
+230	body	正文、数字及标点由正文样式处理			734		7	6	0	4	891	235	65	BJKLGA+AbileItalic	0x55	U+0055			
+231	add	§7.32 · 双向对照表	U+F00E7	002-scope	258	0.99683	2455	22	1	23	1430	2615	235	BFMJKC+AbileItalic	0x6C	U+006C	l	ss04=1	23-036
+232	add	§7.32 · 双向对照表	U+F00E8	002-scope	389	0.99324	205	19	1	23	1785	2968	235	BFMJKC+AbileItalic	0x7A	U+007A	z	ss04=1	23-076
+233	add	§7.32 · 双向对照表	U+F00E9	002-scope	489	0.99649	554	22	1	23	1119	3034	235	BFMJKC+AbileItalic	0x62	U+0062	b	ss04=1	23-006
+234	add	§7.32 · 双向对照表	U+F00EA	002-scope	401	0.99659	711	22	1	23	1276	2984	235	BFMJKC+AbileItalic	0x67	U+0067	g	ss04=1	23-022
+235	add	§7.32 · 双向对照表	U+F00EB	002-scope	384	0.99484	562	22	1	24	1237	2944	235	BFMJKC+AbileItalic	0x79	U+0079	y	ss04=1	24-027
+236	add	§7.32 · 双向对照表	U+F00EC	002-scope	441	0.99496	119	20	1	24	1924	2624	235	BFMJKC+AbileItalic	0x78	U+0078	x	ss04=1	24-071
+237	add	§7.32 · 双向对照表	U+F00ED	002-scope	521	0.99649	1212	22	1	23	1711	2967	235	BFMJKC+AbileItalic	0x75	U+0075	u	ss04=1	23-068
+238	title	由标题、书名或强调样式处理			465		2	2	0	5	0	243	164	BMBLJG+AlibiAlibi	0x30	U+0030			
+239	title	由标题、书名或强调样式处理			270		16	16	0	5	1	244	164	BMBLJG+AlibiAlibi	0x2E	U+002E			
+240	title	由标题、书名或强调样式处理			548		2	2	0	5	2	245	164	BMBLJG+AlibiAlibi	0x46	U+0046			
+241	title	由标题、书名或强调样式处理			389		156	14	0	5	4	247	164	BMBLJG+AlibiAlibi	0x72	U+0072			
+242	title	由标题、书名或强调样式处理			719		20	8	0	5	6	249	164	BMBLJG+AlibiAlibi	0x77	U+0077			
+243	title	由标题、书名或强调样式处理			528		82	16	0	5	9	250	164	BMBLJG+AlibiAlibi	0x64	U+0064			
+247	add	§7.32 · 双向对照表	U+F00F7	002-scope	274	0.99578	304	18	1	23	1269	2620	235	BFMJKC+AbileItalic	0x66	U+0066	f	ss04=1	23-021
+248	add	§7.32 · 双向对照表	U+F00F8	002-scope	765	0.99656	1020	21	1	23	1462	2625	235	BFMJKC+AbileItalic	0x6D	U+006D	m	ss04=1	23-040
+250	body	正文、数字及标点由正文样式处理			320		105	16	0	5	1462	316	128	BMBLPO+AbileItalic	0x5D	U+005D			
+251	add	§7.32 · 双向对照表	U+F00FB	002-scope	273	0.98958	589	19	1	23	1098	2611	235	BFMJKC+AbileItalic	0x1E	U+02DA			23-004
+252	add	§7.32 · 双向对照表	U+F00FC	002-scope	470	0.99699	304	19	1	23	1424	2947	235	BFMJKC+AbileItalic	0x6B	U+006B	k	ss04=1	23-035
+253	body	正文、数字及标点由正文样式处理			566		30	10	0	5	1871	325	128	BMBLPO+AbileItalic	0x45	U+0045			
+254	title	由标题、书名或强调样式处理			328		1	1	0	5	1892	330	123	BMBMFC+AlibiItalic	0xD3	U+00D3			
+256	title	由标题、书名或强调样式处理			588		351	24	0	6	3232	361	123	BMBMFC+AlibiItalic	0x64	U+0064			
+257	title	由标题、书名或强调样式处理			690		187	18	0	12	2334	645	203	BDEOJP+AlibiItalic	0x6D	U+006D			
+260	body	正文标点或 & 形，按原页核对			335		93	15	0	6	1984	350	143	BMBLLI+AbileAbile	0x7B	U+007B			
+264	title	由标题、书名或强调样式处理			425		114	16	0	6	3225	356	123	BMBMFC+AlibiItalic	0x66	U+0066			
+265	title	由标题、书名或强调样式处理			723		46	8	0	6	3229	360	123	BMBMFC+AlibiItalic	0x77	U+0077			
+266	title	由标题、书名或强调样式处理			495		22	11	0	6	3234	363	123	BMBMFC+AlibiItalic	0x78	U+0078			
+284	body	正文、数字及标点由正文样式处理			232		60	14	0	7	1161	384	128	BMBLPO+AbileItalic	0x2E	U+002E			
+286	add	§7.32 · 双向对照表	U+F011E	002-scope	447	0.99641	744	20	1	23	1779	2622	235	BFMJKC+AbileItalic	0x76	U+0076	v	ss04=1	23-075
+291	body	正文标点或 & 形，按原页核对			765		3	3	0	7	1550	397	128	BMBLPO+AbileItalic	0x24	U+0024			
+292	body	正文、数字及标点由正文样式处理			320		49	10	0	7	1561	399	128	BMBLPO+AbileItalic	0x5B	U+005B			
+293	body	正文或标题的连写，保留分写字母			1468		67	18	0	7	2230	402	138	BMBLMK+AiutoItalic	0x88	U+2039			
+294	add	§7.32 · 双向对照表	U+F0126	002-scope	190	0.99141	130	11	1	24	1920	2988	235	BFMJKC+AbileItalic	0x27	U+0027			24-071
+296	title	由标题、书名或强调样式处理			496		88	19	0	7	3322	409	123	BMBMFC+AlibiItalic	0x62	U+0062			
+297	title	由标题、书名或强调样式处理			524		35	11	0	7	3325	410	123	BMBMFC+AlibiItalic	0x6B	U+006B			
+298	body	正文、数字及标点由正文样式处理			874		47	15	0	8	1054	416	128	BMBLPO+AbileItalic	0x4D	U+004D			
+299	body	正文或标题的连写，保留分写字母			1209		27	13	0	8	1096	417	133	BMBLOM+AxyzAxyz	0xA9	U+00A9			
+300	body	正文、数字及标点由正文样式处理			878		9	5	0	8	1115	418	128	BMBLPO+AbileItalic	0x57	U+0057			
+301	body	正文、数字及标点由正文样式处理			465		3	2	0	8	1120	419	128	BMBLPO+AbileItalic	0x35	U+0035			
+302	body	正文、数字及标点由正文样式处理			465		4	3	0	8	1122	420	128	BMBLPO+AbileItalic	0x31	U+0031			
+304	add	斜体小写字母	U+F0130	002-scope	488	0.99618	65	17	0	8	1165	422	128	BMBLPO+AbileItalic	0x71	U+0071	q	ss04=1	
+305	add	§7.32 · 双向对照表	U+F0131	002-scope	272	0.99605	42	12	1	23	1414	3031	235	BFMJKC+AbileItalic	0x6A	U+006A	j	ss04=1	23-034
+306	add	§7.32 · 双向对照表	U+F0132	002-scope	521	0.99527	5	4	1	24	1505	3542	235	BFMJKC+AbileItalic	0xFA	U+00FA			24-048
+307	body	正文、数字及标点由正文样式处理			471		77	14	0	8	1321	427	128	BMBLPO+AbileItalic	0x53	U+0053			
+316	title	由标题、书名或强调样式处理			525		28	8	0	8	1559	436	164	BMBLJG+AlibiAlibi	0x62	U+0062			
+317	title	由标题、书名或强调样式处理			273		125	14	0	8	1561	437	164	BMBLJG+AlibiAlibi	0x6C	U+006C			
+318	title	由标题、书名或强调样式处理			487		1	1	0	8	1569	438	151	BMBOJM+AzzurroAzzurro	0x62	U+0062			
+320	body	正文或标题的连写，保留分写字母			714		34	11	0	8	2892	451	151	BMBOJM+AzzurroAzzurro	0x01	U+2248			
+321	add	重音或分音符字母	U+00ED	001-scope	272	0.99788	3	1	0	8	2952	453	143	BMBLLI+AbileAbile	0xEC	U+00EC			
+322	title	由标题、书名或强调样式处理			704		7	4	0	8	3029	456	113	BMBOMP+AzzurroItalic	0x01	U+222B			
+323	add	重音或分音符字母	U+00E9	001-scope	411	0.99670	1	1	0	8	3032	457	143	BMBLLI+AbileAbile	0xE9	U+00E9			
+324	body	正文或标题的连写，保留分写字母			909		11	6	0	8	3110	459	133	BMBLOM+AxyzAxyz	0x63	U+0063			
+325	body	正文、数字及标点由正文样式处理			360		66	13	0	9	109	461	143	BMBLLI+AbileAbile	0x4A	U+004A			
+326	add	重音或分音符字母	U+00E8	001-scope	411	0.99670	1	1	0	9	372	463	143	BMBLLI+AbileAbile	0xE8	U+00E8			
+328	add	百分号位置	U+F0148	001-scope	750	0.99343	6	5	0	9	731	465	108	BMBPFG+AgensAgens	0x25	U+0025			
+329	body	正文、数字及标点由正文样式处理			336		63	9	0	9	1013	466	128	BMBLPO+AbileItalic	0x28	U+0028			
+330	body	正文、数字及标点由正文样式处理			739		37	14	0	9	1228	468	128	BMBLPO+AbileItalic	0x44	U+0044			
+332	add	§7.32 · 双向对照表	U+F014C	002-scope	466	0.99582	35	8	1	24	969	3510	235	BFMJKC+AbileItalic	0xE0	U+00E0			24-012
+334	body	正文或标题的连写，保留分写字母			1008		17	9	0	9	2289	472	138	BMBLMK+AiutoItalic	0x81	U+2020			
+336	add	作者署名的连写	U+F0150	001-scope	1644	0.99447	3	3	0	10	2094	480	108	BMBPFG+AgensAgens	0x1C	U+02DD			
+337	add	§7.32 · 双向对照表	U+F0151	002-scope	262	0.99531	5	4	1	24	2350	3640	235	BFMJKC+AbileItalic	0x3A	U+003A			24-098
+338	title	由标题、书名或强调样式处理			465		9	8	0	11	0	482	285	BDENDJ+AlibiAlibi	0x31	U+0031			
+339	title	由标题、书名或强调样式处理			603		18	9	0	11	2	484	285	BDENDJ+AlibiAlibi	0x50	U+0050			
+340	title	由标题、书名或强调样式处理			535		62	15	0	11	6	488	285	BDENDJ+AlibiAlibi	0x75	U+0075			
+348	add	field 中与右侧字母配合的 f	U+F015C	scope-drawn	274	0.96834	1	1	0	11	1717	577	218	BDENKA+AiutoItalic	0xE1	U+00E1			
+349	add	例词中的短竖笔字形	U+F015D	001-scope	272	0.99766	2	2	0	11	1718	578	264	BDENOF+AgensAgens	0xA4	U+00A4			
+354	body	正文、数字及标点由正文样式处理			320		10	4	0	11	2687	603	223	BDENHO+AbileItalic	0x7B	U+007B			
+355	body	正文、数字及标点由正文样式处理			320		9	3	0	11	2689	604	223	BDENHO+AbileItalic	0x7D	U+007D			
+357	title	由标题、书名或强调样式处理			697		11	7	0	12	0	606	285	BDENDJ+AlibiAlibi	0x54	U+0054			
+358	title	由标题、书名或强调样式处理			435		206	15	0	12	2	607	285	BDENDJ+AlibiAlibi	0x61	U+0061			
+359	title	由标题、书名或强调样式处理			415		152	14	0	12	5	610	285	BDENDJ+AlibiAlibi	0x63	U+0063			
+360	title	由标题、书名或强调样式处理			283		261	14	0	12	7	611	285	BDENDJ+AlibiAlibi	0x69	U+0069			
+361	title	由标题、书名或强调样式处理			531		75	13	0	12	8	612	285	BDENDJ+AlibiAlibi	0x70	U+0070			
+362	body	正文、数字及标点由正文样式处理			262		58	15	0	12	206	617	223	BDENHO+AbileItalic	0x18	U+02D8			
+363	title	由标题、书名或强调样式处理			544		195	16	0	12	432	625	203	BDEOJP+AlibiItalic	0x67	U+0067			
+365	add	重音或分音符字母	U+00E1	001-scope	417	0.99517	4	2	0	12	1122	632	228	BDENFL+AbileAbile	0xE1	U+00E1			
+389	body	正文或标题的连写，保留分写字母			528		48	14	0	14	1647	702	223	BDENHO+AbileItalic	0x93	U+FB01			
+391	history	字体比较中的同一组例字			500		6	2	0	14	2904	708	351	BDFALI+ManojManoj	0x6F	U+006F			
+392	history	字体比较中的同一组例字			465		5	2	0	14	2907	709	346	BDFAMK+CarolCarol	0x6F	U+006F			
+393	history	字体比较中的同一组例字			371		6	2	0	14	2910	710	341	BDFANM+ColtoColto	0x6F	U+006F			
+394	history	字体比较中的同一组例字			444		6	2	0	14	2913	711	336	BDFAON+FridaFrida	0x6F	U+006F			
+407	add	§7.32 · 双向对照表	U+F0197	scope-composed	521	0.99701	5	4	1	24	1487	3016	103	BFNDML+AdhocItalic	0x75	U+0075			24-047
+411	add	§7.32 · 双向对照表	U+F019B	001-scope	426	0.99599	11	3	1	23	1508	3126	103	BFNDML+AdhocItalic	0x24	U+0024			23-046
+415	body	正文或标题的连写，保留分写字母			1128		9	5	0	16	2581	750	203	BDEOJP+AlibiItalic	0x1D	U+02DB			
+416	title	由标题、书名或强调样式处理			316		28	11	0	16	2594	752	285	BDENDJ+AlibiAlibi	0x66	U+0066			
+417	title	由标题、书名或强调样式处理			755		1	1	0	16	2596	753	319	BDFCKC+AzzurroItalic	0x4E	U+004E			
+418	title	由标题、书名或强调样式处理			602		9	3	0	16	2597	754	319	BDFCKC+AzzurroItalic	0x50	U+0050			
+419	title	由标题、书名或强调样式处理			660		1	1	0	16	2598	755	319	BDFCKC+AzzurroItalic	0x54	U+0054			
+420	title	由标题、书名或强调样式处理			272		1	1	0	16	2599	756	319	BDFCKC+AzzurroItalic	0x2F	U+002F			
+421	title	由标题、书名或强调样式处理			799		2	1	0	16	2600	757	319	BDFCKC+AzzurroItalic	0x48	U+0048			
+422	title	由标题、书名或强调样式处理			549		1	1	0	16	2602	758	319	BDFCKC+AzzurroItalic	0x68	U+0068			
+424	title	由标题、书名或强调样式处理			849		23	8	0	16	2604	760	285	BDENDJ+AlibiAlibi	0x8D	U+201C			
+425	title	由标题、书名或强调样式处理			383		1	1	0	16	2611	761	319	BDFCKC+AzzurroItalic	0x72	U+0072			
+427	body	正文、数字及标点由正文样式处理			562		41	10	0	17	1832	768	223	BDENHO+AbileItalic	0x85	U+2013			
+428	body	正文、数字及标点由正文样式处理			622		225	12	0	17	2284	769	223	BDENHO+AbileItalic	0x56	U+0056			
+429	body	正文、数字及标点由正文样式处理			646		284	16	0	17	2296	770	223	BDENHO+AbileItalic	0x43	U+0043			
+430	body	正文、数字及标点由正文样式处理			730		36	8	0	18	1076	773	223	BDENHO+AbileItalic	0x4F	U+004F			
+431	body	正文、数字及标点由正文样式处理			465		2	2	0	18	2922	778	223	BDENHO+AbileItalic	0x32	U+0032			
+432	body	正文或标题的连写，保留分写字母			783		7	3	0	19	245	780	223	BDENHO+AbileItalic	0x91	U+201A			
+433	body	正文标点或 & 形，按原页核对			384		6	4	0	19	2733	783	208	BDEOBJ+AxyzAxyz	0xE8	U+00E8			
+434	body	正文标点或 & 形，按原页核对			364		6	4	0	19	2738	784	208	BDEOBJ+AxyzAxyz	0xB6	U+00B6			
+435	body	正文或标题的连写，保留分写字母			529		18	7	0	20	1385	785	223	BDENHO+AbileItalic	0x82	U+2021			
+450	title	由标题、书名或强调样式处理			807		7	4	0	22	2351	803	285	BDENDJ+AlibiAlibi	0x4F	U+004F			
+451	title	由标题、书名或强调样式处理			469		40	10	0	22	2356	805	285	BDENDJ+AlibiAlibi	0x76	U+0076			
+452	title	由标题、书名或强调样式处理			522		58	12	0	22	2368	806	285	BDENDJ+AlibiAlibi	0x68	U+0068			
+453	title	由标题、书名或强调样式处理			813		53	11	0	22	2379	807	285	BDENDJ+AlibiAlibi	0x6D	U+006D			
+454	title	由标题、书名或强调样式处理			479		35	12	0	22	2385	808	285	BDENDJ+AlibiAlibi	0x67	U+0067			
+455	title	由标题、书名或强调样式处理			491		34	11	0	22	2386	809	285	BDENDJ+AlibiAlibi	0x79	U+0079			
+457	add	重音或分音符字母	U+00EF	001-scope	272	0.99631	1	1	0	23	1141	811	228	BDENFL+AbileAbile	0xEF	U+00EF			
+462	language	希腊文例词和附标			376		14	4	0	24	693	816	259	BDFILF+DianaItalic	0x6E	U+006E			
+463	language	希腊文例词和附标			462		5	5	0	24	694	817	259	BDFILF+DianaItalic	0xD2	U+00D2			
+464	language	希腊文例词和附标			456		8	3	0	24	695	818	259	BDFILF+DianaItalic	0x6D	U+006D			
+465	language	希腊文例词和附标			462		19	3	0	24	696	819	259	BDFILF+DianaItalic	0x6F	U+006F			
+466	language	希腊文例词和附标			372		14	5	0	24	697	820	259	BDFILF+DianaItalic	0x77	U+0077			
+467	add	§7.32 · 双向对照表	U+F01D3	002-scope	426	0.99686	17	6	1	24	1517	3024	235	BFMJKC+AbileItalic	0xF3	U+00F3			24-049
+468	language	希腊文例词和附标			444		8	4	0	24	724	822	259	BDFILF+DianaItalic	0x6B	U+006B			
+469	language	希腊文例词和附标			484		18	4	0	24	725	823	259	BDFILF+DianaItalic	0x61	U+0061			
+470	language	希腊文例词和附标			645		1	1	0	24	727	824	259	BDFILF+DianaItalic	0x01	U+2248			
+471	add	§7.32 · 双向对照表	U+F01D7	002-scope	426	0.99760	5	4	1	24	1533	3544	235	BFMJKC+AbileItalic	0xF4	U+00F4			24-050
+472	language	希腊文例词和附标			414		6	4	0	24	764	826	259	BDFILF+DianaItalic	0x64	U+0064			
+473	language	希腊文例词和附标			423		1	1	0	24	765	827	259	BDFILF+DianaItalic	0x02	U+221E			
+474	language	希腊文例词和附标			423		11	3	0	24	766	828	259	BDFILF+DianaItalic	0x6C	U+006C			
+475	add	§7.32 · 双向对照表	U+F01DB	002-scope	363	0.99670	5	5	1	24	808	3499	235	BFMJKC+AbileItalic	0xEA	U+00EA			24-004
+482	body	正文、数字及标点由正文样式处理			372		18	9	0	24	2960	837	223	BDENHO+AbileItalic	0xF7	U+00F7			
+483	add	例词之间的缩写	U+F01E3	001-scope	813	0.99479	28	10	0	25	704	841	218	BDENKA+AiutoItalic	0x84	U+2014			
+484	body	正文或标题的连写，保留分写字母			513		23	9	0	25	733	842	223	BDENHO+AbileItalic	0x94	U+FB02			
+485	add	§7.32 · 双向对照表	U+F01E5	002-scope	292	0.99566	3	2	1	23	1389	3446	105	BFNEHE+AgensItalic	0x69	U+0069			23-032
+486	add	§7.32 · 双向对照表	U+F01E6	002-scope	521	0.99648	3	2	1	23	1739	3478	105	BFNEHE+AgensItalic	0x75	U+0075			23-071
+487	add	§7.32 · 双向对照表	U+F01E7	scope-composed	292	0.99748	6	3	1	24	787	3498	103	BFNDML+AdhocItalic	0xA4	U+00A4			24-002
+488	add	§7.32 · 双向对照表	U+F01E8	scope-composed	521	0.99656	5	3	1	24	1507	3543	103	BFNDML+AdhocItalic	0xA8	U+00A8			24-048
+489	add	§7.32 · 双向对照表	U+F01E9	002-scope	363	0.99484	27	10	1	24	797	3010	235	BFMJKC+AbileItalic	0xE9	U+00E9			24-003
+497	title	由标题、书名或强调样式处理			465		5	4	0	27	0	855	483	BLFGNH+AlibiAlibi	0x32	U+0032			
+498	title	由标题、书名或强调样式处理			799		6	4	0	27	2	857	483	BLFGNH+AlibiAlibi	0x44	U+0044			
+499	title	由标题、书名或强调样式处理			453		64	11	0	28	601	977	458	BLFHID+AlibiItalic	0x79	U+0079			
+500	title	由标题、书名或强调样式处理			486		6	4	0	28	2052	993	458	BLFHID+AlibiItalic	0x7A	U+007A			
+501	history	字体比较中的同一组例字			278		2	1	0	30	2334	1015	555	BLGCGG+ManojManoj	0x66	U+0066			
+502	history	字体比较中的同一组例字			559		3	1	0	30	2335	1016	550	BLGCII+CarolCarol	0x61	U+0061			
+503	history	字体比较中的同一组例字			278		4	1	0	30	2336	1017	545	BLGCJK+FridaFrida	0x6C	U+006C			
+504	history	字体比较中的同一组例字			296		4	1	0	30	2337	1018	540	BLGCKM+ColtoColto	0x6C	U+006C			
+505	history	字体比较中的同一组例字			371		2	1	0	30	2340	1019	540	BLGCKM+ColtoColto	0x64	U+0064			
+506	history	字体比较中的同一组例字			406		2	1	0	30	2342	1021	550	BLGCII+CarolCarol	0x67	U+0067			
+507	history	字体比较中的同一组例字			556		2	1	0	30	2345	1022	555	BLGCGG+ManojManoj	0x70	U+0070			
+508	history	字体比较中的同一组例字			334		4	1	0	30	2346	1023	550	BLGCII+CarolCarol	0x6C	U+006C			
+509	history	字体比较中的同一组例字			426		3	1	0	30	2347	1024	540	BLGCKM+ColtoColto	0x61	U+0061			
+510	history	字体比较中的同一组例字			444		2	1	0	30	2348	1025	545	BLGCJK+FridaFrida	0x79	U+0079			
+511	history	字体比较中的同一组例字			462		2	1	0	30	2351	1026	550	BLGCII+CarolCarol	0x74	U+0074			
+512	history	字体比较中的同一组例字			722		2	1	0	30	2353	1028	555	BLGCGG+ManojManoj	0x6D	U+006D			
+513	history	字体比较中的同一组例字			389		3	1	0	30	2355	1029	545	BLGCJK+FridaFrida	0x72	U+0072			
+514	history	字体比较中的同一组例字			426		3	1	0	30	2356	1030	540	BLGCKM+ColtoColto	0x72	U+0072			
+515	history	字体比较中的同一组例字			652		2	1	0	30	2358	1032	550	BLGCII+CarolCarol	0x77	U+0077			
+516	history	字体比较中的同一组例字			556		2	1	0	30	2578	1033	555	BLGCGG+ManojManoj	0x61	U+0061			
+517	history	字体比较中的同一组例字			222		3	1	0	30	2579	1034	555	BLGCGG+ManojManoj	0x6C	U+006C			
+518	history	字体比较中的同一组例字			556		1	1	0	30	2583	1035	555	BLGCGG+ManojManoj	0x64	U+0064			
+519	history	字体比较中的同一组例字			556		1	1	0	30	2585	1036	555	BLGCGG+ManojManoj	0x67	U+0067			
+520	history	字体比较中的同一组例字			500		1	1	0	30	2591	1037	555	BLGCGG+ManojManoj	0x79	U+0079			
+521	history	字体比较中的同一组例字			278		1	1	0	30	2594	1038	555	BLGCGG+ManojManoj	0x74	U+0074			
+522	history	字体比较中的同一组例字			389		2	1	0	30	2598	1039	555	BLGCGG+ManojManoj	0x72	U+0072			
+523	history	字体比较中的同一组例字			722		1	1	0	30	2601	1040	555	BLGCGG+ManojManoj	0x77	U+0077			
+524	history	字体比较中的同一组例字			459		1	1	0	30	2606	1041	550	BLGCII+CarolCarol	0x66	U+0066			
+525	history	字体比较中的同一组例字			496		1	1	0	30	2612	1042	550	BLGCII+CarolCarol	0x64	U+0064			
+526	history	字体比较中的同一组例字			530		1	1	0	30	2617	1044	550	BLGCII+CarolCarol	0x70	U+0070			
+527	history	字体比较中的同一组例字			532		1	1	0	30	2620	1045	550	BLGCII+CarolCarol	0x79	U+0079			
+528	history	字体比较中的同一组例字			760		1	1	0	30	2625	1046	550	BLGCII+CarolCarol	0x6D	U+006D			
+529	history	字体比较中的同一组例字			513		2	1	0	30	2627	1047	550	BLGCII+CarolCarol	0x72	U+0072			
+530	history	字体比较中的同一组例字			352		1	1	0	30	2635	1048	540	BLGCKM+ColtoColto	0x66	U+0066			
+531	history	字体比较中的同一组例字			407		1	1	0	30	2643	1049	540	BLGCKM+ColtoColto	0x67	U+0067			
+532	history	字体比较中的同一组例字			389		1	1	0	30	2645	1050	540	BLGCKM+ColtoColto	0x70	U+0070			
+533	history	字体比较中的同一组例字			407		1	1	0	30	2648	1051	540	BLGCKM+ColtoColto	0x79	U+0079			
+534	history	字体比较中的同一组例字			371		1	1	0	30	2651	1052	540	BLGCKM+ColtoColto	0x74	U+0074			
+535	history	字体比较中的同一组例字			593		1	1	0	30	2653	1053	540	BLGCKM+ColtoColto	0x6D	U+006D			
+536	history	字体比较中的同一组例字			519		1	1	0	30	2658	1054	540	BLGCKM+ColtoColto	0x77	U+0077			
+537	history	字体比较中的同一组例字			333		1	1	0	30	2663	1055	545	BLGCJK+FridaFrida	0x66	U+0066			
+538	history	字体比较中的同一组例字			444		2	1	0	30	2664	1056	545	BLGCJK+FridaFrida	0x61	U+0061			
+539	history	字体比较中的同一组例字			444		1	1	0	30	2669	1057	545	BLGCJK+FridaFrida	0x64	U+0064			
+540	history	字体比较中的同一组例字			444		1	1	0	30	2671	1058	545	BLGCJK+FridaFrida	0x67	U+0067			
+541	history	字体比较中的同一组例字			444		1	1	0	30	2674	1059	545	BLGCJK+FridaFrida	0x70	U+0070			
+542	history	字体比较中的同一组例字			278		1	1	0	30	2680	1060	545	BLGCJK+FridaFrida	0x74	U+0074			
+543	history	字体比较中的同一组例字			667		1	1	0	30	2682	1061	545	BLGCJK+FridaFrida	0x6D	U+006D			
+544	history	字体比较中的同一组例字			667		1	1	0	30	2687	1062	545	BLGCJK+FridaFrida	0x77	U+0077			
+561	body	正文或标题的连写，保留分写字母			554		7	7	0	32	2007	1116	483	BLFGNH+AlibiAlibi	0x93	U+FB01			
+562	body	正文、数字及标点由正文样式处理			574		21	9	0	33	1798	1121	463	BLFHBO+AbileItalic	0x52	U+0052			
+568	add	角度说明中的菱形	U+F0238	002-scope	513	1.00000	2	1	0	34	74	1140	478	BLFGPJ+AbileAbile	0x24	U+0024			
+569	body	正文或标题的连写，保留分写字母			1334		24	5	0	34	316	1142	473	BLFGPK+AiutoItalic	0x01	U+2211			
+575	body	正文、数字及标点由正文样式处理			336		61	8	0	36	1200	1181	463	BLFHBO+AbileItalic	0x29	U+0029			
+576	add	§7.32 · 双向对照表	U+F0240	scope-composed	292	0.99709	13	3	1	23	1373	3444	103	BFNDML+AdhocItalic	0xE9	U+00E9			23-030
+577	add	§7.32 · 双向对照表	U+F0241	scope-composed	521	0.99660	5	2	1	23	1723	3476	103	BFNDML+AdhocItalic	0x05	U+221E			23-069
+578	add	§7.32 · 双向对照表	U+F0242	002-scope	292	0.99563	9	2	1	23	1381	3445	105	BFNEHE+AgensItalic	0xA4	U+00A4			23-031
+579	add	其他例词、对照及附标	U+F0243	scope-composed	292	0.99772	2	1	0	37	840	1188	414	BLGLEK+AgensItalic	0x19	U+02C7			
+580	add	§7.32 · 双向对照表	U+F0244	scope-composed	363	0.99441	9	2	1	23	1228	3424	105	BFNEHE+AgensItalic	0xC8	U+00C8			23-017
+581	add	§7.32 · 双向对照表	U+F0245	002-scope	372	0.98797	5	2	1	23	1212	3124	103	BFNDML+AdhocItalic	0x22	U+0022			23-015
+582	add	§7.32 · 双向对照表	U+F0246	002-scope	363	0.99514	5	2	1	24	818	3500	105	BFNEHE+AgensItalic	0x92	U+2122			24-005
+583	add	其他例词、对照及附标	U+F0247	scope-composed	363	0.99506	2	1	0	37	850	1192	414	BLGLEK+AgensItalic	0xEB	U+00EB			
+584	add	§7.32 · 双向对照表	U+F0248	scope-composed	363	0.99625	6	2	1	23	1236	3425	105	BFNEHE+AgensItalic	0xC9	U+00C9			23-018
+585	add	§7.32 · 双向对照表	U+F0249	002-scope	466	0.99357	11	4	1	23	1079	3402	235	BFMJKC+AbileItalic	0xE4	U+00E4			23-002
+586	add	§7.32 · 双向对照表	U+F024A	scope-composed	466	0.99449	4	2	1	24	1175	3527	103	BFNDML+AdhocItalic	0x77	U+0077			24-024
+587	add	§7.32 · 双向对照表	U+F024B	002-scope	466	0.99059	8	2	1	23	1087	3403	235	BFMJKC+AbileItalic	0xA2	U+00A2			23-003
+588	add	§7.32 · 双向对照表	U+F024C	scope-composed	466	0.99633	4	2	1	24	967	3509	105	BFNEHE+AgensItalic	0x61	U+0061			24-012
+589	add	§7.32 · 双向对照表	U+F024D	scope-composed	426	0.99767	6	2	1	23	1532	3456	105	BFNEHE+AgensItalic	0xD8	U+00D8			23-049
+590	add	§7.32 · 双向对照表	U+F024E	scope-composed	426	0.99215	5	2	1	24	1466	3539	105	BFNEHE+AgensItalic	0xD6	U+00D6			24-046
+591	add	§7.32 · 双向对照表	U+F024F	002-scope	426	0.99609	3	2	1	24	1543	3545	105	BFNEHE+AgensItalic	0xF8	U+00F8			24-051
+592	add	§7.32 · 双向对照表	U+F0250	scope-composed	426	0.99578	9	2	1	23	1523	3455	105	BFNEHE+AgensItalic	0x4F	U+004F			23-048
+593	add	其他例词、对照及附标	U+F0251	scope-composed	521	0.99697	2	1	0	37	876	1203	414	BLGLEK+AgensItalic	0x01	U+2265			
+594	add	§7.32 · 双向对照表	U+F0252	002-scope	521	0.99611	6	2	1	23	1731	3477	105	BFNEHE+AgensItalic	0xA8	U+00A8			23-070
+604	body	正文、数字及标点由正文样式处理			703		35	10	0	39	245	1223	463	BLFHBO+AbileItalic	0x47	U+0047			
+609	body	正文或标题的连写，保留分写字母			594		4	4	0	41	663	1235	483	BLFGNH+AlibiAlibi	0x82	U+2021			
+624	body	正文、数字及标点由正文样式处理			581		31	11	0	42	3083	1264	463	BLFHBO+AbileItalic	0x42	U+0042			
+628	body	正文、数字及标点由正文样式处理			315		71	8	0	43	2472	1273	463	BLFHBO+AbileItalic	0x3F	U+003F			
+636	body	正文、数字及标点由正文样式处理			585		1	1	0	44	307	1290	463	BLFHBO+AbileItalic	0xDF	U+00DF			
+637	add	§7.32 · 双向对照表	U+F027D	scope-drawn	750	0.95235	6	3	1	24	1107	3522	105	BFNEHE+AgensItalic	0xE6	U+00E6			24-020
+639	add	§7.32 · 双向对照表	U+F027F	002-scope	399	0.99229	19	3	1	23	1259	3428	103	BFNDML+AdhocItalic	0xE6	U+00E6			23-020
+640	add	§7.32 · 双向对照表	U+F0280	002-scope	292	0.99809	10	4	1	24	777	3495	103	BFNDML+AdhocItalic	0xAA	U+00AA			24-002
+643	add	§7.32 · 双向对照表	U+F0283	001-scope	170	0.99790	2	2	1	24	2330	3636	271	BFMKCL+AgensAgens	0x8F	U+2018			24-096
+644	add	§7.32 · 双向对照表	U+F0284	002-scope	397	0.99167	6	3	1	24	830	3501	103	BFNDML+AdhocItalic	0xF9	U+00F9			24-006
+645	add	§7.32 · 双向对照表	U+F0285	scope-drawn	264	0.97487	4	2	1	24	851	3503	105	BFNEHE+AgensItalic	0xD9	U+00D9			24-007
+646	add	其他例词、对照及附标	U+F0286	scope-composed	498	0.97492	2	2	0	44	1138	1301	419	BLGLCH+AdhocItalic	0x02	U+2202			
+647	body	正文、数字及标点由正文样式处理			438		1	1	0	44	1143	1302	463	BLFHBO+AbileItalic	0xB4	U+00B4			
+648	add	其他例词、对照及附标	U+F0288	002-scope	488	0.99650	2	2	0	44	1154	1303	414	BLGLEK+AgensItalic	0xE4	U+00E4			
+649	add	图 7.3 · 下表对照写法	U+F0289	002-scope	476	0.99806	2	2	0	44	1197	1304	419	BLGLCH+AdhocItalic	0xDC	U+00DC			
+650	add	§7.32 · 双向对照表	U+F028A	scope-composed	390	0.97088	4	2	1	23	1793	3482	105	BFNEHE+AgensItalic	0x5A	U+005A			23-077
+651	add	§7.32 · 双向对照表	U+F028B	002-scope	356	0.99539	8	3	1	23	1808	3196	235	BFMJKC+AbileItalic	0xCB	U+00CB			23-079
+674	body	正文或标题的连写，保留分写字母			1023		58	6	0	45	1559	1441	627	BCGNKP+AzzurroAzzurro	0x24	U+0024			
+675	add	§7.32 · 双向对照表	U+F02A3	scope-composed	426	0.99272	17	4	1	24	2358	3642	103	BFNDML+AdhocItalic	0x6F	U+006F			24-098
+676	language	希腊文例词和附标			462		1	1	0	48	1104	1487	654	BCGPKF+DianaItalic	0xD9	U+00D9			
+677	language	希腊文例词和附标			432		7	4	0	48	1105	1488	654	BCGPKF+DianaItalic	0x72	U+0072			
+678	body	正文、数字及标点由正文样式处理			465		1	1	0	50	827	1504	579	BCGNGK+AbileItalic	0x33	U+0033			
+682	title	由标题、书名或强调样式处理			465		2	2	0	56	0	1563	773	BMJAHC+AlibiAlibi	0x34	U+0034			
+683	body	正文、数字及标点由正文样式处理			690		11	7	0	56	941	1633	752	BMJAKG+AbileAbile	0x4B	U+004B			
+684	add	图内小型大写 L	U+F02AC	001-scope	437	0.99796	44	5	0	56	2070	1665	752	BMJAKG+AbileAbile	0xAC	U+00AC			
+685	add	§7.32 · 双向对照表	U+F02AD	scope-composed	526	0.99706	11	4	1	23	1483	3453	235	BFMJKC+AbileItalic	0xF1	U+00F1			23-043
+686	add	其他例词、对照及附标	U+F02AE	scope-composed	476	0.99535	6	3	0	59	1739	1721	807	BMJFOC+AdhocItalic	0x01	U+2206			
+687	language	西里尔文例词			564		1	1	0	59	1886	1722	828	BMJFPD+CirilItalic	0x6E	U+006E			
+688	language	西里尔文例词			379		3	2	0	59	1887	1723	828	BMJFPD+CirilItalic	0x65	U+0065			
+689	language	西里尔文例词			748		7	4	0	59	1888	1724	828	BMJFPD+CirilItalic	0x74	U+0074			
+693	add	其他例词、对照及附标	U+F02B5	scope-composed	372	0.99217	14	5	0	60	1190	1741	807	BMJFOC+AdhocItalic	0x65	U+0065			
+694	add	§7.32 · 双向对照表	U+F02B6	002-scope	292	0.99620	22	9	1	24	767	3493	235	BFMJKC+AbileItalic	0xEC	U+00EC			24-001
+696	language	希腊文例词和附标			280		3	2	0	60	1200	1745	817	BMJHBC+DianaItalic	0xA4	U+00A4			
+697	language	希腊文例词和附标			279		23	4	0	60	1202	1747	817	BMJHBC+DianaItalic	0x69	U+0069			
+699	body	正文、数字及标点由正文样式处理			340		15	7	0	60	1563	1755	737	BMJCPC+AbileItalic	0x4A	U+004A			
+700	language	希腊文例词和附标			612		1	1	0	61	75	1759	817	BMJHBC+DianaItalic	0x4C	U+004C			
+705	add	单位 cm 的连写	U+F02C1	scope-drawn	1023	0.95956	5	2	0	61	594	1766	732	BMJDML+AxyzAxyz	0xFB	U+00FB			
+706	add	单位 c/s 的连写	U+F02C2	scope-drawn	670	0.96526	4	1	0	61	646	1767	732	BMJDML+AxyzAxyz	0xF4	U+00F4			
+719	add	图 4.4 · 发声图格 F	U+F02CF	scope-drawn	311	0.98002	1	1	0	61	1930	1792	747	BMJBCN+AiutoItalic	0xC8	U+00C8			
+724	add	图 4.4 · 发声图格 F+	U+F02D4	scope-drawn	311	0.98470	1	1	0	61	1973	1797	747	BMJBCN+AiutoItalic	0x5E	U+005E			
+726	add	图 4.4 · 发声图格 D	U+F02D6	scope-drawn	311	0.97306	1	1	0	61	1975	1799	747	BMJBCN+AiutoItalic	0xCB	U+00CB			
+731	title	由标题、书名或强调样式处理			319		9	4	0	68	1977	1929	757	BMJAIE+AlibiItalic	0x6A	U+006A			
+734	add	图 4.4 · 发声图格 H	U+F02DE	scope-drawn	311	0.99481	1	1	0	61	2209	1814	747	BMJBCN+AiutoItalic	0xDA	U+00DA			
+735	add	图 4.4 · 发声图格 I	U+F02DF	scope-drawn	311	0.98521	1	1	0	61	2210	1815	747	BMJBCN+AiutoItalic	0x01	U+220F			
+736	add	图 4.4 · 发声图格 J	U+F02E0	scope-drawn	311	0.98653	1	1	0	61	2211	1816	747	BMJBCN+AiutoItalic	0xD8	U+00D8			
+737	add	图 4.4 · 发声图格 K	U+F02E1	scope-drawn	311	0.97883	1	1	0	61	2212	1817	747	BMJBCN+AiutoItalic	0x96	U+0152			
+741	add	图 4.4 · 发声图格 G1	U+F02E5	scope-drawn	311	0.98469	3	1	0	61	2276	1823	747	BMJBCN+AiutoItalic	0xCE	U+00CE			
+743	add	图 4.4 · 发声图格 G3	U+F02E7	scope-drawn	311	0.98330	2	1	0	61	2278	1825	747	BMJBCN+AiutoItalic	0xDB	U+00DB			
+744	add	图 4.4 · 发声图格 G4	U+F02E8	scope-drawn	311	0.98469	1	1	0	61	2279	1826	747	BMJBCN+AiutoItalic	0x2A	U+002A			
+784	add	§7.32 · 双向对照表	U+F0310	002-scope	426	0.99658	14	5	1	24	1531	3128	235	BFMJKC+AbileItalic	0xF2	U+00F2			24-050
+789	title	由标题、书名或强调样式处理			465		2	2	0	73	0	2150	1008	BKALCC+AlibiAlibi	0x36	U+0036			
+790	title	由标题、书名或强调样式处理			642		17	7	0	73	2	2152	1008	BKALCC+AlibiAlibi	0x41	U+0041			
+791	title	由标题、书名或强调样式处理			665		7	4	0	73	492	2197	1008	BKALCC+AlibiAlibi	0x56	U+0056			
+792	title	由标题、书名或强调样式处理			581		4	2	0	73	1711	2253	946	BKALHJ+AlibiItalic	0x71	U+0071			
+793	add	§7.32 · 双向对照表	U+F0319	002-scope	521	0.99527	15	4	1	23	1755	3079	235	BFMJKC+AbileItalic	0xFC	U+00FC			23-072
+794	body	正文、数字及标点由正文样式处理			488		1	1	0	74	700	2328	951	BKALJL+AbileItalic	0x80	U+2022			
+795	body	正文、数字及标点由正文样式处理			730		1	1	0	74	704	2329	951	BKALJL+AbileItalic	0xD6	U+00D6			
+796	add	§7.32 · 双向对照表	U+F031C	002-scope	426	0.99615	21	3	1	23	1542	3082	235	BFMJKC+AbileItalic	0xF6	U+00F6			23-050
+800	add	§7.32 · 双向对照表	U+F0320	002-scope	363	0.99525	14	5	1	24	822	2994	235	BFMJKC+AbileItalic	0xE8	U+00E8			24-005
+801	add	图 7.3 · 下表对照写法	U+F0321	002-scope	526	0.99571	2	2	0	76	1980	2410	1053	BKBENP+AgensItalic	0xF2	U+00F2			
+802	add	§7.32 · 双向对照表	U+F0322	002-scope	456	0.99504	2	2	1	24	2222	3628	105	BFNEHE+AgensItalic	0x3B	U+003B			24-088
+803	add	图 7.3 · 下表对照写法	U+F0323	002-scope	416	0.99471	2	2	0	76	2163	2422	1053	BKBENP+AgensItalic	0x21	U+0021			
+805	add	§7.32 · 双向对照表	U+F0325	002-scope	466	0.99180	17	6	1	24	1181	2949	235	BFMJKC+AbileItalic	0xE1	U+00E1			24-024
+806	title	由标题、书名或强调样式处理			936		6	6	0	80	763	2438	1008	BKALCC+AlibiAlibi	0x4D	U+004D			
+807	title	由标题、书名或强调样式处理			508		18	8	0	84	1990	2457	1008	BKALCC+AlibiAlibi	0x53	U+0053			
+808	add	重音或分音符字母	U+00E0	001-scope	417	0.99495	1	1	0	84	2498	2459	961	BKALEF+AbileAbile	0xE0	U+00E0			
+811	body	正文、数字及标点由正文样式处理			730		8	5	0	86	1708	2469	951	BKALJL+AbileItalic	0x51	U+0051			
+812	add	§7.32 · 双向对照表	U+F032C	scope-composed	466	0.99526	12	6	1	23	1107	3407	103	BFNDML+AdhocItalic	0x61	U+0061			23-005
+813	add	其他例词、对照及附标	U+F032D	scope-composed	466	0.99502	1	1	0	87	257	2475	972	BKCGIH+AdhocItalic	0x01	U+2211			
+814	title	由标题、书名或强调样式处理			369		7	6	0	87	1261	2479	1008	BKALCC+AlibiAlibi	0x49	U+0049			
+824	title	由标题、书名或强调样式处理			465		1	1	1	1	0	2512	242	BFMJEK+AlibiAlibi	0x37	U+0037			
+825	title	由标题、书名或强调样式处理			825		5	1	1	1	6	2518	242	BFMJEK+AlibiAlibi	0x91	U+201A			
+826	title	由标题、书名或强调样式处理			357		10	1	1	1	12	2523	232	BFMJGO+AzzurroAzzurro	0x49	U+0049			
+835	add	图 7.1 的举例缩写	U+F0343	001-scope	774	0.99587	13	7	1	2	509	2702	249	BFMJGN+AlibiItalic	0x92	U+2122			
+966	title	由标题、书名或强调样式处理			376		14	1	1	3	14	2916	102	BFNAMK+AzzurroBold	0x49	U+0049			
+967	title	由标题、书名或强调样式处理			637		14	1	1	3	15	2917	102	BFNAMK+AzzurroBold	0x50	U+0050			
+968	title	由标题、书名或强调样式处理			657		14	1	1	3	16	2918	102	BFNAMK+AzzurroBold	0x41	U+0041			
+971	add	其他例词、对照及附标	U+F03CB	scope-composed	384	0.99609	2	2	1	4	906	2948	103	BFNDML+AdhocItalic	0x01	U+221A			
+972	language	希腊文例词和附标			411		4	3	1	4	921	2953	104	BFNDPO+DianaItalic	0xCA	U+00CA			
+973	language	希腊文例词和附标			484		5	2	1	4	929	2960	104	BFNDPO+DianaItalic	0xE3	U+00E3			
+974	language	希腊文例词和附标			390		13	2	1	4	930	2961	104	BFNDPO+DianaItalic	0x67	U+0067			
+977	add	§7.32 · 双向对照表	U+F03D1	scope-composed	526	0.99768	3	1	1	23	1494	2980	103	BFNDML+AdhocItalic	0xBF	U+00BF			23-044
+978	body	正文、数字及标点由正文样式处理			601		2	2	1	4	1781	2983	235	BFMJKC+AbileItalic	0x5A	U+005A			
+979	add	§7.32 · 双向对照表	U+F03D3	002-scope	489	0.99677	4	2	1	23	1129	2987	105	BFNEHE+AgensItalic	0x42	U+0042			23-007
+982	add	其他例词、对照及附标	U+F03D6	002-scope	449	0.99498	2	1	1	4	2511	2996	103	BFNDML+AdhocItalic	0x76	U+0076			
+984	add	§7.32 · 双向对照表	U+F03D8	002-scope	521	0.99537	5	3	1	24	1483	2998	235	BFMJKC+AbileItalic	0xF9	U+00F9			24-047
+986	add	第 7 章 · 字母变体	U+F03DA	002-scope	279	0.99507	2	1	1	4	2559	3000	103	BFNDML+AdhocItalic	0xE3	U+00E3			
+987	add	第 7 章 · 字母变体	U+F03DB	scope-drawn	600	0.95501	1	1	1	4	2609	3001	103	BFNDML+AdhocItalic	0xE2	U+00E2			
+988	add	第 7 章 · 字母变体	U+F03DC	scope-drawn	699	0.96333	1	1	1	4	2623	3004	103	BFNDML+AdhocItalic	0x56	U+0056			
+990	language	希腊文例词和附标			381		5	2	1	4	3277	3011	104	BFNDPO+DianaItalic	0x7A	U+007A			
+991	language	希腊文例词和附标			408		1	1	1	4	3278	3012	104	BFNDPO+DianaItalic	0xB0	U+00B0			
+992	language	希腊文例词和附标			465		6	2	1	4	3279	3013	104	BFNDPO+DianaItalic	0x73	U+0073			
+993	language	希腊文例词和附标			375		6	2	1	4	3280	3014	104	BFNDPO+DianaItalic	0x74	U+0074			
+1037	title	由标题、书名或强调样式处理			807		2	2	1	13	34	3147	242	BFMJEK+AlibiAlibi	0x51	U+0051			
+1038	title	由标题、书名或强调样式处理			499		2	2	1	13	38	3148	242	BFMJEK+AlibiAlibi	0x6B	U+006B			
+1039	add	IPA 缩写中的专用字样	U+F040F	002-scope	285	0.99772	6	3	1	13	66	3151	256	BFMJMF+AiutoItalic	0x43	U+0043			
+1040	add	IPA 缩写中的专用字样	U+F0410	002-scope	375	0.99469	6	3	1	13	67	3152	256	BFMJMF+AiutoItalic	0x41	U+0041			
+1041	add	IPA 缩写中的专用字样	U+F0411	002-scope	415	0.99516	6	3	1	13	68	3153	256	BFMJMF+AiutoItalic	0x4E	U+004E			
+1165	add	§7.32 · 双向对照表	U+F048D	002-scope	355	0.99600	2	1	1	23	1138	3411	235	BFMJKC+AbileItalic	0xA3	U+00A3			23-008
+1166	add	§7.32 · 双向对照表	U+F048E	scope-composed	355	0.99566	3	1	1	23	1141	3412	103	BFNDML+AdhocItalic	0xA9	U+00A9			23-008
+1167	add	§7.32 · 双向对照表	U+F048F	002-scope	355	0.99568	2	1	1	23	1144	3413	103	BFNDML+AdhocItalic	0x63	U+0063			23-008
+1168	add	§7.32 · 双向对照表	U+F0490	scope-composed	355	0.99096	3	1	1	23	1152	3415	105	BFNEHE+AgensItalic	0xC2	U+00C2			23-009
+1169	add	§7.32 · 双向对照表	U+F0491	scope-composed	355	0.98143	2	1	1	23	1160	3416	105	BFNEHE+AgensItalic	0xA9	U+00A9			23-010
+1170	add	§7.32 · 双向对照表	U+F0492	001-scope	495	0.99807	22	4	1	23	1168	3418	237	BFMJJA+AbileAbile	0x2A	U+002A			23-010
+1172	add	§7.32 · 双向对照表	U+F0494	002-scope	498	0.99553	4	2	1	23	1181	3420	103	BFNDML+AdhocItalic	0xC9	U+00C9			23-012
+1173	add	§7.32 · 双向对照表	U+F0495	scope-drawn	572	0.96870	4	1	1	23	1184	3421	105	BFNEHE+AgensItalic	0x64	U+0064			23-012
+1174	add	§7.32 · 双向对照表	U+F0496	scope-drawn	440	0.97135	1	1	1	23	1187	3422	112	BFONMO+GrabiItalic	0x64	U+0064			23-012
+1175	add	§7.32 · 双向对照表	U+F0497	scope-composed	498	0.99514	4	2	1	23	1195	3423	103	BFNDML+AdhocItalic	0x86	U+0192			23-013
+1176	add	§7.32 · 双向对照表	U+F0498	scope-composed	365	0.99486	4	1	1	23	1246	3426	105	BFNEHE+AgensItalic	0x94	U+FB02			23-019
+1177	add	§7.32 · 双向对照表	U+F0499	002-scope	363	0.99521	16	3	1	23	1256	3427	235	BFMJKC+AbileItalic	0xEB	U+00EB			23-020
+1178	add	§7.32 · 双向对照表	U+F049A	scope-composed	401	0.99627	2	1	1	23	1279	3429	103	BFNDML+AdhocItalic	0xEE	U+00EE			23-022
+1179	add	§7.32 · 双向对照表	U+F049B	scope-composed	401	0.99692	3	1	1	23	1282	3430	103	BFNDML+AdhocItalic	0x67	U+0067			23-022
+1180	add	§7.32 · 双向对照表	U+F049C	scope-composed	401	0.99693	2	1	1	23	1288	3431	103	BFNDML+AdhocItalic	0xC0	U+00C0			23-023
+1181	add	§7.32 · 双向对照表	U+F049D	scope-composed	401	0.99603	3	1	1	23	1291	3432	105	BFNEHE+AgensItalic	0x67	U+0067			23-023
+1182	add	§7.32 · 双向对照表	U+F049E	002-scope	387	0.99575	2	1	1	23	1294	3433	105	BFNEHE+AgensItalic	0xCB	U+00CB			23-023
+1184	add	§7.32 · 双向对照表	U+F04A0	scope-composed	401	0.99482	3	1	1	23	1303	3435	105	BFNEHE+AgensItalic	0x47	U+0047			23-024
+1185	add	§7.32 · 双向对照表	U+F04A1	002-scope	384	0.99563	3	1	1	23	1306	3436	103	BFNDML+AdhocItalic	0x89	U+203A			23-024
+1186	add	§7.32 · 双向对照表	U+F04A2	scope-composed	401	0.99320	2	1	1	23	1315	3437	105	BFNEHE+AgensItalic	0x82	U+2021			23-025
+1187	add	§7.32 · 双向对照表	U+F04A3	scope-composed	468	0.97921	2	1	1	23	1318	3438	105	BFNEHE+AgensItalic	0x91	U+201A			23-025
+1188	add	§7.32 · 双向对照表	U+F04A4	scope-drawn	374	0.98484	1	1	1	23	1321	3439	112	BFONMO+GrabiItalic	0x67	U+0067			23-025
+1189	add	§7.32 · 双向对照表	U+F04A5	scope-composed	401	0.99241	2	1	1	23	1330	3440	105	BFNEHE+AgensItalic	0xB7	U+00B7			23-026
+1190	add	§7.32 · 双向对照表	U+F04A6	scope-composed	476	0.99718	3	1	1	23	1343	3441	105	BFNEHE+AgensItalic	0x68	U+0068			23-027
+1191	add	§7.32 · 双向对照表	U+F04A7	scope-composed	477	0.99641	2	1	1	23	1351	3442	105	BFNEHE+AgensItalic	0xE2	U+00E2			23-028
+1192	add	§7.32 · 双向对照表	U+F04A8	scope-drawn	455	0.97904	1	1	1	23	1354	3443	112	BFONMO+GrabiItalic	0x78	U+0078			23-028
+1193	add	§7.32 · 双向对照表	U+F04A9	scope-composed	292	0.99682	2	2	1	23	1405	3447	105	BFNEHE+AgensItalic	0x5B	U+005B			23-033
+1194	add	§7.32 · 双向对照表	U+F04AA	002-scope	258	0.99675	1	1	1	23	1436	3448	235	BFMJKC+AbileItalic	0x9A	U+0131			23-037
+1195	add	§7.32 · 双向对照表	U+F04AB	scope-composed	378	0.99583	3	1	1	23	1442	3449	103	BFNDML+AdhocItalic	0x6D	U+006D			23-038
+1196	add	§7.32 · 双向对照表	U+F04AC	scope-composed	258	0.98587	3	1	1	23	1445	3450	105	BFNEHE+AgensItalic	0xAC	U+00AC			23-038
+1197	add	§7.32 · 双向对照表	U+F04AD	scope-drawn	600	0.95649	2	1	1	23	1468	3451	105	BFNEHE+AgensItalic	0xFB	U+00FB			23-041
+1198	add	§7.32 · 双向对照表	U+F04AE	scope-composed	526	0.99516	3	1	1	23	1480	3452	105	BFNEHE+AgensItalic	0xF6	U+00F6			23-043
+1199	add	§7.32 · 双向对照表	U+F04AF	scope-composed	526	0.99713	4	2	1	23	1491	3454	103	BFNDML+AdhocItalic	0x3B	U+003B			23-044
+1200	add	§7.32 · 双向对照表	U+F04B0	scope-composed	426	0.99689	3	1	1	23	1552	3457	105	BFNEHE+AgensItalic	0x9C	U+0153			23-051
+1201	add	§7.32 · 双向对照表	U+F04B1	scope-composed	426	0.99728	4	1	1	23	1558	3458	105	BFNEHE+AgensItalic	0x96	U+0152			23-052
+1202	add	§7.32 · 双向对照表	U+F04B2	scope-composed	482	0.97398	2	1	1	23	1572	3459	105	BFNEHE+AgensItalic	0x50	U+0050			23-054
+1203	add	§7.32 · 双向对照表	U+F04B3	scope-composed	522	0.95827	2	1	1	23	1575	3460	105	BFNEHE+AgensItalic	0x70	U+0070			23-054
+1204	add	§7.32 · 双向对照表	U+F04B4	scope-drawn	517	0.95314	2	1	1	23	1578	3461	112	BFONMO+GrabiItalic	0x66	U+0066			23-054
+1205	add	§7.32 · 双向对照表	U+F04B5	scope-composed	358	0.99609	5	2	1	23	1591	3462	103	BFNDML+AdhocItalic	0xF3	U+00F3			23-056
+1206	add	§7.32 · 双向对照表	U+F04B6	scope-composed	358	0.99683	3	1	1	23	1603	3463	105	BFNEHE+AgensItalic	0x52	U+0052			23-057
+1207	add	§7.32 · 双向对照表	U+F04B7	scope-composed	275	0.99322	4	1	1	23	1622	3465	103	BFNDML+AdhocItalic	0x03	U+2248			23-059
+1210	add	§7.32 · 双向对照表	U+F04BA	scope-composed	316	0.99539	4	1	1	23	1655	3469	105	BFNEHE+AgensItalic	0x8C	U+201E			23-062
+1211	add	§7.32 · 双向对照表	U+F04BB	scope-drawn	274	0.97749	2	1	1	23	1663	3470	105	BFNEHE+AgensItalic	0x03	U+2211			23-063
+1213	add	§7.32 · 双向对照表	U+F04BD	002-scope	298	0.99795	9	2	1	23	1681	3472	103	BFNDML+AdhocItalic	0x3D	U+003D			23-065
+1214	add	§7.32 · 双向对照表	U+F04BE	scope-drawn	315	0.98598	3	1	1	23	1690	3473	103	BFNDML+AdhocItalic	0x04	U+2260			23-066
+1215	add	§7.32 · 双向对照表	U+F04BF	scope-drawn	508	0.97594	2	1	1	23	1693	3474	112	BFONMO+GrabiItalic	0x79	U+0079			23-066
+1216	add	§7.32 · 双向对照表	U+F04C0	scope-composed	369	0.99594	3	2	1	23	1702	3475	103	BFNDML+AdhocItalic	0x74	U+0074			23-067
+1217	add	§7.32 · 双向对照表	U+F04C1	scope-composed	521	0.99663	1	1	1	23	1763	3479	105	BFNEHE+AgensItalic	0xC7	U+00C7			23-073
+1218	add	§7.32 · 双向对照表	U+F04C2	scope-composed	521	0.99642	3	1	1	23	1771	3480	105	BFNEHE+AgensItalic	0xEA	U+00EA			23-074
+1220	add	§7.32 · 双向对照表	U+F04C4	002-scope	390	0.99449	6	2	1	23	1802	3483	235	BFMJKC+AbileItalic	0x60	U+0060			23-078
+1221	add	§7.32 · 双向对照表	U+F04C5	scope-composed	388	0.98757	4	1	1	23	1811	3484	103	BFNDML+AdhocItalic	0x7A	U+007A			23-079
+1222	add	§7.32 · 双向对照表	U+F04C6	scope-composed	390	0.98724	2	1	1	23	1814	3485	103	BFNDML+AdhocItalic	0x06	U+2126			23-079
+1224	add	§7.32 · 双向对照表	U+F04C8	scope-composed	356	0.99028	2	1	1	23	1822	3487	105	BFNEHE+AgensItalic	0x04	U+2126			23-080
+1227	add	其他例词、对照及附标	U+F04CB	scope-drawn	286	0.97292	1	1	1	23	2020	3491	103	BFNDML+AdhocItalic	0x81	U+2020			
+1228	add	§7.32 · 双向对照表	U+F04CC	scope-composed	292	0.99753	9	5	1	24	769	3494	103	BFNDML+AdhocItalic	0x69	U+0069			24-001
+1229	add	§7.32 · 双向对照表	U+F04CD	scope-drawn	274	0.97329	4	1	1	24	779	3496	112	BFONMO+GrabiItalic	0x69	U+0069			24-002
+1230	add	§7.32 · 双向对照表	U+F04CE	scope-composed	292	0.99631	6	1	1	24	781	3497	103	BFNDML+AdhocItalic	0xF4	U+00F4			24-002
+1231	add	§7.32 · 双向对照表	U+F04CF	scope-composed	292	0.98374	6	2	1	24	853	3504	105	BFNEHE+AgensItalic	0x49	U+0049			24-007
+1232	add	§7.32 · 双向对照表	U+F04D0	002-scope	292	0.99704	11	3	1	24	861	3505	235	BFMJKC+AbileItalic	0xEF	U+00EF			24-007
+1233	add	§7.32 · 双向对照表	U+F04D1	scope-composed	363	0.99324	2	1	1	24	909	3506	105	BFNEHE+AgensItalic	0x65	U+0065			24-009
+1234	add	§7.32 · 双向对照表	U+F04D2	002-scope	621	0.99623	2	2	1	24	961	3507	235	BFMJKC+AbileItalic	0xE6	U+00E6			24-012
+1235	add	§7.32 · 双向对照表	U+F04D3	scope-composed	466	0.99531	2	1	1	24	965	3508	103	BFNDML+AdhocItalic	0x28	U+0028			24-012
+1236	add	§7.32 · 双向对照表	U+F04D4	scope-composed	384	0.99571	2	1	1	24	984	3511	103	BFNDML+AdhocItalic	0x7C	U+007C			24-013
+1237	add	§7.32 · 双向对照表	U+F04D5	scope-composed	372	0.99542	3	1	1	24	1016	3512	103	BFNDML+AdhocItalic	0x8D	U+201C			24-014
+1238	add	§7.32 · 双向对照表	U+F04D6	002-scope	363	0.99449	3	1	1	24	1020	3513	105	BFNEHE+AgensItalic	0x45	U+0045			24-014
+1239	add	§7.32 · 双向对照表	U+F04D7	scope-composed	466	0.99459	3	2	1	24	1036	3514	103	BFNDML+AdhocItalic	0xE5	U+00E5			24-015
+1240	add	§7.32 · 双向对照表	U+F04D8	scope-drawn	544	0.97346	2	1	1	24	1038	3515	105	BFNEHE+AgensItalic	0xB4	U+00B4			24-015
+1241	add	§7.32 · 双向对照表	U+F04D9	scope-composed	457	0.98546	6	1	1	24	1054	3516	105	BFNEHE+AgensItalic	0x05	U+2264			24-016
+1242	add	§7.32 · 双向对照表	U+F04DA	scope-drawn	447	0.97760	6	1	1	24	1064	3517	105	BFNEHE+AgensItalic	0x06	U+221A			24-017
+1243	add	§7.32 · 双向对照表	U+F04DB	scope-composed	466	0.99582	1	1	1	24	1066	3518	105	BFNEHE+AgensItalic	0xE5	U+00E5			24-017
+1244	add	§7.32 · 双向对照表	U+F04DC	scope-composed	528	0.94554	6	1	1	24	1068	3519	112	BFONMO+GrabiItalic	0x61	U+0061			24-017
+1245	add	§7.32 · 双向对照表	U+F04DD	scope-composed	521	0.99639	3	1	1	24	1097	3520	105	BFNEHE+AgensItalic	0xEF	U+00EF			24-019
+1246	add	§7.32 · 双向对照表	U+F04DE	scope-composed	521	0.99613	2	1	1	24	1099	3521	103	BFNDML+AdhocItalic	0x7D	U+007D			24-019
+1247	add	§7.32 · 双向对照表	U+F04DF	scope-drawn	502	0.95284	3	1	1	24	1115	3523	105	BFNEHE+AgensItalic	0x3E	U+003E			24-020
+1248	add	§7.32 · 双向对照表	U+F04E0	scope-drawn	378	0.96321	3	2	1	24	1139	3524	105	BFNEHE+AgensItalic	0xEC	U+00EC			24-022
+1249	add	§7.32 · 双向对照表	U+F04E1	scope-drawn	397	0.96520	5	1	1	24	1143	3525	105	BFNEHE+AgensItalic	0x5E	U+005E			24-022
+1250	add	§7.32 · 双向对照表	U+F04E2	scope-composed	491	0.96850	4	1	1	24	1173	3526	105	BFNEHE+AgensItalic	0x41	U+0041			24-024
+1251	add	§7.32 · 双向对照表	U+F04E3	scope-drawn	491	0.96702	3	1	1	24	1206	3528	105	BFNEHE+AgensItalic	0xC5	U+00C5			24-025
+1252	add	§7.32 · 双向对照表	U+F04E4	002-scope	394	0.99534	11	2	1	24	1208	3529	103	BFNDML+AdhocItalic	0xA7	U+00A7			24-025
+1253	add	§7.32 · 双向对照表	U+F04E5	scope-drawn	489	0.95108	2	1	1	24	1239	3530	105	BFNEHE+AgensItalic	0x59	U+0059			24-027
+1254	add	§7.32 · 双向对照表	U+F04E6	scope-drawn	429	0.97053	4	1	1	24	1241	3531	105	BFNEHE+AgensItalic	0xD1	U+00D1			24-027
+1255	add	§7.32 · 双向对照表	U+F04E7	scope-composed	684	0.96481	2	1	1	24	1260	3532	105	BFNEHE+AgensItalic	0xD5	U+00D5			24-029
+1256	add	§7.32 · 双向对照表	U+F04E8	002-scope	649	0.99756	14	2	1	24	1280	3533	235	BFMJKC+AbileItalic	0x9C	U+0153			24-031
+1257	add	§7.32 · 双向对照表	U+F04E9	scope-composed	521	0.99073	4	2	1	24	1333	3534	105	BFNEHE+AgensItalic	0xDB	U+00DB			24-036
+1258	add	§7.32 · 双向对照表	U+F04EA	scope-composed	426	0.99049	2	1	1	24	1339	3535	105	BFNEHE+AgensItalic	0x93	U+FB01			24-036
+1259	add	§7.32 · 双向对照表	U+F04EB	scope-drawn	436	0.96273	5	2	1	24	1347	3536	235	BFMJKC+AbileItalic	0x40	U+0040			24-037
+1260	add	§7.32 · 双向对照表	U+F04EC	scope-drawn	466	0.95684	6	2	1	24	1397	3537	105	BFNEHE+AgensItalic	0x3C	U+003C			24-040
+1261	add	§7.32 · 双向对照表	U+F04ED	scope-composed	538	0.95237	2	1	1	24	1410	3538	105	BFNEHE+AgensItalic	0xE8	U+00E8			24-041
+1262	add	§7.32 · 双向对照表	U+F04EE	002-scope	521	0.99563	3	3	1	24	1485	3540	235	BFMJKC+AbileItalic	0xFB	U+00FB			24-047
+1264	add	§7.32 · 双向对照表	U+F04F0	scope-drawn	587	0.95954	1	1	1	24	1549	3546	110	BFOCML+EsopoItalic	0x77	U+0077			24-051
+1265	add	§7.32 · 双向对照表	U+F04F1	scope-drawn	731	0.97622	1	1	1	24	1584	3547	105	BFNEHE+AgensItalic	0x07	U+03C0			24-053
+1266	add	§7.32 · 双向对照表	U+F04F2	scope-drawn	741	0.97591	1	1	1	24	1594	3548	105	BFNEHE+AgensItalic	0x08	U+222B			24-054
+1267	add	§7.32 · 双向对照表	U+F04F3	scope-composed	274	0.99659	2	1	1	24	1603	3549	105	BFNEHE+AgensItalic	0x66	U+0066			24-055
+1268	add	§7.32 · 双向对照表	U+F04F4	scope-composed	483	0.99659	1	1	1	24	1605	3550	105	BFNEHE+AgensItalic	0x09	U+220F			24-055
+1269	add	§7.32 · 双向对照表	U+F04F5	scope-composed	447	0.99711	1	1	1	24	1614	3551	105	BFNEHE+AgensItalic	0x76	U+0076			24-056
+1270	add	§7.32 · 双向对照表	U+F04F6	scope-composed	510	0.99517	1	1	1	24	1616	3552	105	BFNEHE+AgensItalic	0xCA	U+00CA			24-056
+1271	add	§7.32 · 双向对照表	U+F04F7	scope-composed	470	0.97993	3	3	1	24	1622	3553	103	BFNDML+AdhocItalic	0x19	U+02C7			24-057
+1272	add	§7.32 · 双向对照表	U+F04F8	scope-drawn	665	0.98308	1	1	1	24	1628	3554	105	BFNEHE+AgensItalic	0x54	U+0054			24-057
+1273	add	§7.32 · 双向对照表	U+F04F9	scope-composed	275	0.99494	3	1	1	24	1632	3555	235	BFMJKC+AbileItalic	0xAB	U+00AB			24-057
+1274	add	§7.32 · 双向对照表	U+F04FA	scope-drawn	844	0.96893	1	1	1	24	1646	3556	105	BFNEHE+AgensItalic	0x44	U+0044			24-058
+1275	add	§7.32 · 双向对照表	U+F04FB	002-scope	390	0.99372	3	1	1	24	1650	3557	235	BFMJKC+AbileItalic	0x8C	U+201E			24-058
+1276	add	§7.32 · 双向对照表	U+F04FC	002-scope	275	0.99684	2	1	1	24	1660	3558	103	BFNDML+AdhocItalic	0x73	U+0073			24-059
+1277	add	§7.32 · 双向对照表	U+F04FD	002-scope	390	0.99457	2	1	1	24	1672	3559	103	BFNDML+AdhocItalic	0xAB	U+00AB			24-060
+1278	add	§7.32 · 双向对照表	U+F04FE	scope-composed	356	0.99274	1	1	1	24	1714	3560	103	BFNDML+AdhocItalic	0x08	U+2264			24-062
+1279	add	§7.32 · 双向对照表	U+F04FF	scope-composed	390	0.98879	1	1	1	24	1718	3561	103	BFNDML+AdhocItalic	0x87	U+2044			24-062
+1280	add	§7.32 · 双向对照表	U+F0500	scope-composed	275	0.99387	1	1	1	24	1756	3563	103	BFNDML+AdhocItalic	0x09	U+222B			24-065
+1281	add	§7.32 · 双向对照表	U+F0501	scope-drawn	311	0.97314	1	1	1	24	1762	3564	105	BFNEHE+AgensItalic	0xDF	U+00DF			24-065
+1282	add	§7.32 · 双向对照表	U+F0502	scope-drawn	331	0.97154	1	1	1	24	1764	3565	105	BFNEHE+AgensItalic	0x2C	U+002C			24-065
+1283	add	§7.32 · 双向对照表	U+F0503	scope-composed	355	0.99378	1	1	1	24	1801	3566	105	BFNEHE+AgensItalic	0x0A	U+2248			24-067
+1284	add	§7.32 · 双向对照表	U+F0504	scope-composed	411	0.99628	3	1	1	24	1806	3567	105	BFNEHE+AgensItalic	0xCF	U+00CF			24-067
+1285	add	§7.32 · 双向对照表	U+F0505	scope-composed	420	0.99818	2	1	1	24	1809	3568	105	BFNEHE+AgensItalic	0x81	U+2020			24-067
+1286	add	§7.32 · 双向对照表	U+F0506	scope-composed	355	0.98506	1	1	1	24	1827	3569	105	BFNEHE+AgensItalic	0xB8	U+00B8			24-067
+1287	add	§7.32 · 双向对照表	U+F0507	002-scope	275	0.99707	1	1	1	24	1829	3570	105	BFNEHE+AgensItalic	0x53	U+0053			24-067
+1289	add	§7.32 · 双向对照表	U+F0509	scope-composed	356	0.99435	1	1	1	24	1844	3572	103	BFNDML+AdhocItalic	0x3C	U+003C			24-068
+1290	add	§7.32 · 双向对照表	U+F050A	scope-drawn	332	0.97403	1	1	1	24	1846	3573	105	BFNEHE+AgensItalic	0xAA	U+00AA			24-068
+1291	add	§7.32 · 双向对照表	U+F050B	scope-composed	332	0.97951	1	1	1	24	1848	3574	105	BFNEHE+AgensItalic	0x1A	U+02C6			24-068
+1292	add	§7.32 · 双向对照表	U+F050C	scope-composed	401	0.99541	1	1	1	24	1850	3575	105	BFNEHE+AgensItalic	0x98	U+0178			24-068
+1293	add	§7.32 · 双向对照表	U+F050D	scope-drawn	336	0.97979	3	1	1	24	1859	3576	105	BFNEHE+AgensItalic	0x57	U+0057			24-068
+1294	add	§7.32 · 双向对照表	U+F050E	scope-composed	636	0.99450	3	1	1	24	1861	3577	105	BFNEHE+AgensItalic	0xCE	U+00CE			24-068
+1295	add	§7.32 · 双向对照表	U+F050F	scope-composed	618	0.99465	2	1	1	24	1864	3578	105	BFNEHE+AgensItalic	0xA5	U+00A5			24-068
+1296	add	§7.32 · 双向对照表	U+F0510	scope-composed	272	0.99752	1	1	1	24	1868	3579	103	BFNDML+AdhocItalic	0x6A	U+006A			24-068
+1297	add	§7.32 · 双向对照表	U+F0511	scope-composed	355	0.98160	1	1	1	24	1882	3580	105	BFNEHE+AgensItalic	0x43	U+0043			24-069
+1298	add	§7.32 · 双向对照表	U+F0512	scope-drawn	355	0.98046	1	1	1	24	1886	3581	105	BFNEHE+AgensItalic	0x63	U+0063			24-069
+1299	add	§7.32 · 双向对照表	U+F0513	scope-composed	297	0.97787	1	1	1	24	1904	3582	105	BFNEHE+AgensItalic	0x88	U+2039			24-070
+1300	add	§7.32 · 双向对照表	U+F0514	scope-composed	331	0.97636	1	1	1	24	1906	3583	105	BFNEHE+AgensItalic	0x18	U+02D8			24-070
+1301	add	§7.32 · 双向对照表	U+F0515	scope-composed	476	0.99766	4	1	1	24	1912	3584	105	BFNEHE+AgensItalic	0x48	U+0048			24-071
+1302	add	§7.32 · 双向对照表	U+F0516	scope-drawn	455	0.97904	2	1	1	24	1922	3585	110	BFOCML+EsopoItalic	0x78	U+0078			24-071
+1303	add	§7.32 · 双向对照表	U+F0517	002-scope	384	0.99397	1	1	1	24	1927	3586	105	BFNEHE+AgensItalic	0x79	U+0079			24-071
+1304	add	§7.32 · 双向对照表	U+F0518	scope-drawn	455	0.97568	1	1	1	24	1929	3587	105	BFNEHE+AgensItalic	0x8B	U+2030			24-071
+1305	add	§7.32 · 双向对照表	U+F0519	scope-drawn	273	0.96980	1	1	1	24	1935	3588	105	BFNEHE+AgensItalic	0x4A	U+004A			24-072
+1306	add	§7.32 · 双向对照表	U+F051A	scope-drawn	306	0.97214	1	1	1	24	1937	3589	105	BFNEHE+AgensItalic	0x6A	U+006A			24-072
+1307	add	§7.32 · 双向对照表	U+F051B	scope-composed	491	0.98621	1	1	1	24	1949	3590	105	BFNEHE+AgensItalic	0x1F	U+02DC			24-073
+1308	add	§7.32 · 双向对照表	U+F051C	scope-composed	340	0.99824	2	1	1	24	1957	3591	105	BFNEHE+AgensItalic	0x74	U+0074			24-073
+1309	add	§7.32 · 双向对照表	U+F051D	scope-composed	479	0.99706	1	1	1	24	1973	3592	105	BFNEHE+AgensItalic	0x4B	U+004B			24-073
+1310	add	§7.32 · 双向对照表	U+F051E	scope-composed	576	0.95139	1	1	1	24	1983	3593	105	BFNEHE+AgensItalic	0x86	U+0192			24-074
+1311	add	§7.32 · 双向对照表	U+F051F	scope-composed	536	0.99484	1	1	1	24	1993	3594	105	BFNEHE+AgensItalic	0x0B	U+2202			24-074
+1312	add	§7.32 · 双向对照表	U+F0520	scope-composed	470	0.99679	1	1	1	24	2016	3595	105	BFNEHE+AgensItalic	0x6B	U+006B			24-075
+1313	add	§7.32 · 双向对照表	U+F0521	scope-composed	479	0.99724	1	1	1	24	2018	3596	105	BFNEHE+AgensItalic	0xDC	U+00DC			24-075
+1314	add	§7.32 · 双向对照表	U+F0522	002-scope	172	0.99031	2	1	1	24	2039	3597	111	BFOIBC+AiutoAiuto	0x36	U+0036			24-077
+1315	add	§7.32 · 双向对照表	U+F0523	scope-composed	455	0.96381	1	1	1	24	2043	3598	105	BFNEHE+AgensItalic	0x58	U+0058			24-077
+1316	add	§7.32 · 双向对照表	U+F0524	002-scope	441	0.99519	1	1	1	24	2045	3599	105	BFNEHE+AgensItalic	0x78	U+0078			24-077
+1317	add	§7.32 · 双向对照表	U+F0525	scope-drawn	736	0.97563	1	1	1	24	2049	3600	105	BFNEHE+AgensItalic	0xBA	U+00BA			24-077
+1318	add	§7.32 · 双向对照表	U+F0526	scope-composed	478	0.99645	1	1	1	24	2051	3601	105	BFNEHE+AgensItalic	0x25	U+0025			24-077
+1319	add	§7.32 · 双向对照表	U+F0527	scope-composed	492	0.99119	1	1	1	24	2053	3602	105	BFNEHE+AgensItalic	0xC6	U+00C6			24-077
+1320	add	§7.32 · 双向对照表	U+F0528	scope-composed	272	0.99693	1	1	1	24	2063	3603	105	BFNEHE+AgensItalic	0xE3	U+00E3			24-078
+1321	add	§7.32 · 双向对照表	U+F0529	scope-composed	720	0.95354	1	1	1	24	2067	3605	105	BFNEHE+AgensItalic	0x46	U+0046			24-078
+1322	add	§7.32 · 双向对照表	U+F052A	scope-composed	476	0.99703	2	1	1	24	2073	3606	103	BFNDML+AdhocItalic	0x85	U+2013			24-079
+1323	add	§7.32 · 双向对照表	U+F052B	002-scope	765	0.99640	1	1	1	24	2096	3607	105	BFNEHE+AgensItalic	0x6D	U+006D			24-081
+1324	add	§7.32 · 双向对照表	U+F052C	002-scope	526	0.99579	1	1	1	24	2106	3608	105	BFNEHE+AgensItalic	0x4E	U+004E			24-082
+1325	add	§7.32 · 双向对照表	U+F052D	scope-drawn	544	0.96935	1	1	1	24	2108	3609	105	BFNEHE+AgensItalic	0x6E	U+006E			24-082
+1326	add	§7.32 · 双向对照表	U+F052E	scope-drawn	536	0.96728	1	1	1	24	2110	3610	105	BFNEHE+AgensItalic	0x7E	U+007E			24-082
+1327	add	§7.32 · 双向对照表	U+F052F	scope-composed	526	0.99770	2	1	1	24	2115	3611	103	BFNDML+AdhocItalic	0x7E	U+007E			24-082
+1328	add	§7.32 · 双向对照表	U+F0530	scope-composed	526	0.99213	1	1	1	24	2127	3612	105	BFNEHE+AgensItalic	0x36	U+0036			24-082
+1329	add	§7.32 · 双向对照表	U+F0531	scope-composed	526	0.99787	1	1	1	24	2147	3613	105	BFNEHE+AgensItalic	0x1B	U+02D9			24-083
+1330	add	§7.32 · 双向对照表	U+F0532	002-scope	526	0.99702	1	1	1	24	2149	3614	105	BFNEHE+AgensItalic	0xBF	U+00BF			24-083
+1331	add	§7.32 · 双向对照表	U+F0533	scope-drawn	471	0.97836	1	1	1	24	2157	3615	110	BFOCML+EsopoItalic	0x68	U+0068			24-084
+1332	add	§7.32 · 双向对照表	U+F0534	002-scope	258	0.99722	1	1	1	24	2169	3616	105	BFNEHE+AgensItalic	0x4C	U+004C			24-085
+1333	add	§7.32 · 双向对照表	U+F0535	scope-drawn	334	0.98476	1	1	1	24	2171	3617	105	BFNEHE+AgensItalic	0xFA	U+00FA			24-085
+1334	add	§7.32 · 双向对照表	U+F0536	scope-drawn	258	0.98258	1	1	1	24	2173	3618	105	BFNEHE+AgensItalic	0x9A	U+0131			24-085
+1335	add	§7.32 · 双向对照表	U+F0537	scope-composed	381	0.99746	2	1	1	24	2178	3619	105	BFNEHE+AgensItalic	0x4D	U+004D			24-085
+1336	add	§7.32 · 双向对照表	U+F0538	scope-drawn	357	0.97219	1	1	1	24	2182	3620	105	BFNEHE+AgensItalic	0x80	U+2022			24-085
+1337	add	§7.32 · 双向对照表	U+F0539	002-scope	258	0.99752	2	1	1	24	2188	3621	105	BFNEHE+AgensItalic	0x6C	U+006C			24-086
+1338	add	§7.32 · 双向对照表	U+F053A	scope-composed	420	0.99597	1	1	1	24	2194	3622	105	BFNEHE+AgensItalic	0xAF	U+00AF			24-086
+1339	add	§7.32 · 双向对照表	U+F053B	scope-composed	298	0.99808	1	1	1	24	2196	3623	105	BFNEHE+AgensItalic	0xB5	U+00B5			24-086
+1340	add	§7.32 · 双向对照表	U+F053C	scope-composed	258	0.96808	1	1	1	24	2198	3624	103	BFNDML+AdhocItalic	0xB5	U+00B5			24-086
+1341	add	§7.32 · 双向对照表	U+F053D	002-scope	272	0.99836	2	1	1	24	2202	3625	103	BFNDML+AdhocItalic	0x6C	U+006C			24-086
+1342	add	§7.32 · 双向对照表	U+F053E	scope-composed	358	0.99690	1	1	1	24	2218	3626	105	BFNEHE+AgensItalic	0xAE	U+00AE			24-088
+1343	add	§7.32 · 双向对照表	U+F053F	002-scope	358	0.99667	1	1	1	24	2220	3627	105	BFNEHE+AgensItalic	0x72	U+0072			24-088
+1344	add	§7.32 · 双向对照表	U+F0540	scope-drawn	440	0.94834	3	1	1	24	2232	3629	110	BFOCML+EsopoItalic	0x72	U+0072			24-089
+1345	add	§7.32 · 双向对照表	U+F0541	scope-composed	358	0.99557	1	1	1	24	2252	3630	103	BFNDML+AdhocItalic	0xD6	U+00D6			24-091
+1346	add	§7.32 · 双向对照表	U+F0542	scope-drawn	453	0.95580	1	1	1	24	2254	3631	105	BFNEHE+AgensItalic	0xCD	U+00CD			24-091
+1347	add	§7.32 · 双向对照表	U+F0543	scope-composed	521	0.99665	1	1	1	24	2284	3632	105	BFNEHE+AgensItalic	0x55	U+0055			24-094
+1348	add	§7.32 · 双向对照表	U+F0544	scope-composed	690	0.99542	1	1	1	24	2286	3633	105	BFNEHE+AgensItalic	0x77	U+0077			24-094
+1349	add	§7.32 · 双向对照表	U+F0545	scope-drawn	140	0.99718	7	1	1	24	2309	3634	105	BFNEHE+AgensItalic	0x27	U+0027			24-095
+1350	add	§7.32 · 双向对照表	U+F0546	scope-drawn	195	0.96542	1	1	1	24	2322	3635	111	BFOIBC+AiutoAiuto	0x01	U+222B			24-096
+1351	add	§7.32 · 双向对照表	U+F0547	001-scope	316	0.99784	1	1	1	24	2333	3638	271	BFMKCL+AgensAgens	0x8D	U+201C			24-096
+1352	add	§7.32 · 双向对照表	U+F0548	scope-drawn	348	0.95821	2	1	1	24	2342	3639	105	BFNEHE+AgensItalic	0x1C	U+02DD			24-097
+1353	add	§7.32 · 双向对照表	U+F0549	001-scope	217	0.97036	2	1	1	24	2353	3641	110	BFOCML+EsopoItalic	0x7C	U+007C			24-098
+1354	add	§7.32 · 双向对照表	U+F054A	scope-drawn	228	0.97835	1	1	1	24	2361	3643	110	BFOCML+EsopoItalic	0x3A	U+003A			24-098
+1355	add	§7.32 · 双向对照表	U+F054B	scope-drawn	299	0.96642	1	1	1	24	2367	3644	105	BFNEHE+AgensItalic	0xA1	U+00A1			24-099
+1356	add	§7.32 · 双向对照表	U+F054C	scope-composed	526	0.99017	1	1	1	24	2370	3645	105	BFNEHE+AgensItalic	0x3F	U+003F			24-099
+1357	add	§7.32 · 双向对照表	U+F054D	scope-composed	526	0.99619	1	1	1	24	2376	3646	105	BFNEHE+AgensItalic	0x1E	U+02DA			24-100
+1358	title	由标题、书名或强调样式处理			253		9	5	1	25	738	3648	242	BFMJEK+AlibiAlibi	0x27	U+0027			
+1359	title	由标题、书名或强调样式处理			627		7	3	1	25	1448	3650	97	BFMPBG+AzzurroItalic	0x41	U+0041			
+1360	title	由标题、书名或强调样式处理			309		4	1	1	25	1449	3651	97	BFMPBG+AzzurroItalic	0x74	U+0074			
+1361	title	由标题、书名或强调样式处理			279		2	1	1	25	1450	3652	97	BFMPBG+AzzurroItalic	0x6C	U+006C			
+1362	title	由标题、书名或强调样式处理			487		3	1	1	25	1451	3653	97	BFMPBG+AzzurroItalic	0x61	U+0061			
+1363	title	由标题、书名或强调样式处理			543		3	1	1	25	1452	3654	97	BFMPBG+AzzurroItalic	0x6E	U+006E			
+1364	title	由标题、书名或强调样式处理			384		1	1	1	25	1454	3655	97	BFMPBG+AzzurroItalic	0x65	U+0065			
+1365	title	由标题、书名或强调样式处理			574		1	1	1	25	1456	3657	97	BFMPBG+AzzurroItalic	0x4C	U+004C			
+1366	title	由标题、书名或强调样式处理			300		4	1	1	25	1457	3658	97	BFMPBG+AzzurroItalic	0x69	U+0069			
+1367	title	由标题、书名或强调样式处理			417		1	1	1	25	1459	3659	97	BFMPBG+AzzurroItalic	0x67	U+0067			
+1368	title	由标题、书名或强调样式处理			539		1	1	1	25	1460	3660	97	BFMPBG+AzzurroItalic	0x75	U+0075			
+1369	title	由标题、书名或强调样式处理			297		1	1	1	25	1462	3661	97	BFMPBG+AzzurroItalic	0x73	U+0073			
+1370	title	由标题、书名或强调样式处理			371		1	1	1	25	1465	3662	97	BFMPBG+AzzurroItalic	0x63	U+0063			
+1371	title	由标题、书名或强调样式处理			451		2	1	1	25	1466	3663	97	BFMPBG+AzzurroItalic	0x6F	U+006F			
+1372	title	由标题、书名或强调样式处理			363		7	3	1	25	1467	3664	97	BFMPBG+AzzurroItalic	0x49	U+0049			
+1373	body	正文标点或 & 形，按原页核对			398		3	1	1	25	1477	3665	265	BFMJPI+AxyzAxyz	0xA3	U+00A3			
+1374	title	由标题、书名或强调样式处理			575		6	5	1	25	1486	3667	242	BFMJEK+AlibiAlibi	0x4C	U+004C			
+1375	body	正文标点或 & 形，按原页核对			402		3	1	1	25	1501	3668	265	BFMJPI+AxyzAxyz	0x01	U+221E			
+1376	title	由标题、书名或强调样式处理			464		8	6	1	25	1514	3669	242	BFMJEK+AlibiAlibi	0x78	U+0078			
+1377	title	由标题、书名或强调样式处理			295		1	1	1	25	1534	3670	242	BFMJEK+AlibiAlibi	0x21	U+0021			
+1380	add	其他例词、对照及附标	U+F0564	002-scope	282	0.99971	80	3	1	25	2799	3677	111	BFOIBC+AiutoAiuto	0x26	U+0026			
+1381	add	其他例词、对照及附标	U+F0565	scope-composed	340	0.98416	2	1	1	25	2878	3678	111	BFOIBC+AiutoAiuto	0x22	U+0022			
+1382	add	其他例词、对照及附标	U+F0566	scope-composed	426	0.99674	1	1	1	26	1815	3679	103	BFNDML+AdhocItalic	0xB4	U+00B4			
+1383	language	希腊文例词和附标			408		9	2	1	26	1949	3680	104	BFNDPO+DianaItalic	0x65	U+0065			
+1384	language	希腊文例词和附标			645		8	2	1	26	1953	3681	104	BFNDPO+DianaItalic	0x76	U+0076			
+1385	add	其他例词、对照及附标	U+F0569	002-scope	168	0.95826	3	1	1	26	3057	3682	111	BFOIBC+AiutoAiuto	0x39	U+0039			
+1386	add	例词中相向的尖号	U+F056A	001-scope	515	1.00000	4	1	1	27	251	3683	271	BFMKCL+AgensAgens	0x3E	U+003E			
+1391	add	第 7 章 · 近形对照	U+F056F	001-scope	531	0.99698	1	1	1	27	2218	3689	271	BFMKCL+AgensAgens	0x41	U+0041			
+1392	add	第 7 章 · 近形对照	U+F0570	001-scope	658	0.99595	2	2	1	27	2264	3691	237	BFMJJA+AbileAbile	0x58	U+0058			
+1394	add	§7.39 · 连写反例	U+FB04	scope-composed	804	0.98218	1	1	1	28	109	3694	237	BFMJJA+AbileAbile	0xB7	U+00B7			
+1397	add	§7.40 · 希腊字母辨形	U+F0575	scope-drawn	524	0.97715	1	1	1	28	321	3697	113	BFPFPC+EsopoEsopo	0x6C	U+006C	λ	ss05=1	
+1398	add	§7.40 · 希腊字母辨形	U+F0576	scope-drawn	568	0.97304	1	1	1	28	329	3698	113	BFPFPC+EsopoEsopo	0x66	U+0066	φ	ss05=1	
+1399	add	§7.40 · 希腊字母辨形	U+03A6	scope-drawn	636	0.96474	1	1	1	28	337	3699	113	BFPFPC+EsopoEsopo	0x46	U+0046	Φ		
+1400	add	§7.40 · 希腊字母辨形	U+F0578	scope-drawn	516	0.98571	1	1	1	28	345	3700	113	BFPFPC+EsopoEsopo	0x62	U+0062	β	ss05=1	
+1401	add	§7.40 · 希腊字母辨形	U+03B3	scope-drawn	411	0.98398	1	1	1	28	352	3701	113	BFPFPC+EsopoEsopo	0x67	U+0067	γ		
+1402	add	§7.40 · 希腊字母辨形	U+F057A	scope-drawn	558	0.97194	1	1	1	28	360	3702	113	BFPFPC+EsopoEsopo	0x79	U+0079	ϑ	ss05=1	
+1403	add	§7.40 · 希腊字母辨形	U+03B4	scope-drawn	484	0.97044	1	1	1	28	368	3703	113	BFPFPC+EsopoEsopo	0x64	U+0064	δ		
+1404	add	§7.40 · 希腊字母辨形	U+03B7	scope-drawn	518	0.98950	1	1	1	28	376	3704	113	BFPFPC+EsopoEsopo	0x68	U+0068	η		
+1405	add	§7.40 · 希腊字母辨形	U+F057D	scope-drawn	522	0.96822	2	1	1	28	384	3705	113	BFPFPC+EsopoEsopo	0x6D	U+006D	μ	ss05=1	
+1406	add	§7.40 · 希腊字母辨形	U+F057E	scope-drawn	580	0.97643	1	1	1	28	400	3706	113	BFPFPC+EsopoEsopo	0x61	U+0061	α	ss05=1	
+1407	add	§7.40 · 希腊字母辨形	U+03B9	scope-drawn	301	0.98327	1	1	1	28	408	3707	113	BFPFPC+EsopoEsopo	0x69	U+0069	ι		
+1408	add	§7.40 · 西里尔字母辨形	U+0444	scope-drawn	703	0.96611	1	1	1	28	434	3708	114	BFPGBF+CirilCiril	0x66	U+0066	ф		
+1409	add	§7.40 · 西里尔字母辨形	U+043A	scope-drawn	477	0.97415	1	1	1	28	441	3709	114	BFPGBF+CirilCiril	0x6B	U+006B	к		
+1410	add	§7.40 · 西里尔字母辨形	U+044F	scope-drawn	444	0.97218	1	1	1	28	449	3710	114	BFPGBF+CirilCiril	0x72	U+0072	я		
+1411	add	§7.40 · 西里尔字母辨形	U+F0583	scope-drawn	466	0.97556	1	1	1	28	457	3711	114	BFPGBF+CirilCiril	0x75	U+0075	ч	ss05=1	
+1412	add	§7.40 · 西里尔字母辨形	U+0454	scope-drawn	435	0.96456	1	1	1	28	465	3712	114	BFPGBF+CirilCiril	0x71	U+0071	є		
+1413	add	§7.40 · 西里尔字母辨形	U+0437	scope-drawn	375	0.95733	1	1	1	28	473	3713	114	BFPGBF+CirilCiril	0x8F	U+2018	з		
+1421	add	§7.41 · 混用字母示例	U+F058D	scope-drawn	371	0.95991	1	1	1	28	1671	3722	110	BFOCML+EsopoItalic	0x65	U+0065			
+1425	title	由标题、书名或强调样式处理			405		10	5	1	29	1794	3727	242	BFMJEK+AlibiAlibi	0x7A	U+007A			
+1429	body	正文标点或 & 形，按原页核对			820		2	2	1	31	88	3790	376	CJONMA+AbileItalic	0x8D	U+201C			
+1470	add	图中的 D 形标记	U+F05BE	002-scope	969	0.99620	2	1	1	41	1722	4074	376	CJONMA+AbileItalic	0x01	U+2202			
+1471	add	图中的 J 形标记	U+F05BF	002-scope	547	0.99661	2	1	1	41	1723	4075	376	CJONMA+AbileItalic	0xAA	U+00AA			
+1490	body	正文、数字及标点由正文样式处理			216		42	6	1	47	2694	4137	376	CJONMA+AbileItalic	0x21	U+0021			
+1492	body	正文、数字及标点由正文样式处理			292		2	2	1	49	143	4155	376	CJONMA+AbileItalic	0xEE	U+00EE			
+1493	language	西里尔文例词			438		1	1	1	49	2147	4169	501	CKAECK+CirilItalic	0x62	U+0062			
+1494	language	西里尔文例词			443		1	1	1	49	2148	4170	501	CKAECK+CirilItalic	0x6F	U+006F			
+1495	language	西里尔文例词			461		1	1	1	49	2149	4171	501	CKAECK+CirilItalic	0x64	U+0064			
+1496	language	西里尔文例词			553		1	1	1	49	2150	4172	501	CKAECK+CirilItalic	0x6B	U+006B			
+1497	language	西里尔文例词			500		3	2	1	49	2151	4173	501	CKAECK+CirilItalic	0x61	U+0061			
+1501	body	正文或标题的连写，保留分写字母			714		1	1	1	50	1388	4182	296	CJPNFB+AngloAnglo	0x8B	U+2030			
+1587	ornament	花饰单独排版			2165		20	6	1	62	723	4361	404	CKBMBF+AxyzItalic	0x19	U+02C7			
+1623	title	由标题、书名或强调样式处理			568		13	3	1	65	33	4471	296	CJPNFB+AngloAnglo	0x4C	U+004C			
+1625	title	由标题、书名或强调样式处理			270		6	5	1	66	30	4475	333	CJONKN+AlibiAlibi	0x2C	U+002C			
+1626	title	由标题、书名或强调样式处理			642		1	1	1	66	599	4479	333	CJONKN+AlibiAlibi	0x42	U+0042			
+1627	title	由标题、书名或强调样式处理			566		2	1	1	66	1717	4503	286	CKCAGJ+AngloItalic	0x45	U+0045			
+1628	title	由标题、书名或强调样式处理			546		8	2	1	67	312	4513	286	CKCAGJ+AngloItalic	0x4C	U+004C			
+2138	language	希腊文例词和附标			451		1	1	1	86	3072	5514	731	CILKMN+DianaItalic	0x78	U+0078			
+2139	language	希腊文例词和附标			645		1	1	1	86	3073	5515	731	CILKMN+DianaItalic	0xB0	U+00B0			
+2140	language	希腊文例词和附标			463		1	1	1	86	3074	5516	731	CILKMN+DianaItalic	0x72	U+0072			
+2141	language	希腊文例词和附标			279		1	1	1	86	3075	5517	731	CILKMN+DianaItalic	0x69	U+0069			
+2142	language	希腊文例词和附标			463		1	1	1	86	3094	5518	731	CILKMN+DianaItalic	0x67	U+0067			
+2143	language	希腊文例词和附标			408		1	1	1	86	3095	5519	731	CILKMN+DianaItalic	0x65	U+0065			
+2144	language	希腊文例词和附标			492		1	1	1	86	3097	5521	731	CILKMN+DianaItalic	0x6F	U+006F			
+2145	add	祖鲁语例词中的连写	U+F0861	scope-composed	780	0.97646	1	1	1	87	2060	5532	703	CILLFD+AzzurroItalic	0xBA	U+00BA			
+2146	add	威尔士语例词中的大写连写	U+F0862	scope-composed	564	0.96606	1	1	1	87	2111	5534	703	CILLFD+AzzurroItalic	0x40	U+0040			
+2147	add	威尔士语例词中的小写连写	U+F0863	scope-composed	530	0.98241	1	1	1	87	2115	5535	703	CILLFD+AzzurroItalic	0x9A	U+0131			
+2819	title	由标题、书名或强调样式处理			595		3	2	1	155	844	7906	1467	CLNOIO+AlibiAlibi	0x45	U+0045			
+2820	title	由标题、书名或强调样式处理			274		3	1	1	155	845	7907	1467	CLNOIO+AlibiAlibi	0x6A	U+006A			
+2821	add	豪萨语例词 · 钩形字母	U+F0B05	scope-composed	470	0.98285	1	1	1	156	628	7914	1457	CLODLD+AdhocItalic	0x6B	U+006B			
+2822	add	豪萨语例词 · 钩形字母	U+F0B06	scope-composed	489	0.98374	1	1	1	157	530	7924	1457	CLODLD+AdhocItalic	0x62	U+0062			
+2823	add	豪萨语例词 · 钩形字母	U+F0B07	scope-composed	520	0.96419	1	1	1	157	548	7925	1457	CLODLD+AdhocItalic	0xC3	U+00C3			
+2919	title	由标题、书名或强调样式处理			291		1	1	1	168	247	8332	1898	OAPPCD+AddeItalic	0x6C	U+006C			
+2920	title	由标题、书名或强调样式处理			306		2	1	1	168	255	8339	1898	OAPPCD+AddeItalic	0x69	U+0069			
+2921	body	正文、数字及标点由正文样式处理			564		22	3	1	169	426	8372	1681	OAPPBA+AbileItalic	0x59	U+0059			
+2923	body	正文或标题的连写，保留分写字母			696		5	2	1	171	1825	8466	1826	OBABJC+AzzurroAzzurro	0x8C	U+201E			
+2931	language	西里尔文例词			748		2	1	1	172	660	8596	1840	OBACPG+CirilItalic	0x01	U+220F			
+2932	language	西里尔文例词			480		2	1	1	172	663	8599	1840	OBACPG+CirilItalic	0x70	U+0070			
+2945	language	西里尔文例词			771		2	1	1	177	1391	8708	1840	OBACPG+CirilItalic	0xB5	U+00B5			
+2946	language	西里尔文例词			413		2	1	1	177	1394	8710	1840	OBACPG+CirilItalic	0xEC	U+00EC			
+2947	language	西里尔文例词			363		1	1	1	177	1413	8714	1840	OBACPG+CirilItalic	0x63	U+0063			
+3097	add	重音或分音符字母	U+00C9	001-scope	599	0.98909	1	1	1	225	1368	9922	2090	HMKFDF+AngloAnglo	0xC9	U+00C9			
+3098	add	其他例词、对照及附标	U+F0C1A	002-scope	260	0.99881	1	1	2	3	118	10077	198	ADKCEM+AbileItalic	0x7C	U+007C			
+3101	add	其他例词、对照及附标	U+F0C1D	scope-composed	426	0.99670	1	1	2	4	719	10177	88	ADKKJM+AdhocItalic	0xF8	U+00F8			
+3102	add	其他例词、对照及附标	U+F0C1E	scope-composed	372	0.99596	1	1	2	4	791	10180	88	ADKKJM+AdhocItalic	0x92	U+2122			
+3103	body	正文、数字及标点由正文样式处理			355		1	1	2	10	43	10276	198	ADKCEM+AbileItalic	0xE7	U+00E7			
+3107	add	重音或分音符字母	U+00E4	001-scope	417	0.99491	1	1	2	14	684	10350	183	ADKCCJ+AbileAbile	0xE4	U+00E4			
+3108	add	第 22 章 · 希腊文附标	U+F0C24	scope-drawn	197	0.98923	1	1	2	19	1303	10380	94	ADPLMA+DianaDiana	0xC5	U+00C5			
+3109	add	第 22 章 · 希腊文附标	U+F0C25	scope-drawn	343	0.96724	1	1	2	19	1314	10382	94	ADPLMA+DianaDiana	0xC7	U+00C7			
+3110	add	第 22 章 · 希腊文附标	U+F0C26	scope-drawn	204	0.99282	1	1	2	19	1325	10383	94	ADPLMA+DianaDiana	0xC4	U+00C4			
+3111	language	希腊文例词和附标			412		4	1	2	20	54	10392	81	ADKEMM+DianaItalic	0x6A	U+006A			
+3112	language	希腊文例词和附标			441		5	1	2	20	86	10394	81	ADKEMM+DianaItalic	0x70	U+0070			
+3113	language	希腊文例词和附标			432		2	1	2	20	131	10398	81	ADKEMM+DianaItalic	0x3D	U+003D			
+3114	language	希腊文例词和附标			319		1	1	2	20	161	10401	81	ADKEMM+DianaItalic	0x2F	U+002F			
+3115	language	希腊文例词和附标			280		3	1	2	20	162	10402	81	ADKEMM+DianaItalic	0x2D	U+002D			
+3116	language	希腊文例词和附标			456		7	1	2	20	215	10405	81	ADKEMM+DianaItalic	0x62	U+0062			
+3117	language	希腊文例词和附标			411		21	1	2	20	221	10408	81	ADKEMM+DianaItalic	0x75	U+0075			
+3118	add	其他例词、对照及附标	U+F0C2E	scope-composed	384	0.99043	1	1	2	20	256	10412	88	ADKKJM+AdhocItalic	0x79	U+0079			
+3119	language	希腊文例词和附标			480		4	1	2	20	297	10414	81	ADKEMM+DianaItalic	0x66	U+0066			
+3120	language	希腊文例词和附标			492		3	1	2	20	376	10416	81	ADKEMM+DianaItalic	0x63	U+0063			
+3121	add	第 22 章 · 希腊文附标	U+F0C31	scope-drawn	213	0.95445	2	1	2	20	411	10418	81	ADKEMM+DianaItalic	0xC9	U+00C9			
+3122	add	第 22 章 · 希腊文附标	U+F0C32	scope-drawn	223	0.98775	2	1	2	20	432	10420	81	ADKEMM+DianaItalic	0xD1	U+00D1			
+3123	add	第 22 章 · 希腊文附标	U+F0C33	scope-drawn	204	0.99005	1	1	2	20	476	10421	81	ADKEMM+DianaItalic	0xC4	U+00C4			
+3124	language	希腊文例词和附标			459		4	1	2	20	502	10423	81	ADKEMM+DianaItalic	0x79	U+0079			
+3125	add	第 22 章 · 希腊文附标	U+F0C35	scope-drawn	197	0.99196	1	1	2	20	519	10424	81	ADKEMM+DianaItalic	0xC5	U+00C5			
+3126	add	第 22 章 · 希腊文附标	U+F0C36	scope-drawn	343	0.95530	1	1	2	20	554	10426	81	ADKEMM+DianaItalic	0xC7	U+00C7			
+3127	add	第 22 章 · 希腊文附标	U+F0C37	002-scope	280	0.99900	1	1	2	20	555	10427	95	ADPNJE+AiutoAiuto	0x34	U+0034			
+3128	add	其他例词、对照及附标	U+F0C38	scope-drawn	691	0.98036	1	1	2	20	597	10428	96	ADPNMH+AgensItalic	0xD3	U+00D3			
+3129	language	希腊文例词和附标			483		3	1	2	20	607	10431	81	ADKEMM+DianaItalic	0x26	U+0026			
+3130	language	希腊文例词和附标			423		3	1	2	20	635	10434	81	ADKEMM+DianaItalic	0x1B	U+02D9			
+3131	language	希腊文例词和附标			645		3	1	2	20	663	10435	81	ADKEMM+DianaItalic	0x86	U+0192			
+3132	language	希腊文例词和附标			483		1	1	2	20	834	10436	81	ADKEMM+DianaItalic	0x7E	U+007E			
+3133	language	希腊文例词和附标			438		1	1	2	20	1117	10437	94	ADPLMA+DianaDiana	0x7A	U+007A			
+3134	add	第 22 章 · 希腊文附标	U+F0C3E	scope-drawn	339	0.94719	1	1	2	20	1517	10438	81	ADKEMM+DianaItalic	0xE2	U+00E2			
+3135	language	希腊文例词和附标			615		2	1	2	20	1518	10439	81	ADKEMM+DianaItalic	0x41	U+0041			
+3136	language	希腊文例词和附标			484		1	1	2	20	1526	10441	81	ADKEMM+DianaItalic	0xFC	U+00FC			
+3137	language	希腊文例词和附标			280		2	1	2	20	1544	10442	81	ADKEMM+DianaItalic	0x8B	U+2030			
+3138	add	第 22 章 · 希腊文附标	U+F0C42	scope-drawn	188	0.96116	1	1	2	20	1637	10444	95	ADPNJE+AiutoAiuto	0xD3	U+00D3			
+3139	language	希腊文例词和附标			484		1	1	2	20	1667	10445	81	ADKEMM+DianaItalic	0xF1	U+00F1			
+3140	language	希腊文例词和附标			423		1	1	2	20	1695	10446	81	ADKEMM+DianaItalic	0x01	U+03C0			
+3141	language	希腊文例词和附标			645		2	1	2	20	1722	10447	81	ADKEMM+DianaItalic	0x8D	U+201C			
+3142	language	希腊文例词和附标			462		1	1	2	20	1753	10448	81	ADKEMM+DianaItalic	0x1A	U+02C6			
+3143	language	希腊文例词和附标			279		2	1	2	20	1799	10450	81	ADKEMM+DianaItalic	0xDB	U+00DB			
+3144	language	希腊文例词和附标			411		2	1	2	20	1821	10452	81	ADKEMM+DianaItalic	0x23	U+0023			
+3145	language	希腊文例词和附标			484		2	1	2	20	1876	10454	81	ADKEMM+DianaItalic	0xE9	U+00E9			
+3146	language	希腊文例词和附标			279		1	1	2	20	1877	10455	81	ADKEMM+DianaItalic	0x1C	U+02DD			
+3147	language	希腊文例词和附标			280		1	1	2	20	1900	10456	81	ADKEMM+DianaItalic	0x94	U+FB02			
+3148	language	希腊文例词和附标			423		2	1	2	20	1902	10457	81	ADKEMM+DianaItalic	0xC6	U+00C6			
+3149	language	希腊文例词和附标			281		1	1	2	20	2106	10458	81	ADKEMM+DianaItalic	0x89	U+203A			
+3150	language	希腊文例词和附标			279		1	1	2	21	470	10465	81	ADKEMM+DianaItalic	0xC2	U+00C2			
+3154	body	正文或标题的连写，保留分写字母			800		1	1	3	2	302	10646	52	ADBAGL+AxyzAxyz	0x8B	U+2030			
+3156	body	正文或标题的连写，保留分写字母			832		3	1	3	12	24	10852	52	ADBAGL+AxyzAxyz	0x01	U+2248			
