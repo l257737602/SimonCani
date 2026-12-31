@@ -189,6 +189,45 @@ body{background:white}
 #resume button{font-size:13px;padding:2px 8px;color:var(--marine);max-width:100%;text-align:left}
 #resume{margin-top:10px}
 @media(max-width:730px){.crossflow{padding:0}.crossflow svg{min-width:650px}}
+/* 分工与交接 */
+.roles{margin:13px 0 0;padding:10px 13px;display:flex;align-items:center;flex-wrap:wrap;gap:6px 9px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.roles button,.handoff{font-size:13px;line-height:1.5;font-weight:600;border:1px solid transparent;padding:5px 10px}
+.roles button:hover,.roles button[aria-pressed=true]{border-color:currentColor}
+.roles p{font-size:13px;color:var(--muted);margin-left:auto}
+.roles .zero{color:#475e65;background:#eef2f1}
+.owner{display:inline-block;font-size:13px;line-height:1.5;border-radius:6px;white-space:nowrap;font-weight:600;padding:2px 8px}
+.delegate{background:#e5f4ec;color:#185944}
+.experience{background:#e9effd;color:#244e92}
+.decide{background:#f5eafa;color:#73398d}
+.waiting,.status.review{background:#ffebcd;color:#824202}
+.personal{font-size:14px;color:#204c83;background:#f1f6ff;border-radius:8px;padding:9px 12px;margin-bottom:12px}
+.personal .infoRow,.condition .infoRow{margin-bottom:0}
+.personal strong{color:inherit}
+.condition{background:#f6f7f3;color:#4b5d60;font-size:14px;padding:8px 12px;border-radius:8px;margin-bottom:10px}
+.personal .handoff{background:#fff;color:#204c83;border-color:#a9c3df;margin:8px 4px 0 70px}
+.personal .handoff:hover{background:#dfebf8}
+.personal .handoff[aria-pressed=true]{background:#ffebcd;color:#824202;border-color:#d7ae6c}
+.personal small{margin-left:5px}
+.personal .ack{display:block;margin-left:70px;padding-top:4px}
+.name .prompt{display:block;margin-top:5px;color:#435e72;font-size:13px;font-weight:400;line-height:1.55}
+.crossflow .review-node rect{stroke-width:1.6;stroke-opacity:.72}
+@media(max-width:1100px){.roles p{width:100%;margin:2px 0 0}.controls{flex-grow:1}.actions h2{min-width:100%}}
+@media(max-width:730px){
+ .roles{padding:8px;gap:5px}
+ .roles button{font-size:12px;padding:4px 6px}
+ .roles p{font-size:12px}
+ .controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ #query{grid-column:1/3;grid-row:2}
+ #matches{grid-column:2;grid-row:3}
+ #filter{grid-row:3;grid-column:1}
+ .card>summary{grid-template-columns:50px minmax(0,1fr) auto 12px;column-gap:8px}
+ .card>summary .name{grid-column:2/4;grid-row:1}
+ .card>summary .owner{grid-column:1/3;grid-row:2;justify-self:start;font-size:12px;padding:2px 7px}
+ .card>summary .info{grid-column:1/5;grid-row:3;justify-self:start;font-size:12px}
+ .card>summary .status{grid-column:3/5;grid-row:2;justify-self:end}
+ .personal .handoff,.personal .ack,.personal small{margin-left:0}
+ .personal small{display:block;margin-top:4px}
+}
 </style>
 </head>
 <body>
@@ -199,24 +238,36 @@ body{background:white}
  </div>
 </header>
 <main class="wrap">
- <div class="title between"><h1>接下来做什么</h1><span class="note">任选一项开始，完成后会推荐下一步</span></div>
+ <div class="title between"><h1>接下来做什么</h1><span class="note">“我”指 Codex，“你”指项目作者</span></div>
  <noscript>本页需要 JavaScript。也可以打开上方的完整路线。</noscript>
  <div id="next" class="nextrow"></div>
+ <nav id="roles" class="roles" aria-label="按分工筛选"></nav>
  <div id="resume"></div>
  <section class="panel" aria-label="路线总览">
   <div class="between"><h2>项目路线</h2><div class="stats" id="stats"></div></div>
   <div id="flow"></div>
   <details class="extra"><summary>展开总流程图，点节点进入任务</summary>
-   <p style="margin-top:8px">沿箭头看主要顺序。双向箭头表示反复核对。每个节点打开该组第一项，里边列有具体前置。先做四张卡就可以试声音，图表清点也可提前做。窄屏可左右滑动查看。</p>
+   <p style="margin-top:8px">沿箭头看主要顺序。双向箭头表示反复核对。每个节点打开该组第一项，里边列有具体前置。标出的试听、试用和决定只对应所写编号，其余步骤我代劳。先做四张卡就可以试声音，图表清点也可提前做。窄屏可左右滑动查看。</p>
    <div id="map" class="crossflow" tabindex="0" aria-label="可横向滚动的流程图"></div>
    <p class="note" style="margin-top:8px">各条线可以分开交付。全部归档时进入 <button type="button" data-go="P06">P06</button></p>
   </details>
+  <details class="extra"><summary>怎么分工？哪些情况才需要你介入？</summary>
+   <div class="steps">
+    <div><b>我可代劳</b>查原页、翻译精校、做图、改字体、写程序、搭补丁、运行可用的测试并整理交付物。178 批书稿不用你逐段核对。</div>
+    <div><b>你试听或试用</b>我先做好对照样音或能重开的工程。你反馈听到了什么、是否顺手。我负责量数值、找原因和修改。</div>
+    <div><b>你决定</b>P02 只需决定现有补丁是否够用、是否必须独立加载 VST3。我比较实现办法，再做选定的路线。</div>
+    <div><b>有事再问</b>既有规范无法裁定且牵涉全书或字体风格时，我列证据和方案再请你选。另有缺卷、本人登录和实物检查等特殊情况。</div>
+    <div><b>对外操作</b>我可以准备内部版本和提交草稿。署名、对外发布、向上游发消息等需要相应授权。进度勾选不代表授权。</div>
+    <div><b>如何交接</b>点“已备好，等你反馈”可单独记下材料就绪。完成反馈和验收后再勾选整项。这里仅记录本机进度，不会自动派工或发消息。</div>
+   </div>
+   <p style="margin-top:8px">我优先用 WPS 实测，记录哪些软件、源码版本和设备已验证。无法实测的单独标明。个人听感只能代表你自己的体验。</p>
+  </details>
   <details class="extra"><summary>第一次用？看起步顺序、读图方法和保存说明</summary>
-   <p style="margin:10px 0">按下列顺序试一轮，每次做完一件就可以停。点路线节点可筛选任务，箭头表示主要工作顺序。跨线的具体前置任务列在各项详情中。书稿可先跳读第 8 章，取四个音值做实验。第 15–21 章等有原页再加入。</p>
+   <p style="margin:10px 0">前四项可以直接交给我。S02 由我先做实验，备好短音再请你听。点路线节点可筛选任务，箭头表示主要工作顺序。跨线的具体前置任务列在各项详情中。书稿可先跳读第 8 章，取四个音值做实验。第 15–21 章等有原页再加入。</p>
    <div class="steps" id="starter"></div>
    <p style="margin-top:10px">勾选和笔记保存在当前浏览器。换路径、换电脑、清除浏览器数据之前，请先导出 JSON。若提示仅本页有效，请在关闭前导出。本页不会改动原稿或源码。外部链接需要联网。</p>
   </details>
-  <details class="extra"><summary>每一批书稿应该怎么校？</summary><div class="steps" id="routine"></div>
+  <details class="extra"><summary>我怎样校完一批书稿？</summary><div class="steps" id="routine"></div>
    <p style="margin-top:10px"><a href="npt/zh-terms.tsv" target="_blank" rel="noopener">查 437 条术语</a>　<a href="npt/zh-review-02.tsv" target="_blank" rel="noopener">看上一轮修订格式</a>　<a href="npt/README.md" target="_blank" rel="noopener">读项目说明</a></p>
   </details>
  </section>
@@ -225,7 +276,11 @@ body{background:white}
    <h2>任务清单</h2>
    <div class="controls">
     <select id="group" aria-label="选择路线"></select>
-    <select id="filter" aria-label="选择进度"><option value="all">所有状态</option><option value="open">未完成</option><option value="ready">可开始</option><option value="wait">待前置</option><option value="finished">已完成</option><option value="notes">有笔记</option></select>
+    <select id="owner" aria-label="选择分工">
+     <option value="all">全部分工</option><option value="delegate">我可代劳</option><option value="personal">需要你参与</option><option value="review">待你反馈</option>
+     <option value="你试听">你试听</option><option value="你试用">你试用</option><option value="你决定">你决定</option><option value="exception">代劳中有例外</option>
+    </select>
+    <select id="filter" aria-label="选择进度"><option value="all">所有状态</option><option value="open">未完成</option><option value="ready">可开始</option><option value="review">待你反馈</option><option value="wait">待前置</option><option value="finished">已完成</option><option value="notes">有笔记</option></select>
     <input id="query" type="search" placeholder="编号、段号、关键词或笔记" aria-label="搜索任务和笔记">
     <span id="matches" aria-live="polite"></span>
    </div>
@@ -328,7 +383,9 @@ body{background:white}
     ]
    ],
    "pairs": 4,
-   "spans": 0
+   "spans": 0,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F288–F291 的修订表、疑点与续校位置。"
   },
   {
    "id": "B02b",
@@ -368,7 +425,9 @@ body{background:white}
     ]
    ],
    "pairs": 40,
-   "spans": 40
+   "spans": 40,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F292–F331 的修订表、疑点与续校位置。"
   },
   {
    "id": "B02c",
@@ -408,7 +467,9 @@ body{background:white}
     ]
    ],
    "pairs": 27,
-   "spans": 57
+   "spans": 57,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F332–F364 的修订表、疑点与续校位置。"
   },
   {
    "id": "B02d",
@@ -448,7 +509,9 @@ body{background:white}
     ]
    ],
    "pairs": 24,
-   "spans": 22
+   "spans": 22,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F365–F392 的修订表、疑点与续校位置。"
   },
   {
    "id": "B02e",
@@ -488,7 +551,9 @@ body{background:white}
     ]
    ],
    "pairs": 38,
-   "spans": 65
+   "spans": 65,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F393–F431 的修订表、疑点与续校位置。"
   },
   {
    "id": "B02f",
@@ -521,7 +586,9 @@ body{background:white}
     ]
    ],
    "pairs": 5,
-   "spans": 43
+   "spans": 43,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F432–F436 的修订表、疑点与续校位置。"
   },
   {
    "id": "B03",
@@ -568,7 +635,9 @@ body{background:white}
     ]
    ],
    "pairs": 55,
-   "spans": 35
+   "spans": 35,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F437–F491 的修订表、疑点与续校位置。"
   },
   {
    "id": "B04",
@@ -629,7 +698,9 @@ body{background:white}
     ]
    ],
    "pairs": 80,
-   "spans": 127
+   "spans": 127,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F492–F576 的修订表、疑点与续校位置。"
   },
   {
    "id": "B05",
@@ -669,7 +740,9 @@ body{background:white}
     ]
    ],
    "pairs": 24,
-   "spans": 72
+   "spans": 72,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F577–F602 的修订表、疑点与续校位置。"
   },
   {
    "id": "B06",
@@ -744,7 +817,9 @@ body{background:white}
     ]
    ],
    "pairs": 116,
-   "spans": 301
+   "spans": 301,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F604–F741 的修订表、疑点与续校位置。"
   },
   {
    "id": "B07",
@@ -896,7 +971,9 @@ body{background:white}
     ]
    ],
    "pairs": 335,
-   "spans": 913
+   "spans": 913,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M1–M353 的修订表、疑点与续校位置。"
   },
   {
    "id": "B08a",
@@ -971,7 +1048,9 @@ body{background:white}
     ]
    ],
    "pairs": 108,
-   "spans": 338
+   "spans": 338,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M354–M470 的修订表、疑点与续校位置。"
   },
   {
    "id": "B08b",
@@ -1074,7 +1153,9 @@ body{background:white}
     ]
    ],
    "pairs": 231,
-   "spans": 391
+   "spans": 391,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M471–M707 的修订表、疑点与续校位置。"
   },
   {
    "id": "B08c",
@@ -1121,7 +1202,9 @@ body{background:white}
     ]
    ],
    "pairs": 39,
-   "spans": 44
+   "spans": 44,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M709–M759 的修订表、疑点与续校位置。"
   },
   {
    "id": "B09",
@@ -1231,7 +1314,9 @@ body{background:white}
     ]
    ],
    "pairs": 164,
-   "spans": 812
+   "spans": 812,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M760–M927 的修订表、疑点与续校位置。"
   },
   {
    "id": "B10a",
@@ -1264,7 +1349,9 @@ body{background:white}
     ]
    ],
    "pairs": 19,
-   "spans": 6
+   "spans": 6,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M929–M951 的修订表、疑点与续校位置。"
   },
   {
    "id": "B10b",
@@ -1332,7 +1419,9 @@ body{background:white}
     ]
    ],
    "pairs": 116,
-   "spans": 270
+   "spans": 270,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M952–M1071 的修订表、疑点与续校位置。"
   },
   {
    "id": "B10c",
@@ -1386,7 +1475,9 @@ body{background:white}
     ]
    ],
    "pairs": 86,
-   "spans": 195
+   "spans": 195,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M1072–M1163 的修订表、疑点与续校位置。"
   },
   {
    "id": "B10d",
@@ -1496,7 +1587,9 @@ body{background:white}
     ]
    ],
    "pairs": 276,
-   "spans": 632
+   "spans": 632,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M1164–M1456 的修订表、疑点与续校位置。"
   },
   {
    "id": "B10e",
@@ -1620,7 +1713,9 @@ body{background:white}
     ]
    ],
    "pairs": 275,
-   "spans": 593
+   "spans": 593,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M1457–M1756 的修订表、疑点与续校位置。"
   },
   {
    "id": "B10f",
@@ -1681,7 +1776,9 @@ body{background:white}
     ]
    ],
    "pairs": 65,
-   "spans": 253
+   "spans": 253,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M1757–M1842 的修订表、疑点与续校位置。"
   },
   {
    "id": "B11",
@@ -1805,7 +1902,9 @@ body{background:white}
     ]
    ],
    "pairs": 294,
-   "spans": 615
+   "spans": 615,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M1844–M2160 的修订表、疑点与续校位置。"
   },
   {
    "id": "B12",
@@ -1922,7 +2021,9 @@ body{background:white}
     ]
    ],
    "pairs": 212,
-   "spans": 594
+   "spans": 594,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M2163–M2386 的修订表、疑点与续校位置。"
   },
   {
    "id": "B13",
@@ -2032,7 +2133,9 @@ body{background:white}
     ]
    ],
    "pairs": 202,
-   "spans": 275
+   "spans": 275,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M2388–M2599 的修订表、疑点与续校位置。"
   },
   {
    "id": "B14",
@@ -2079,7 +2182,9 @@ body{background:white}
     ]
    ],
    "pairs": 60,
-   "spans": 51
+   "spans": 51,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 M2602–M2672 的修订表、疑点与续校位置。"
   },
   {
    "id": "B22a",
@@ -2140,7 +2245,9 @@ body{background:white}
     ]
    ],
    "pairs": 49,
-   "spans": 312
+   "spans": 312,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 D1–D85 的修订表、疑点与续校位置。"
   },
   {
    "id": "B22b",
@@ -2208,7 +2315,9 @@ body{background:white}
     ]
    ],
    "pairs": 122,
-   "spans": 225
+   "spans": 225,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 D87–D231 的修订表、疑点与续校位置。"
   },
   {
    "id": "B22c",
@@ -2255,7 +2364,9 @@ body{background:white}
     ]
    ],
    "pairs": 32,
-   "spans": 154
+   "spans": 154,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 D233–D292 的修订表、疑点与续校位置。"
   },
   {
    "id": "B22d",
@@ -2295,7 +2406,9 @@ body{background:white}
     ]
    ],
    "pairs": 14,
-   "spans": 90
+   "spans": 90,
+   "role": "我可代劳",
+   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 D294–D326 的修订表、疑点与续校位置。"
   },
   {
    "id": "E01",
@@ -2312,7 +2425,10 @@ body{background:white}
      "上轮修订",
      "npt/zh-review-02.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "从两轮修订中提炼用词、译注和排印规范，列出会影响全书的例外。",
+   "exception": "若原书与现行术语都允许两种处理，且会改变全书风格，再请你选方案。"
   },
   {
    "id": "E02",
@@ -2333,7 +2449,9 @@ body{background:white}
      "第 22 章图版",
      "npt/work/qa/NPT-ZH-22-plates.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "按书签清点图版，交付去重的图表清单和逐图处理建议。"
   },
   {
    "id": "E03",
@@ -2356,7 +2474,9 @@ body{background:white}
      "调号表",
      "npt/tones.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "做四类中英文样张并叠对原图，标出错位、漏字和需要保留的细节。"
   },
   {
    "id": "E04",
@@ -2375,7 +2495,9 @@ body{background:white}
      "原页索引",
      "npt/readings.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "按已核准的样张重排表格、重绘有依据的曲线，保留原图、源稿和差异记录。"
   },
   {
    "id": "E05",
@@ -2396,7 +2518,10 @@ body{background:white}
      "第 22 章原页",
      "npt/work/NPT-22.html"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "核封面、扉页、目录和页码，补缺章说明并保留原编号。",
+   "exception": "第 15–21 章暂挂。将来你若有可用原页，再提供给我处理。"
   },
   {
    "id": "E06",
@@ -2425,7 +2550,9 @@ body{background:white}
      "上轮修订",
      "npt/zh-review-02.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "统读首卷与合订本，修订术语、例词和互引，重建版本及索引。"
   },
   {
    "id": "E07",
@@ -2459,7 +2586,9 @@ body{background:white}
      "第 8 章",
      "npt/work/NPT-ZH-8.html"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "复核 MAIN 的符号、韵律用语、重号页与小节，按书签修正跳转。"
   },
   {
    "id": "E08",
@@ -2482,7 +2611,9 @@ body{background:white}
      "第 22 章图版",
      "npt/work/qa/NPT-ZH-22-plates.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "对读第 22 章上下卷，核对语言条目、图块、选段及数字出入。"
   },
   {
    "id": "E09",
@@ -2506,12 +2637,14 @@ body{background:white}
      "437 条术语",
      "npt/zh-terms.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "合并现有三卷，按既定中文字体和音标样式生成阅读版、对读版及索引。"
   },
   {
    "id": "E10",
    "name": "译本交付验收",
-   "action": "在 Word、WPS、LibreOffice 与浏览器抽查代表页。对全部文字、音标、书签、图片和引用做机器复核。逐页看固定版。",
+   "action": "以 WPS 实测为主，在可用的 LibreOffice、浏览器和 Word 环境交叉抽查代表页。对全部文字、音标、书签、图片和引用做机器复核。逐页看固定版。",
    "done": "能从任一例音回原页，字体嵌入、复制和分页均核过。列出未解疑点，分发前单独核实译本及图版的使用授权。",
    "pre": [
     "E09"
@@ -2525,7 +2658,10 @@ body{background:white}
      "两轮校验",
      "npt/zh_revision.py"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "逐页查固定版，运行书签和例音测试，以 WPS 为主记录各环境实测结果，交付校样和疑点表。",
+   "exception": "若要以你的名义定稿、署名或对外分发，由你确认版本、署名和范围。内部校样可以先完成。"
   },
   {
    "id": "F01",
@@ -2546,7 +2682,9 @@ body{background:white}
      "WPS 码表",
      "npt/work/wps-codes.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "制作上弧、连结弧与叠标样张，附原页、编辑器、PDF 和复制结果。"
   },
   {
    "id": "F02",
@@ -2567,7 +2705,9 @@ body{background:white}
      "例组索引",
      "npt/readings.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "对照 OTF、SFD 与字形索引，整理主版、变体和 WPS 的码位及回读规则。"
   },
   {
    "id": "F03",
@@ -2587,7 +2727,10 @@ body{background:white}
      "第 8 章变体",
      "npt/work/qa/NPT-ZH-8-variants.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "编辑可复现的轮廓与定位问题，编译测试字体，提交原页、修前和修后三栏样张。",
+   "exception": "遇到原印没有依据且两种造型都合理的情况，再请你看放大样张选风格。"
   },
   {
    "id": "F04",
@@ -2606,12 +2749,14 @@ body{background:white}
      "字形对照",
      "npt/work/scripts.html"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "修 OpenType 特性，回测开关连字、复制、粘贴与原串还原。"
   },
   {
    "id": "F05",
    "name": "做跨软件回归",
-   "action": "重跑已有特性测试与 WPS 别名核验。比较 Word、WPS、LibreOffice、浏览器、PDF 及打印样张，检查不同字号和换行。",
+   "action": "重跑已有特性测试与 WPS 别名核验。以 WPS 为主，按可用条件对比 LibreOffice、浏览器、PDF、Word 及打印样张，检查不同字号和换行。",
    "done": "保留测试版本和失败样例。WPS 的缺字提示逐项核实，不以能打开文件替代验收。",
    "pre": [
     "F03",
@@ -2626,7 +2771,10 @@ body{background:white}
      "NPT 项目记录",
      "npt/README.md"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "运行排印测试，在可用环境实测显示、导出、复制和换行，分别标注通过、失败和未测。",
+   "exception": "你若要求核实仅在你手边能看到的实体打印效果，再请你看一张指定样张。"
   },
   {
    "id": "F06",
@@ -2645,7 +2793,9 @@ body{background:white}
      "字体许可",
      "LICENSE"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "打包字体、码表、安装说明和回退文件，验证旧稿和样张可回读。"
   },
   {
    "id": "D01",
@@ -2666,7 +2816,9 @@ body{background:white}
      "§8.21",
      "npt/work/NPT-ZH-8.html#MAIN_51_337"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "交付有原页书签、例词、码位和构音特征的四张元音卡，未测量的数值留空。"
   },
   {
    "id": "D02",
@@ -2685,7 +2837,9 @@ body{background:white}
      "声音工程路线",
      "voice/ROADMAP.zh-CN.md"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "给记录定字段和稳定编号，分别存语音学证据、字形、声线和测量结果，写校验器。"
   },
   {
    "id": "D03",
@@ -2704,7 +2858,9 @@ body{background:white}
      "元音表",
      "npt/vowels.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "核对元音图、附标与潜在位置，分别标出已收录、未测量和未听辨的项目。"
   },
   {
    "id": "D04",
@@ -2727,7 +2883,9 @@ body{background:white}
      "辅音表",
      "npt/contoids.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "建立 j、m、s、t 的构音卡及四个音节的测试数据，附章节依据。"
   },
   {
    "id": "D05",
@@ -2750,7 +2908,9 @@ body{background:white}
      "第 14 章",
      "npt/work/NPT-ZH-14.html"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "建音节、音长、语调和嗓音记录，写音符和语言声调分开保存的用例。"
   },
   {
    "id": "D06",
@@ -2773,7 +2933,9 @@ body{background:white}
      "第 11 章",
      "npt/work/NPT-ZH-11.html"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "按表格位置及例词核查辅音和特殊组合，保留异读、重复及未决项。"
   },
   {
    "id": "D07",
@@ -2798,7 +2960,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "交付查重报告和能力表，逐项区分能显示、能解析、能合成及已有听辨证据。"
   },
   {
    "id": "G01",
@@ -2817,7 +2981,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "实现 canIPA 分段、作用域和未知字符定位，做无损保存和重开测试。"
   },
   {
    "id": "G02",
@@ -2836,7 +3002,9 @@ body{background:white}
      "§8.10",
      "npt/work/NPT-ZH-8.html#MAIN_39_2438"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "重写有出处的构音特征到 canIPA 的规则，附候选、理由和拒判示例。"
   },
   {
    "id": "G03",
@@ -2856,7 +3024,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "实现记音编辑界面，测试撤销、字体切换、附标、复制和保存。"
   },
   {
    "id": "G04",
@@ -2876,7 +3046,9 @@ body{background:white}
      "§8.21",
      "npt/work/NPT-ZH-8.html#MAIN_51_337"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "接入滑块，回放测试轨迹，检查边界抖动、未标定提示和手动覆盖。"
   },
   {
    "id": "G05",
@@ -2901,7 +3073,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "实现音串、音节核和韵律事件，验证四个起步音节及未支持动作的提示。"
   },
   {
    "id": "G06",
@@ -2927,7 +3101,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "运行跨章节回读测试，交付原串、字形与语义三个层面的差异报告。"
   },
   {
    "id": "S01",
@@ -2948,7 +3124,9 @@ body{background:white}
      "声音工程路线",
      "voice/ROADMAP.zh-CN.md"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "在可用的 VoxFigura 版本上做单变量实验，交付三组位置、剖面、声音与参数表。"
   },
   {
    "id": "S02",
@@ -2965,7 +3143,10 @@ body{background:white}
      "配套学习",
      "voice/LEARNING.zh-CN.md"
     ]
-   ]
+   ],
+   "deliver": "做两组控制变量的短音，附可重放参数和测量值。",
+   "personal": "听两组声音，指出哪组变了音高、哪组变了音色。听不出来也照实说。",
+   "role": "你试听"
   },
   {
    "id": "S03",
@@ -2985,7 +3166,9 @@ body{background:white}
      "模型接口",
      "https://github.com/Nephelium/VoxFigura/blob/master/docs/MODEL_INTERFACE_SPEC.md"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "比较两种原型的可控性、可解释性和运行成本，先选可回退的方案并列出参数字典。"
   },
   {
    "id": "S04",
@@ -3005,7 +3188,10 @@ body{background:white}
      "§8.21",
      "npt/work/NPT-ZH-8.html#MAIN_51_337"
     ]
-   ]
+   ],
+   "deliver": "做好同一声线的 i、a、u 及换音高版本，记录参数和异常。",
+   "personal": "说出听到的元音，指出哪个音区开始变味，哪一版更接近你想要的声音。",
+   "role": "你试听"
   },
   {
    "id": "S05",
@@ -3024,7 +3210,10 @@ body{background:white}
      "元音表",
      "npt/vowels.tsv"
     ]
-   ]
+   ],
+   "deliver": "把 0A 和 1A 的样音随机排列，另做一段滑动，汇总辨认结果。",
+   "personal": "不看标签听一轮，标出哪些能分清、哪些会混，滑动时哪里突然跳变。",
+   "role": "你试听"
   },
   {
    "id": "S06",
@@ -3044,7 +3233,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "搭建音节时间轴，交付可以变速、延长、保存和重开的动作曲线。"
   },
   {
    "id": "S07",
@@ -3068,7 +3259,10 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "deliver": "合成同一拍点的 ja、ma、sa、ta，附不同辅音提前量的对照。",
+   "personal": "先不看答案，写出听到的音节，指出有吞音或咬字过重的地方。",
+   "role": "你试听"
   },
   {
    "id": "S08",
@@ -3089,7 +3283,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "实现手输 canIPA 和 MIDI 联动，用事件记录和回放验证一字跨两音、辅音只发一次。"
   },
   {
    "id": "S09",
@@ -3108,7 +3304,10 @@ body{background:white}
      "第 14 章",
      "npt/work/NPT-ZH-14.html"
     ]
-   ]
+   ],
+   "deliver": "导出同一短句的不同咬字、气声和连音版本，附时序与响度对照。",
+   "personal": "先写听清的字，再选较自然的一版，指出最想改的一个位置。",
+   "role": "你试听"
   },
   {
    "id": "X01",
@@ -3132,7 +3331,9 @@ body{background:white}
      "官方 IPA 表",
      "https://www.internationalphoneticassociation.org/content/chart"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "按 NPT 与官方 IPA 表建立有出处的对照，区分精确、近似、多解和缺失。"
   },
   {
    "id": "X02",
@@ -3151,7 +3352,9 @@ body{background:white}
      "§8.30",
      "npt/work/NPT-ZH-8.html#MAIN_61_0"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "实现 canIPA 向 offIPA 导出，同时保留原串、映射依据和损失报告。"
   },
   {
    "id": "X03",
@@ -3170,7 +3373,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "实现反向候选选择与往返测试。无法唯一确定时，保留选项及上下文。"
   },
   {
    "id": "X04",
@@ -3194,7 +3399,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "扩充两方向的规则和反例，交付带版本的覆盖表及未支持清单。"
   },
   {
    "id": "V01",
@@ -3218,7 +3425,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "在可用版本上试外部适配器，追踪四个元音从输入到发音的结果。"
   },
   {
    "id": "V02",
@@ -3238,7 +3447,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "回传标注和曲线，逐段比较起止、音高和单位，列出误差与缺失。"
   },
   {
    "id": "V03",
@@ -3258,7 +3469,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "比较相邻目标的分词、特征、姿态和波形，定位区别消失的环节并验证替代入口。"
   },
   {
    "id": "V04",
@@ -3279,7 +3492,9 @@ body{background:white}
      "VoxFigura 仓库",
      "https://github.com/Nephelium/VoxFigura"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "在可用源码副本中实现可选 canIPA 模式、预览、编辑与保存，回归原有输入路径。"
   },
   {
    "id": "V05",
@@ -3298,7 +3513,10 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "deliver": "打包扩展并做输入回归，提供同一声线下新旧路径和相邻音值的盲听样本。",
+   "personal": "听扩展输出，指出想保留的区别是否还能听见，哪些近似你不能接受。",
+   "role": "你试听"
   },
   {
    "id": "P01",
@@ -3317,7 +3535,10 @@ body{background:white}
      "配套学习",
      "voice/LEARNING.zh-CN.md"
     ]
-   ]
+   ],
+   "deliver": "搭好宿主演示工程，测 MIDI、延迟、松键和自动化，准备可直接试奏的片段。",
+   "personal": "在你平常用的设备上试一次连奏和快速换音，告诉我手感是否拖沓、哪里不顺手。",
+   "role": "你试用"
   },
   {
    "id": "P02",
@@ -3333,7 +3554,10 @@ body{background:white}
      "声音工程路线",
      "voice/ROADMAP.zh-CN.md"
     ]
-   ]
+   ],
+   "deliver": "用同一段试唱比较补丁和独立乐器的使用成本，给出推荐及退路。",
+   "personal": "只说现有补丁是否够用、是否必须独立加载 VST3。框架和实现方案由我评估。",
+   "role": "你决定"
   },
   {
    "id": "P03",
@@ -3352,7 +3576,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "隔离音频回调，处理预分配、参数平滑和状态更新，记录连续回放压力测试结果。"
   },
   {
    "id": "P04",
@@ -3371,7 +3597,9 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "按选定路线写补丁或插件，构建可运行版本，做预设、自动化、重开和导出测试。"
   },
   {
    "id": "P05",
@@ -3386,7 +3614,10 @@ body{background:white}
      "23 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
-   ]
+   ],
+   "deliver": "跑采样率、缓冲区和导出回归，提供保存过的工程、参考渲染与测试报告。",
+   "personal": "按自己的习惯重开工程、试奏并回放一次，判断这版能否日常使用。",
+   "role": "你试用"
   },
   {
    "id": "P06",
@@ -3413,7 +3644,10 @@ body{background:white}
      "字体许可",
      "LICENSE"
     ]
-   ]
+   ],
+   "role": "我可代劳",
+   "deliver": "整理本地版本清单、重建步骤及全量备份，保留原件和历史校样。",
+   "exception": "只有涉及对外提交、推送或发布，才需要相应授权。你确定目标和范围后我可以代办。"
   }
  ],
  "starter": [
@@ -3490,13 +3724,16 @@ const allKeys=new Set(tasks.flatMap(keys));
 const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=([name,href])=>'<a target="_blank" rel="noopener noreferrer" href="'+safe(href)+'">'+safe(name)+(href.startsWith('https://')?' ↗':'')+'</a>';
 const clicked=new Set(['B02a']);
-let done=new Set(),notes={},last='',status={},timer,readError=false;
+const personalTasks=tasks.filter(t=>t.personal);
+const personalIDs=new Set(personalTasks.map(t=>t.id));
+function roleClass(t){return !t.personal?'delegate':t.role==='你决定'?'decide':'experience';}
+let done=new Set(),handoffs=new Set(),notes={},last='',status={},timer,readError=false;
 function toast(text){
  $('toast').textContent=text;
  clearTimeout(timer);
  timer=setTimeout(()=>$('toast').textContent='',3200);
 }
-function snapshot(){return {format:key,completed:[...done],notes,last};}
+function snapshot(){return {format:key,completed:[...done],notes,last,handoffs:[...handoffs]};}
 function parse(obj){
  if(!obj||obj.format!==key||!Array.isArray(obj.completed)||!obj.notes||Array.isArray(obj.notes)||typeof obj.notes!=='object'||obj.completed.some(k=>!allKeys.has(k)))throw Error('文件格式或版本不匹配');
  const records={};
@@ -3504,9 +3741,11 @@ function parse(obj){
   if(!Object.hasOwn(byID,id)||typeof value!=='string'||value.length>12000)throw Error('笔记格式不匹配');
   records[id]=value;
  }
- return {done:new Set(obj.completed),notes:records,last:typeof obj.last==='string'&&Object.hasOwn(byID,obj.last)?obj.last:''};
+ const pending=obj.handoffs===undefined?[]:obj.handoffs;
+ if(!Array.isArray(pending)||pending.some(id=>!personalIDs.has(id)))throw Error('交接记录不匹配');
+ return {done:new Set(obj.completed),handoffs:new Set(pending.filter(id=>!obj.completed.includes(id))),notes:records,last:typeof obj.last==='string'&&Object.hasOwn(byID,obj.last)?obj.last:''};
 }
-function apply(state){done=state.done;notes=state.notes;last=state.last;}
+function apply(state){done=state.done;handoffs=state.handoffs;notes=state.notes;last=state.last;}
 function save(){
  try{
   if(readError)throw Error();
@@ -3533,7 +3772,8 @@ function recalc(){
   if(status[t.id])return status[t.id];
   const req=t.pre.filter(id=>!compute(byID[id]).ok);
   const n=keys(t).filter(k=>done.has(k)).length,full=n===keys(t).length,ok=full&&!req.length;
-  return status[t.id]={req,n,full,ok,type:ok?'finished':req.length?'wait':'ready',txt:ok?'已完成':req.length?(full?'待复核':'待前置'):n?'进行中':'可开始'};
+  const review=!full&&!req.length&&handoffs.has(t.id);
+  return status[t.id]={req,n,full,ok,review,type:ok?'finished':req.length?'wait':review?'review':'ready',txt:ok?'已完成':req.length?(full?'待复核':'待前置'):review?'待你反馈':n?'进行中':'可开始'};
  }
  tasks.forEach(compute);
 }
@@ -3548,7 +3788,7 @@ function suggest(type){
  if(!t)return '<div class="suggest '+type+'"><span class="label">'+title+'</span><b>当前没有可直接开始的任务</b><span class="detail">可查看已完成的记录和其他线的前置项。</span></div>';
  const c=t.cuts?.find(r=>!done.has(t.id+'.'+r[0]));
  const desc=c?c[0]+'–'+c[1]+'　'+c[2]+' 组对照'+(c[3]?' · '+c[3]+' 组例音及符号':' · 章题和正文'):(starter.find(s=>s[0]===t.id)?.[2]||t.action);
- return '<button class="suggest '+type+'" data-go="'+t.id+'"><span class="label">'+title+'　/　'+t.id+'</span><b>'+safe(t.name)+'</b><span class="detail">'+safe(desc)+'</span><span aria-hidden="true" class="jump">›</span></button>';
+ return '<button class="suggest '+type+'" data-go="'+t.id+'"><span class="label">'+title+'　/　'+t.id+'　·　'+(t.personal?'我先做，'+t.role:t.role)+'</span><b>'+safe(t.name)+'</b><span class="detail">'+safe(desc)+'</span><span aria-hidden="true" class="jump">›</span></button>';
 }
 function node(g){
  const title=groups.find(x=>x[0]===g)[1];
@@ -3576,9 +3816,12 @@ function drawMap(){
  for(const path of ['M245 44H306','M531 145H592','M245 246H306','M595 246H561V296H485V313','M531 347H561V448H592','M309 448H275V549H248'])
   paths.push('<path class="connector" d="'+path+'"/>');
  const nodes=blocks.map(([c,r,id,code,title])=>{
+  const end=code.split('–').at(-1);
+  const hand=personalTasks.filter(t=>t.id>=id&&t.id<=end&&t.id[0]===id[0]);
+  const label=!id?code:!hand.length?code+' · 我可代劳':hand.length>1?'P02 你决定 · P05 你试用':code+' · '+(hand[0].id===code?'':hand[0].id+' ')+hand[0].role;
   const x=134+c*286,y=44+r*101;
   const action=id?'href="#t-'+id+'" data-map="'+id+'"':'href="npt/work/NPT-ZH-2.html#FIRST_27_0" target="_blank" rel="noopener"';
-  return '<a class="branch '+(id?colors[id[0]]:'book')+'" '+action+' aria-label="'+code+' '+title+'"><g transform="translate('+x+' '+y+')"><rect x="-111" y="-31" width="222" height="62" rx="9"/><text class="cid" y="-8">'+code+'</text><text y="15">'+title+'</text></g></a>';
+  return '<a class="branch '+(id?colors[id[0]]:'book')+(hand.length?' review-node':'')+'" '+action+' aria-label="'+label+' '+title+'"><g transform="translate('+x+' '+y+')"><rect x="-111" y="-31" width="222" height="62" rx="9"/><text class="cid" y="-8">'+label+'</text><text y="15">'+title+'</text></g></a>';
  }).join('');
  $('map').innerHTML='<svg viewBox="0 0 840 695" aria-label="跨路线流程图，点节点进入任务"><defs><marker id="arrow" viewBox="0 0 9 9" refX="7.3" refY="4.5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#607e81" d="M0 0 9 4.5 0 9 2 4.5Z"/></marker></defs>'+paths.join('')+nodes+'</svg>';
  $('map').addEventListener('click',e=>{
@@ -3591,8 +3834,18 @@ function resume(){
  $('resume').innerHTML=t?'<button data-go="'+t.id+'">上次记录　'+t.id+'　'+safe(t.name)+'　›</button>':'';
 }
 drawMap();
+function renderRoles(){
+ const awaiting=personalTasks.filter(t=>status[t.id].review).length;
+ const count=role=>personalTasks.filter(t=>t.role===role).length;
+ const main=$('owner').value;
+ const btn=(filter,title,cls)=>'<button data-role="'+filter+'" aria-pressed="'+(main===filter)+'" class="'+cls+'">'+title+'</button>';
+ $('roles').innerHTML=btn('delegate','我可代劳 '+(tasks.length-personalTasks.length)+' 项','delegate')+
+  btn('personal','需要你参与 '+personalTasks.length+' 项','experience')+
+  btn('review','待你反馈 '+awaiting+' 项',awaiting?'waiting':'zero')+
+  '<p>我先做技术工作。你只需参与 '+count('你试听')+' 项试听、'+count('你试用')+' 项试用、'+count('你决定')+' 项决定。</p>';
+}
 function overview(){
- resume();
+ resume();renderRoles();
  const n=tasks.filter(t=>status[t.id].ok).length;
  const b=lines.B.reduce((s,t)=>s+status[t.id].n,0);
  const pairs=lines.B.flatMap(t=>t.cuts.filter(c=>done.has(t.id+'.'+c[0]))).reduce((s,c)=>s+c[2],0);
@@ -3609,17 +3862,26 @@ function preButton(id){
 }
 function unit(t,c){
  const k=c?t.id+'.'+c[0]:t.id;
- const title=c?'<b>'+c[0]+'–'+c[1]+'</b><small>'+c[2]+' 组对照 · '+c[3]+' 组例音及符号</small>':status[t.id].req.length?(done.has(k)?'已勾选，等待前置复核':'前置完成后可勾选'):'已按以上标准验收';
+ const title=c?'<b>'+c[0]+'–'+c[1]+'</b><small>'+c[2]+' 组对照 · '+c[3]+' 组例音及符号</small>':status[t.id].req.length?(done.has(k)?'已勾选，等待前置复核':'前置完成后可勾选'):t.personal?'技术工作和个人反馈均已验收':'已按以上标准验收';
  const jump=c?link(['对读原文',t.links[0][1].split('#')[0]+'#'+c[4]]):'';
  return '<div class="unit"><label><input type="checkbox" data-id="'+t.id+'" data-key="'+k+'"'+(done.has(k)?' checked':status[t.id].req.length?' disabled':'')+'><span>'+title+'</span></label>'+jump+'</div>';
+}
+function handoff(t,s){
+ if(!t.personal)return t.exception?'<div class="condition">'+row('有事再问',safe(t.exception))+'</div>':'';
+ const action=s.review
+  ?'<button class="handoff" data-handoff="'+t.id+'" aria-pressed="true">撤回交接</button><small>反馈和验收完成后，勾选下方整项。</small>'
+  :'<button class="handoff" data-handoff="'+t.id+'" aria-pressed="false">已备好，等你反馈</button><small>只记录交接，不计为验收完成。</small>';
+ const hand=s.req.length?'<small class="ack">前置满足、材料备好后再请你参与。</small>':s.ok?'':action;
+ return '<div class="personal">'+row(t.role,safe(t.personal))+hand+'</div>';
 }
 function detail(t){
  const s=status[t.id],todo=s.req.length?'<div class="notice">先完成 '+s.req.map(id=>id+' '+safe(byID[id].name)).join('、')+'。'+(s.full?'原勾选已保留，完成前置后请核实结果。':'')+'</div>':'';
  const idx=lines[tag(t)].indexOf(t);
  const n=lines[tag(t)][idx+1];
+ const prompt=t.personal&&['personal','review','你试听','你试用','你决定'].includes($('owner').value)?'<span class="prompt">'+safe(t.personal)+'</span>':'';
  const sub=t.cuts?s.n+' / '+t.cuts.length+' 批　·　'+t.pairs+' 组对照':s.req.length?'还差 '+s.req.length+' 项':'';
- return '<details id="t-'+t.id+'" class="card '+colors[tag(t)]+'"'+(clicked.has(t.id)?' open':'')+'><summary><span class="ident">'+t.id+'</span><span class="name">'+safe(t.name)+'</span><span class="info">'+(notes[t.id]?.trim()?'有笔记　':'')+sub+'</span><span class="status '+s.type+'">'+s.txt+'</span></summary><div class="contents">'+
- row('做什么',safe(t.action))+row('怎样验收',safe(t.done))+
+ return '<details id="t-'+t.id+'" class="card '+colors[tag(t)]+'"'+(clicked.has(t.id)?' open':'')+'><summary><span class="ident">'+t.id+'</span><span class="name">'+safe(t.name)+prompt+'</span><span class="owner '+roleClass(t)+'">'+t.role+'</span><span class="info">'+(notes[t.id]?.trim()?'有笔记　':'')+sub+'</span><span class="status '+s.type+'">'+s.txt+'</span></summary><div class="contents">'+
+ row('我来交付',safe(t.deliver))+handoff(t,s)+row('具体做法',safe(t.action))+row('怎样验收',safe(t.done))+
  (t.pre.length?row('前置任务','<div class="tags">'+t.pre.map(preButton).join('')+'</div>'):'')+
  row('打开资料','<div class="linkset links">'+t.links.map(link).join('')+'</div>')+
  todo+'<div class="checklist">'+(t.cuts?t.cuts.map(c=>unit(t,c)).join(''):unit(t,null))+'</div>'+
@@ -3630,9 +3892,12 @@ function matching(t){
  const g=$('group').value,f=$('filter').value,q=$('query').value.trim().toLowerCase();
  const s=status[t.id];
  if(g&&tag(t)!==g)return false;
+ const owner=$('owner').value;
+ if(owner==='personal'&&!t.personal||owner==='delegate'&&t.personal||owner==='review'&&!s.review||owner==='exception'&&!t.exception)return false;
+ if(owner.startsWith('你')&&t.role!==owner)return false;
  if(f!=='all'&&!(f==='open'?!s.ok:f==='notes'?notes[t.id]?.trim():s.type===f))return false;
  if(!q)return true;
- const needle=[t.id,t.name,labels[tag(t)],t.action,t.done,notes[t.id],...(t.cuts||[]).flat()].join(' ').toLowerCase();
+ const needle=[t.id,t.name,labels[tag(t)],t.action,t.done,t.role,t.deliver,t.personal,t.exception,notes[t.id],...(t.cuts||[]).flat()].join(' ').toLowerCase();
  return needle.includes(q)||(t.cuts&&t.cuts.some(c=>{
   const p=/^([a-z]+)(\d+)$/i.exec(q);
   if(!p)return false;
@@ -3643,13 +3908,15 @@ function matching(t){
 function list(){
  const show=tasks.filter(matching);
  const g=groups.find(x=>x[0]===$('group').value);
- $('hint').textContent=g?g[2]+g[3]:'';
+ const who=$('owner').value;
+ const tips={delegate:'我可按任务编号直接处理，碰到明确例外再问你。',personal:'这是整个项目中涉及你个人判断的任务。我先备好样音、工程或方案，再请你参与。',review:'仅列出材料已备好、前置满足、尚未完成的交接。',exception:'这些任务平时我代劳，只在详情指定的情况下才需你提供信息或授权。'};
+ $('hint').textContent=(g?g[2]+g[3]:'')+(tips[who]||'');
  $('matches').textContent=show.length+' 项';
- $('list').innerHTML=show.map(detail).join('')||'<div class="empty">当前筛选下没有任务。<br><button data-group="">显示全部</button></div>';
+ $('list').innerHTML=show.map(detail).join('')||'<div class="empty">'+(who==='review'&&!tasks.some(t=>status[t.id].review)?'目前没有已交接、等你反馈的任务。我可以先推进可代劳的部分。':'当前筛选下没有任务。')+'<br><button data-group="">显示全部</button></div>';
 }
 function render(){recalc();overview();list();}
 function filterGroup(g){
- $('group').value=g;$('filter').value='all';$('query').value='';
+ $('group').value=g;$('filter').value='all';$('owner').value='all';$('query').value='';
 }
 function go(id){
  const t=byID[id];if(!t)return;
@@ -3658,10 +3925,25 @@ function go(id){
  el.scrollIntoView({block:'start'});el.querySelector('summary').focus({preventScroll:true});
 }
 $('group').innerHTML='<option value="">全部路线</option>'+groups.map(g=>'<option value="'+g[0]+'">'+g[0]+' · '+safe(g[1])+'</option>').join('');
-$('starter').innerHTML=starter.map(([id,title,action,stop])=>'<div><b><button data-go="'+id+'">'+id+'　'+safe(title)+'</button></b>'+safe(action+stop)+'</div>').join('')+'<div><b>下一轮</b>继续书稿 B02b，或开始音值库 D02。修订与未决项分别记录，留下下次起点。</div>';
+$('starter').innerHTML=starter.map(([id,title,action,stop])=>'<div><b><button data-go="'+id+'">'+id+'　'+safe(title)+'</button>　<span class="owner '+roleClass(byID[id])+'">'+byID[id].role+'</span></b>'+safe(action+stop)+'</div>').join('')+'<div><b>下一轮</b>继续书稿 B02b，或开始音值库 D02。修订与未决项分别记录，留下下次起点。</div>';
 $('routine').innerHTML=routine.map(([a,b],i)=>'<div><b>'+(i+1)+'　'+a+'</b>'+safe(b)+'</div>').join('');
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
+ if(b.hasAttribute('data-role')){
+  filterGroup('');$('owner').value=b.dataset.role;overview();list();
+  $('todo').scrollIntoView({block:'start'});
+ }
+ if(b.hasAttribute('data-handoff')){
+  const id=b.dataset.handoff;
+  if(!personalIDs.has(id)||status[id].req.length||status[id].ok)return;
+  const top=b.getBoundingClientRect().top;
+  if(handoffs.has(id))handoffs.delete(id);else handoffs.add(id);
+  last=id;clicked.add(id);save();render();
+  const next=$('t-'+id)?.querySelector('.handoff');
+  if(next){window.scrollBy(0,next.getBoundingClientRect().top-top);next.focus({preventScroll:true});}
+  else $('todo').scrollIntoView({block:'start'});
+  toast(id+(handoffs.has(id)?' 已记录交接，等待你的反馈':' 已撤回交接'));
+ }
  if(b.hasAttribute('data-go'))go(b.dataset.go);
  if(b.hasAttribute('data-group')){
   filterGroup(b.dataset.group);overview();list();
@@ -3674,6 +3956,7 @@ $('list').addEventListener('toggle',e=>{
  const id=d.id.slice(2);if(d.open)clicked.add(id);else clicked.delete(id);
 },true);
 $('group').onchange=()=>{overview();list();};
+$('owner').onchange=()=>{renderRoles();list();};
 $('filter').onchange=list;
 $('query').oninput=list;
 $('list').addEventListener('input',e=>{
@@ -3687,7 +3970,7 @@ $('list').addEventListener('input',e=>{
 $('list').addEventListener('change',e=>{
  const x=e.target,k=x.dataset.key;if(!k)return;
  const top=x.getBoundingClientRect().top;
- if(x.checked)done.add(k);else done.delete(k);
+ if(x.checked){done.add(k);handoffs.delete(x.dataset.id);}else done.delete(k);
  last=x.dataset.id;clicked.add(last);save();render();
  const next=document.querySelector('input[data-key="'+k+'"]');
  if(next){
@@ -3703,7 +3986,7 @@ $('export').onclick=()=>{
  a.download='SimonCani-progress-'+new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,16).replaceAll(':','-')+'.json';
  document.body.appendChild(a);a.click();a.remove();
  setTimeout(()=>URL.revokeObjectURL(a.href),5000);
- toast('已生成进度备份，含勾选与笔记。');
+ toast('已生成进度备份，含勾选、交接与笔记。');
 };
 $('import').onclick=()=>$('picker').click();
 $('picker').onchange=async e=>{
@@ -3711,7 +3994,7 @@ $('picker').onchange=async e=>{
  try{
   if(file.size>6000000)throw Error();
   const next=parse(JSON.parse((await file.text()).replace(/^\uFEFF/,'')));
-  if(!confirm('用备份的 '+next.done.size+' 个勾选和 '+Object.keys(next.notes).length+' 条笔记替换本页进度？'))return;
+  if(!confirm('用备份的 '+next.done.size+' 个勾选、'+next.handoffs.size+' 项交接和 '+Object.keys(next.notes).length+' 条笔记替换本页进度？'))return;
   apply(next);readError=false;save();clicked.clear();clicked.add(last||'B02a');
   filterGroup('');render();window.scrollTo(0,0);toast('已恢复备份。');
  }catch{toast('无法识别这份备份，当前进度已保留。');}
