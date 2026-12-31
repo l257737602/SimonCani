@@ -27,6 +27,7 @@ WORK=BASE/'work'
 REVIEW=WORK/'qa'/'review-01'
 BEFORE=WORK/'qa'/'before-review'
 SECOND_REVIEW=WORK/'qa'/'review-02.json'
+THIRD_REVIEW=WORK/'qa'/'review-03.json'
 TERMS=BASE/'zh-terms.tsv'
 VOLUMES=['0-1',*map(str, range(2,15)),'22']
 RULES=[
@@ -329,31 +330,40 @@ def verify(part,published=False):
     if published:
         # Check the transition from the frozen first review before comparing
         # the working editions. Unchanged files still use their original hashes.
-        later={}
-        if SECOND_REVIEW.exists():
-            review=json.loads(SECOND_REVIEW.read_text(encoding='utf8'))
+        rounds=[]
+        for num,manifest,volumes in (
+                ('02',SECOND_REVIEW,('','-0-1','-0-5','-0-6')),
+                ('03',THIRD_REVIEW,('-2','-0-5','-0-6'))):
+            if not manifest.exists():
+                continue
+            assert int(num)==len(rounds)+2,manifest
+            review=json.loads(manifest.read_text(encoding='utf8'))
             later=review[part]
             assert later and later.keys()<=allowed.keys()
+            rounds.append(later)
             if part=='text':
-                indexes=[BASE/'zh-review-02.tsv']
-                indexes.extend(WORK/'qa'/f'NPT-ZH{n}-check.tsv' for n in ('','-0-1','-0-5','-0-6'))
+                indexes=[BASE/f'zh-review-{num}.tsv']
+                indexes.extend(WORK/'qa'/f'NPT-ZH{n}-check.tsv' for n in volumes)
                 assert review['indexes'].keys()=={p.name for p in indexes}
                 for p in indexes:
                     check_digest(p,review['indexes'][p.name])
         for name,path in allowed.items():
             if name in changes:
                 expected=changes[name][1]
-            elif name=='zh-0-1-notes.tsv' and name in later:
+            elif name=='zh-0-1-notes.tsv' and rounds and name in rounds[0]:
                 assert not (BEFORE/name).exists()
                 expected=None
             else:
                 expected=digest(BEFORE/name)
-            if name in later:
+            for later in rounds:
+                if name not in later:
+                    continue
                 previous,updated=later[name]
                 assert previous==expected and previous!=updated,name
                 expected=updated
             check_digest(path,expected)
-        print(part,len(allowed),'verified,',len(changes),'in review 01,',len(later),'in review 02')
+        print(part,len(allowed),'verified,',', '.join(
+            f'{len(entries)} in review {n:02d}' for n,entries in enumerate([changes,*rounds],1)))
     return changes
 
 

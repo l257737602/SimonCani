@@ -1,0 +1,113 @@
+{
+  "batch": "B02a",
+  "chapter": "2",
+  "indexes": {
+    "NPT-ZH-0-5-check.tsv": "bd997351ff403aa9d8f2ac5f00f521277fbc05ea925f0d48bd3f8ff01083f349",
+    "NPT-ZH-0-6-check.tsv": "1e7de1467b1382f4c5d845abcc57fe4b508e5bc826eba571ae94babdeb0835b0",
+    "NPT-ZH-2-check.tsv": "57ab99a93ff8361d94e24ff1b22707a331c9f5b31ee79a45a75f705a4b20b48c",
+    "zh-review-03.tsv": "101603a17ff10c41d976f4d9f3b8ba1032b859dd54ad1db1f7c26de4f5ecb215"
+  },
+  "next": [
+    "B02b",
+    "F292",
+    "FIRST_27_1664"
+  ],
+  "pdf": {
+    "NPT-ZH-0-5-EN-proof.pdf": [
+      "d74759380caf2398bada016e674099cf3a91e3d26b1f933d122414c8b561caef",
+      "67859a3aa25f5e6ff9bc0773bd80bde2daa06e561f46251a020bd945004cda62"
+    ],
+    "NPT-ZH-0-5-proof.pdf": [
+      "e617b9afe736419e6b318f91a4171beebba0bb0f7dd8ba7351048c717a5a8193",
+      "25eecb3148324aff6c13fbb502d4c440d8e24d3956ed5ca75017a1a14d187118"
+    ],
+    "NPT-ZH-0-6-EN-proof.pdf": [
+      "834ac9ea32e1eda469585a7eaddd0daacfb267fbc7cdcd017bcf8887769067d7",
+      "d4878c94736ffd5ad63bda7f468c3cd7a456883b7db097cf743e828682a2433e"
+    ],
+    "NPT-ZH-0-6-proof.pdf": [
+      "edd0569e8b86ddde664df95dfcd485471fbd9f6d2068e9cdebf2b3fdac73c2fc",
+      "88edd0b58ea2c5a254fddc94b49056747a9bcf78026441fbc1b4d9f49b14b206"
+    ],
+    "NPT-ZH-2-EN-proof.pdf": [
+      "a1d6b6511ccfeda74c850d9aa90411f2a9102bb20cc1f9850fb325c99639c1ca",
+      "c058d57f81ca0a8a2969d8ef9857e5ed21c5b31fae88e3377ddf677a22adb00e"
+    ],
+    "NPT-ZH-2-EN.pdf": [
+      "839ea59323b88e33744794558cf796dfd0dab9f096318bc49d23941c8f6fbd5e",
+      "e5c946d51e4ba13a0be4ba2e39a346c0c5b314ad1b3bade8a6743df39eb65419"
+    ],
+    "NPT-ZH-2-proof.pdf": [
+      "8058e44546479915d4cd3168d65065860d0456dc3b7b3aa0674598388b6aed54",
+      "5ed6dfe9f99d443fdc5d74fdc35316b13ade944138cdb378ab7f058516ff34e0"
+    ],
+    "NPT-ZH-2.pdf": [
+      "7cb1367466b29bef0e9a2d80f0fb6f1c33a11edbff254e6de348f0d47afa6979",
+      "c980f94e93464b24a07a16b6c5a4cb506d29e548dfddba4c8345779dded36454"
+    ]
+  },
+  "scope": [
+    "F288",
+    "F289",
+    "F290",
+    "F291"
+  ],
+  "source": [
+    "FIRST_27_0",
+    "FIRST_27_1623"
+  ],
+  "text": {
+    "NPT-ZH-0-5-EN.docx": [
+      "72b6a1b3a2455d913b9d0fecd9dff3079a88e32996cfd8baa3cfd3d8c90f71c8",
+      "25ff1742db3055a5c3d622aa9d682869eedeb4080fa9d35b086f7ecc90c2681c"
+    ],
+    "NPT-ZH-0-5-aligned.tsv": [
+      "8b062271550e1db1ccb8e7147cb472c1554234659afe480d1e390b099d9c28a2",
+      "a0ea0452595803f38dad5b04afb5227f06239f6bb9ce78677e46211768475783"
+    ],
+    "NPT-ZH-0-5.docx": [
+      "84f989de49002b5645e6dbf3b767585270e65245b39805bee7c2a0fc22faf5d3",
+      "8f8af9125270e474c99c3ba6e58d0e0322dd2d5dfb047465aff64aeac705f425"
+    ],
+    "NPT-ZH-0-5.html": [
+      "a8a0c978ee797c2839e0080d2713e13f0501764b46b84c13e67a96aadc6efd3a",
+      "95fabe3800c16680fa6b20463cac04f286d827909b393b39b7841e7c08515770"
+    ],
+    "NPT-ZH-0-6-EN.docx": [
+      "13af208927001791c60b47396afda425d1ba6fbcb60887c26b7fe70335022b9d",
+      "ba0b231dca4404becdb6a1e635674cf02f19118fa581edb3e535797d0bad6d16"
+    ],
+    "NPT-ZH-0-6-aligned.tsv": [
+      "1eadc8d4efa01dd7ff4d033ec09a68a0307c95bbbfda89f63becbe21239bfa05",
+      "a045501f6dae32a94ab24e53fab88977b3f159f56ce5ca8adfa314cc3a943969"
+    ],
+    "NPT-ZH-0-6.docx": [
+      "8f5321616b8c9ca47e6a2b92f5098ebd6e89141c5acab9c5f99bd0a5c6a93eff",
+      "2344887ab5a69287c110fa96c5622ff59088b8fb72e9a63f58aa0551429546ef"
+    ],
+    "NPT-ZH-0-6.html": [
+      "f5f1c4a353940ec00fbfe80367cf086928be71d1391a761ff445cfd38cb5c393",
+      "8ebe16ad422848bb56e1498db134e7faf73ca05a840748e5fcdb473fdd2743c9"
+    ],
+    "NPT-ZH-2-EN.docx": [
+      "c00d1be3737f6223cae790f19052ea5a7e03e6ea452c8191ac4eee3a700686a2",
+      "0093afede4f0c55bc4139a6a2d913714d03ab25db2b34d8f8e2072d1fa54195d"
+    ],
+    "NPT-ZH-2-aligned.tsv": [
+      "086eb959366b5d9f2dfa5dcee10bb8d335288bc11a302c81eb1ba58e6f80546b",
+      "b312e1fbda465ab90ef0c40fed8ec9a648e95e4b104f4f31404845db58c34fdd"
+    ],
+    "NPT-ZH-2.docx": [
+      "e1b75210e7088f8f673dfe27bf11577d4340c351f3f60a79078dc982aca7a414",
+      "393e917474f5ba0f130a7672a046cdc4b0bd122cbabfe19e1bc947f414cd0418"
+    ],
+    "NPT-ZH-2.html": [
+      "1960aaa347e2bcf83456495e9294243b3aedc9764f06b6ee783ac47c2f95f10d",
+      "ebbb0d5698612e4beda30558c0bf74d5c198b510fffdad16d4456fc588fb1e8e"
+    ],
+    "zh-2.txt": [
+      "3ae62472773ff34ed736318d4ef176d8fa7e4c596a374dfc872f53155dd24459",
+      "6e171c0e4bf4c97d97e6e23522d73c4c06452473046723f13489d0f43c8b4f35"
+    ]
+  }
+}

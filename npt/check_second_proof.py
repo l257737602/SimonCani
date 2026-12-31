@@ -32,14 +32,17 @@ def audit_glyphs(doc,path,font):
                 active=None
             elif op==b'Tf':
                 active=fonts.raw_get(args[0]).idnum
-            elif op==b'Tj':
+            elif op in (b'Tj', b'TJ'):
                 assert active is not None
                 if subsets[active]:
-                    painted.extend(g for g, in iter_unpack('>H',args[0].original_bytes))
-            elif op==b'TJ' and '/ChillRoundM' in fonts and active==fonts.raw_get('/ChillRoundM').idnum:
-                # Center the new Chinese quotation marks in the original cells.
-                assert not subsets[active] and fonts['/ChillRoundM']['/BaseFont'].endswith('+ChillRoundM')
-            elif op in (b'TJ',b"'",b'"'):
+                    # The terminology pass split some original WPS text runs
+                    # into TJ arrays. Numbers position the next string and
+                    # every string still carries big-endian Identity-H GIDs.
+                    for value in (args[0] if op==b'TJ' else args):
+                        if isinstance(value,(int,float)):
+                            continue
+                        painted.extend(g for g, in iter_unpack('>H',value.original_bytes))
+            elif op in (b"'",b'"'):
                 raise ValueError('New WPS text operator, review the drawing stream')
     # This WPS export uses a single NPT subset and sets Tf inside every BT.
     subset,=[s for s in subsets.values() if s]

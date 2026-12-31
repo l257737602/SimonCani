@@ -255,7 +255,7 @@ body{background:white}
    <div class="steps">
     <div><b>我可代劳</b>查原页、翻译精校、做图、改字体、写程序、搭补丁、运行可用的测试并整理交付物。178 批书稿不用你逐段核对。</div>
     <div><b>你试听或试用</b>我先做好对照样音或能重开的工程。你反馈听到了什么、是否顺手。我负责量数值、找原因和修改。</div>
-    <div><b>你决定</b>P02 只需决定现有补丁是否够用、是否必须独立加载 VST3。我比较实现办法，再做选定的路线。</div>
+    <div><b>你决定</b>Standalone 独立版已确认。P02 只涉及是否另做 VST3 插件，不影响独立版。</div>
     <div><b>有事再问</b>既有规范无法裁定且牵涉全书或字体风格时，我列证据和方案再请你选。另有缺卷、本人登录和实物检查等特殊情况。</div>
     <div><b>对外操作</b>我可以准备内部版本和提交草稿。署名、对外发布、向上游发消息等需要相应授权。进度勾选不代表授权。</div>
     <div><b>如何交接</b>点“已备好，等你反馈”可单独记下材料就绪。完成反馈和验收后再勾选整项。这里仅记录本机进度，不会自动派工或发消息。</div>
@@ -263,7 +263,7 @@ body{background:white}
    <p style="margin-top:8px">我优先用 WPS 实测，记录哪些软件、源码版本和设备已验证。无法实测的单独标明。个人听感只能代表你自己的体验。</p>
   </details>
   <details class="extra"><summary>第一次用？看起步顺序、读图方法和保存说明</summary>
-   <p style="margin:10px 0">前四项可以直接交给我。S02 由我先做实验，备好短音再请你听。点路线节点可筛选任务，箭头表示主要工作顺序。跨线的具体前置任务列在各项详情中。书稿可先跳读第 8 章，取四个音值做实验。第 15–21 章等有原页再加入。</p>
+   <p style="margin:10px 0">B02a 已校完。D01、F01 和 S01 可以直接交给我。S02 由我先做实验，备好短音再请你听。点路线节点可筛选任务，箭头表示主要工作顺序。跨线的具体前置任务列在各项详情中。书稿可先跳读第 8 章，取四个音值做实验。第 15–21 章等有原页再加入。</p>
    <div class="steps" id="starter"></div>
    <p style="margin-top:10px">勾选和笔记保存在当前浏览器。换路径、换电脑、清除浏览器数据之前，请先导出 JSON。若提示仅本页有效，请在关闭前导出。本页不会改动原稿或源码。外部链接需要联网。</p>
   </details>
@@ -289,8 +289,8 @@ body{background:white}
   <div id="list"></div>
  </section>
  <footer>
-  <p>书稿基线 83062b3　·　前言和第 1 章已首校　·　第 2–14、22 章共 3,112 组对照待精校。批次按对齐表中的实际记录计数，允许段号跳号。这里的进度仅记录这份计划。</p>
-  <p>任务编号与 <a href="voice/voice-acceptance.tsv" target="_blank" rel="noopener">23 个声音验收用例</a> 的编号分开使用。另见 <a href="voice/ROADMAP.zh-CN.md" target="_blank" rel="noopener">声音工程路线</a> 和 <a href="voice/LEARNING.zh-CN.md" target="_blank" rel="noopener">学习清单</a>。</p>
+  <p>书稿第三轮已校至 §2.1，下一段 F292。计划共 3,112 组，扣除本批 4 组还剩 3,108 组。批次按对齐表中的实际记录计数，允许段号跳号。这里的进度仅记录这份计划。</p>
+  <p>任务编号与 <a href="voice/voice-acceptance.tsv" target="_blank" rel="noopener">24 个声音验收用例</a> 的编号分开使用。另见 <a href="voice/ROADMAP.zh-CN.md" target="_blank" rel="noopener">声音工程路线</a> 和 <a href="voice/LEARNING.zh-CN.md" target="_blank" rel="noopener">学习清单</a>。</p>
  </footer>
 </main>
 <div id="toast" role="status"></div>
@@ -300,7 +300,7 @@ body{background:white}
    "B",
    "NPT 逐章精校",
    "按原书顺序复核英文、译文、术语和例音。",
-   "第 2 章 §2.1 起，完成现有材料首轮精校。"
+   "章题和 §2.1 已精校，从 §2.2 继续。"
   ],
   [
    "E",
@@ -346,9 +346,9 @@ body{background:white}
   ],
   [
    "P",
-   "宿主、插件与发布",
-   "用宿主验证操作，再选是否需要独立乐器。",
-   "可保存、重开、自动化和离线渲染一段演唱。"
+   "独立程序、插件与发布",
+   "先交付 Standalone，VST3 可另做。",
+   "独立版无需宿主，可选设备、演奏、保存、重开和导出。"
   ]
  ],
  "tasks": [
@@ -356,7 +356,7 @@ body{background:white}
    "id": "B02a",
    "n": 2,
    "name": "§2.1　研究目标",
-   "action": "从章题 F288 进入，先只读 F289–F291。逐句标出作者的主张、限定和例子，再跟 FIRST 原页对读。",
+   "action": "已核 FIRST 文件第 27 页（书页 17），保留章题，修订 §2.1 三段。下一批从 F292 开始。",
    "pre": [],
    "done": "F288–F291 的 4 组对照已复核。修改与未决项记入段号清单，留下续校位置。",
    "links": [
@@ -371,6 +371,18 @@ body{background:white}
     [
      "例音定位",
      "npt/work/qa/NPT-ZH-2-check.tsv"
+    ],
+    [
+     "修订清单",
+     "npt/zh-review-03.tsv"
+    ],
+    [
+     "中英校样",
+     "npt/work/NPT-ZH-2-EN-proof.pdf"
+    ],
+    [
+     "校验记录",
+     "npt/work/qa/review-03.json"
     ]
    ],
    "cuts": [
@@ -385,7 +397,7 @@ body{background:white}
    "pairs": 4,
    "spans": 0,
    "role": "我可代劳",
-   "deliver": "逐段对原页、核例音、修英中稿和术语，交付 F288–F291 的修订表、疑点与续校位置。"
+   "deliver": "已核 F288–F291，保留章题、改译三段。已同步两份合订本，本批无未决项。"
   },
   {
    "id": "B02b",
@@ -2957,7 +2969,7 @@ body{background:white}
      "npt/zh-terms.tsv"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -2978,7 +2990,7 @@ body{background:white}
      "npt/vowels.tsv"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3021,7 +3033,7 @@ body{background:white}
      "voice/ROADMAP.zh-CN.md"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3039,7 +3051,7 @@ body{background:white}
    ],
    "links": [
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ],
     [
@@ -3070,7 +3082,7 @@ body{background:white}
      "npt/work/NPT-ZH-12.html"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3098,7 +3110,7 @@ body{background:white}
      "npt/test_layout.py"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3181,7 +3193,7 @@ body{background:white}
    ],
    "links": [
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ],
     [
@@ -3203,7 +3215,7 @@ body{background:white}
    ],
    "links": [
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ],
     [
@@ -3230,7 +3242,7 @@ body{background:white}
      "npt/work/NPT-ZH-12.html"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3256,7 +3268,7 @@ body{background:white}
      "npt/work/NPT-ZH-11.html"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3280,7 +3292,7 @@ body{background:white}
      "voice/ROADMAP.zh-CN.md"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3297,7 +3309,7 @@ body{background:white}
    ],
    "links": [
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ],
     [
@@ -3345,7 +3357,7 @@ body{background:white}
    ],
    "links": [
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ],
     [
@@ -3370,7 +3382,7 @@ body{background:white}
      "npt/work/NPT-ZH-8.html#MAIN_61_675"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3396,7 +3408,7 @@ body{background:white}
      "npt/work/NPT-ZH-10.html"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3422,7 +3434,7 @@ body{background:white}
      "https://github.com/Nephelium/VoxFigura/blob/master/packages/g2p-ts/src/text-tokens.ts"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3444,7 +3456,7 @@ body{background:white}
      "https://github.com/Nephelium/VoxFigura/blob/master/packages/core-ts/README.md"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3466,7 +3478,7 @@ body{background:white}
      "https://github.com/Nephelium/VoxFigura/blob/master/docs/MODEL_INTERFACE_SPEC.md"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3510,7 +3522,7 @@ body{background:white}
      "https://github.com/Nephelium/VoxFigura"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3520,9 +3532,9 @@ body{background:white}
   },
   {
    "id": "P01",
-   "name": "先在宿主中演奏",
-   "action": "先用 plugdata 插件模式或现有最短路径，验证单声部 MIDI、松键、快速换音、曲线自动化和录音回放。",
-   "done": "同一工程重开后仍可演奏。记录延迟和音频中断，明确独立插件需求。",
+   "name": "试奏单声部原型",
+   "action": "先用可运行的原型试奏，按现有条件选独立程序或 plugdata 补丁。检查 MIDI、松键、快速换音、曲线控制和录音回放。",
+   "done": "重开后仍可演奏。记录延迟、挂音和中断，不要求先有 VST3 或 DAW。",
    "pre": [
     "S08"
    ],
@@ -3536,15 +3548,15 @@ body{background:white}
      "voice/LEARNING.zh-CN.md"
     ]
    ],
-   "deliver": "搭好宿主演示工程，测 MIDI、延迟、松键和自动化，准备可直接试奏的片段。",
+   "deliver": "搭好试奏原型，测 MIDI、延迟和松键，准备可直接演奏的片段。",
    "personal": "在你平常用的设备上试一次连奏和快速换音，告诉我手感是否拖沓、哪里不顺手。",
    "role": "你试用"
   },
   {
    "id": "P02",
-   "name": "选一条交付路径",
-   "action": "若预设补丁已满足需求，整理补丁及依赖。需要自有 VST3 时优先评估 JUCE。已有 Max 工作流可评估 RNBO。按同一段试唱比较。",
-   "done": "记录一条主路径和回退办法。无须在三个框架里重复开发。",
+   "name": "确认是否额外提供 VST3",
+   "action": "Standalone 已确定。另列在 DAW 内演奏、宿主自动化和工程召回等插件用途，评估增加 VST3 的成本。",
+   "done": "记录是否另做 VST3。未决定时先交付独立版，独立版开发和验收不受影响。",
    "pre": [
     "P01",
     "S09"
@@ -3555,8 +3567,8 @@ body{background:white}
      "voice/ROADMAP.zh-CN.md"
     ]
    ],
-   "deliver": "用同一段试唱比较补丁和独立乐器的使用成本，给出推荐及退路。",
-   "personal": "只说现有补丁是否够用、是否必须独立加载 VST3。框架和实现方案由我评估。",
+   "deliver": "说明独立版已覆盖的用法，列出另做宿主插件能增加的功能和成本。",
+   "personal": "已确定要 Standalone。以后只需决定是否还要能在 DAW 里加载的 VST3 插件。",
    "role": "你决定"
   },
   {
@@ -3565,7 +3577,8 @@ body{background:white}
    "action": "将合成与界面、文件、模型加载分开。预分配、平滑参数、更新状态。外部引擎赶不上时先用缓存或预渲染。",
    "done": "音频回调不用等界面、锁、文件或网络。手动和脚本控制下均可连续播放。",
    "pre": [
-    "P02"
+    "P01",
+    "S09"
    ],
    "links": [
     [
@@ -3573,7 +3586,7 @@ body{background:white}
      "voice/LEARNING.zh-CN.md"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
@@ -3582,9 +3595,9 @@ body{background:white}
   },
   {
    "id": "P04",
-   "name": "制作可重开的乐器",
-   "action": "按所选路线做可交付补丁，或先跑独立程序再封装 VST3。实现预设、工程状态、参数单位、默认值与兼容迁移。",
-   "done": "干净环境可启动。宿主能接收 MIDI、录制自动化、重开工程和离线导出。",
+   "name": "制作 Standalone 独立程序",
+   "action": "让合成核心直接连接音频和 MIDI 设备，提供可独立启动的应用。实现预设、工程保存与恢复、离线导出。若加做 VST3，再复用同一合成核心。",
+   "done": "不开 DAW、Max 或 plugdata 即可启动、选设备、试奏、保存、重开并导出音频。插件若另做，单独验收宿主自动化和状态恢复。",
    "pre": [
     "P03"
    ],
@@ -3594,29 +3607,29 @@ body{background:white}
      "voice/ROADMAP.zh-CN.md"
     ],
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
    "role": "我可代劳",
-   "deliver": "按选定路线写补丁或插件，构建可运行版本，做预设、自动化、重开和导出测试。"
+   "deliver": "构建桌面独立程序和示例工程，实测直接启动、设备选择、演奏、保存和导出。"
   },
   {
    "id": "P05",
-   "name": "验收并保留演示项目",
-   "action": "按 44.1 和 48 kHz、64、256、1024 帧组合验证，比较连续回放与离线导出，留可复现案例。",
-   "done": "记录最坏处理耗时、挂音、掉音、延迟及已知限制。按实际交付形式写明依赖和授权。",
+   "name": "验收独立版并保留示例",
+   "action": "关闭所有宿主后直接打开 Standalone，按 44.1 和 48 kHz、64、256、1024 帧组合试奏，比较回放与离线导出。",
+   "done": "独立版通过 APP01。记录重开结果、最坏处理耗时、挂音、掉音及延迟。VST3 如另做，分开报告宿主表现。",
    "pre": [
     "P04"
    ],
    "links": [
     [
-     "23 个验收用例",
+     "24 个验收用例",
      "voice/voice-acceptance.tsv"
     ]
    ],
-   "deliver": "跑采样率、缓冲区和导出回归，提供保存过的工程、参考渲染与测试报告。",
-   "personal": "按自己的习惯重开工程、试奏并回放一次，判断这版能否日常使用。",
+   "deliver": "交付可直接打开的独立版、预设、演示工程、参考音频和测试报告。",
+   "personal": "不开 DAW，直接启动独立版，按平常习惯试奏、重开工程并听一次回放，判断是否顺手。",
    "role": "你试用"
   },
   {
@@ -3653,9 +3666,9 @@ body{background:white}
  "starter": [
   [
    "B02a",
-   "开第 2 章 §2.1",
-   "核章题 F288 与正文 F289–F291。写清这一小批哪些地方改、哪些保留。",
-   "下一批从 F292 接着读。"
+   "§2.1 已校",
+   "F288 章题保留，F289–F291 已改译。",
+   "下一批从 §2.2 的 F292 开始。"
   ],
   [
    "D01",
@@ -3717,23 +3730,25 @@ const byID=Object.fromEntries(tasks.map(t=>[t.id,t]));
 const tag=t=>t.id[0];
 const lines=Object.fromEntries(groups.map(g=>[g[0],tasks.filter(t=>tag(t)===g[0])]));
 const colors={B:'book',F:'book',E:'book',D:'vox',G:'vox',X:'vox',V:'vox',S:'sing',P:'sing'};
-const labels={B:'NPT 精校',F:'SimonCani 字体',E:'图表与成书',D:'NPT 音值库',G:'canIPA 记音',X:'offIPA 转换',V:'VoxFigura 扩展',S:'人声与歌唱',P:'宿主与插件'};
+const labels={B:'NPT 精校',F:'SimonCani 字体',E:'图表与成书',D:'NPT 音值库',G:'canIPA 记音',X:'offIPA 转换',V:'VoxFigura 扩展',S:'人声与歌唱',P:'独立版与插件'};
 const key='simoncani.plan.83062b3.v1';
 const keys=t=>t.cuts?t.cuts.map(c=>t.id+'.'+c[0]):[t.id];
 const allKeys=new Set(tasks.flatMap(keys));
 const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=([name,href])=>'<a target="_blank" rel="noopener noreferrer" href="'+safe(href)+'">'+safe(name)+(href.startsWith('https://')?' ↗':'')+'</a>';
-const clicked=new Set(['B02a']);
+// Merge the first proofed batch into pre-review saves once. Later manual unchecks persist.
+const proofedBatch='B02a.F288';
+const clicked=new Set(['B02b']);
 const personalTasks=tasks.filter(t=>t.personal);
 const personalIDs=new Set(personalTasks.map(t=>t.id));
 function roleClass(t){return !t.personal?'delegate':t.role==='你决定'?'decide':'experience';}
-let done=new Set(),handoffs=new Set(),notes={},last='',status={},timer,readError=false;
+let done=new Set([proofedBatch]),handoffs=new Set(),notes={},last='',status={},timer,readError=false;
 function toast(text){
  $('toast').textContent=text;
  clearTimeout(timer);
  timer=setTimeout(()=>$('toast').textContent='',3200);
 }
-function snapshot(){return {format:key,completed:[...done],notes,last,handoffs:[...handoffs]};}
+function snapshot(){return {format:key,baseline:proofedBatch,completed:[...done],notes,last,handoffs:[...handoffs]};}
 function parse(obj){
  if(!obj||obj.format!==key||!Array.isArray(obj.completed)||!obj.notes||Array.isArray(obj.notes)||typeof obj.notes!=='object'||obj.completed.some(k=>!allKeys.has(k)))throw Error('文件格式或版本不匹配');
  const records={};
@@ -3743,7 +3758,9 @@ function parse(obj){
  }
  const pending=obj.handoffs===undefined?[]:obj.handoffs;
  if(!Array.isArray(pending)||pending.some(id=>!personalIDs.has(id)))throw Error('交接记录不匹配');
- return {done:new Set(obj.completed),handoffs:new Set(pending.filter(id=>!obj.completed.includes(id))),notes:records,last:typeof obj.last==='string'&&Object.hasOwn(byID,obj.last)?obj.last:''};
+ const completed=new Set(obj.completed);
+ if(obj.baseline!==proofedBatch)completed.add(proofedBatch);
+ return {done:completed,handoffs:new Set(pending.filter(id=>!obj.completed.includes(id))),notes:records,last:typeof obj.last==='string'&&Object.hasOwn(byID,obj.last)?obj.last:''};
 }
 function apply(state){done=state.done;handoffs=state.handoffs;notes=state.notes;last=state.last;}
 function save(){
@@ -3806,7 +3823,7 @@ function drawMap(){
   [0,3,'E01','E01–E08','译审、图表与分卷统校'],[1,3,'G04','G04–G05','滑块回标与音串解析'],[2,3,'S06','S06–S07','时间轴与辅音动作'],
   [0,4,'E09','E09–E10','合订排版与译本验收'],[1,4,'X01','X01–X02','导出 offIPA 并标明损失'],[2,4,'S08','S08–S09','一字多音与短句试听'],
   [0,5,'X03','X03–X04','反向输入与多解处理'],[1,5,'V01','V01–V03','验证 VoxFigura 适配器'],[2,5,'P01','P01','宿主内试奏'],
-  [1,6,'V04','V04–V05','可选 canIPA 输入模式'],[2,6,'P02','P02–P05','补丁或独立乐器验收']
+  [1,6,'V04','V04–V05','可选 canIPA 输入模式'],[2,6,'P02','P02–P05','Standalone 独立版验收']
  ];
  const paths=[];
  for(let col=0;col<3;col++)for(let row=0;row<(col===0?4:6);row++){
@@ -3853,7 +3870,7 @@ function overview(){
  $('next').innerHTML=suggest('book')+suggest('vox');
  $('flow').innerHTML='<div class="route book">'+node('B')+edge(true)+node('F')+edge()+node('E')+'<span class="aside">译文和字体一起回查，<br>按卷验收。</span></div>'+
  '<div class="route vox">'+node('D')+edge()+node('G')+edge()+node('X')+edge()+node('V')+'</div>'+
- '<div class="route sing"><button class="node" data-go="S01"><span class="code">S01</span><span>观察滑块</span><span class="how">VoxFigura</span></button>'+edge()+node('S')+edge()+node('P')+'<span class="aside">先听一段短句，再决定<br>补丁或独立乐器。</span></div>'+
+ '<div class="route sing"><button class="node" data-go="S01"><span class="code">S01</span><span>观察滑块</span><span class="how">VoxFigura</span></button>'+edge()+node('S')+edge()+node('P')+'<span class="aside">独立版已确定。<br>VST3 可另做。</span></div>'+
  '<div class="bridge" style="margin-top:13px">点节点查看任务。用音值库校准人声，再用稳定的发音姿态验证 canIPA 自动记音。</div>';
 }
 function row(a,b){return '<div class="infoRow"><strong>'+a+'</strong><div>'+b+'</div></div>';}
@@ -3925,7 +3942,7 @@ function go(id){
  el.scrollIntoView({block:'start'});el.querySelector('summary').focus({preventScroll:true});
 }
 $('group').innerHTML='<option value="">全部路线</option>'+groups.map(g=>'<option value="'+g[0]+'">'+g[0]+' · '+safe(g[1])+'</option>').join('');
-$('starter').innerHTML=starter.map(([id,title,action,stop])=>'<div><b><button data-go="'+id+'">'+id+'　'+safe(title)+'</button>　<span class="owner '+roleClass(byID[id])+'">'+byID[id].role+'</span></b>'+safe(action+stop)+'</div>').join('')+'<div><b>下一轮</b>继续书稿 B02b，或开始音值库 D02。修订与未决项分别记录，留下下次起点。</div>';
+$('starter').innerHTML=starter.map(([id,title,action,stop])=>'<div><b><button data-go="'+id+'">'+id+'　'+safe(title)+'</button>　<span class="owner '+roleClass(byID[id])+'">'+byID[id].role+'</span></b>'+safe(action+stop)+'</div>').join('')+'<div><b>下一轮</b>从 B02b 第一批 F292–F314 续校，或在 D01 完成后开始 D02。修订与未决项分别记录，留下下次起点。</div>';
 $('routine').innerHTML=routine.map(([a,b],i)=>'<div><b>'+(i+1)+'　'+a+'</b>'+safe(b)+'</div>').join('');
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
@@ -3995,7 +4012,7 @@ $('picker').onchange=async e=>{
   if(file.size>6000000)throw Error();
   const next=parse(JSON.parse((await file.text()).replace(/^\uFEFF/,'')));
   if(!confirm('用备份的 '+next.done.size+' 个勾选、'+next.handoffs.size+' 项交接和 '+Object.keys(next.notes).length+' 条笔记替换本页进度？'))return;
-  apply(next);readError=false;save();clicked.clear();clicked.add(last||'B02a');
+  apply(next);readError=false;save();clicked.clear();clicked.add(last||'B02b');
   filterGroup('');render();window.scrollTo(0,0);toast('已恢复备份。');
  }catch{toast('无法识别这份备份，当前进度已保留。');}
 };
