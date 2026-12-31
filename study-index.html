@@ -534,8 +534,8 @@ footer{display:flex;gap:14px;justify-content:space-between;margin-bottom:18px}
   <section id="realtime" aria-labelledby="label-realtime">
     <div class="section-head">
       <h2 id="label-realtime">实时音频与独立版</h2>
-      <p>按 52 → 53 → 54 → 55 查。Standalone 已确定，JUCE 仅为候选框架，56 取决于是否另做 VST3。</p>
-      <div class="refs"><a href="voice/voice-acceptance.tsv">独立版 APP01</a> <a href="PROJECT-PLAN.zh-CN.md">P 线要求</a></div>
+      <p>按 52 → 53 → 54 → 55 查。独立版与 VST3 均已确定。接着看 56 的宿主功能。JUCE 仅为候选框架。</p>
+      <div class="refs"><a href="voice/voice-acceptance.tsv">两版验收用例</a> <a href="PROJECT-PLAN.zh-CN.md">P 线要求</a></div>
     </div>
     <ol start="52">
       <li id="k52" data-level="动手">
@@ -558,15 +558,15 @@ footer{display:flex;gap:14px;justify-content:space-between;margin-bottom:18px}
       </li>
       <li id="k55" data-level="动手">
         <a class="num" href="#k55">55</a>
-        <div><strong>Standalone 独立程序</strong><small>关注设备选择、MIDI、控件绑定、保存重开和离线导出</small><code>P04 P05</code></div>
+        <div><strong>Standalone 独立程序</strong><small>关注设备选择、MIDI、控件绑定、保存重开和离线导出</small><code>P02 P04 P05</code></div>
         <div class="terms"><div><span>JUCE 独立应用 音频设备 MIDI 回调 预设 WAV 导出</span></div><div><span lang="en">JUCE standalone application AudioDeviceManager AudioBuffer MIDI state offline rendering</span></div></div>
         <em class="tag">动手</em>
       </li>
-      <li id="k56" data-level="选修">
+      <li id="k56" data-level="动手">
         <a class="num" href="#k56">56</a>
-        <div><strong>VST3 乐器插件</strong><small>只在需要 DAW 内演奏、自动化和工程召回时查</small><code>P02 P04</code></div>
+        <div><strong>VST3 乐器插件</strong><small>理解 DAW 加载乐器、参数自动化和工程召回</small><code>P02 P04 P05</code></div>
         <div class="terms"><div><span>JUCE VST3 插件 宿主自动化 参数树 状态恢复</span></div><div><span lang="en">JUCE VST3 AudioProcessor prepareToPlay processBlock APVTS host automation state recall</span></div></div>
-        <em class="tag">选修</em>
+        <em class="tag">动手</em>
       </li>
     </ol>
   </section>

@@ -140,7 +140,7 @@ int main() {
 
 | 触发条件 | 到时学习 | 第一个成果 |
 | --- | --- | --- |
-| 做自己的独立乐器或 VST3 | JUCE 的 AudioBuffer、prepareToPlay、processBlock、MIDI 事件偏移、参数树与状态保存、界面绑定、宿主验证 | 独立程序能按键发声，再测插件重开与离线导出 |
+| 实现独立版与 VST3（若采用 JUCE） | JUCE 的 AudioBuffer、prepareToPlay、processBlock、MIDI 事件偏移、参数树与状态保存、界面绑定、宿主验证 | 独立程序能按键发声，再测插件重开与离线导出 |
 | 想在宿主里尽早演奏 | plugdata 插件模式、MIDI 和参数自动化。若考虑编译再核对 Heavy 支持范围 | 在宿主保存一个可以重开的补丁 |
 | 已选 Max 生态 | Max 消息和 MSP 信号、调度、RNBO 可导出对象与参数 | 能导出且可复现的最小乐器。可跳过这条 |
 | 开始做 offIPA 转换器 | [§8.30–31](../npt/work/NPT-ZH-8.html#MAIN_61_0)、官方表、附标作用域、分词、歧义、近似和不可逆转换 | 有出处的双向元音小表，保留原串和转换损失 |

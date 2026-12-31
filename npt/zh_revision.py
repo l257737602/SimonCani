@@ -28,6 +28,7 @@ REVIEW=WORK/'qa'/'review-01'
 BEFORE=WORK/'qa'/'before-review'
 SECOND_REVIEW=WORK/'qa'/'review-02.json'
 THIRD_REVIEW=WORK/'qa'/'review-03.json'
+FOURTH_REVIEW=WORK/'qa'/'review-04.json'
 TERMS=BASE/'zh-terms.tsv'
 VOLUMES=['0-1',*map(str, range(2,15)),'22']
 RULES=[
@@ -333,7 +334,8 @@ def verify(part,published=False):
         rounds=[]
         for num,manifest,volumes in (
                 ('02',SECOND_REVIEW,('','-0-1','-0-5','-0-6')),
-                ('03',THIRD_REVIEW,('-2','-0-5','-0-6'))):
+                ('03',THIRD_REVIEW,('-2','-0-5','-0-6')),
+                ('04',FOURTH_REVIEW,('-2','-0-5','-0-6'))):
             if not manifest.exists():
                 continue
             assert int(num)==len(rounds)+2,manifest
