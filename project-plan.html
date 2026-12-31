@@ -1,0 +1,3723 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>SimonCani · 项目进度板</title>
+<style>
+:root{--ink:#142d39;--muted:#4e6570;--line:#d6e1de;--bg:#f4f6f4;--marine:#11664e;--blue:#285894;--ocher:#874a25;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
+button,select,input,textarea{font:inherit;color:inherit}
+button,select,input[type="checkbox"],summary{cursor:pointer}
+button,select,input[type="search"],textarea{background:white;border:1px solid #c1d1cf;border-radius:8px;padding:7px 12px}
+button:hover,select:hover,details.card>summary:hover{background:#f0f6f4;border-color:#94b8ab}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #2883b9;outline-offset:2px}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+.wrap{width:min(1120px,94%);margin-inline:auto}
+header{background:#163442;color:#fff}
+.bar,.tools,.between,.controls,.linkset,.tags,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.bar,.between{justify-content:space-between}
+.bar{padding:13px 0}
+.brand{font-size:22px;letter-spacing:.1px;font-weight:660;display:flex;align-items:center;gap:12px}
+.mark{width:32px;height:32px}
+.brand span{font-weight:400;font-size:14px;color:#d0e2e6;border-left:1px solid #799099;padding-left:14px}
+.tools{font-size:13px}
+.tools button{padding:5px 11px;background:#234655;border-color:#62808c;color:#fff}
+.tools button:hover{background:#345967}
+.tools a{color:#edf6f6;margin-inline:8px}
+#save{color:#bce0cd;font-size:12px}
+#save.warn{color:#ffdbab}
+h1,h2,p{margin:0}
+h1{font-size:26px;line-height:1.4;font-weight:700}
+h2{font-size:20px;line-height:1.4}
+.title{margin:21px 0 13px}
+small,.note,footer,#matches{font-size:13px;color:var(--muted)}
+.nextrow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.book{--accent:var(--marine);--light:#e1f2eb}
+.vox{--accent:var(--blue);--light:#e8f0fc}
+.sing{--accent:var(--ocher);--light:#faebdf}
+.suggest{display:grid;grid-template-columns:1fr auto;gap:3px 12px;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 20px;box-shadow:0 2px 3px #193b4205;border-left:4px solid var(--accent);align-items:center;color:var(--ink)}
+.suggest:hover{border-color:var(--accent);background:white}
+.suggest .label{color:var(--accent);font-weight:600;font-size:13px}
+.suggest b{font-size:18px;line-height:1.45;font-weight:660}
+.suggest .detail{font-size:14px;color:var(--muted);grid-column:1}
+.suggest .jump{grid-column:2;grid-row:1/4;background:var(--light);color:var(--accent);width:30px;height:30px;border-radius:50%;font-size:23px;line-height:27px;text-align:center}
+.suggest .label,.suggest b{grid-column:1}
+.panel{background:white;border:1px solid var(--line);border-radius:14px;margin:19px 0 24px;padding:17px 20px}
+.stats{font-size:13px;color:var(--muted)}
+.stats strong{color:var(--ink)}
+.route{display:grid;grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr) 36px minmax(0,1fr) 36px minmax(0,1fr);align-items:center;margin-top:12px}
+.node{display:flex;align-items:center;gap:9px;background:var(--light);border:1px solid var(--light);color:var(--accent);padding:11px 12px;position:relative;overflow:hidden;text-align:left;line-height:1.3;font-weight:600;font-size:14px;min-height:54px}
+.node:hover,.node.selected{border-color:var(--accent);background:white}
+.node .code{font-family:Consolas,monospace;font-size:13px;flex-shrink:0;display:grid;place-items:center;min-width:23px;height:23px;border-radius:6px;background:var(--accent);color:white;padding:0 5px}
+.node .qty,.node .how{margin-left:auto;font-weight:500;font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.node .track{position:absolute;bottom:0;left:0;width:100%;height:3px}
+.track i{display:block;height:100%;background:var(--accent)}
+.route .aside{grid-column:7;font-size:13px;line-height:1.55;color:var(--muted)}
+.edge{width:100%;padding:0 4px;color:#81948f;display:block}
+.bridge{display:flex;align-items:center;gap:8px;color:#526970;font-size:13px;overflow-wrap:anywhere}
+.bridge:before,.bridge:after{content:"";height:1px;background:var(--line);flex:1}
+.extra{border-top:1px solid var(--line);margin-top:14px;padding-top:10px;font-size:14px}
+.extra summary{color:#385861;font-weight:600}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:12px}
+.steps div{border-radius:8px;background:var(--bg);padding:13px}
+.steps b{display:block;margin-bottom:3px}
+.steps a{display:inline-block;margin-right:10px}
+.actions{margin-bottom:12px}
+.actions h2{margin-right:auto}
+.controls{font-size:14px}
+#query{width:205px}
+#todo{scroll-margin-top:16px}
+#hint{margin:8px 0 14px;font-size:14px}
+#hint:empty{display:none}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;margin-bottom:9px;scroll-margin-top:12px;overflow:hidden}
+.card[open]{border-color:#aac2bc}
+.card>summary{list-style:none;display:flex;gap:13px;align-items:center;padding:14px 17px}
+.card>summary::-webkit-details-marker{display:none}
+.card>summary:after{content:"";border-bottom:2px solid #506c72;border-right:2px solid #506c72;transform:rotate(45deg);width:8px;height:8px;flex-shrink:0;margin-right:6px;margin-bottom:4px}
+.card[open]>summary:after{transform:rotate(225deg);margin:4px 6px 0 0}
+.ident{font:600 14px/1.45 Consolas,monospace;letter-spacing:.2px;background:var(--light);color:var(--accent);padding:3px 7px;border-radius:6px;min-width:55px;text-align:center}
+.name{font-size:16px;font-weight:600;flex:1}
+.info{font-size:13px;color:var(--muted);text-align:right}
+.status{font-size:13px;padding:2px 8px;color:#596874;border-radius:5px;background:#eef1f2;white-space:nowrap}
+.ready{color:#19624c;background:#ecf7f1}
+.wait{color:#864f10;background:#fff3de}
+.finished{color:#fff;background:#207257}
+.contents{border-top:1px solid #e2ebe8;padding:15px 20px 17px}
+.infoRow{display:grid;grid-template-columns:70px minmax(0,1fr);align-items:start;margin-bottom:10px}
+.infoRow strong{color:#46616a;font-size:14px;padding-top:1px}
+.tags,.linkset{gap:6px 14px}
+.tags{gap:5px 7px}
+.tags button{padding:2px 7px;font-size:13px;font-family:Consolas,monospace}
+.links{font-size:14px}
+.checklist{margin:12px 0;padding:0 13px;background:#f4f8f7;border:1px solid #deeae5;border-radius:9px}
+.unit{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;padding:4px 0}
+.unit+.unit{border-top:1px solid #dce8e4}
+.unit a{font-size:14px;white-space:nowrap}
+.unit label{display:flex;flex:1;align-items:center;gap:11px;cursor:pointer;padding:5px 0}
+.unit label span{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
+.unit label b{font-family:Consolas,"Microsoft YaHei UI",sans-serif;font-weight:600}
+.unit input{width:18px;height:18px;accent-color:var(--marine);flex-shrink:0;margin:0}
+.unit input:checked+span{color:#4d7165;text-decoration:line-through;text-decoration-thickness:1px}
+.unit input:disabled{cursor:default}
+.notes{display:grid;gap:4px;font-size:14px;color:#425b65}
+textarea{resize:vertical;width:100%;min-height:50px;line-height:1.5;padding:8px 10px;color:var(--ink);background:#fff}
+.rowfoot{margin-top:11px;display:flex;gap:15px;align-items:center;justify-content:space-between}
+.rowfoot button{padding:5px 10px;font-size:13px}
+.empty{text-align:center;display:block;background:#fff;border-radius:10px;border:1px solid var(--line);padding:25px}
+.empty button{margin-top:10px}
+.notice{border-radius:7px;background:#fff5e3;padding:8px 12px;margin-bottom:8px;color:#794a1b;font-size:14px}
+footer{margin:28px 0;padding:16px 0;border-top:1px solid var(--line);line-height:1.8}
+#toast{background:#153544;color:#fff;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);padding:9px 18px;border-radius:8px;font-size:14px;box-shadow:0 6px 24px #132d3d30;max-width:90vw;z-index:2}
+#toast:empty{display:none}
+@media(max-width:980px){
+.route{grid-template-columns:minmax(0,1fr) 25px minmax(0,1fr) 25px minmax(0,1fr) 25px minmax(0,1fr)}
+.node{padding:10px 7px;gap:6px;font-size:13px;flex-wrap:wrap}
+.node .qty,.node .how{display:none}
+.edge{padding:0 2px}
+.name{font-size:15px}
+.steps{grid-template-columns:1fr 1fr}
+.actions h2{min-width:100%}
+}
+@media(max-width:730px){
+.wrap{width:92%}
+.bar{gap:8px}
+.brand{font-size:20px}
+.tools{gap:7px;width:100%;font-size:12px}
+.tools a{margin-inline:0}
+.tools button{padding:4px 8px}
+#save{margin-right:auto}
+.title{margin-top:16px}
+h1{font-size:23px}
+.title .note{font-size:12px}
+.between{gap:5px}
+.nextrow,.steps{grid-template-columns:1fr;gap:10px}
+.suggest{padding:11px 14px;gap:3px 8px}
+.suggest b{font-size:16px}
+.suggest .detail{font-size:13px}
+.panel{margin:14px 0 18px;padding:14px 12px}
+.stats{font-size:12px}
+.route{grid-template-columns:minmax(0,1fr) 15px minmax(0,1fr) 15px minmax(0,1fr) 15px minmax(0,1fr);align-items:stretch;margin-top:10px}
+.edge{padding:0;align-self:center;stroke-width:2}
+.node{flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:12px;padding:6px 2px;min-height:72px;overflow-wrap:anywhere;gap:5px}
+.node .code{font-size:12px;height:20px}
+.node .qty{display:block;margin-left:0;line-height:1.2;font-size:11px}
+.route .aside{font-size:11px;align-self:center;line-height:1.5}
+.extra{font-size:13px}
+.bridge{font-size:12px;justify-content:center;text-align:center}
+.bridge:before,.bridge:after{display:none}
+.controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;width:100%}
+select,#query{font-size:14px;max-width:100%;width:100%}
+#matches{justify-self:center}
+.card>summary{display:grid;grid-template-columns:50px minmax(0,1fr) auto 15px;gap:6px 9px;padding:12px}
+.card>summary:after{grid-column:4;grid-row:1}
+.ident{min-width:0;font-size:13px;padding:3px 4px}
+.name{font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.info{grid-row:2;grid-column:2/5;text-align:left;font-size:12px}
+.info:empty{display:none}
+.status{grid-column:3;grid-row:1;font-size:12px;padding:2px 5px}
+.contents{padding:12px;font-size:14px}
+.infoRow{display:block}
+.infoRow strong{display:block;margin-bottom:2px}
+.checklist{padding:0 9px}
+.unit{gap:5px}
+.unit label{gap:7px}
+.unit label span{display:block}
+.unit small{display:block;font-size:12px}
+.unit a{font-size:13px}
+.rowfoot{flex-wrap:wrap;gap:5px}
+#toast{width:max-content}
+}
+@media print{
+header,.controls,#toast,.extra,button:not(.node),input[type=file]{display:none}
+body{background:white}
+.card,.panel{break-inside:avoid}
+}
+.crossflow{margin-top:8px;background:#f8faf9;border:1px solid var(--line);border-radius:10px;overflow:auto;max-width:100%;padding:4px 10px}
+.crossflow svg{display:block;margin:auto;width:min(100%,875px);min-width:665px;height:auto}
+.crossflow .branch rect{fill:var(--light);stroke:var(--accent);stroke-opacity:.35}
+.crossflow .branch:hover rect,.crossflow .branch:focus-visible rect{stroke-width:2;stroke-opacity:1;fill:white}
+.crossflow .branch{cursor:pointer}
+.crossflow .branch text{fill:var(--accent);font-size:16px;font-weight:600;text-anchor:middle}
+.crossflow .branch .cid{font:600 13px Consolas,"Segoe UI",sans-serif;letter-spacing:.15px}
+.crossflow .connector{fill:none;stroke:#607e81;stroke-width:1.6;stroke-linejoin:round;marker-end:url(#arrow)}
+.crossflow .two{marker-start:url(#arrow)}
+#resume:empty{display:none}
+#resume button{font-size:13px;padding:2px 8px;color:var(--marine);max-width:100%;text-align:left}
+#resume{margin-top:10px}
+@media(max-width:730px){.crossflow{padding:0}.crossflow svg{min-width:650px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <div class="brand"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="#cbede1"/><path d="M6 17h4m1-5v10m4-15v20m4-17v14m4-10v6m2-3h3" fill="none" stroke="#143c3d" stroke-width="2" stroke-linecap="round"/></svg>SimonCani<span>项目进度板</span></div>
+  <div class="tools"><span id="save" role="status"></span><a href="PROJECT-PLAN.zh-CN.md" target="_blank" rel="noopener">完整路线</a><button id="export">导出进度</button><button id="import">导入进度</button><input hidden type="file" id="picker" accept="application/json,.json"></div>
+ </div>
+</header>
+<main class="wrap">
+ <div class="title between"><h1>接下来做什么</h1><span class="note">任选一项开始，完成后会推荐下一步</span></div>
+ <noscript>本页需要 JavaScript。也可以打开上方的完整路线。</noscript>
+ <div id="next" class="nextrow"></div>
+ <div id="resume"></div>
+ <section class="panel" aria-label="路线总览">
+  <div class="between"><h2>项目路线</h2><div class="stats" id="stats"></div></div>
+  <div id="flow"></div>
+  <details class="extra"><summary>展开总流程图，点节点进入任务</summary>
+   <p style="margin-top:8px">沿箭头看主要顺序。双向箭头表示反复核对。每个节点打开该组第一项，里边列有具体前置。先做四张卡就可以试声音，图表清点也可提前做。窄屏可左右滑动查看。</p>
+   <div id="map" class="crossflow" tabindex="0" aria-label="可横向滚动的流程图"></div>
+   <p class="note" style="margin-top:8px">各条线可以分开交付。全部归档时进入 <button type="button" data-go="P06">P06</button></p>
+  </details>
+  <details class="extra"><summary>第一次用？看起步顺序、读图方法和保存说明</summary>
+   <p style="margin:10px 0">按下列顺序试一轮，每次做完一件就可以停。点路线节点可筛选任务，箭头表示主要工作顺序。跨线的具体前置任务列在各项详情中。书稿可先跳读第 8 章，取四个音值做实验。第 15–21 章等有原页再加入。</p>
+   <div class="steps" id="starter"></div>
+   <p style="margin-top:10px">勾选和笔记保存在当前浏览器。换路径、换电脑、清除浏览器数据之前，请先导出 JSON。若提示仅本页有效，请在关闭前导出。本页不会改动原稿或源码。外部链接需要联网。</p>
+  </details>
+  <details class="extra"><summary>每一批书稿应该怎么校？</summary><div class="steps" id="routine"></div>
+   <p style="margin-top:10px"><a href="npt/zh-terms.tsv" target="_blank" rel="noopener">查 437 条术语</a>　<a href="npt/zh-review-02.tsv" target="_blank" rel="noopener">看上一轮修订格式</a>　<a href="npt/README.md" target="_blank" rel="noopener">读项目说明</a></p>
+  </details>
+ </section>
+ <section id="todo">
+  <div class="actions">
+   <h2>任务清单</h2>
+   <div class="controls">
+    <select id="group" aria-label="选择路线"></select>
+    <select id="filter" aria-label="选择进度"><option value="all">所有状态</option><option value="open">未完成</option><option value="ready">可开始</option><option value="wait">待前置</option><option value="finished">已完成</option><option value="notes">有笔记</option></select>
+    <input id="query" type="search" placeholder="编号、段号、关键词或笔记" aria-label="搜索任务和笔记">
+    <span id="matches" aria-live="polite"></span>
+   </div>
+  </div>
+  <div id="hint"></div>
+  <div id="list"></div>
+ </section>
+ <footer>
+  <p>书稿基线 83062b3　·　前言和第 1 章已首校　·　第 2–14、22 章共 3,112 组对照待精校。批次按对齐表中的实际记录计数，允许段号跳号。这里的进度仅记录这份计划。</p>
+  <p>任务编号与 <a href="voice/voice-acceptance.tsv" target="_blank" rel="noopener">23 个声音验收用例</a> 的编号分开使用。另见 <a href="voice/ROADMAP.zh-CN.md" target="_blank" rel="noopener">声音工程路线</a> 和 <a href="voice/LEARNING.zh-CN.md" target="_blank" rel="noopener">学习清单</a>。</p>
+ </footer>
+</main>
+<div id="toast" role="status"></div>
+<script type="application/json" id="data">{
+ "groups": [
+  [
+   "B",
+   "NPT 逐章精校",
+   "按原书顺序复核英文、译文、术语和例音。",
+   "第 2 章 §2.1 起，完成现有材料首轮精校。"
+  ],
+  [
+   "E",
+   "图表与成书",
+   "图内标注、译注、分章、合订本和出版前检查。",
+   "现有卷交付中文、对读和可追溯校样。"
+  ],
+  [
+   "F",
+   "SimonCani 字体",
+   "从书中疑例到字形、输入、排版和跨软件测试。",
+   "字体可安装、可回退，正文复制和显示都可靠。"
+  ],
+  [
+   "D",
+   "NPT 音值库",
+   "把原页、音值、记法、模型姿态与测量分开存。",
+   "一条音值能追到原页，也能指向经过校准的预设。"
+  ],
+  [
+   "G",
+   "canIPA 记音生成器",
+   "从发音目标得到记法，从记法调取目标。",
+   "能输入、生成、编辑并解释转写，遇到多解主动提示。"
+  ],
+  [
+   "S",
+   "人声与歌唱合成",
+   "先研究滑块和发声，再把音段安排进音符。",
+   "单声部能连续发元音、咬字、延音、换气和回放。"
+  ],
+  [
+   "X",
+   "offIPA 转换器",
+   "先从元音做双向对照，保留所有转换损失。",
+   "精确、近似、多解与缺失有报告，可回到原串。"
+  ],
+  [
+   "V",
+   "VoxFigura 扩展",
+   "先验证外部适配，再评估在上游增加可选输入模式。",
+   "canIPA 输入能通过目标路径，并明确哪些区别仍会消失。"
+  ],
+  [
+   "P",
+   "宿主、插件与发布",
+   "用宿主验证操作，再选是否需要独立乐器。",
+   "可保存、重开、自动化和离线渲染一段演唱。"
+  ]
+ ],
+ "tasks": [
+  {
+   "id": "B02a",
+   "n": 2,
+   "name": "§2.1　研究目标",
+   "action": "从章题 F288 进入，先只读 F289–F291。逐句标出作者的主张、限定和例子，再跟 FIRST 原页对读。",
+   "pre": [],
+   "done": "F288–F291 的 4 组对照已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-2.html#FIRST_27_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-2-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-2-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "F288",
+     "F291",
+     4,
+     0,
+     "FIRST_27_0"
+    ]
+   ],
+   "pairs": 4,
+   "spans": 0
+  },
+  {
+   "id": "B02b",
+   "n": 2,
+   "name": "§2.2–2.8　研究步骤与口音",
+   "action": "把研究步骤、引文和口音名称连起来读。与第 1 章的音素、音位、转写层次对齐。",
+   "pre": [],
+   "done": "F292–F331 的 40 组对照和 40 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-2.html#FIRST_27_1664"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-2-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-2-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "F292",
+     "F314",
+     23,
+     9,
+     "FIRST_27_1664"
+    ],
+    [
+     "F315",
+     "F331",
+     17,
+     31,
+     "FIRST_30_2933"
+    ]
+   ],
+   "pairs": 40,
+   "spans": 40
+  },
+  {
+   "id": "B02c",
+   "n": 2,
+   "name": "§2.9–2.12　元音图",
+   "action": "逐一比对图例、实心与灰色标记、线长及元音「项链」。图内原字与中文图注分开处理。",
+   "pre": [],
+   "done": "F332–F364 的 27 组对照和 57 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-2.html#FIRST_33_993"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-2-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-2-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "F332",
+     "F358",
+     23,
+     44,
+     "FIRST_33_993"
+    ],
+    [
+     "F360",
+     "F364",
+     4,
+     13,
+     "FIRST_36_1465"
+    ]
+   ],
+   "pairs": 27,
+   "spans": 57
+  },
+  {
+   "id": "B02d",
+   "n": 2,
+   "name": "§2.13–2.16　口腔剖面和腭位图",
+   "action": "核对图 2 系列里的阴影、接触面和气流方向。复查上一轮修改的“构音器官”。",
+   "pre": [],
+   "done": "F365–F392 的 24 组对照和 22 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-2.html#FIRST_37_1481"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-2-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-2-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "F365",
+     "F385",
+     18,
+     17,
+     "FIRST_37_1481"
+    ],
+    [
+     "F387",
+     "F392",
+     6,
+     5,
+     "FIRST_39_2597"
+    ]
+   ],
+   "pairs": 24,
+   "spans": 22
+  },
+  {
+   "id": "B02e",
+   "n": 2,
+   "name": "§2.17–2.19　调形与括号",
+   "action": "对比单双括号和调号。检查 FIRST_43_1699 的右端符号与图 2.11 的 14 行。",
+   "pre": [],
+   "done": "F393–F431 的 38 组对照和 65 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-2.html#FIRST_40_2543"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-2-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-2-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "F393",
+     "F417",
+     24,
+     40,
+     "FIRST_40_2543"
+    ],
+    [
+     "F418",
+     "F431",
+     14,
+     25,
+     "FIRST_43_2475"
+    ]
+   ],
+   "pairs": 38,
+   "spans": 65
+  },
+  {
+   "id": "B02f",
+   "n": 2,
+   "name": "§2.20　手写与排印",
+   "action": "辨认示范用的正体与故意排错的斜体，核对本节 43 组例子。区分作者所用字体与本仓库的版本。",
+   "pre": [],
+   "done": "F432–F436 的 5 组对照和 43 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-2.html#FIRST_44_20"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-2-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-2-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "F432",
+     "F436",
+     5,
+     43,
+     "FIRST_44_20"
+    ]
+   ],
+   "pairs": 5,
+   "spans": 43
+  },
+  {
+   "id": "B03",
+   "n": 3,
+   "name": "第 3 章　发音与语音学",
+   "action": "检查语音学、音系学和语流的区分，回看 F438、F489–F491 的译注。",
+   "pre": [],
+   "done": "F437–F491 的 55 组对照和 35 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-3.html#FIRST_45_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-3-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-3-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "F437",
+     "F455",
+     19,
+     5,
+     "FIRST_45_0"
+    ],
+    [
+     "F456",
+     "F472",
+     17,
+     14,
+     "FIRST_48_2657"
+    ],
+    [
+     "F473",
+     "F491",
+     19,
+     16,
+     "FIRST_52_300"
+    ]
+   ],
+   "pairs": 55,
+   "spans": 35
+  },
+  {
+   "id": "B04",
+   "n": 4,
+   "name": "第 4 章　发声和构音器官",
+   "action": "核对舌、唇、颌、软腭和声襞。查图 4.3 的接句及 §4.1.7.2、§4.1.8 的图文差异。",
+   "pre": [],
+   "done": "F492–F576 的 80 组对照和 127 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-4.html#FIRST_56_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-4-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-4-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "F492",
+     "F511",
+     17,
+     0,
+     "FIRST_56_0"
+    ],
+    [
+     "F512",
+     "F530",
+     18,
+     58,
+     "FIRST_59_936"
+    ],
+    [
+     "F531",
+     "F547",
+     17,
+     31,
+     "FIRST_62_2166"
+    ],
+    [
+     "F548",
+     "F564",
+     16,
+     3,
+     "FIRST_64_3098"
+    ],
+    [
+     "F565",
+     "F576",
+     12,
+     35,
+     "FIRST_67_7"
+    ]
+   ],
+   "pairs": 80,
+   "spans": 127
+  },
+  {
+   "id": "B05",
+   "n": 5,
+   "name": "第 5 章　语音的分类",
+   "action": "逐项核对元音、辅音、音节性和滑动的定义，检查图 5.2、5.3 的图形信息。",
+   "pre": [],
+   "done": "F577–F602 的 24 组对照和 72 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-5.html#FIRST_69_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-5-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-5-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "F577",
+     "F593",
+     17,
+     64,
+     "FIRST_69_0"
+    ],
+    [
+     "F595",
+     "F602",
+     7,
+     8,
+     "FIRST_71_2593"
+    ]
+   ],
+   "pairs": 24,
+   "spans": 72
+  },
+  {
+   "id": "B06",
+   "n": 6,
+   "name": "第 6 章　循序渐进",
+   "action": "核对基础类别、声调和语调。§6.4.2 未配对的括号记录为原书疑点，复核 0–6 合订本的链接。",
+   "pre": [],
+   "done": "F604–F741 的 116 组对照和 301 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-6.html#FIRST_73_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-6-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-6-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "F604",
+     "F621",
+     16,
+     39,
+     "FIRST_73_0"
+    ],
+    [
+     "F622",
+     "F643",
+     18,
+     52,
+     "FIRST_75_280"
+    ],
+    [
+     "F644",
+     "F664",
+     17,
+     37,
+     "FIRST_78_933"
+    ],
+    [
+     "F665",
+     "F683",
+     16,
+     21,
+     "FIRST_80_1514"
+    ],
+    [
+     "F685",
+     "F707",
+     20,
+     71,
+     "FIRST_82_2827"
+    ],
+    [
+     "F708",
+     "F730",
+     20,
+     45,
+     "FIRST_85_2363"
+    ],
+    [
+     "F732",
+     "F741",
+     9,
+     36,
+     "FIRST_88_1818"
+    ]
+   ],
+   "pairs": 116,
+   "spans": 301
+  },
+  {
+   "id": "B07",
+   "n": 7,
+   "name": "第 7 章　官方 IPA 与其他标音法",
+   "action": "辨清作者意见、官方符号和排印变体。核对图 7.1、§7.40 及可编辑表格的行列。",
+   "pre": [],
+   "done": "M1–M353 的 335 组对照和 913 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-7.html#MAIN_1_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-7-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-7-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M1",
+     "M18",
+     17,
+     55,
+     "MAIN_1_0"
+    ],
+    [
+     "M19",
+     "M27",
+     9,
+     85,
+     "MAIN_4_2268"
+    ],
+    [
+     "M28",
+     "M46",
+     19,
+     66,
+     "MAIN_6_666"
+    ],
+    [
+     "M47",
+     "M65",
+     19,
+     62,
+     "MAIN_9_2207"
+    ],
+    [
+     "M66",
+     "M85",
+     17,
+     67,
+     "MAIN_13_72"
+    ],
+    [
+     "M86",
+     "M97",
+     12,
+     90,
+     "MAIN_17_3192"
+    ],
+    [
+     "M98",
+     "M105",
+     8,
+     85,
+     "MAIN_19_2688"
+    ],
+    [
+     "M106",
+     "M129",
+     24,
+     68,
+     "MAIN_20_2775"
+    ],
+    [
+     "M130",
+     "M153",
+     24,
+     24,
+     "MAIN_23_1614"
+    ],
+    [
+     "M154",
+     "M177",
+     24,
+     24,
+     "MAIN_23_1690"
+    ],
+    [
+     "M178",
+     "M202",
+     24,
+     31,
+     "MAIN_23_1771"
+    ],
+    [
+     "M203",
+     "M228",
+     24,
+     24,
+     "MAIN_24_1319"
+    ],
+    [
+     "M229",
+     "M255",
+     24,
+     24,
+     "MAIN_24_887"
+    ],
+    [
+     "M256",
+     "M281",
+     24,
+     24,
+     "MAIN_24_1060"
+    ],
+    [
+     "M282",
+     "M309",
+     24,
+     24,
+     "MAIN_24_2234"
+    ],
+    [
+     "M310",
+     "M328",
+     17,
+     25,
+     "MAIN_24_1272"
+    ],
+    [
+     "M329",
+     "M341",
+     13,
+     65,
+     "MAIN_26_402"
+    ],
+    [
+     "M342",
+     "M353",
+     12,
+     70,
+     "MAIN_28_269"
+    ]
+   ],
+   "pairs": 335,
+   "spans": 913
+  },
+  {
+   "id": "B08a",
+   "n": 8,
+   "name": "§8.1–8.20　元音定义与元音图",
+   "action": "标出五列、六级及唇形的定义。图 8.3 和 8.8 要保留括号、底色与正文出入的说明。",
+   "pre": [],
+   "done": "M354–M470 的 108 组对照和 338 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-8.html#MAIN_31_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-8-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-8-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M354",
+     "M371",
+     17,
+     2,
+     "MAIN_31_0"
+    ],
+    [
+     "M373",
+     "M391",
+     18,
+     42,
+     "MAIN_33_1862"
+    ],
+    [
+     "M392",
+     "M409",
+     18,
+     42,
+     "MAIN_36_2004"
+    ],
+    [
+     "M410",
+     "M437",
+     23,
+     53,
+     "MAIN_39_2438"
+    ],
+    [
+     "M438",
+     "M455",
+     17,
+     64,
+     "MAIN_44_2146"
+    ],
+    [
+     "M456",
+     "M463",
+     8,
+     78,
+     "MAIN_48_1028"
+    ],
+    [
+     "M464",
+     "M470",
+     7,
+     57,
+     "MAIN_49_3014"
+    ]
+   ],
+   "pairs": 108,
+   "spans": 338
+  },
+  {
+   "id": "B08b",
+   "n": 8,
+   "name": "§8.21–8.29　例词与元音运动",
+   "action": "逐个核对 52 条例词，区分声学测量与构音描述。检查图 8.11 表格、双元音起止及 ɤ 两种印形。",
+   "pre": [],
+   "done": "M471–M707 的 231 组对照和 391 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-8.html#MAIN_51_337"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-8-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-8-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M471",
+     "M494",
+     24,
+     21,
+     "MAIN_51_337"
+    ],
+    [
+     "M495",
+     "M518",
+     24,
+     24,
+     "MAIN_51_1864"
+    ],
+    [
+     "M519",
+     "M537",
+     17,
+     30,
+     "MAIN_51_2075"
+    ],
+    [
+     "M538",
+     "M549",
+     12,
+     66,
+     "MAIN_54_898"
+    ],
+    [
+     "M550",
+     "M574",
+     24,
+     35,
+     "MAIN_55_2940"
+    ],
+    [
+     "M575",
+     "M598",
+     24,
+     20,
+     "MAIN_56_2797"
+    ],
+    [
+     "M599",
+     "M618",
+     20,
+     53,
+     "MAIN_56_2817"
+    ],
+    [
+     "M619",
+     "M643",
+     24,
+     80,
+     "MAIN_58_3157"
+    ],
+    [
+     "M644",
+     "M667",
+     24,
+     24,
+     "MAIN_60_1536"
+    ],
+    [
+     "M668",
+     "M691",
+     24,
+     24,
+     "MAIN_60_1663"
+    ],
+    [
+     "M692",
+     "M707",
+     14,
+     14,
+     "MAIN_60_1772"
+    ]
+   ],
+   "pairs": 231,
+   "spans": 391
+  },
+  {
+   "id": "B08c",
+   "n": 8,
+   "name": "§8.30–8.39　两体系对照与附录",
+   "action": "对照表和附标要按语境解读。两个 §8.38 用书签 M737、M749 区分，另查第 62–67 文件页的图版。",
+   "pre": [],
+   "done": "M709–M759 的 39 组对照和 44 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-8.html#MAIN_61_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-8-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-8-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M709",
+     "M731",
+     17,
+     18,
+     "MAIN_61_0"
+    ],
+    [
+     "M732",
+     "M753",
+     16,
+     25,
+     "MAIN_64_23"
+    ],
+    [
+     "M754",
+     "M759",
+     6,
+     1,
+     "MAIN_66_640"
+    ]
+   ],
+   "pairs": 39,
+   "spans": 44
+  },
+  {
+   "id": "B09",
+   "n": 9,
+   "name": "第 9 章　辅音的分类",
+   "action": "按 PDF 文件页核图。核对部位、方式、次要构音、同一字母的不同读法以及轻击音和闪音。",
+   "pre": [],
+   "done": "M760–M927 的 164 组对照和 812 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-9.html#MAIN_68_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-9-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-9-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M760",
+     "M776",
+     17,
+     11,
+     "MAIN_68_0"
+    ],
+    [
+     "M777",
+     "M801",
+     21,
+     61,
+     "MAIN_70_1499"
+    ],
+    [
+     "M802",
+     "M815",
+     14,
+     70,
+     "MAIN_73_2863"
+    ],
+    [
+     "M816",
+     "M832",
+     17,
+     86,
+     "MAIN_75_1567"
+    ],
+    [
+     "M833",
+     "M849",
+     17,
+     82,
+     "MAIN_77_2026"
+    ],
+    [
+     "M850",
+     "M862",
+     13,
+     70,
+     "MAIN_80_273"
+    ],
+    [
+     "M863",
+     "M874",
+     12,
+     77,
+     "MAIN_81_2165"
+    ],
+    [
+     "M875",
+     "M890",
+     16,
+     77,
+     "MAIN_83_1901"
+    ],
+    [
+     "M891",
+     "M900",
+     10,
+     78,
+     "MAIN_85_212"
+    ],
+    [
+     "M901",
+     "M907",
+     7,
+     75,
+     "MAIN_86_2705"
+    ],
+    [
+     "M908",
+     "M920",
+     13,
+     74,
+     "MAIN_88_573"
+    ],
+    [
+     "M921",
+     "M927",
+     7,
+     51,
+     "MAIN_89_2612"
+    ]
+   ],
+   "pairs": 164,
+   "spans": 812
+  },
+  {
+   "id": "B10a",
+   "n": 10,
+   "name": "§10.01–10.1　辅音总表",
+   "action": "对照图 10.1 三页及可编辑表，逐格查列名、跨页重复和同坐标重印。",
+   "pre": [],
+   "done": "M929–M951 的 19 组对照和 6 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-10.html#MAIN_91_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-10-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-10-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M929",
+     "M951",
+     19,
+     6,
+     "MAIN_91_0"
+    ]
+   ],
+   "pairs": 19,
+   "spans": 6
+  },
+  {
+   "id": "B10b",
+   "n": 10,
+   "name": "§10.2　鼻音",
+   "action": "按清单和图内序号复核鼻音、清化和鼻化，记录图号不合处。",
+   "pre": [],
+   "done": "M952–M1071 的 116 组对照和 270 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-10.html#MAIN_96_21"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-10-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-10-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M952",
+     "M975",
+     24,
+     55,
+     "MAIN_96_21"
+    ],
+    [
+     "M976",
+     "M993",
+     18,
+     41,
+     "MAIN_96_1468"
+    ],
+    [
+     "M995",
+     "M1018",
+     24,
+     62,
+     "MAIN_97_0"
+    ],
+    [
+     "M1019",
+     "M1044",
+     24,
+     51,
+     "MAIN_98_639"
+    ],
+    [
+     "M1045",
+     "M1068",
+     24,
+     57,
+     "MAIN_100_48"
+    ],
+    [
+     "M1069",
+     "M1071",
+     2,
+     4,
+     "MAIN_100_1394"
+    ]
+   ],
+   "pairs": 116,
+   "spans": 270
+  },
+  {
+   "id": "B10c",
+   "n": 10,
+   "name": "§10.3　塞音",
+   "action": "查清浊、闭塞部位与释放，防止一个组合符号被拆成两个发音。",
+   "pre": [],
+   "done": "M1072–M1163 的 86 组对照和 195 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-10.html#MAIN_101_50"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-10-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-10-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M1072",
+     "M1095",
+     24,
+     57,
+     "MAIN_101_50"
+    ],
+    [
+     "M1096",
+     "M1113",
+     18,
+     36,
+     "MAIN_101_1636"
+    ],
+    [
+     "M1115",
+     "M1138",
+     24,
+     56,
+     "MAIN_102_30"
+    ],
+    [
+     "M1139",
+     "M1163",
+     20,
+     46,
+     "MAIN_103_759"
+    ]
+   ],
+   "pairs": 86,
+   "spans": 195
+  },
+  {
+   "id": "B10d",
+   "n": 10,
+   "name": "§10.4–10.5　塞狭音与狭音",
+   "action": "检查缝隙与沟形的区别、连结弧、上下标及组合符号。",
+   "pre": [],
+   "done": "M1164–M1456 的 276 组对照和 632 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-10.html#MAIN_105_105"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-10-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-10-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M1164",
+     "M1187",
+     24,
+     48,
+     "MAIN_105_105"
+    ],
+    [
+     "M1188",
+     "M1212",
+     24,
+     49,
+     "MAIN_105_2257"
+    ],
+    [
+     "M1213",
+     "M1235",
+     22,
+     47,
+     "MAIN_106_1271"
+    ],
+    [
+     "M1236",
+     "M1255",
+     19,
+     34,
+     "MAIN_108_414"
+    ],
+    [
+     "M1257",
+     "M1276",
+     19,
+     47,
+     "MAIN_108_1406"
+    ],
+    [
+     "M1278",
+     "M1302",
+     23,
+     54,
+     "MAIN_109_1337"
+    ],
+    [
+     "M1304",
+     "M1329",
+     24,
+     53,
+     "MAIN_111_30"
+    ],
+    [
+     "M1330",
+     "M1353",
+     24,
+     62,
+     "MAIN_112_1340"
+    ],
+    [
+     "M1354",
+     "M1379",
+     24,
+     60,
+     "MAIN_113_166"
+    ],
+    [
+     "M1380",
+     "M1404",
+     24,
+     56,
+     "MAIN_114_810"
+    ],
+    [
+     "M1405",
+     "M1428",
+     24,
+     56,
+     "MAIN_115_390"
+    ],
+    [
+     "M1429",
+     "M1456",
+     25,
+     66,
+     "MAIN_116_1663"
+    ]
+   ],
+   "pairs": 276,
+   "spans": 632
+  },
+  {
+   "id": "B10e",
+   "n": 10,
+   "name": "§10.6–10.8　近音、颤音和边音",
+   "action": "对照近音清单、图 10.6.2 和 §1.19 的译注，查舌尖接触次数与边音类型。",
+   "pre": [],
+   "done": "M1457–M1756 的 275 组对照和 593 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-10.html#MAIN_118_75"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-10-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-10-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M1457",
+     "M1480",
+     24,
+     56,
+     "MAIN_118_75"
+    ],
+    [
+     "M1481",
+     "M1505",
+     24,
+     51,
+     "MAIN_119_78"
+    ],
+    [
+     "M1506",
+     "M1530",
+     24,
+     64,
+     "MAIN_120_216"
+    ],
+    [
+     "M1531",
+     "M1548",
+     18,
+     39,
+     "MAIN_121_984"
+    ],
+    [
+     "M1550",
+     "M1571",
+     19,
+     30,
+     "MAIN_121_1898"
+    ],
+    [
+     "M1572",
+     "M1593",
+     19,
+     30,
+     "MAIN_123_184"
+    ],
+    [
+     "M1594",
+     "M1617",
+     22,
+     45,
+     "MAIN_124_548"
+    ],
+    [
+     "M1619",
+     "M1640",
+     21,
+     39,
+     "MAIN_125_821"
+    ],
+    [
+     "M1642",
+     "M1665",
+     20,
+     34,
+     "MAIN_126_337"
+    ],
+    [
+     "M1666",
+     "M1690",
+     24,
+     68,
+     "MAIN_128_62"
+    ],
+    [
+     "M1691",
+     "M1711",
+     21,
+     50,
+     "MAIN_129_504"
+    ],
+    [
+     "M1713",
+     "M1731",
+     18,
+     36,
+     "MAIN_129_1356"
+    ],
+    [
+     "M1733",
+     "M1749",
+     17,
+     46,
+     "MAIN_130_842"
+    ],
+    [
+     "M1751",
+     "M1756",
+     4,
+     5,
+     "MAIN_131_212"
+    ]
+   ],
+   "pairs": 275,
+   "spans": 593
+  },
+  {
+   "id": "B10f",
+   "n": 10,
+   "name": "§10.9 及附录　补充说明",
+   "action": "复核 §10.9.13 的送气、起声时间与前文引号，再读表后附录。",
+   "pre": [],
+   "done": "M1757–M1842 的 65 组对照和 253 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-10.html#MAIN_132_74"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-10-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-10-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M1757",
+     "M1781",
+     18,
+     64,
+     "MAIN_132_74"
+    ],
+    [
+     "M1783",
+     "M1807",
+     16,
+     10,
+     "MAIN_135_30"
+    ],
+    [
+     "M1808",
+     "M1823",
+     13,
+     78,
+     "MAIN_139_60"
+    ],
+    [
+     "M1824",
+     "M1834",
+     11,
+     71,
+     "MAIN_143_1760"
+    ],
+    [
+     "M1835",
+     "M1842",
+     7,
+     30,
+     "MAIN_145_71"
+    ]
+   ],
+   "pairs": 65,
+   "spans": 253
+  },
+  {
+   "id": "B11",
+   "n": 11,
+   "name": "第 11 章　特殊现象与连续构音",
+   "action": "对照 §11.2–3 及例音，区分次要构音和协同构音。查搭嘴音、上下标及零音位。",
+   "pre": [],
+   "done": "M1844–M2160 的 294 组对照和 615 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-11.html#MAIN_146_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-11-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-11-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M1844",
+     "M1868",
+     24,
+     75,
+     "MAIN_146_0"
+    ],
+    [
+     "M1869",
+     "M1885",
+     17,
+     59,
+     "MAIN_149_117"
+    ],
+    [
+     "M1887",
+     "M1908",
+     20,
+     76,
+     "MAIN_151_1282"
+    ],
+    [
+     "M1909",
+     "M1931",
+     19,
+     45,
+     "MAIN_153_2911"
+    ],
+    [
+     "M1932",
+     "M1955",
+     23,
+     86,
+     "MAIN_157_633"
+    ],
+    [
+     "M1956",
+     "M1970",
+     14,
+     70,
+     "MAIN_160_836"
+    ],
+    [
+     "M1971",
+     "M1988",
+     16,
+     23,
+     "MAIN_162_827"
+    ],
+    [
+     "M1989",
+     "M2013",
+     24,
+     30,
+     "MAIN_164_2068"
+    ],
+    [
+     "M2014",
+     "M2037",
+     24,
+     25,
+     "MAIN_166_999"
+    ],
+    [
+     "M2038",
+     "M2063",
+     24,
+     26,
+     "MAIN_166_1235"
+    ],
+    [
+     "M2064",
+     "M2088",
+     24,
+     24,
+     "MAIN_166_1544"
+    ],
+    [
+     "M2089",
+     "M2112",
+     24,
+     25,
+     "MAIN_167_842"
+    ],
+    [
+     "M2113",
+     "M2141",
+     24,
+     34,
+     "MAIN_167_1089"
+    ],
+    [
+     "M2142",
+     "M2160",
+     17,
+     17,
+     "MAIN_167_646"
+    ]
+   ],
+   "pairs": 294,
+   "spans": 615
+  },
+  {
+   "id": "B12",
+   "n": 12,
+   "name": "第 12 章　自然音调学",
+   "action": "核对新扉页、音节与语流、长度、声调和调位。查图 12.3 的 33 个记号及曲线方向。",
+   "pre": [],
+   "done": "M2163–M2386 的 212 组对照和 594 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-12.html#MAIN_168_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-12-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-12-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M2163",
+     "M2180",
+     16,
+     3,
+     "MAIN_168_0"
+    ],
+    [
+     "M2181",
+     "M2205",
+     24,
+     18,
+     "MAIN_169_1917"
+    ],
+    [
+     "M2207",
+     "M2232",
+     24,
+     11,
+     "MAIN_171_1982"
+    ],
+    [
+     "M2233",
+     "M2242",
+     10,
+     74,
+     "MAIN_171_2349"
+    ],
+    [
+     "M2243",
+     "M2256",
+     14,
+     83,
+     "MAIN_173_855"
+    ],
+    [
+     "M2257",
+     "M2266",
+     10,
+     66,
+     "MAIN_175_1390"
+    ],
+    [
+     "M2267",
+     "M2283",
+     16,
+     58,
+     "MAIN_177_658"
+    ],
+    [
+     "M2284",
+     "M2301",
+     17,
+     32,
+     "MAIN_179_1872"
+    ],
+    [
+     "M2302",
+     "M2326",
+     23,
+     81,
+     "MAIN_181_2334"
+    ],
+    [
+     "M2327",
+     "M2344",
+     18,
+     40,
+     "MAIN_185_35"
+    ],
+    [
+     "M2345",
+     "M2363",
+     17,
+     60,
+     "MAIN_187_2080"
+    ],
+    [
+     "M2364",
+     "M2381",
+     18,
+     48,
+     "MAIN_189_2811"
+    ],
+    [
+     "M2382",
+     "M2386",
+     5,
+     20,
+     "MAIN_191_2848"
+    ]
+   ],
+   "pairs": 212,
+   "spans": 594
+  },
+  {
+   "id": "B13",
+   "n": 13,
+   "name": "第 13 章　宏观结构",
+   "action": "对照重音群、语调位前段和语调位。复查 §13.27、§13.30 及图 13.9、13.10 的三种读法。",
+   "pre": [],
+   "done": "M2388–M2599 的 202 组对照和 275 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-13.html#MAIN_194_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-13-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-13-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M2388",
+     "M2407",
+     20,
+     9,
+     "MAIN_194_0"
+    ],
+    [
+     "M2408",
+     "M2424",
+     16,
+     3,
+     "MAIN_195_2604"
+    ],
+    [
+     "M2425",
+     "M2442",
+     16,
+     18,
+     "MAIN_197_978"
+    ],
+    [
+     "M2443",
+     "M2459",
+     16,
+     17,
+     "MAIN_199_1605"
+    ],
+    [
+     "M2460",
+     "M2479",
+     19,
+     31,
+     "MAIN_201_34"
+    ],
+    [
+     "M2480",
+     "M2496",
+     17,
+     43,
+     "MAIN_203_1845"
+    ],
+    [
+     "M2497",
+     "M2513",
+     17,
+     40,
+     "MAIN_205_2163"
+    ],
+    [
+     "M2514",
+     "M2532",
+     17,
+     14,
+     "MAIN_207_2939"
+    ],
+    [
+     "M2533",
+     "M2554",
+     21,
+     34,
+     "MAIN_210_286"
+    ],
+    [
+     "M2555",
+     "M2571",
+     16,
+     25,
+     "MAIN_212_844"
+    ],
+    [
+     "M2572",
+     "M2591",
+     20,
+     21,
+     "MAIN_214_501"
+    ],
+    [
+     "M2592",
+     "M2599",
+     7,
+     20,
+     "MAIN_216_1178"
+    ]
+   ],
+   "pairs": 202,
+   "spans": 275
+  },
+  {
+   "id": "B14",
+   "n": 14,
+   "name": "第 14 章　上层结构",
+   "action": "分开核对发声态、声区、音质与副语音，检查图 14.9 各标记、附标和图例。",
+   "pre": [],
+   "done": "M2602–M2672 的 60 组对照和 51 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-14.html#MAIN_218_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-14-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-14-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "M2602",
+     "M2617",
+     16,
+     2,
+     "MAIN_218_0"
+    ],
+    [
+     "M2618",
+     "M2647",
+     24,
+     29,
+     "MAIN_219_2066"
+    ],
+    [
+     "M2648",
+     "M2672",
+     20,
+     20,
+     "MAIN_223_376"
+    ]
+   ],
+   "pairs": 60,
+   "spans": 51
+  },
+  {
+   "id": "B22a",
+   "n": 22,
+   "name": "§22.0.1–22.33　导言与前段",
+   "action": "对照 81 个条目及 §1.10 的 72 种说法。标清原书构拟及不确定性，保留 §22.18 无单列图的事实。",
+   "pre": [],
+   "done": "D1–D85 的 49 组对照和 312 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-22.html#DL22_1_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-22-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-22-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "D1",
+     "D20",
+     17,
+     80,
+     "DL22_1_0"
+    ],
+    [
+     "D22",
+     "D37",
+     8,
+     73,
+     "DL22_5_307"
+    ],
+    [
+     "D39",
+     "D54",
+     9,
+     69,
+     "DL22_8_493"
+    ],
+    [
+     "D56",
+     "D69",
+     8,
+     66,
+     "DL22_12_632"
+    ],
+    [
+     "D71",
+     "D85",
+     7,
+     24,
+     "DL22_16_0"
+    ]
+   ],
+   "pairs": 49,
+   "spans": 312
+  },
+  {
+   "id": "B22b",
+   "n": 22,
+   "name": "§22.34–22.40　古希腊语等",
+   "action": "对照希腊字母、转写、读音，核对 §22.34 的 104 个有内容单元格和跨页图块。",
+   "pre": [],
+   "done": "D87–D231 的 122 组对照和 225 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-22.html#DL22_19_254"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-22-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-22-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "D87",
+     "D112",
+     24,
+     23,
+     "DL22_19_254"
+    ],
+    [
+     "D113",
+     "D138",
+     24,
+     25,
+     "DL22_20_95"
+    ],
+    [
+     "D139",
+     "D166",
+     24,
+     24,
+     "DL22_20_223"
+    ],
+    [
+     "D168",
+     "D197",
+     24,
+     24,
+     "DL22_20_391"
+    ],
+    [
+     "D198",
+     "D218",
+     19,
+     66,
+     "DL22_20_546"
+    ],
+    [
+     "D219",
+     "D231",
+     7,
+     63,
+     "DL22_21_1052"
+    ]
+   ],
+   "pairs": 122,
+   "spans": 225
+  },
+  {
+   "id": "B22c",
+   "n": 22,
+   "name": "§22.41–22.67　构拟与跨节引用",
+   "action": "逐项查语言名、时代、构拟符及 §22.49 的交叉引用。按 DL22 合卷书签定位。",
+   "pre": [],
+   "done": "D233–D292 的 32 组对照和 154 组例音及符号已复核。修改与未决项记入段号清单，留下续校位置。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-22.html#DL22_24_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-22-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-22-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "D233",
+     "D262",
+     16,
+     64,
+     "DL22_24_0"
+    ],
+    [
+     "D264",
+     "D283",
+     11,
+     73,
+     "DL22_31_340"
+    ],
+    [
+     "D284",
+     "D292",
+     5,
+     17,
+     "DL22_36_408"
+    ]
+   ],
+   "pairs": 32,
+   "spans": 154
+  },
+  {
+   "id": "B22d",
+   "n": 22,
+   "name": "§22.68–22.81　汉语史至章末",
+   "action": "复核 §22.68–70 的汉语史术语与第一辑。全章验收 94 个图块、81 个条目和目录回跳。",
+   "pre": [],
+   "done": "D294–D326 的 14 组对照和 90 组例音及符号已复核。重建本章受影响的稿件、校样与索引，回查书签和图注。",
+   "links": [
+    [
+     "对读起点",
+     "npt/work/NPT-ZH-22.html#DL22_38_0"
+    ],
+    [
+     "逐段表",
+     "npt/work/NPT-ZH-22-aligned.tsv"
+    ],
+    [
+     "例音定位",
+     "npt/work/qa/NPT-ZH-22-check.tsv"
+    ]
+   ],
+   "cuts": [
+    [
+     "D294",
+     "D311",
+     8,
+     66,
+     "DL22_38_0"
+    ],
+    [
+     "D314",
+     "D326",
+     6,
+     24,
+     "DL22_42_246"
+    ]
+   ],
+   "pairs": 14,
+   "spans": 90
+  },
+  {
+   "id": "E01",
+   "name": "统一译审规则",
+   "action": "从现有 437 条术语中选易混词。定音素与音位、括号、书名、图题、原误和译注的处理方式，保留语境例外。",
+   "done": "一页规范能指导下一批。每次改译有段号、依据、改前改后和影响范围。",
+   "pre": [],
+   "links": [
+    [
+     "437 条术语",
+     "npt/zh-terms.tsv"
+    ],
+    [
+     "上轮修订",
+     "npt/zh-review-02.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "E02",
+   "name": "清点图表和说明",
+   "action": "按卷、页、图号、书签清点。分为保留原图、另加中文图例、重排表格、重绘曲线。先标图 2.11、图 10.1 和 §22.34 的可编辑现状。",
+   "done": "每幅图有来源、处理方式、图题、图内文字和验收状态，跨页图块归在同一条目。",
+   "pre": [],
+   "links": [
+    [
+     "图 2.11",
+     "npt/work/NPT-ZH-2.html#FIRST_43_3234"
+    ],
+    [
+     "图 10.1 可编辑稿",
+     "npt/work/NPT-10.1.docx"
+    ],
+    [
+     "第 22 章图版",
+     "npt/work/qa/NPT-ZH-22-plates.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "E03",
+   "name": "做图表样张",
+   "action": "挑一张元音图、一张辅音表、一幅口腔剖面及一幅调形图，做原页和中文叠对。",
+   "done": "坐标、方向、阴影、箭头、图号和符号无误，记录需要保留原图的部分。",
+   "pre": [
+    "E02"
+   ],
+   "links": [
+    [
+     "第 8 章",
+     "npt/work/NPT-ZH-8.html"
+    ],
+    [
+     "图 10.1 可编辑稿",
+     "npt/work/NPT-10.1.docx"
+    ],
+    [
+     "调号表",
+     "npt/tones.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "E04",
+   "name": "分卷处理图版",
+   "action": "按样张处理其余图表。查图内标签、图注、正文互引、页面缩放及色块，疑点附原图定位。",
+   "done": "每项都能逐图回查。重绘版保留编辑源稿，未获确认的含义不擅自补画。",
+   "pre": [
+    "E03"
+   ],
+   "links": [
+    [
+     "第 22 章图版",
+     "npt/work/qa/NPT-ZH-22-plates.tsv"
+    ],
+    [
+     "原页索引",
+     "npt/readings.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "E05",
+   "name": "核前置页与缺章说明",
+   "action": "核对封面、版次、原目录、扉页重起页和第 22 章上下卷。原书页与译本页分栏。",
+   "done": "目录明确可用范围，15–21 章保留缺章说明及交叉引用，不补写。",
+   "pre": [],
+   "links": [
+    [
+     "FIRST 原页",
+     "npt/work/NPT-First.html"
+    ],
+    [
+     "MAIN 原页",
+     "npt/work/NPT-Main.html"
+    ],
+    [
+     "第 22 章原页",
+     "npt/work/NPT-22.html"
+    ]
+   ]
+  },
+  {
+   "id": "E06",
+   "name": "统校前言至第 6 章",
+   "action": "连读前言、第 1 章及第 2–6 章。清理术语、例词、引用、孤行、页眉和目录，复查第一辑、0–5 和 0–6 合订本。",
+   "done": "修订表与正文一致，更新两种阅读版和页码索引。",
+   "pre": [
+    "E01",
+    "B02a",
+    "B02b",
+    "B02c",
+    "B02d",
+    "B02e",
+    "B02f",
+    "B03",
+    "B04",
+    "B05",
+    "B06"
+   ],
+   "links": [
+    [
+     "前言至第 6 章",
+     "npt/work/NPT-ZH-0-6.html"
+    ],
+    [
+     "上轮修订",
+     "npt/zh-review-02.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "E07",
+   "name": "统校第 7 至 14 章",
+   "action": "统一第 7–11 章语音符号与第 12–14 章韵律术语。复查第 8、9 章重号页，第 12 章扉页和第 8 章重号小节。",
+   "done": "MAIN 的跨章引用、表格和译注都有可跳转的定位，打通上下文复读。",
+   "pre": [
+    "E01",
+    "B07",
+    "B08a",
+    "B08b",
+    "B08c",
+    "B09",
+    "B10a",
+    "B10b",
+    "B10c",
+    "B10d",
+    "B10e",
+    "B10f",
+    "B11",
+    "B12",
+    "B13",
+    "B14"
+   ],
+   "links": [
+    [
+     "MAIN 原页",
+     "npt/work/NPT-Main.html"
+    ],
+    [
+     "第 8 章",
+     "npt/work/NPT-ZH-8.html"
+    ]
+   ]
+  },
+  {
+   "id": "E08",
+   "name": "统校第 22 章",
+   "action": "合看上下卷、语言译名、构拟范围、缺图与图块顺序，核查与前言和第 1 章的数字出入。",
+   "done": "81 个语言条目、94 个图块能按书签核回，汉语史三节与选段一致。",
+   "pre": [
+    "E01",
+    "B22a",
+    "B22b",
+    "B22c",
+    "B22d"
+   ],
+   "links": [
+    [
+     "第 22 章原页",
+     "npt/work/NPT-22.html"
+    ],
+    [
+     "第 22 章图版",
+     "npt/work/qa/NPT-ZH-22-plates.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "E09",
+   "name": "合并三卷与排版",
+   "action": "合并可用章节并生成新的目录、术语索引及图表索引。中文使用寒蝉半圆体，原文、音标和图版按既定分工排印。",
+   "done": "中文阅读版、中英对读版、可编辑稿、固定版及离线页都注明范围与版本。",
+   "pre": [
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "F06"
+   ],
+   "links": [
+    [
+     "NPT 项目记录",
+     "npt/README.md"
+    ],
+    [
+     "437 条术语",
+     "npt/zh-terms.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "name": "译本交付验收",
+   "action": "在 Word、WPS、LibreOffice 与浏览器抽查代表页。对全部文字、音标、书签、图片和引用做机器复核。逐页看固定版。",
+   "done": "能从任一例音回原页，字体嵌入、复制和分页均核过。列出未解疑点，分发前单独核实译本及图版的使用授权。",
+   "pre": [
+    "E09"
+   ],
+   "links": [
+    [
+     "NPT 项目记录",
+     "npt/README.md"
+    ],
+    [
+     "两轮校验",
+     "npt/zh_revision.py"
+    ]
+   ]
+  },
+  {
+   "id": "F01",
+   "name": "建立字体问题样张",
+   "action": "先排 /ʧ̑/、/ʧ/、/t͡ʃ/，再排 FIRST_43_1699、MAIN_3_1339、MAIN_17_2966 和叠标。记录应用、版本、字号和原印位置。",
+   "done": "能复现上弧偏窄或明确在哪个环境正常。把显示、复制、语义三类问题分开。",
+   "pre": [],
+   "links": [
+    [
+     "第 1 章",
+     "npt/work/NPT-ZH-0-1.html"
+    ],
+    [
+     "第 2 章",
+     "npt/work/NPT-ZH-2.html"
+    ],
+    [
+     "WPS 码表",
+     "npt/work/wps-codes.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "F02",
+   "name": "梳理字形与输入",
+   "action": "为主版、Study、Main 和 WPS 兼容副本列出来源、码位、别名、特性及反向映射。区分标准字符、私用码、印刷变体和纯图形。",
+   "done": "原版 OTF、SFD 留存。旧稿可打开，WPS 别名不会回流到母稿。",
+   "pre": [],
+   "links": [
+    [
+     "字形来源",
+     "npt/glyphs.tsv"
+    ],
+    [
+     "WPS 码表",
+     "npt/work/wps-codes.tsv"
+    ],
+    [
+     "例组索引",
+     "npt/readings.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "F03",
+   "name": "修复轮廓与附标",
+   "action": "按样张调整弧宽、字宽、锚点、叠标、i 和 j 去点、上下标与行距，优先处理正文已遇到的失败项。",
+   "done": "每个改动有修前、修后、原页三方对比，相邻字无新增碰撞。",
+   "pre": [
+    "F01",
+    "F02"
+   ],
+   "links": [
+    [
+     "字形对照",
+     "npt/work/scripts.html"
+    ],
+    [
+     "第 8 章变体",
+     "npt/work/qa/NPT-ZH-8-variants.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "F04",
+   "name": "稳定 OpenType 与文本复制",
+   "action": "检查一般连字、可选连字、样式集、组合附标和字距。测试自然文本、音标及章号缩写的边界。",
+   "done": "关闭连字也能读回原串。Ch、fig 等只在指定场景启用，ʧ 与 t͡ʃ 按原意保留。",
+   "pre": [
+    "F02"
+   ],
+   "links": [
+    [
+     "排印测试",
+     "npt/test_layout.py"
+    ],
+    [
+     "字形对照",
+     "npt/work/scripts.html"
+    ]
+   ]
+  },
+  {
+   "id": "F05",
+   "name": "做跨软件回归",
+   "action": "重跑已有特性测试与 WPS 别名核验。比较 Word、WPS、LibreOffice、浏览器、PDF 及打印样张，检查不同字号和换行。",
+   "done": "保留测试版本和失败样例。WPS 的缺字提示逐项核实，不以能打开文件替代验收。",
+   "pre": [
+    "F03",
+    "F04"
+   ],
+   "links": [
+    [
+     "排印测试",
+     "npt/test_layout.py"
+    ],
+    [
+     "NPT 项目记录",
+     "npt/README.md"
+    ]
+   ]
+  },
+  {
+   "id": "F06",
+   "name": "整理可复用字体版本",
+   "action": "区分原版、常用输入与校样专用资源，整理安装卸载、码表、输入示例、嵌入、兼容迁移、授权说明和回退方案。",
+   "done": "新环境可复现样张，原文件可回读，生成器可固定一个版本引用。",
+   "pre": [
+    "F05"
+   ],
+   "links": [
+    [
+     "字形来源",
+     "npt/glyphs.tsv"
+    ],
+    [
+     "字体许可",
+     "LICENSE"
+    ]
+   ]
+  },
+  {
+   "id": "D01",
+   "name": "建立四张元音记录",
+   "action": "从 NPT 原页核对 0A i、1A ᴉ、2F a、9A u。各记书号、项目格号、原串、码位、舌位、唇形、章节、例词和书签。",
+   "done": "四条均能回原页。把构音描述和未标定的实际频率分栏，0A 和 1A 分开保存。",
+   "pre": [],
+   "links": [
+    [
+     "元音表",
+     "npt/vowels.tsv"
+    ],
+    [
+     "§8.6",
+     "npt/work/NPT-ZH-8.html#MAIN_34_2485"
+    ],
+    [
+     "§8.21",
+     "npt/work/NPT-ZH-8.html#MAIN_51_337"
+    ]
+   ]
+  },
+  {
+   "id": "D02",
+   "name": "定义共用记录格式",
+   "action": "给音段分配稳定编号。关联来源、记法、构音特征、字形版本、声线预设、录音、测量、候选及可信范围。",
+   "done": "改字体不改变音值，换声线不改变转写，格号 F2 与频率 F2_Hz 可区分。",
+   "pre": [
+    "D01"
+   ],
+   "links": [
+    [
+     "元音表",
+     "npt/vowels.tsv"
+    ],
+    [
+     "声音工程路线",
+     "voice/ROADMAP.zh-CN.md"
+    ]
+   ]
+  },
+  {
+   "id": "D03",
+   "name": "扩到元音及附标",
+   "action": "核对 52 个实列和 8 个潜在位置，收录半圆唇、鼻化、长短和附标范围。区分图 8.10 的 30 项及 §8.30 的 18 项。",
+   "done": "每项单独记录显示、解析、标定和听辨状态。潜在位置没有虚构的录音与频率。",
+   "pre": [
+    "D02"
+   ],
+   "links": [
+    [
+     "第 8 章",
+     "npt/work/NPT-ZH-8.html"
+    ],
+    [
+     "元音表",
+     "npt/vowels.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "D04",
+   "name": "先录四类辅音",
+   "action": "先做 [j]、[m]、[s]、[t]，再按部位和方式扩展。核对第 9、10 章的主次构音、清浊、鼻腔状态和气流。",
+   "done": "能给 ja、ma、sa、ta 查到对应动作及证据，分清单音、连结和音串。",
+   "pre": [
+    "D02"
+   ],
+   "links": [
+    [
+     "第 9 章",
+     "npt/work/NPT-ZH-9.html"
+    ],
+    [
+     "第 10 章",
+     "npt/work/NPT-ZH-10.html"
+    ],
+    [
+     "辅音表",
+     "npt/contoids.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "D05",
+   "name": "建立韵律与嗓音记录",
+   "action": "拆分音节、时长、重音、调位、语调、音质及副语音。区分语言层面的声调和音乐层面的演唱音高。",
+   "done": "同一音节可以对应多段音高，同一组音符也能换音节，原始语言信息不丢。",
+   "pre": [
+    "D02"
+   ],
+   "links": [
+    [
+     "第 12 章",
+     "npt/work/NPT-ZH-12.html"
+    ],
+    [
+     "第 13 章",
+     "npt/work/NPT-ZH-13.html"
+    ],
+    [
+     "第 14 章",
+     "npt/work/NPT-ZH-14.html"
+    ]
+   ]
+  },
+  {
+   "id": "D06",
+   "name": "扩充辅音及特殊现象",
+   "action": "分组核对鼻音、塞音、塞狭音、狭音、近音、颤音类、边音、搭嘴音与特殊组合。保留清单、图版及例词差异。",
+   "done": "图 10.1 的 603 个非空格按行列去重核查 567 格，分别记录可解析性，不用格数代替独立音值数。",
+   "pre": [
+    "D04"
+   ],
+   "links": [
+    [
+     "辅音表",
+     "npt/contoids.tsv"
+    ],
+    [
+     "第 10 章",
+     "npt/work/NPT-ZH-10.html"
+    ],
+    [
+     "第 11 章",
+     "npt/work/NPT-ZH-11.html"
+    ]
+   ]
+  },
+  {
+   "id": "D07",
+   "name": "交叉校验音值库",
+   "action": "以章节例词和原页为样本，查重号、别字、字形近似、同形异义和缺证据项，发布带版本的能力表。",
+   "done": "每项能追到依据，显示、解析、转写、可发声和听辨通过分列报告。",
+   "pre": [
+    "D03",
+    "D05",
+    "D06"
+   ],
+   "links": [
+    [
+     "例组索引",
+     "npt/readings.tsv"
+    ],
+    [
+     "437 条术语",
+     "npt/zh-terms.tsv"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "G01",
+   "name": "写最小 canIPA 解析器",
+   "action": "从四个元音开始。保存原串，再按符号、组合附标、连结弧及其作用域分段。单列私用码来源和未知项。",
+   "done": "能读取、修改、保存再重开四个目标，未知字符不丢失，返回位置。",
+   "pre": [
+    "D02"
+   ],
+   "links": [
+    [
+     "元音表",
+     "npt/vowels.tsv"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "G02",
+   "name": "从构音特征生成 canIPA",
+   "action": "按 NPT 规则选择专用符号。仅为额外区别加有出处的附标，返回命中理由。旧 Qt 的拼符号逻辑不进入规则库。",
+   "done": "输入四组离散目标能得到正确候选和来源。边界与无证据的组合可拒判。",
+   "pre": [
+    "G01"
+   ],
+   "links": [
+    [
+     "§8.6",
+     "npt/work/NPT-ZH-8.html#MAIN_34_2485"
+    ],
+    [
+     "§8.10",
+     "npt/work/NPT-ZH-8.html#MAIN_39_2438"
+    ]
+   ]
+  },
+  {
+   "id": "G03",
+   "name": "做可编辑的记音界面",
+   "action": "显示原串、候选、构音解释、音标选择、字体回退和复制按钮，分开存人工选择与自动推定。",
+   "done": "字体切换不改变音段。撤销、复制和重开都能恢复附标与原始写法。",
+   "pre": [
+    "G02",
+    "F02"
+   ],
+   "links": [
+    [
+     "声音工程路线",
+     "voice/ROADMAP.zh-CN.md"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "G04",
+   "name": "把连续滑块接入回标",
+   "action": "只在可用的稳定区域推定音值。保留过渡曲线，加边界防抖、相邻候选、未标定提示与人工覆盖。",
+   "done": "拖动不频繁跳字。连续值不因选定候选被取整，手动覆盖后还能找回推定结果。",
+   "pre": [
+    "G03",
+    "S05"
+   ],
+   "links": [
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ],
+    [
+     "§8.21",
+     "npt/work/NPT-ZH-8.html#MAIN_51_337"
+    ]
+   ]
+  },
+  {
+   "id": "G05",
+   "name": "扩到音串与韵律",
+   "action": "加入音节核、辅音、连写、次要构音、重音、长短、调号和作用域。区分同时构音、前后音与跨段动作。",
+   "done": "ja、ma、sa、ta 能从文字还原为事件，未支持动作有定位提示。",
+   "pre": [
+    "G03",
+    "D04",
+    "D05"
+   ],
+   "links": [
+    [
+     "第 11 章",
+     "npt/work/NPT-ZH-11.html"
+    ],
+    [
+     "第 12 章",
+     "npt/work/NPT-ZH-12.html"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "G06",
+   "name": "做全量回读测试",
+   "action": "抽取各章具有代表性的例音作测试集，涵盖多层附标、重号、私用码、同形异义和编辑后保存。",
+   "done": "按语义、原串、显示分别报告回读结果。未经确认之处列出原因和待办。",
+   "pre": [
+    "G04",
+    "G05",
+    "D07",
+    "F06"
+   ],
+   "links": [
+    [
+     "例组索引",
+     "npt/readings.tsv"
+    ],
+    [
+     "排印测试",
+     "npt/test_layout.py"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "S01",
+   "name": "观察 VoxFigura 的滑块",
+   "action": "选同一声线和一个稳定姿态，先只改舌体前后，取三个位置。记录版本、原生字段、单位、范围、方向、联动项、剖面和声音，再回基准。",
+   "done": "有一组可重复的对照。标清界面量、声道量、声源量和外置 F0，暂不改 VoxFigura 源码。",
+   "pre": [],
+   "links": [
+    [
+     "VoxFigura 工作台",
+     "https://www.phonetictoolbox.com/voxfigura/"
+    ],
+    [
+     "模型接口",
+     "https://github.com/Nephelium/VoxFigura/blob/master/docs/MODEL_INTERFACE_SPEC.md"
+    ],
+    [
+     "声音工程路线",
+     "voice/ROADMAP.zh-CN.md"
+    ]
+   ]
+  },
+  {
+   "id": "S02",
+   "name": "做可重复的声音基线",
+   "action": "用现有声音实验比较同一基频换音色和同一音色换基频，再用 Praat 或 plugdata 搭一个能保存参数并输出 WAV 的单声部原型。",
+   "done": "听得出两类变化，能记录 F0、共振峰、峰值和时长。教学示例和已标定的音值分开。",
+   "pre": [],
+   "links": [
+    [
+     "声音实验",
+     "voice/first-sound.html"
+    ],
+    [
+     "配套学习",
+     "voice/LEARNING.zh-CN.md"
+    ]
+   ]
+  },
+  {
+   "id": "S03",
+   "name": "确定第一版引擎与面板",
+   "action": "比较共振峰原型和现有声道模型在音质、姿态可解释性、连续控制、运行成本上的差异，选一个主引擎。",
+   "done": "交出参数字典和采用理由。没有真实器官坐标的控件按 Hz 等实际单位命名。",
+   "pre": [
+    "S01",
+    "S02"
+   ],
+   "links": [
+    [
+     "声音工程路线",
+     "voice/ROADMAP.zh-CN.md"
+    ],
+    [
+     "模型接口",
+     "https://github.com/Nephelium/VoxFigura/blob/master/docs/MODEL_INTERFACE_SPEC.md"
+    ]
+   ]
+  },
+  {
+   "id": "S04",
+   "name": "校准 i、a、u 的一套声线",
+   "action": "固定适合该声线的音高和时长，逐个发持续元音，存姿态、控制值、录音与测量。改变音高复测。",
+   "done": "三个元音能独立调音高与音色，注明可用音域、听辨情况和异常。",
+   "pre": [
+    "S03",
+    "D02"
+   ],
+   "links": [
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ],
+    [
+     "§8.21",
+     "npt/work/NPT-ZH-8.html#MAIN_51_337"
+    ]
+   ]
+  },
+  {
+   "id": "S05",
+   "name": "验证相邻元音与过渡",
+   "action": "在同声线同音高下比较 0A 和 1A。随机试听，查分类、姿态、声音哪一步开始混淆。再让 i、a、u 连续滑动。",
+   "done": "有参考音、混淆记录和过渡曲线。证据不足就保留两条记录并标未标定，允许继续做其余音。",
+   "pre": [
+    "S04"
+   ],
+   "links": [
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ],
+    [
+     "元音表",
+     "npt/vowels.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "S06",
+   "name": "搭音节和时间轴",
+   "action": "分别记音段起止、辅音起点、元音核落点、音符边界、强弱与 F0 曲线。先手排一段持续音和一次滑动。",
+   "done": "改变速度后目标顺序不乱，保持段可以单独拉长。保存再打开能复现。",
+   "pre": [
+    "S04",
+    "D05"
+   ],
+   "links": [
+    [
+     "第 12 章",
+     "npt/work/NPT-ZH-12.html"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "S07",
+   "name": "逐个做咬字动作",
+   "action": "按 ja、ma、sa、ta 依次加入滑动、鼻腔耦合、摩擦噪声、闭塞和释放，调节辅音提前量。",
+   "done": "相同元音落在同一拍点，能听出四个声母的差异。记录尚未建模的机制。",
+   "pre": [
+    "S06",
+    "D04"
+   ],
+   "links": [
+    [
+     "第 10 章",
+     "npt/work/NPT-ZH-10.html"
+    ],
+    [
+     "第 11 章",
+     "npt/work/NPT-ZH-11.html"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "S08",
+   "name": "接通记音和演唱",
+   "action": "从手输 canIPA 得到计划音段，再用 MIDI 给一个音节分配两个音符，拖长第二个音并回放。",
+   "done": "辅音只出现一次，元音跨音延长。换歌词可复用旋律，改曲线可保留原串。",
+   "pre": [
+    "G04",
+    "G05",
+    "S07"
+   ],
+   "links": [
+    [
+     "声音工程路线",
+     "voice/ROADMAP.zh-CN.md"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "S09",
+   "name": "做短句与盲听",
+   "action": "增加连音、滑音、颤音、力度、气声和换气，测试高音和汉语词调。用同一短句比较切换前后。",
+   "done": "记录字词辨认、落拍偏差、自然度与控制延迟，能导出可复现的短句和预设。",
+   "pre": [
+    "S08"
+   ],
+   "links": [
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ],
+    [
+     "第 14 章",
+     "npt/work/NPT-ZH-14.html"
+    ]
+   ]
+  },
+  {
+   "id": "X01",
+   "name": "建立转换对照表",
+   "action": "先核 NPT §8.30 的元音和 §8.31 的同形异义附标，再对照官方 IPA 表。保存版本、方向和例词。",
+   "done": "每项有可直转、近似、多解或未覆盖标识。a 等字母不做全局替换。",
+   "pre": [
+    "G04",
+    "D03"
+   ],
+   "links": [
+    [
+     "§8.30",
+     "npt/work/NPT-ZH-8.html#MAIN_61_0"
+    ],
+    [
+     "§8.31",
+     "npt/work/NPT-ZH-8.html#MAIN_61_675"
+    ],
+    [
+     "官方 IPA 表",
+     "https://www.internationalphoneticassociation.org/content/chart"
+    ]
+   ]
+  },
+  {
+   "id": "X02",
+   "name": "先导出 offIPA",
+   "action": "先做 canIPA 到 offIPA 的元音小集，再按可用记录扩充辅音和韵律。转出的文字随附原串和损失清单。",
+   "done": "四个目标都有明确处理结果。目标字符相同但音值不同的情况可被找回。",
+   "pre": [
+    "X01"
+   ],
+   "links": [
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ],
+    [
+     "§8.30",
+     "npt/work/NPT-ZH-8.html#MAIN_61_0"
+    ]
+   ]
+  },
+  {
+   "id": "X03",
+   "name": "反向输入与往返",
+   "action": "把 offIPA 解析成候选集，遇到缺失信息请用户选择，测试同形附标、边界、原形与近似回读。",
+   "done": "可逆子集保持音值，其他情况说明丢失了什么，原串可恢复。",
+   "pre": [
+    "X02"
+   ],
+   "links": [
+    [
+     "§8.31",
+     "npt/work/NPT-ZH-8.html#MAIN_61_675"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "X04",
+   "name": "拓展转换覆盖",
+   "action": "加入辅音、复合音、语调和发声态，按两套体系逐类核样。",
+   "done": "分别公布两种方向的支持表和反例。未覆盖的符号保留且定位。",
+   "pre": [
+    "X03",
+    "G06"
+   ],
+   "links": [
+    [
+     "第 7 章",
+     "npt/work/NPT-ZH-7.html"
+    ],
+    [
+     "第 10 章",
+     "npt/work/NPT-ZH-10.html"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "V01",
+   "name": "先试外部适配器",
+   "action": "直接把已确认的目标串送入 VoxFigura 的 IPA 入口，旁存 canIPA 原串、映射说明和版本。先用四个元音。",
+   "done": "实测可直接支持、降级、失败各类结果。分清识别、分词和发音三个阶段。",
+   "pre": [
+    "X02",
+    "S01"
+   ],
+   "links": [
+    [
+     "VoxFigura 工作台",
+     "https://www.phonetictoolbox.com/voxfigura/"
+    ],
+    [
+     "分词入口",
+     "https://github.com/Nephelium/VoxFigura/blob/master/packages/g2p-ts/src/text-tokens.ts"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "V02",
+   "name": "验证时长与音高交换",
+   "action": "按实际项目导出的层名回传一段 TextGrid，比较段序与起止。单独验证 F0 和声源控制，记录单位及取样差异。",
+   "done": "有原始和回读的时长差表，不依赖空格传递时长。曲线缺失时有提示。",
+   "pre": [
+    "V01",
+    "S06"
+   ],
+   "links": [
+    [
+     "时间与标注",
+     "https://github.com/Nephelium/VoxFigura/blob/master/packages/core-ts/README.md"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "V03",
+   "name": "追查合流位置",
+   "action": "以 0A 和 1A 为对照，逐级比较目标串、特征、姿态与波形。若文字入口合流，试可用的自定义姿态或轨迹入口。",
+   "done": "每个不能表达的区别都能定位到具体环节，列出保留、替代或暂不支持。",
+   "pre": [
+    "V01",
+    "S05"
+   ],
+   "links": [
+    [
+     "模型接口",
+     "https://github.com/Nephelium/VoxFigura/blob/master/docs/MODEL_INTERFACE_SPEC.md"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "V04",
+   "name": "开发可选 canIPA 输入模式",
+   "action": "核对目标版本可用接口。若需改源码，在分词前增加可选模式、预览、SimonCani 显示、附标编辑和工程保存。保留外部路径。",
+   "done": "能导入、编辑、试听和重开。现有 IPA、extIPA、VoQS 和原语言输入结果不变。",
+   "pre": [
+    "V02",
+    "V03",
+    "G05"
+   ],
+   "links": [
+    [
+     "分词入口",
+     "https://github.com/Nephelium/VoxFigura/blob/master/packages/g2p-ts/src/text-tokens.ts"
+    ],
+    [
+     "VoxFigura 仓库",
+     "https://github.com/Nephelium/VoxFigura"
+    ]
+   ]
+  },
+  {
+   "id": "V05",
+   "name": "打包扩展并做版本回归",
+   "action": "指定支持的上游版本，整理样例、依赖、安装及卸载说明。复测输入和听辨，校核代码、模型和字体许可。",
+   "done": "本地可复现。单列源代码改动与可独立使用的适配器。如拟对外提交，另行确认。",
+   "pre": [
+    "V04"
+   ],
+   "links": [
+    [
+     "VoxFigura 仓库",
+     "https://github.com/Nephelium/VoxFigura"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "P01",
+   "name": "先在宿主中演奏",
+   "action": "先用 plugdata 插件模式或现有最短路径，验证单声部 MIDI、松键、快速换音、曲线自动化和录音回放。",
+   "done": "同一工程重开后仍可演奏。记录延迟和音频中断，明确独立插件需求。",
+   "pre": [
+    "S08"
+   ],
+   "links": [
+    [
+     "声音工程路线",
+     "voice/ROADMAP.zh-CN.md"
+    ],
+    [
+     "配套学习",
+     "voice/LEARNING.zh-CN.md"
+    ]
+   ]
+  },
+  {
+   "id": "P02",
+   "name": "选一条交付路径",
+   "action": "若预设补丁已满足需求，整理补丁及依赖。需要自有 VST3 时优先评估 JUCE。已有 Max 工作流可评估 RNBO。按同一段试唱比较。",
+   "done": "记录一条主路径和回退办法。无须在三个框架里重复开发。",
+   "pre": [
+    "P01",
+    "S09"
+   ],
+   "links": [
+    [
+     "声音工程路线",
+     "voice/ROADMAP.zh-CN.md"
+    ]
+   ]
+  },
+  {
+   "id": "P03",
+   "name": "隔离实时音频处理",
+   "action": "将合成与界面、文件、模型加载分开。预分配、平滑参数、更新状态。外部引擎赶不上时先用缓存或预渲染。",
+   "done": "音频回调不用等界面、锁、文件或网络。手动和脚本控制下均可连续播放。",
+   "pre": [
+    "P02"
+   ],
+   "links": [
+    [
+     "配套学习",
+     "voice/LEARNING.zh-CN.md"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "P04",
+   "name": "制作可重开的乐器",
+   "action": "按所选路线做可交付补丁，或先跑独立程序再封装 VST3。实现预设、工程状态、参数单位、默认值与兼容迁移。",
+   "done": "干净环境可启动。宿主能接收 MIDI、录制自动化、重开工程和离线导出。",
+   "pre": [
+    "P03"
+   ],
+   "links": [
+    [
+     "声音工程路线",
+     "voice/ROADMAP.zh-CN.md"
+    ],
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "P05",
+   "name": "验收并保留演示项目",
+   "action": "按 44.1 和 48 kHz、64、256、1024 帧组合验证，比较连续回放与离线导出，留可复现案例。",
+   "done": "记录最坏处理耗时、挂音、掉音、延迟及已知限制。按实际交付形式写明依赖和授权。",
+   "pre": [
+    "P04"
+   ],
+   "links": [
+    [
+     "23 个验收用例",
+     "voice/voice-acceptance.tsv"
+    ]
+   ]
+  },
+  {
+   "id": "P06",
+   "name": "整理各线交付与备份",
+   "action": "各线独立打版本清单，汇总资料、字体、测试、示例、使用说明与遗留问题。区分本地备份和对外分发。",
+   "done": "能从指定版本重建。原件与出处完整，保留现有全量备份约定。提交、推送或对外发布前按授权操作。",
+   "pre": [
+    "E10",
+    "G06",
+    "X04",
+    "V05",
+    "P05"
+   ],
+   "links": [
+    [
+     "NPT 项目记录",
+     "npt/README.md"
+    ],
+    [
+     "声音工程路线",
+     "voice/ROADMAP.zh-CN.md"
+    ],
+    [
+     "字体许可",
+     "LICENSE"
+    ]
+   ]
+  }
+ ],
+ "starter": [
+  [
+   "B02a",
+   "开第 2 章 §2.1",
+   "核章题 F288 与正文 F289–F291。写清这一小批哪些地方改、哪些保留。",
+   "下一批从 F292 接着读。"
+  ],
+  [
+   "D01",
+   "建四张音值卡",
+   "查 0A i、1A ᴉ、2F a、9A u 的原页、图号、音值、例词及输入码。",
+   "第一张卡先做 0A，没量过的频率留空。"
+  ],
+  [
+   "F01",
+   "做第一张字体样张",
+   "把 /ʧ̑/、/ʧ/、/t͡ʃ/ 放在同一行，比较原页、编辑器和导出 PDF。",
+   "记录字号、软件版本、上弧与复制结果。"
+  ],
+  [
+   "S01",
+   "做一次构音观察",
+   "固定声线，只调舌体前后，记三个位置的参数、形状和声音，随后回到基准。",
+   "不改源码，不急着给每个位置强配音标。"
+  ],
+  [
+   "S02",
+   "做一次独立控制实验",
+   "固定音高换音色，再固定音色换音高。把能复现的参数与短音存好。",
+   "只检验独立控制，别当作 NPT 音值标定。"
+  ]
+ ],
+ "routine": [
+  [
+   "定位",
+   "打开对读页，点“原页”。记下卷名、PDF 文件页、首末书签和段号。重号页或小节以书签区分。"
+  ],
+  [
+   "校英文",
+   "先对英文母稿、原图、字体样式、上下标和标点。区分提取错误、显示差异和原书疑点，原书原文有异时保留并说明。"
+  ],
+  [
+   "核例音",
+   "逐组检查实际印形、音值、标记层级、附标与连结弧。失败样本附原页位置，送 F 线处理。"
+  ],
+  [
+   "修中文",
+   "对照上下文改译，登记原译、修订、理由及连带引用。译注和原注分开。查 437 条术语表，变更要复查其他章节。"
+  ],
+  [
+   "查图表",
+   "按图核对图题、图内字、图例和正文指向。可编辑表格需核对合并格与阅读顺序。图形、曲线与原印不一致处单列。"
+  ],
+  [
+   "封存",
+   "每批记录下一段和未决项。章末重建受影响的中文、对读、网页及合订本，更新例音定位、目录和页码，保留修前记录。已知例外写进说明。"
+  ]
+ ]
+}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {tasks,groups,starter,routine}=JSON.parse($('data').textContent);
+const byID=Object.fromEntries(tasks.map(t=>[t.id,t]));
+const tag=t=>t.id[0];
+const lines=Object.fromEntries(groups.map(g=>[g[0],tasks.filter(t=>tag(t)===g[0])]));
+const colors={B:'book',F:'book',E:'book',D:'vox',G:'vox',X:'vox',V:'vox',S:'sing',P:'sing'};
+const labels={B:'NPT 精校',F:'SimonCani 字体',E:'图表与成书',D:'NPT 音值库',G:'canIPA 记音',X:'offIPA 转换',V:'VoxFigura 扩展',S:'人声与歌唱',P:'宿主与插件'};
+const key='simoncani.plan.83062b3.v1';
+const keys=t=>t.cuts?t.cuts.map(c=>t.id+'.'+c[0]):[t.id];
+const allKeys=new Set(tasks.flatMap(keys));
+const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const link=([name,href])=>'<a target="_blank" rel="noopener noreferrer" href="'+safe(href)+'">'+safe(name)+(href.startsWith('https://')?' ↗':'')+'</a>';
+const clicked=new Set(['B02a']);
+let done=new Set(),notes={},last='',status={},timer,readError=false;
+function toast(text){
+ $('toast').textContent=text;
+ clearTimeout(timer);
+ timer=setTimeout(()=>$('toast').textContent='',3200);
+}
+function snapshot(){return {format:key,completed:[...done],notes,last};}
+function parse(obj){
+ if(!obj||obj.format!==key||!Array.isArray(obj.completed)||!obj.notes||Array.isArray(obj.notes)||typeof obj.notes!=='object'||obj.completed.some(k=>!allKeys.has(k)))throw Error('文件格式或版本不匹配');
+ const records={};
+ for(const [id,value] of Object.entries(obj.notes)){
+  if(!Object.hasOwn(byID,id)||typeof value!=='string'||value.length>12000)throw Error('笔记格式不匹配');
+  records[id]=value;
+ }
+ return {done:new Set(obj.completed),notes:records,last:typeof obj.last==='string'&&Object.hasOwn(byID,obj.last)?obj.last:''};
+}
+function apply(state){done=state.done;notes=state.notes;last=state.last;}
+function save(){
+ try{
+  if(readError)throw Error();
+  localStorage.setItem(key,JSON.stringify(snapshot()));
+  $('save').textContent='已存本机';
+  $('save').className='';
+ }catch{
+  $('save').textContent='仅本页有效，请导出';
+  $('save').className='warn';
+ }
+}
+try{
+ const json=localStorage.getItem(key);
+ if(json)apply(parse(JSON.parse(json)));
+ $('save').textContent=json?'已载入本机进度':'本机自动保存';
+ localStorage.setItem(key+'.probe','1');localStorage.removeItem(key+'.probe');
+}catch{
+ readError=true;
+ $('save').textContent='仅本页有效，请导出';$('save').className='warn';
+}
+function recalc(){
+ status={};
+ function compute(t){
+  if(status[t.id])return status[t.id];
+  const req=t.pre.filter(id=>!compute(byID[id]).ok);
+  const n=keys(t).filter(k=>done.has(k)).length,full=n===keys(t).length,ok=full&&!req.length;
+  return status[t.id]={req,n,full,ok,type:ok?'finished':req.length?'wait':'ready',txt:ok?'已完成':req.length?(full?'待复核':'待前置'):n?'进行中':'可开始'};
+ }
+ tasks.forEach(compute);
+}
+function can(t){return status[t.id].type==='ready'}
+function upcoming(type){
+ const priority=['D01','F01','S01','S02','D02','F02','G01','G02','G03','S03','S04','S05','G04','D04','D05','G05','S06','S07','S08','S09','P01','D03','X01','X02','V01','X03','V02','V03','V04','V05','D06','D07','G06','X04','P02','P03','P04','P05','P06'];
+ if(type==='book')return [...lines.B,...lines.E,...lines.F].find(can);
+ return [...priority.map(id=>byID[id]),...tasks.filter(t=>!['E','B'].includes(tag(t)))].find(can);
+}
+function suggest(type){
+ const t=upcoming(type),title=type==='book'?'书稿与排版':'记音与合成';
+ if(!t)return '<div class="suggest '+type+'"><span class="label">'+title+'</span><b>当前没有可直接开始的任务</b><span class="detail">可查看已完成的记录和其他线的前置项。</span></div>';
+ const c=t.cuts?.find(r=>!done.has(t.id+'.'+r[0]));
+ const desc=c?c[0]+'–'+c[1]+'　'+c[2]+' 组对照'+(c[3]?' · '+c[3]+' 组例音及符号':' · 章题和正文'):(starter.find(s=>s[0]===t.id)?.[2]||t.action);
+ return '<button class="suggest '+type+'" data-go="'+t.id+'"><span class="label">'+title+'　/　'+t.id+'</span><b>'+safe(t.name)+'</b><span class="detail">'+safe(desc)+'</span><span aria-hidden="true" class="jump">›</span></button>';
+}
+function node(g){
+ const title=groups.find(x=>x[0]===g)[1];
+ const a=lines[g],n=a.filter(t=>status[t.id].ok).length,current=$('group').value===g;
+ return '<button class="node'+(current?' selected':'')+'" data-group="'+g+'" aria-pressed="'+current+'" title="'+safe(title)+'，点此筛选"><span class="code">'+g+'</span><span>'+labels[g]+'</span><span class="qty">'+n+' / '+a.length+'</span><span class="track"><i style="width:'+100*n/a.length+'%"></i></span></button>';
+}
+function edge(both=false){
+ return '<svg class="edge" aria-hidden="true" viewBox="0 0 28 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9h23m-6-6 6 6-6 6'+(both?'M8 3 2 9l6 6':'')+'"/></svg>';
+}
+function drawMap(){
+ const blocks=[
+  [0,0,'','NPT','原页与对读稿'],[1,0,'D01','D01','四张元音卡'],[2,0,'S01','S01–S03','观察滑块与发声实验'],
+  [0,1,'B02a','B02a–B22d','英中逐章精校'],[1,1,'D02','D02–D07','音值、出处与构音记录'],[2,1,'S04','S04','校准一套声线'],
+  [0,2,'F01','F01–F06','字形、输入与排印'],[1,2,'G01','G01–G03','canIPA 解析与生成'],[2,2,'S05','S05','相邻元音与连续过渡'],
+  [0,3,'E01','E01–E08','译审、图表与分卷统校'],[1,3,'G04','G04–G05','滑块回标与音串解析'],[2,3,'S06','S06–S07','时间轴与辅音动作'],
+  [0,4,'E09','E09–E10','合订排版与译本验收'],[1,4,'X01','X01–X02','导出 offIPA 并标明损失'],[2,4,'S08','S08–S09','一字多音与短句试听'],
+  [0,5,'X03','X03–X04','反向输入与多解处理'],[1,5,'V01','V01–V03','验证 VoxFigura 适配器'],[2,5,'P01','P01','宿主内试奏'],
+  [1,6,'V04','V04–V05','可选 canIPA 输入模式'],[2,6,'P02','P02–P05','补丁或独立乐器验收']
+ ];
+ const paths=[];
+ for(let col=0;col<3;col++)for(let row=0;row<(col===0?4:6);row++){
+  const x=134+286*col,y=44+101*row,both=!col&&row===1;
+  paths.push('<path class="connector'+(both?' two':'')+'" d="M'+x+' '+(y+(both?35:31))+'V'+(y+67)+'"/>');
+ }
+ for(const path of ['M245 44H306','M531 145H592','M245 246H306','M595 246H561V296H485V313','M531 347H561V448H592','M309 448H275V549H248'])
+  paths.push('<path class="connector" d="'+path+'"/>');
+ const nodes=blocks.map(([c,r,id,code,title])=>{
+  const x=134+c*286,y=44+r*101;
+  const action=id?'href="#t-'+id+'" data-map="'+id+'"':'href="npt/work/NPT-ZH-2.html#FIRST_27_0" target="_blank" rel="noopener"';
+  return '<a class="branch '+(id?colors[id[0]]:'book')+'" '+action+' aria-label="'+code+' '+title+'"><g transform="translate('+x+' '+y+')"><rect x="-111" y="-31" width="222" height="62" rx="9"/><text class="cid" y="-8">'+code+'</text><text y="15">'+title+'</text></g></a>';
+ }).join('');
+ $('map').innerHTML='<svg viewBox="0 0 840 695" aria-label="跨路线流程图，点节点进入任务"><defs><marker id="arrow" viewBox="0 0 9 9" refX="7.3" refY="4.5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#607e81" d="M0 0 9 4.5 0 9 2 4.5Z"/></marker></defs>'+paths.join('')+nodes+'</svg>';
+ $('map').addEventListener('click',e=>{
+  const jump=e.target.closest('a[data-map]');if(!jump)return;
+  e.preventDefault();go(jump.dataset.map);
+ });
+}
+function resume(){
+ const t=byID[last];
+ $('resume').innerHTML=t?'<button data-go="'+t.id+'">上次记录　'+t.id+'　'+safe(t.name)+'　›</button>':'';
+}
+drawMap();
+function overview(){
+ resume();
+ const n=tasks.filter(t=>status[t.id].ok).length;
+ const b=lines.B.reduce((s,t)=>s+status[t.id].n,0);
+ const pairs=lines.B.flatMap(t=>t.cuts.filter(c=>done.has(t.id+'.'+c[0]))).reduce((s,c)=>s+c[2],0);
+ $('stats').innerHTML='已完成 <strong>'+n+' / '+tasks.length+'</strong> 项　·　书稿 <strong>'+b+' / 178</strong> 批　·　<strong>'+pairs.toLocaleString('zh-CN')+' / 3,112</strong> 组对照';
+ $('next').innerHTML=suggest('book')+suggest('vox');
+ $('flow').innerHTML='<div class="route book">'+node('B')+edge(true)+node('F')+edge()+node('E')+'<span class="aside">译文和字体一起回查，<br>按卷验收。</span></div>'+
+ '<div class="route vox">'+node('D')+edge()+node('G')+edge()+node('X')+edge()+node('V')+'</div>'+
+ '<div class="route sing"><button class="node" data-go="S01"><span class="code">S01</span><span>观察滑块</span><span class="how">VoxFigura</span></button>'+edge()+node('S')+edge()+node('P')+'<span class="aside">先听一段短句，再决定<br>补丁或独立乐器。</span></div>'+
+ '<div class="bridge" style="margin-top:13px">点节点查看任务。用音值库校准人声，再用稳定的发音姿态验证 canIPA 自动记音。</div>';
+}
+function row(a,b){return '<div class="infoRow"><strong>'+a+'</strong><div>'+b+'</div></div>';}
+function preButton(id){
+ return '<button data-go="'+id+'" class="'+(status[id].ok?'ready':'wait')+'" title="'+safe(byID[id].name)+'">'+(status[id].ok?'✓ ':'')+id+'</button>';
+}
+function unit(t,c){
+ const k=c?t.id+'.'+c[0]:t.id;
+ const title=c?'<b>'+c[0]+'–'+c[1]+'</b><small>'+c[2]+' 组对照 · '+c[3]+' 组例音及符号</small>':status[t.id].req.length?(done.has(k)?'已勾选，等待前置复核':'前置完成后可勾选'):'已按以上标准验收';
+ const jump=c?link(['对读原文',t.links[0][1].split('#')[0]+'#'+c[4]]):'';
+ return '<div class="unit"><label><input type="checkbox" data-id="'+t.id+'" data-key="'+k+'"'+(done.has(k)?' checked':status[t.id].req.length?' disabled':'')+'><span>'+title+'</span></label>'+jump+'</div>';
+}
+function detail(t){
+ const s=status[t.id],todo=s.req.length?'<div class="notice">先完成 '+s.req.map(id=>id+' '+safe(byID[id].name)).join('、')+'。'+(s.full?'原勾选已保留，完成前置后请核实结果。':'')+'</div>':'';
+ const idx=lines[tag(t)].indexOf(t);
+ const n=lines[tag(t)][idx+1];
+ const sub=t.cuts?s.n+' / '+t.cuts.length+' 批　·　'+t.pairs+' 组对照':s.req.length?'还差 '+s.req.length+' 项':'';
+ return '<details id="t-'+t.id+'" class="card '+colors[tag(t)]+'"'+(clicked.has(t.id)?' open':'')+'><summary><span class="ident">'+t.id+'</span><span class="name">'+safe(t.name)+'</span><span class="info">'+(notes[t.id]?.trim()?'有笔记　':'')+sub+'</span><span class="status '+s.type+'">'+s.txt+'</span></summary><div class="contents">'+
+ row('做什么',safe(t.action))+row('怎样验收',safe(t.done))+
+ (t.pre.length?row('前置任务','<div class="tags">'+t.pre.map(preButton).join('')+'</div>'):'')+
+ row('打开资料','<div class="linkset links">'+t.links.map(link).join('')+'</div>')+
+ todo+'<div class="checklist">'+(t.cuts?t.cuts.map(c=>unit(t,c)).join(''):unit(t,null))+'</div>'+
+ '<label class="notes">进度笔记<textarea rows="2" data-note="'+t.id+'" maxlength="12000" placeholder="'+(t.cuts?'段号、书签、修订理由、疑点和下一段':'成果位置、已验证的结果和下一步')+'">'+safe(notes[t.id]||'')+'</textarea></label>'+
+ '<div class="rowfoot"><small>'+safe(groups.find(g=>g[0]===tag(t))[1])+(t.cuts?' · 按小批验收':'')+'</small>'+(n?'<button data-go="'+n.id+'">下一项　'+n.id+' ›</button>':'<button data-top>回到路线</button>')+'</div></div></details>';
+}
+function matching(t){
+ const g=$('group').value,f=$('filter').value,q=$('query').value.trim().toLowerCase();
+ const s=status[t.id];
+ if(g&&tag(t)!==g)return false;
+ if(f!=='all'&&!(f==='open'?!s.ok:f==='notes'?notes[t.id]?.trim():s.type===f))return false;
+ if(!q)return true;
+ const needle=[t.id,t.name,labels[tag(t)],t.action,t.done,notes[t.id],...(t.cuts||[]).flat()].join(' ').toLowerCase();
+ return needle.includes(q)||(t.cuts&&t.cuts.some(c=>{
+  const p=/^([a-z]+)(\d+)$/i.exec(q);
+  if(!p)return false;
+  const prefix=p[1].toUpperCase();
+  return c[0].startsWith(prefix)&&+p[2]>=+c[0].slice(prefix.length)&&+p[2]<=+c[1].slice(prefix.length);
+ }));
+}
+function list(){
+ const show=tasks.filter(matching);
+ const g=groups.find(x=>x[0]===$('group').value);
+ $('hint').textContent=g?g[2]+g[3]:'';
+ $('matches').textContent=show.length+' 项';
+ $('list').innerHTML=show.map(detail).join('')||'<div class="empty">当前筛选下没有任务。<br><button data-group="">显示全部</button></div>';
+}
+function render(){recalc();overview();list();}
+function filterGroup(g){
+ $('group').value=g;$('filter').value='all';$('query').value='';
+}
+function go(id){
+ const t=byID[id];if(!t)return;
+ clicked.add(id);filterGroup(tag(t));overview();list();
+ const el=$('t-'+id);
+ el.scrollIntoView({block:'start'});el.querySelector('summary').focus({preventScroll:true});
+}
+$('group').innerHTML='<option value="">全部路线</option>'+groups.map(g=>'<option value="'+g[0]+'">'+g[0]+' · '+safe(g[1])+'</option>').join('');
+$('starter').innerHTML=starter.map(([id,title,action,stop])=>'<div><b><button data-go="'+id+'">'+id+'　'+safe(title)+'</button></b>'+safe(action+stop)+'</div>').join('')+'<div><b>下一轮</b>继续书稿 B02b，或开始音值库 D02。修订与未决项分别记录，留下下次起点。</div>';
+$('routine').innerHTML=routine.map(([a,b],i)=>'<div><b>'+(i+1)+'　'+a+'</b>'+safe(b)+'</div>').join('');
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.hasAttribute('data-go'))go(b.dataset.go);
+ if(b.hasAttribute('data-group')){
+  filterGroup(b.dataset.group);overview();list();
+  $('todo').scrollIntoView({block:'start'});
+ }
+ if(b.hasAttribute('data-top'))window.scrollTo(0,0);
+});
+$('list').addEventListener('toggle',e=>{
+ const d=e.target;if(!d.isConnected||!d.matches('details.card'))return;
+ const id=d.id.slice(2);if(d.open)clicked.add(id);else clicked.delete(id);
+},true);
+$('group').onchange=()=>{overview();list();};
+$('filter').onchange=list;
+$('query').oninput=list;
+$('list').addEventListener('input',e=>{
+ const id=e.target.dataset.note;if(!id)return;
+ if(e.target.value.trim())notes[id]=e.target.value;else delete notes[id];
+ last=id;resume();
+ const label=$('t-'+id).querySelector('.info');
+ label.textContent=(notes[id]?'有笔记　':'')+label.textContent.replace(/^有笔记　/,'');
+ save();
+});
+$('list').addEventListener('change',e=>{
+ const x=e.target,k=x.dataset.key;if(!k)return;
+ const top=x.getBoundingClientRect().top;
+ if(x.checked)done.add(k);else done.delete(k);
+ last=x.dataset.id;clicked.add(last);save();render();
+ const next=document.querySelector('input[data-key="'+k+'"]');
+ if(next){
+  window.scrollBy(0,next.getBoundingClientRect().top-top);
+  next.focus({preventScroll:true});
+ }else $('todo').scrollIntoView({block:'start'});
+ toast(status[last].ok?last+' 已完成':done.has(k)?last+' 已记录这批进度':last+' 已取消勾选');
+});
+$('export').onclick=()=>{
+ const blob=new Blob([JSON.stringify(snapshot(),null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+ const d=new Date();
+ a.download='SimonCani-progress-'+new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,16).replaceAll(':','-')+'.json';
+ document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ toast('已生成进度备份，含勾选与笔记。');
+};
+$('import').onclick=()=>$('picker').click();
+$('picker').onchange=async e=>{
+ const file=e.target.files[0];e.target.value='';if(!file)return;
+ try{
+  if(file.size>6000000)throw Error();
+  const next=parse(JSON.parse((await file.text()).replace(/^\uFEFF/,'')));
+  if(!confirm('用备份的 '+next.done.size+' 个勾选和 '+Object.keys(next.notes).length+' 条笔记替换本页进度？'))return;
+  apply(next);readError=false;save();clicked.clear();clicked.add(last||'B02a');
+  filterGroup('');render();window.scrollTo(0,0);toast('已恢复备份。');
+ }catch{toast('无法识别这份备份，当前进度已保留。');}
+};
+if(last){clicked.clear();clicked.add(last);}
+render();
+</script>
+</body>
+</html>
