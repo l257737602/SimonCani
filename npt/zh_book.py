@@ -166,6 +166,7 @@ SIXTH_COUNTS={
 # F454 contains the editorial prefix of [re]producing.
 SKIP_MARKUP={'F183','F193','F218','F233','F238','F241','F251','F256','F261','F284','F454'}
 SKIP_MARKUP.update({'F504','F512','F551'})  # In-line editorial clarifications.
+FIRST_NOTE_KEYS=('F169','F173','F202','F244','F257','F286')
 FIRST_COUNTS={158:2,162:1,163:13,164:8,169:1,188:1,225:2,226:4,227:3,
               229:3,230:3,231:14,257:20,264:7,269:6,271:3,272:3,273:3,
               274:8,275:3,277:11,279:3,280:6,286:2}
@@ -520,6 +521,13 @@ def build(edition=SAMPLE):
     number=edition.stem.rsplit('-',1)[1]
     notes={}
     glosses={}
+    if edition in (SAMPLE,FIRST):
+        # The sample and the complete edition share the same source keys.
+        # Only include notes for passages that actually occur in this edition.
+        keyed=rows(WORK/'zh-0-1-notes.tsv')
+        assert tuple(r['段落'] for r in keyed)==FIRST_NOTE_KEYS
+        selected={key for key,_ in draft}
+        glosses={r['段落']:r['译注'] for r in keyed if r['段落'] in selected}
     if edition in (THIRD,FOURTH,FIFTH,SIXTH,*MAIN_EDITIONS,TWENTY_SECOND):
         keyed=rows(WORK/('zh-'+number+'-notes.tsv'))
         expected={'3':['F438','F489','F490','F491'],'4':['F529','F538'],
@@ -1356,6 +1364,8 @@ def make_doc(items,dual,edition=SAMPLE):
         for english in ([] if generic else [True,False] if dual else [False]):
             n+=1
             p=paragraph(doc,item,english,dual,n)
+            if not english and item.note and item.key in FIRST_NOTE_KEYS:
+                p.paragraph_format.keep_with_next=True
             if edition==TWENTY_SECOND:
                 # Keep the paragraph introducing a chart together in both languages.
                 p.paragraph_format.keep_together=True

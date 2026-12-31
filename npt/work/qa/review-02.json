@@ -1,0 +1,137 @@
+{
+  "indexes": {
+    "NPT-ZH-0-1-check.tsv": "6597d4da3b21f7c36c1a169a0588f13957bdc20d93658d57cf227633a992ce66",
+    "NPT-ZH-0-5-check.tsv": "bd997351ff403aa9d8f2ac5f00f521277fbc05ea925f0d48bd3f8ff01083f349",
+    "NPT-ZH-0-6-check.tsv": "1e7de1467b1382f4c5d845abcc57fe4b508e5bc826eba571ae94babdeb0835b0",
+    "NPT-ZH-check.tsv": "0162e8c1f8c9485866b49f501380d84d6f1b7ecd476237ca72fadebc7bdafc74",
+    "zh-review-02.tsv": "05300016b09950978af4cdb20e77fa77e1b22fa840bd762ee08aaab4f0aca482"
+  },
+  "pdf": {
+    "NPT-ZH-0-1-EN-proof.pdf": [
+      "c4fd6a18d73b8cb241b11ea2cb8d635a705e19e4659027068f908f61861e9cb2",
+      "75810233eb111c22a2015bb63b1b8dfa797a56ad316c8b65614dd7758428be04"
+    ],
+    "NPT-ZH-0-1-EN.pdf": [
+      "573ad5a625122a0aa52685320f4e6cf41284e9c891b97b918eba6e5163684220",
+      "d3bb5a34658f6333ef6d26765936f237c1199380198ec05bad66ee2318073779"
+    ],
+    "NPT-ZH-0-1-proof.pdf": [
+      "4172709f37b9e6767c8e01143b5d88cf5ba0cd8bfcc246d63755ba7075341ad1",
+      "1ac074fe5babbaa25ca949c669591f3464343b89e14f40e9b0531105c1239016"
+    ],
+    "NPT-ZH-0-1.pdf": [
+      "375a56938931d47931ff9a8e4bce437087529763e876c9abec3faaa290d70797",
+      "aa891a21f36d93b6362150d70ea0363616ab59fb10f201df632baa62a1c4404a"
+    ],
+    "NPT-ZH-0-5-EN-proof.pdf": [
+      "9b1322c00baa4ee76f1b6d3d5f19005977304578568aa296aee289b034daea8b",
+      "d74759380caf2398bada016e674099cf3a91e3d26b1f933d122414c8b561caef"
+    ],
+    "NPT-ZH-0-5-proof.pdf": [
+      "32c4a387eebc76043b985eb5adc7903c129fec1d3bc300bd7481b3ef926f734d",
+      "e617b9afe736419e6b318f91a4171beebba0bb0f7dd8ba7351048c717a5a8193"
+    ],
+    "NPT-ZH-0-6-EN-proof.pdf": [
+      "2d470ed2991347cb885956e3f7642dfefc1f64bc22a08ef7e2afbe2bd5632c59",
+      "834ac9ea32e1eda469585a7eaddd0daacfb267fbc7cdcd017bcf8887769067d7"
+    ],
+    "NPT-ZH-0-6-proof.pdf": [
+      "97c15bb7676ce3a8abe5f3235d260d12e3581fb39899d47067c7f0f10878446f",
+      "edd0569e8b86ddde664df95dfcd485471fbd9f6d2068e9cdebf2b3fdac73c2fc"
+    ],
+    "NPT-ZH-EN-proof.pdf": [
+      "bc81b054b975fbada3ab47ecb73175e5a1c1c801a1bdca869d4f12959aa62a45",
+      "422b61328e226bf7dc2c888d280eb2dbfd5d3b6b63547aa81fdcbc1458dd5c4b"
+    ],
+    "NPT-ZH-EN.pdf": [
+      "4f16775517918db5df20ac0fea337f9924140188f5744c72b7216ec407f5bb15",
+      "6f65005a2c4ce971650fd498ccf40ce28b3272ed0182daabddb29fbcf9bb53c9"
+    ],
+    "NPT-ZH-proof.pdf": [
+      "89c2616e796c23f498e5243e9b144d9cbcf7beee09e2fd65a080e2c5d5ea723e",
+      "de9615cae02034503fef5e9484527972f4895a2837771bf69d2bc754268ba3f7"
+    ],
+    "NPT-ZH.pdf": [
+      "3a590dd3b84ccfea82064436179cd5849239e57b5eec3e84e70b0675d4df525d",
+      "3854c5643711838584c0914b8555b5da184e4e04da0bb81b61792ea1108b31f6"
+    ]
+  },
+  "text": {
+    "NPT-ZH-0-1-EN.docx": [
+      "c667076d49e183cbf6e7b3ca4d717e7ac3e75a0b1696bbac3b7643b31c688f1e",
+      "2e2cc7dcf97bca43e5d54aa0df17da04c7ddb4b205255486a6762202b6fe5906"
+    ],
+    "NPT-ZH-0-1-aligned.tsv": [
+      "7191f837d45ed4b0d5e5a6070f1ee9e55fa91573dba7514d17ae0471d7d7f6c3",
+      "44148c8014a959017a065a2c23f334ed5b059f485119b38ba4a713248d6c5eea"
+    ],
+    "NPT-ZH-0-1.docx": [
+      "b0e23d50d70d4b37ff1f62b7c868e14e456816bff8941baa4d130e5251463fb9",
+      "3f2c5a3094dc734f9aa51b8710d4ea4c6bcbe7182ab9833f80b8a5db8f799ca8"
+    ],
+    "NPT-ZH-0-1.html": [
+      "be41f56cf65b952e0eb7cd98a15b902a53639a48674fe40921531c05dc395f23",
+      "9d59e6aacad6ad384e6bf286249e9f69185d7263e7d4172f137ef3f4dffd2a72"
+    ],
+    "NPT-ZH-0-5-EN.docx": [
+      "6431222621abbce425aee995f805dd7c85684bd099a79a1cf3aa556aebe81f71",
+      "72b6a1b3a2455d913b9d0fecd9dff3079a88e32996cfd8baa3cfd3d8c90f71c8"
+    ],
+    "NPT-ZH-0-5-aligned.tsv": [
+      "c39e8de6327b7450a1a4c7512c9dee63cc7366c7e74d3dc4a6b4d8f513ec4080",
+      "8b062271550e1db1ccb8e7147cb472c1554234659afe480d1e390b099d9c28a2"
+    ],
+    "NPT-ZH-0-5.docx": [
+      "40ff467f16ef377830b1d6c45b39200e84a4a917d18e69eefbcb3a2664884e73",
+      "84f989de49002b5645e6dbf3b767585270e65245b39805bee7c2a0fc22faf5d3"
+    ],
+    "NPT-ZH-0-5.html": [
+      "3649776c7aabb741c69a808207f408ac4e37d37ef2efe246faa78e3ce1bd1b3e",
+      "a8a0c978ee797c2839e0080d2713e13f0501764b46b84c13e67a96aadc6efd3a"
+    ],
+    "NPT-ZH-0-6-EN.docx": [
+      "e90a513994144a2db5db879b24e8bf5b00aa31fc37443ccaef5fe67a2be8f386",
+      "13af208927001791c60b47396afda425d1ba6fbcb60887c26b7fe70335022b9d"
+    ],
+    "NPT-ZH-0-6-aligned.tsv": [
+      "a4a2ecd5740d25c011ba636d9b45d84354330605292db5dd95923f013352158a",
+      "1eadc8d4efa01dd7ff4d033ec09a68a0307c95bbbfda89f63becbe21239bfa05"
+    ],
+    "NPT-ZH-0-6.docx": [
+      "c8bde0a780f209f5529ac8870c57b49cff58adfe51ad8af8cc2b58fa0215ef92",
+      "8f5321616b8c9ca47e6a2b92f5098ebd6e89141c5acab9c5f99bd0a5c6a93eff"
+    ],
+    "NPT-ZH-0-6.html": [
+      "8d4b805e39e04f03687123775d9abf0bc15ecf9000d098a498cc5b390b842d7e",
+      "f5f1c4a353940ec00fbfe80367cf086928be71d1391a761ff445cfd38cb5c393"
+    ],
+    "NPT-ZH-EN.docx": [
+      "766f1af6c107d10d5f1c9b82472347b8f87e80a7bce291745cbbe08717819821",
+      "b31909ae9a3e66cc94f2414157a1b09d7c08bb66543090b31d55960244bff305"
+    ],
+    "NPT-ZH-aligned.tsv": [
+      "f611911a5e1916ee548bb8c912fb2d2a5c07ffa49fe5abbe06abe70a4b0bfaac",
+      "0f76c9e1c8cefdcde984d000f44250043298b88bc04a1fe6f75c2aea5af977aa"
+    ],
+    "NPT-ZH.docx": [
+      "ebaef653368c5ab5bcf4b904e1b0f060b66f8cea4dd5dd25f83280f37b52b3da",
+      "b605d568f008b4f609c4639d95e95c35bdfc4bc6a9ce11dd05a6302a1858cf6f"
+    ],
+    "NPT-ZH.html": [
+      "d5ac48d2cda6c97c6ac6d4e541c5ad83e17e3896f2c2cdccc00c399a5209fa8b",
+      "e52821b52a21e07ce0eacc455566812a1311027341bf467f68522ddd42bfaf1f"
+    ],
+    "zh-0-1-notes.tsv": [
+      null,
+      "1060027b37fc12578d3e2ccfd87d8c66b0587c7d5b794b7352359c8cbcbc1014"
+    ],
+    "zh-0-1.txt": [
+      "90b23f9aa69400c2895248334498627dcf8d7bc35e06cfff2f82a8fa4c426715",
+      "bb640633f462764307677a64a879e429fcec65bdd00d9cd955f6a3aaba117345"
+    ],
+    "zh-sample.txt": [
+      "dd97128d73cf4729d5957d91991b6a27f762af53bd824673ca3d83421294cc01",
+      "5291628f167a0ad3c3b8e52009a37550c7378c7f0310a6b25f702839b3cff0b6"
+    ]
+  }
+}

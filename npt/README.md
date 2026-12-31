@@ -2,6 +2,15 @@
 
 本目录给 SimonCani 增加独立的实验字体和可追溯的 NPT 字形索引。原版 OTF、SFD 和 PDF 保持原样。项目现有四份 PDF 已转成三份可编辑的 Word 初稿，共 361 个原页、12,126 个书签。874,279 次文字绘制已逐页核对归属，90 处已确认的章号按 Ch 连字排印。第 15 至 21 章的原页不在这四份 PDF 中。图 10.1 已另做可编辑表格。各卷的音标含义和实际显示仍需校读。
 
+## 中文试译 · 前言和第 1 章精校
+
+[对读页](work/NPT-ZH-0-1.html) 收录 FIRST 第 5–26 页的 140 组中英文。[第二轮修订清单](zh-review-02.tsv) 列出 52 段中的 57 处改译，另列 6 条[译注](work/zh-0-1-notes.tsv)。两类合计涉及 54 段。清单中的页码指改动文字或译注实际所在的分章校样页。
+
+- §0.6 的 *concise* 例明确了整词读音和两个 *c* 的不同音值。§1.13 则区分声襞开始振动的时间和转写时是否标出送气。
+- §0.9 原书写作“增加了 282%”，没有说明计算口径。§1.10 两次提到 72 种已消亡的语言，第 22 章列到 81 种。译文保留原数。
+- §1.13 的 §10.13 和 §1.19 的图 10.12 沿用原引。译注列出可供对读的 §10.9.13 和图 10.6.2。
+- 第一辑选段、分章和两本合订本已同步。[分章例音定位表](work/qa/NPT-ZH-0-1-check.tsv) 可按原行和码位查 233 组例音及符号。第一轮清单中 F257 的对读页码为当时的第 26 页，现为第 28 页。
+
 ## 中文试译 · 跨章节术语校对
 
 [逐处修订清单](zh-review-01.tsv) 按原书顺序列出小节、段落号、原译、修订后用词及分章校样的页码。同段同一改法合在一行，次数单列。前言、第 1 至 14 章和第 22 章共核对 3,252 组中英对照，修改正文及标题 47 段、53 处，另更新第 8 章的一条译注。选段和合订本的重复内容只计一次。
@@ -17,7 +26,7 @@
 | vocal folds | 声襞 | 解释通称、对举真声带和假声带时保留“声带”。 |
 | taxophone | 条件音素 | §6.1.2 和第 22 章按英文逐处核对。§22.38、§22.74 的一般性 variants 保留“变体”。 |
 
-校对前的文件在 `work/qa/before-review/`，已核对的改稿及校验清单在 `work/qa/review-01/`。英文母稿、例音、原页书影和图版保持原样。从仓库根目录运行以下命令可只读核验这一轮交付的文件。
+第一轮校对前的文件在 `work/qa/before-review/`，第一轮定稿及校验清单在 `work/qa/review-01/`。[第二轮校验清单](work/qa/review-02.json) 记录从第一轮到本轮的文件摘要及五份索引的摘要。以下命令从仓库根目录只读核验两轮修订。请在重新排版或生成新文件之前运行。
 
 ```powershell
 python npt/zh_revision.py text --check
@@ -186,12 +195,12 @@ node npt/test_zh_font.js
 
 | 版本 | 可编辑稿 | LibreOffice 固定版 | 页数 | 前言及第 1–6 章起始页 |
 | --- | --- | --- | ---: | --- |
-| 中文阅读 | [NPT-ZH-0-6.docx](work/NPT-ZH-0-6.docx) | [NPT-ZH-0-6-proof.pdf](work/NPT-ZH-0-6-proof.pdf) | 72 | 2、7、19、34、42、52、56 |
-| 中英对读 | [NPT-ZH-0-6-EN.docx](work/NPT-ZH-0-6-EN.docx) | [NPT-ZH-0-6-EN-proof.pdf](work/NPT-ZH-0-6-EN-proof.pdf) | 145 | 2、12、39、70、87、108、115 |
+| 中文阅读 | [NPT-ZH-0-6.docx](work/NPT-ZH-0-6.docx) | [NPT-ZH-0-6-proof.pdf](work/NPT-ZH-0-6-proof.pdf) | 73 | 2、7、20、35、43、53、57 |
+| 中英对读 | [NPT-ZH-0-6-EN.docx](work/NPT-ZH-0-6-EN.docx) | [NPT-ZH-0-6-EN-proof.pdf](work/NPT-ZH-0-6-EN-proof.pdf) | 145 | 2、13、40、71、88、109、116 |
 
 - [NPT-ZH-0-6-aligned.tsv](work/NPT-ZH-0-6-aligned.tsv) 按段号列出中英文、首末书签和原卷页码。[NPT-ZH-0-6-check.tsv](work/qa/NPT-ZH-0-6-check.tsv) 按组记录 995 处例音或特殊写法的原行、字符位置、码位和两版校样页码。表中使用英文母稿的码位，查看特殊符号请用内嵌字体的对读页或校样。
-- 先看中文校样第 69 页。约鲁巴语 ró、ro、rò 与汉语官话 mā、má、mǎ、mà 的拼写、转写和音高曲线可逐一对照。对读版中例词在第 138 页，两幅图在第 139 页。第 70–72 页（对读第 141–145 页）可核对语调位、语调位前段及 Christian 的三种读法。
-- 合订时按英文稿阅读顺序核对了 3,388 个正文与图版书签。[check_collection_proof.py](check_collection_proof.py) 检查两版首页的七个章名链接、图文同页情况和全部例音。两版正文各有 85,967 和 297,791 个非空白字符。SimonCani 非空白字形分别绘制 9,054 和 220,250 次，共 422 和 463 种。轮廓与兼容字体的最大控制点坐标误差均小于 0.008 字体单位（每 em 1,000 单位）。
+- 先看中文校样第 70 页。约鲁巴语 ró、ro、rò 与汉语官话 mā、má、mǎ、mà 的拼写、转写和音高曲线可逐一对照。对读版中例词在第 139 页，两幅图在第 140 页。第 71–73 页（对读第 141–145 页）可核对语调位、语调位前段及 Christian 的三种读法。
+- 合订时按英文稿阅读顺序核对了 3,388 个正文与图版书签。[check_collection_proof.py](check_collection_proof.py) 检查两版首页的七个章名链接、图文同页情况和全部例音。两版正文各有 86,257 和 298,081 个非空白字符。SimonCani 非空白字形分别绘制 9,054 和 220,250 次，共 422 和 463 种。轮廓与兼容字体的最大控制点坐标误差均小于 0.008 字体单位（每 em 1,000 单位）。
 - 校样用 LibreOffice 导出，尚未核对这两版在 Word、WPS 中的分页和附标位置。第 1 章 /ʧ̑/ 上弧仍比原页窄。为保留 /t͡ʃ/，仅在导出副本的这个音串上禁用自动连字。复制映射的修复不改变 PDF 绘制指令。
 - 下一卷从 [第 7 章](work/NPT-ZH-7.html) 开始，另册排印。
 
@@ -214,12 +223,12 @@ node npt/test_zh_font.js
 
 | 版本 | 可编辑稿 | LibreOffice 固定版 | 页数 | 前言及第 1–5 章各自的起始页 |
 | --- | --- | --- | ---: | --- |
-| 中文阅读 | [NPT-ZH-0-5.docx](work/NPT-ZH-0-5.docx) | [NPT-ZH-0-5-proof.pdf](work/NPT-ZH-0-5-proof.pdf) | 55 | 2、7、19、34、42、52 |
-| 中英对读 | [NPT-ZH-0-5-EN.docx](work/NPT-ZH-0-5-EN.docx) | [NPT-ZH-0-5-EN-proof.pdf](work/NPT-ZH-0-5-EN-proof.pdf) | 114 | 2、12、39、70、87、108 |
+| 中文阅读 | [NPT-ZH-0-5.docx](work/NPT-ZH-0-5.docx) | [NPT-ZH-0-5-proof.pdf](work/NPT-ZH-0-5-proof.pdf) | 56 | 2、7、20、35、43、53 |
+| 中英对读 | [NPT-ZH-0-5-EN.docx](work/NPT-ZH-0-5-EN.docx) | [NPT-ZH-0-5-EN-proof.pdf](work/NPT-ZH-0-5-EN-proof.pdf) | 115 | 2、13、40、71、88、109 |
 
 - 首页目录按章链接到正文。[NPT-ZH-0-5-check.tsv](work/qa/NPT-ZH-0-5-check.tsv) 逐项列出 694 组例音与特殊写法的原书签、字符位置、英文母稿码位和两版页码。合订时按英文稿阅读顺序核对了 2,756 条原文及图版书签。原页第 57 页末的图 4.3 排在跨页段落之后，段落仍然连贯。
-- 中文稿可先看第 11 页约鲁巴语的三个声调、第 16 页三种塞狭音写法、第 38 页 yes 和 will 的九个读音、第 47 页的 bàba 和 bàgōng、第 53 页的 beaut 和 you。第 4 章图文有两处出入，正文照译，说明见 §4.1.7.2 与 §4.1.8。
-- [check_collection_proof.py](check_collection_proof.py) 检查目录、插图、图注及例音。两份合订校样分别有 66,020 和 239,383 个非空白正文字符。与可编辑稿的文字及字形顺序已核对。中文稿中 SimonCani 字形绘制 4,808 次，共 410 种，对读稿中绘制 177,719 次，共 452 种。曲线控制点相对兼容字体的最大坐标误差小于 0.008 字体单位（每 em 1,000 单位）。
+- 中文稿可先看第 11 页约鲁巴语的三个声调、第 16 页三种塞狭音写法、第 39 页 yes 和 will 的九个读音、第 48 页的 bàba 和 bàgōng、第 54 页的 beaut 和 you。第 4 章图文有两处出入，正文照译，说明见 §4.1.7.2 与 §4.1.8。
+- [check_collection_proof.py](check_collection_proof.py) 检查目录、插图、图注及例音。两份合订校样分别有 66,310 和 239,673 个非空白正文字符。与可编辑稿的文字及字形顺序已核对。中文稿中 SimonCani 字形绘制 4,808 次，共 410 种，对读稿中绘制 177,719 次，共 452 种。曲线控制点相对兼容字体的最大坐标误差小于 0.008 字体单位（每 em 1,000 单位）。
 - LibreOffice 25.2.7.2 直接打开 DOCX 时可能把 /t͡ʃ/ 自动合成 /ʧ/。合订校样导出时单独禁用了这一处自动连字。另按 PDF 内的 ActualText 给六组组合字符补全逐字复制映射，包括 kọ̀、kọ́ 的调号和上下弧。处理前后 PDF 页面绘制指令相同。合订本在 Word 和 WPS 中的分页和附标位置还没有验证。/ʧ̑/ 的上弧仍比原页窄。
 - 这一版增译第 3–5 章，共 159 组、234 处例音和特殊写法。各章分册和第一辑选译仍保留，页码以各自的校样为准。
 
@@ -285,12 +294,12 @@ node npt/test_zh_font.js
 
 | 版本 | 可编辑稿 | WPS 固定版 | 页数 | 非空白正文字符 |
 | --- | --- | --- | ---: | ---: |
-| 中文阅读 | [NPT-ZH-0-1.docx](work/NPT-ZH-0-1.docx) | [NPT-ZH-0-1-proof.pdf](work/NPT-ZH-0-1-proof.pdf) | 18 | 23,529 |
-| 中英对读 | [NPT-ZH-0-1-EN.docx](work/NPT-ZH-0-1-EN.docx) | [NPT-ZH-0-1-EN-proof.pdf](work/NPT-ZH-0-1-EN-proof.pdf) | 35 | 83,162 |
+| 中文阅读 | [NPT-ZH-0-1.docx](work/NPT-ZH-0-1.docx) | [NPT-ZH-0-1-proof.pdf](work/NPT-ZH-0-1-proof.pdf) | 18 | 23,819 |
+| 中英对读 | [NPT-ZH-0-1-EN.docx](work/NPT-ZH-0-1-EN.docx) | [NPT-ZH-0-1-EN-proof.pdf](work/NPT-ZH-0-1-EN-proof.pdf) | 38 | 83,452 |
 
 - 共 140 组，含标题和署名。沿用第一辑的 40 组，补译 100 组。[zh-0-1.txt](work/zh-0-1.txt) 只存新增部分。合编时核对 F148–F287 逐段对应、30 个节号以及 233 组例音和特殊符号。查首末书签、英文和译文用 [NPT-ZH-0-1-aligned.tsv](work/NPT-ZH-0-1-aligned.tsv)。
 - 作者在 §0.8 讲的是 2007 年前言中所用的 Mac 键盘与 SimonCani。每种字样可直接输入 221 个符号，不能据此推定本仓库 OTF 的目标码位数。五个例字见中文校样第 3 页、对读校样第 6 页。原署名见中文第 5 页。
-- 中文第 10 页的约鲁巴语中、低、高三调，及第 15、17 页的上下弧已抽查。WPS 仍提示缺失字体。导出的校样含内嵌字形，正文已核对，首个 /ʧ̑/ 的弧仍较原书窄。对具体形状存疑时以原页为准。
+- 中文第 10 页（对读第 21 页）有约鲁巴语的中、低、高三调。中文第 15 页（对读第 32 页）保留 /ʧ̑/、/ʧ/、/t͡ʃ/ 三种写法，第一种的上弧仍比原书窄。另见中文第 17 页（对读第 36 页）的上下弧。新版用 LibreOffice 25.2.7.2 导出，尚未在 Word 和 WPS 中复核重排。
 - [zh-terms.tsv](zh-terms.tsv) 随翻译更新。tonetics 暂译「音调学」，涵盖声调与语调。§1.18 暂用「狭音、塞狭音」保留作者与「擦音、塞擦音」的命名区别。
 
 ## 中文试译 · 第一辑
@@ -299,8 +308,8 @@ node npt/test_zh_font.js
 
 | 版本 | 可编辑稿 | WPS 固定版 | 页数 | 非空白正文字符 | 插图 |
 | --- | --- | --- | ---: | ---: | ---: |
-| 中文阅读 | [NPT-ZH.docx](work/NPT-ZH.docx) | [NPT-ZH-proof.pdf](work/NPT-ZH-proof.pdf) | 15 | 9,881 | 7 |
-| 中英对读 | [NPT-ZH-EN.docx](work/NPT-ZH-EN.docx) | [NPT-ZH-EN-proof.pdf](work/NPT-ZH-EN-proof.pdf) | 24 | 34,682 | 7 |
+| 中文阅读 | [NPT-ZH.docx](work/NPT-ZH.docx) | [NPT-ZH-proof.pdf](work/NPT-ZH-proof.pdf) | 15 | 9,930 | 7 |
+| 中英对读 | [NPT-ZH-EN.docx](work/NPT-ZH-EN.docx) | [NPT-ZH-EN-proof.pdf](work/NPT-ZH-EN-proof.pdf) | 24 | 34,731 | 7 |
 
 选译前言 §0.1–0.4、第 1 章 §1.1–1.5、第 8 章 §8.1、第 10 章 §10.01、§10.02 和 §10.1、第 12 章 §12.1、第 22 章 §22.68–22.70。76 组中英对照含标题和图题。图 10.1 的三张总表和汉语史的四幅图版沿用原图，图内标注尚未汉化。图 10.1 另有 [NPT-10.1.docx](work/NPT-10.1.docx) 可编辑。第 15 至 21 章在作者网页上原本就未提供，保留书中的交叉引用，不补写正文。
 
@@ -308,7 +317,7 @@ node npt/test_zh_font.js
 - 第一辑网页最初收入 40 项暂译及语境。先区分 sound、phone、phoneme（声音、音素、音位）和 matter、substance、form（质料、实质、形式）。taxophone 暂作「条件音素」，diaphoneme 暂作「跨口音音位」，toneme 暂作「调位」。Old Mandarin Chinese 暂作「早期官话」。
 - [NPT-ZH-aligned.tsv](work/NPT-ZH-aligned.tsv) 保留英文母稿码位、译文、原文件页序和首末书签。专用字形需配套字体。DOCX 用 `ZH_`、`EN_`、`FIG_` 加原书签定位。正文的 123 组音标和特殊符号连同字形、上下标等格式从逐段核过的英文稿取用，译文中的编号须按顺序各出现一次。
 - [zh-sample.txt](work/zh-sample.txt) 是本机译稿源文件。每行以卷别和段落号开头，如 `F212`。F、M、D 代表 FIRST、MAIN、第 22 章。用 `@1`、`@2` 等引用该段例音，`*词语*` 标示斜体。新段落可添加至现有对照之间。重建时先检查已收段落的首末书签、英文及图版摘要，防止英文修订后译文错位。新增章节、例音和图表需在 [zh_book.py](zh_book.py) 中核对范围与例外。
-- 每次先看原页的例音和术语用法，再核对中英对读稿。工作稿及原书材料保存在本机的 `work/`，未加入版本管理。
+- [第一辑例音定位表](work/qa/NPT-ZH-check.tsv) 可查 123 组音标和特殊符号。原文件页按段落号的 F、M、D 分别查 FIRST、MAIN 和第 22 章合卷。
 
 ## WPS 显示与导出检查
 
@@ -324,7 +333,7 @@ WPS 没有按英文母稿启用所有可选连字，直接导出时还曾漏掉 
 
 MAIN 原页 3、17 的单列上弧（`MAIN_3_1339` 和 `MAIN_17_2966`）曾在导出时消失。现在两处都调用原印形 #458，夹在字母之间的 19 处连结弧仍用 U+0361。俄语 ы 保留 U+044B。原页 60 的音标表中，a、e、u、o 上的两点恢复为 U+0308，普通拼写中的预组字符不变。
 
-上述英文三卷及中文第一辑、前言与第 1 章、第 2 章的固定版从 WPS 导出，另用 [wps_proof.py](wps_proof.py) 修复 PDF 的 ToUnicode 映射。逐页断言绘制指令不变，用 pypdf 按内容流顺序核对去掉空白后的正文，中文稿另核对并扣除页眉和页脚。用 PDFium 核对插图的数量、尺寸及页面边界，英文三卷和中文第一辑的最大尺寸差小于 0.1 磅。此检查不能判定图中文字、附标定位和每个音值的语义是否正确。
+上述英文三卷和中文第 2 章的固定版从 WPS 导出，另用 [wps_proof.py](wps_proof.py) 修复 PDF 的 ToUnicode 映射。逐页断言绘制指令不变，用 pypdf 按内容流顺序核对去掉空白后的正文，中文稿另核对并扣除页眉和页脚。用 PDFium 核对插图的数量、尺寸及页面边界，英文三卷的最大尺寸差小于 0.1 磅。此检查不能判定图中文字、附标定位和每个音值的语义是否正确。
 
 ### 第 1 章校读记录
 
@@ -399,37 +408,35 @@ python npt/wps_proof.py pdf npt/work/qa/NPT-Main-Second.pdf npt/work/NPT-Main-WP
 python npt/wps_proof.py audit npt/work/NPT-Main.docx npt/work/NPT-Main-WPS.pdf
 python npt/wps_proof.py pdf npt/work/qa/NPT-22-WPS.pdf npt/work/NPT-22-WPS.pdf
 python npt/wps_proof.py audit npt/work/NPT-22.docx npt/work/NPT-22-WPS.pdf
-python npt/wps_proof.py pdf npt/work/NPT-ZH.pdf npt/work/NPT-ZH-proof.pdf
-python npt/wps_proof.py audit npt/work/NPT-ZH.docx npt/work/NPT-ZH-proof.pdf
-python npt/wps_proof.py pdf npt/work/NPT-ZH-EN.pdf npt/work/NPT-ZH-EN-proof.pdf
-python npt/wps_proof.py audit npt/work/NPT-ZH-EN.docx npt/work/NPT-ZH-EN-proof.pdf
-python npt/wps_proof.py pdf npt/work/NPT-ZH-0-1.pdf npt/work/NPT-ZH-0-1-proof.pdf
-python npt/wps_proof.py audit npt/work/NPT-ZH-0-1.docx npt/work/NPT-ZH-0-1-proof.pdf
-python npt/wps_proof.py pdf npt/work/NPT-ZH-0-1-EN.pdf npt/work/NPT-ZH-0-1-EN-proof.pdf
-python npt/wps_proof.py audit npt/work/NPT-ZH-0-1-EN.docx npt/work/NPT-ZH-0-1-EN-proof.pdf
 python npt/wps_proof.py pdf npt/work/NPT-ZH-2.pdf npt/work/NPT-ZH-2-proof.pdf
 python npt/wps_proof.py pdf npt/work/NPT-ZH-2-EN.pdf npt/work/NPT-ZH-2-EN-proof.pdf
 python npt/check_second_proof.py
 ```
 
-第 3–14 章、第 22 章及合订本用 LibreOffice 导出。以下命令使用独立配置目录和校对目录。[lo_proof.py](lo_proof.py) 验证 LibreOffice 的 Type 1 子集，和 WPS 导出稿的检查方法不同。合订本、第 7–14 章及第 22 章各从原 DOCX 生成两份仅供导出的副本。合订本只关闭连结弧所在片段的自动连字，第 7–14 章及第 22 章对所有 SimonCani 字段关闭自动连字，避免破坏分写与连写的对照。所有正文、书签和嵌入字体都与相应的可编辑稿相同。
+第一辑、前言与第 1 章、第 3–14 章、第 22 章及合订本用 LibreOffice 导出。[lo_proof.py](lo_proof.py) 验证 LibreOffice 的 Type 1 字体子集。第一辑直接复制 DOCX。前言与第 1 章及两本合订本只在导出副本的 /t͡ʃ/ 上关闭自动连字。第 7–14 章及第 22 章对所有 SimonCani 字段关闭自动连字。第一辑和前言与第 1 章同时保留原始 PDF 及文件名带 -proof 的校样。
 
 ```powershell
 $office = 'D:\Program Files\LibreOffice\program\soffice.com'
 $profileUri = ([Uri](Join-Path $env:TEMP 'npt-lo-proof')).AbsoluteUri
-$chapters = [ordered]@{'3'='third'; '4'='fourth'; '5'='fifth'; '6'='sixth'; '7'='seventh'; '8'='eighth'; '9'='ninth'; '10'='tenth'; '11'='eleventh'; '12'='twelfth'; '13'='thirteenth'; '14'='fourteenth'; '22'='twenty_second'; '0-5'='collection'; '0-6'='collection'}
+$chapters = [ordered]@{'sample'='collection'; '0-1'='collection'; '3'='third'; '4'='fourth'; '5'='fifth'; '6'='sixth'; '7'='seventh'; '8'='eighth'; '9'='ninth'; '10'='tenth'; '11'='eleventh'; '12'='twelfth'; '13'='thirteenth'; '14'='fourteenth'; '22'='twenty_second'; '0-5'='collection'; '0-6'='collection'}
 foreach ($number in $chapters.Keys) {
     $out = New-Item -ItemType Directory -Path "npt/work/qa/lo-$number-final" -Force
     $checker = "npt/check_$($chapters[$number])_proof.py"
     $source = 'npt/work'
     $options = @()
+    $stem = "NPT-ZH-$number"
+    if ($number -eq 'sample') {
+        $options = @('--sample')
+        $stem = 'NPT-ZH'
+    }
+    if ($number -eq '0-1') { $options = @('--first') }
     if ($number -eq '0-6') { $options = @('--through-six') }
     if ($chapters[$number] -in 'collection','seventh','eighth','ninth','tenth','eleventh','twelfth','thirteenth','fourteenth','twenty_second') {
         python $checker @options --prepare $out.FullName
         if ($LASTEXITCODE) { throw $checker }
         $source = Join-Path $out.FullName 'input'
     }
-    & $office "-env:UserInstallation=$profileUri" --headless --norestore --nofirststartwizard --convert-to pdf:writer_pdf_Export --outdir $out.FullName "$source/NPT-ZH-$number.docx" "$source/NPT-ZH-$number-EN.docx"
+    & $office "-env:UserInstallation=$profileUri" --headless --norestore --nofirststartwizard --convert-to pdf:writer_pdf_Export --outdir $out.FullName "$source/$stem.docx" "$source/$stem-EN.docx"
     if ($LASTEXITCODE) { throw $office }
     python $checker @options $out.FullName
     if ($LASTEXITCODE) { throw $checker }

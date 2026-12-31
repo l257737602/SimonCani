@@ -26,6 +26,7 @@ BASE=Path(__file__).resolve().parent
 WORK=BASE/'work'
 REVIEW=WORK/'qa'/'review-01'
 BEFORE=WORK/'qa'/'before-review'
+SECOND_REVIEW=WORK/'qa'/'review-02.json'
 TERMS=BASE/'zh-terms.tsv'
 VOLUMES=['0-1',*map(str, range(2,15)),'22']
 RULES=[
@@ -242,6 +243,19 @@ def digest(path):
     return sha256(path.read_bytes()).hexdigest()
 
 
+def check_digest(path,expected):
+    data=path.read_bytes()
+    if sha256(data).hexdigest()==expected:
+        return
+    # Git's text=auto can switch an entire text file between LF and CRLF
+    # on checkout. Never normalize binary files or accept mixed line endings.
+    if path.suffix in ('.txt','.tsv','.html') and data.count(b'\r\n') in (0,data.count(b'\n')):
+        other=(data.replace(b'\r\n',b'\n') if b'\r\n' in data else data.replace(b'\n',b'\r\n'))
+        if sha256(other).hexdigest()==expected:
+            return
+    raise ValueError(f'Unexpected contents of {path}')
+
+
 def stages(part):
     if part=='pdf':
         return sorted(p for p in WORK.glob('NPT-ZH*.pdf') if 'Book' not in p.name)
@@ -253,6 +267,8 @@ def stages(part):
 
 
 def stage(part):
+    if SECOND_REVIEW.exists():
+        raise ValueError('The second review is already in place. Use --check.')
     REVIEW.mkdir(parents=True,exist_ok=True)
     BEFORE.mkdir(parents=True,exist_ok=True)
     terms=glossary(TERMS.read_text(encoding='utf8'))
@@ -306,19 +322,44 @@ def verify(part,published=False):
     allowed={p.name:p for p in stages(part)}
     assert changes and changes.keys()<=allowed.keys()
     for name,(old,new) in changes.items():
-        current=digest(allowed[name])
-        assert current in (old,new) and digest(REVIEW/name)==new,name
-        assert digest(BEFORE/name)==old,name
-        if published:
-            assert current==new,name
+        check_digest(REVIEW/name,new)
+        check_digest(BEFORE/name,old)
+        if not published:
+            assert digest(allowed[name]) in (old,new),name
     if published:
-        for name in allowed.keys()-changes.keys():
-            assert digest(allowed[name])==digest(BEFORE/name),name
-        print(part,len(changes),'revised,',len(allowed)-len(changes),'unchanged')
+        # Check the transition from the frozen first review before comparing
+        # the working editions. Unchanged files still use their original hashes.
+        later={}
+        if SECOND_REVIEW.exists():
+            review=json.loads(SECOND_REVIEW.read_text(encoding='utf8'))
+            later=review[part]
+            assert later and later.keys()<=allowed.keys()
+            if part=='text':
+                indexes=[BASE/'zh-review-02.tsv']
+                indexes.extend(WORK/'qa'/f'NPT-ZH{n}-check.tsv' for n in ('','-0-1','-0-5','-0-6'))
+                assert review['indexes'].keys()=={p.name for p in indexes}
+                for p in indexes:
+                    check_digest(p,review['indexes'][p.name])
+        for name,path in allowed.items():
+            if name in changes:
+                expected=changes[name][1]
+            elif name=='zh-0-1-notes.tsv' and name in later:
+                assert not (BEFORE/name).exists()
+                expected=None
+            else:
+                expected=digest(BEFORE/name)
+            if name in later:
+                previous,updated=later[name]
+                assert previous==expected and previous!=updated,name
+                expected=updated
+            check_digest(path,expected)
+        print(part,len(allowed),'verified,',len(changes),'in review 01,',len(later),'in review 02')
     return changes
 
 
 def publish(part):
+    if SECOND_REVIEW.exists():
+        raise ValueError('The second review is already in place. Use --check.')
     changes=verify(part)
     for name,(old,new) in changes.items():
         target=TERMS if name==TERMS.name else WORK/name
