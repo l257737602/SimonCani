@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>自学检索目录 · SimonCani</title>
+<style>
+:root{--ink:#143442;--sea:#11614d;--blue:#24568a;--muted:#52696f;--paper:#fff;--base:#f4f7f5;--rule:#d4e1dd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
+a{color:var(--blue);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,input,select{font:inherit;color:inherit;background:var(--paper);border:1px solid #b7c9c6;border-radius:7px;min-width:0;padding:7px 12px}
+button,select{cursor:pointer}
+:focus-visible{outline:3px solid #3287c1;outline-offset:3px}
+button:hover{background:#eaf3ef;border-color:#6e9f93}
+[hidden]{display:none!important}
+.wrap{width:min(1190px,93%);margin-inline:auto}
+header{background:#163442;color:white}
+header .wrap,header nav,.filter,.intro,.refs{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+header .wrap,.intro{justify-content:space-between}
+header .wrap{padding:15px 0}
+header strong{font-size:21px;letter-spacing:.3px}
+header strong span{font-size:14px;color:#c8e0d7;border-left:1px solid #779096;margin-left:16px;padding-left:16px;font-weight:400;letter-spacing:0}
+header nav{gap:20px;font-size:14px}
+header a{color:#f1fbf8}
+h1,h2,p,ol{margin:0}
+h1{font-size:clamp(26px,3vw,34px);letter-spacing:.01em;line-height:1.3;margin-bottom:8px}
+.intro{padding:25px 0 18px;gap:14px}
+.intro p{color:#41585e;max-width:780px}
+.guide{border-left:3px solid #69a895;padding:3px 0 3px 14px;font-size:14px}
+.guide a{font-weight:650}
+.filter{padding:14px 16px;background:white;border:1px solid var(--rule);border-radius:12px;box-shadow:0 2px 4px #153d3910}
+.filter input{flex:1 1 285px;padding-left:14px}
+.filter select{max-width:100%}
+.filter output{color:var(--sea);font-weight:600;font-variant-numeric:tabular-nums;min-width:76px}
+.layout{display:grid;grid-template-columns:205px minmax(0,1fr);gap:25px;margin-top:22px}
+aside{align-self:start;position:sticky;top:15px;max-height:95vh;overflow:auto}
+aside h2{font-size:14px;font-weight:650;margin:4px 8px 10px}
+aside nav{display:grid;gap:2px}
+aside a{display:flex;align-items:baseline;gap:9px;color:var(--ink);text-decoration:none;padding:6px 8px;border-radius:6px;font-size:14px}
+aside a:hover,aside a:focus-visible{background:#e0eee7;color:#0d5944}
+aside small{white-space:nowrap;font:12px/1.5 Consolas,monospace;color:var(--sea)}
+aside p,footer{padding:14px 8px;color:var(--muted);font-size:13px}
+aside p{border-top:1px solid var(--rule);margin-top:12px}
+section{background:var(--paper);border:1px solid var(--rule);border-radius:12px;margin-bottom:20px;scroll-margin-top:14px;overflow:hidden}
+section:target{border-color:#398269}
+.section-head{padding:17px 20px 13px;background:#f9fcfa;border-bottom:1px solid var(--rule)}
+h2{font-size:20px}
+.section-head p{margin:4px 0;color:#405a62;font-size:14px}
+.refs{font-size:13px;gap:4px 15px;margin-top:8px}
+ol{padding:0;list-style:none}
+li{display:grid;grid-template-columns:31px minmax(160px,.9fr) minmax(200px,1.42fr) 94px;gap:12px;align-items:start;padding:15px 20px;scroll-margin-top:10px}
+li+li{border-top:1px solid #e0e9e5}
+li:hover,li:target{background:#f8faf7}
+.num{font:600 15px/1.6 Consolas,monospace;color:var(--sea);text-decoration:none}
+strong,small,code{display:block}
+li small{font-size:13px;color:var(--muted);margin-top:3px}
+li code{color:#46616f;font:12px/1.6 Consolas,"Courier New",monospace;white-space:normal;overflow-wrap:anywhere;margin-top:6px}
+.terms{display:grid;gap:3px;overflow-wrap:anywhere}
+.terms span{font-size:14px;line-height:1.6;user-select:all}
+.terms [lang=en]{color:#435f7d}
+.terms button{color:var(--sea);font-size:12px;line-height:1.6;background:transparent;border:1px solid var(--rule);padding:1px 7px;margin-right:8px;vertical-align:1px}
+.terms button:hover{background:#e0f0e9}
+.tag{justify-self:end;font-size:12px;line-height:1.7;border-radius:5px;padding:2px 8px;font-style:normal;background:#f1f2f5;color:#566270}
+[data-level="先看"] .tag{background:#dbf1e7;color:#0f583f}
+[data-level="判断"] .tag{background:#e4eefa;color:#234f81}
+[data-level="动手"] .tag{background:#fbefdf;color:#7b451a}
+#empty{padding:30px 16px;background:white;border:1px dashed #97b6ad;border-radius:12px}
+#feedback{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);color:#fff;background:#163442;border-radius:9px;padding:9px 18px;box-shadow:0 3px 14px #14344229;max-width:90%}
+#feedback:empty{display:none}
+footer{display:flex;gap:14px;justify-content:space-between;margin-bottom:18px}
+@media(max-width:1050px){
+ .layout{display:block;margin-top:16px}
+ aside{position:static;margin-bottom:16px;max-height:none}
+ aside h2,aside p{display:none}
+ aside nav{display:flex;flex-wrap:wrap;gap:5px}
+ aside a{background:#e6eee9;padding:4px 8px;font-size:13px}
+ li{grid-template-columns:28px minmax(150px,.88fr) minmax(200px,1.35fr) 76px}
+}
+@media(max-width:740px){
+ .wrap{width:93%}
+ header nav{font-size:13px;gap:17px}
+ header .wrap{gap:6px}
+ .intro{padding:18px 0 13px}
+ .guide{font-size:13px}
+ .filter{padding:10px;gap:8px;font-size:14px}
+ .filter input{flex-basis:100%}
+ .filter select{flex:1 1 115px}
+ .filter output{min-width:0}
+ aside nav{flex-wrap:nowrap;overflow-x:auto;padding:4px 2px 8px}
+ aside a{white-space:nowrap}
+ .section-head{padding:13px 14px}
+ h2{font-size:18px}
+ li{grid-template-columns:24px minmax(0,1fr) auto;padding:14px;gap:7px}
+ .terms{grid-area:2/2/3/-1;gap:6px}
+ .terms button{font-size:13px;padding:3px 6px}
+ .tag{grid-area:1/3;font-size:11px}
+ footer{display:block}
+}
+@media print{
+ body{background:white;font-size:11pt}
+ .wrap{width:100%}
+ header,aside,.filter,.terms button,#feedback,.guide,footer{display:none}
+ .layout{display:block;margin:0}
+ section{border:none;overflow:visible}
+ .section-head{break-after:avoid}
+ li{break-inside:avoid;grid-template-columns:22px 1fr 1.45fr auto;padding:9px 2px}
+ .num{text-decoration:none}
+}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+  <strong>SimonCani<span>个人学习</span></strong>
+  <nav aria-label="项目"><a href="project-plan.html">进度板</a><a href="HANDOFF.zh-CN.md">项目交接</a><a href="voice/LEARNING.zh-CN.md">声音练习</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <div><h1>自学检索目录</h1>
+    <p>按任务查资料，学到能判断眼前的问题就可以停。开发、校对和测量可以同步交给助手。</p></div>
+    <div class="guide"><b>第一次试听 S02</b><br><a href="#k03">03 听感</a>　→　<a href="#k04">04 声学</a>　→　<a href="voice/first-sound.html">声音实验</a></div>
+  </div>
+  <div class="filter" id="filter" role="search" hidden>
+    <input id="q" type="search" aria-label="搜索主题、检索词或总路线任务编号" placeholder="搜 F0、附标、C++、VoxFigura 或 B02b…" autocomplete="off">
+    <select id="level" aria-label="按学习用途筛选">
+      <option value="">全部用途</option><option value="先看">先看六项</option><option value="判断">参与判断</option><option value="动手">自己动手</option><option value="选修">专题选修</option>
+    </select>
+    <select id="line" aria-label="按项目工作线筛选">
+      <option value="">全部工作线</option><option value="B">B　NPT 精校</option><option value="E">E　图表与成书</option><option value="F">F　字体</option><option value="D">D　音值库</option><option value="G">G　记音生成</option><option value="S">S　歌唱合成</option><option value="X">X　记音转换</option><option value="V">V　VoxFigura</option><option value="P">P　独立版与插件</option>
+    </select>
+    <button type="button" id="reset">重置</button><output id="total" aria-live="polite"></output>
+  </div>
+  <noscript>可直接用浏览器查找任务编号或关键词。每项依次列出中文、英文检索词。</noscript>
+  <div class="layout">
+  <aside>
+    <h2>按主题浏览</h2>
+    <nav id="toc" aria-label="学习主题">
+      <a href="#start"><small>01–06</small>先看这六项</a>
+      <a href="#book"><small>07–13</small>NPT 与语音判断</a>
+      <a href="#print"><small>14–20</small>译审、排版与字体</a>
+      <a href="#math"><small>21–27</small>数学、信号与系统</a>
+      <a href="#dsp"><small>28–33</small>声学、DSP 与听辨</a>
+      <a href="#sing"><small>34–40</small>从滑块到歌唱</a>
+      <a href="#notation"><small>41–45</small>音值库与记音生成</a>
+      <a href="#code"><small>46–51</small>C++ 工程基础</a>
+      <a href="#realtime"><small>52–56</small>实时音频与独立版</a>
+      <a href="#vox"><small>57–61</small>VoxFigura 扩展</a>
+      <a href="#later"><small>62–65</small>专题选修</a>
+    </nav>
+    <p>点击“复制中文”或“复制英文”，粘贴到常用搜索引擎。编号可定位到本条。只想试听或试用时，选“先看六项”或“参与判断”。</p>
+  </aside>
+  <div id="catalog">
+  <p id="empty" hidden>没有同时满足这些条件的条目。可重置筛选，或只输入一个关键词。</p>
+  <section id="start" aria-labelledby="label-start">
+    <div class="section-head">
+      <h2 id="label-start">先看这六项</h2>
+      <p>先能说清听见了什么。第一次 S02 试听只用看 03、04，其他内容随项目翻阅。</p>
+      <div class="refs"><a href="voice/first-sound.html">声音实验</a> <a href="npt/work/NPT-ZH-2.html#FIRST_27_1664">第 2 章原页对读</a> <a href="npt/work/NPT-ZH-8.html#MAIN_51_337">四个元音的出处</a></div>
+    </div>
+    <ol start="1">
+      <li id="k01" data-level="先看">
+        <a class="num" href="#k01">01</a>
+        <div><strong>字母、音和音位</strong><small>读懂 §2.1–2.2 的论证方向</small><code>B02a B02b B03 B05 D02</code></div>
+        <div class="terms"><div><span>语音学 字母 音素 音位 条件音素 转写</span></div><div><span lang="en">phonetics letters phones phonemes allophones transcription</span></div></div>
+        <em class="tag">先看</em>
+      </li>
+      <li id="k02" data-level="先看">
+        <a class="num" href="#k02">02</a>
+        <div><strong>元音图与构音</strong><small>认出 0A i、1A ᴉ、2F a、9A u 的位置</small><code>B02c B08a D01 S04</code></div>
+        <div class="terms"><div><span>元音舌位 前后 高低 圆唇 元音四边形</span></div><div><span lang="en">Canepari canIPA vocoids vowel quadrilateral lip rounding</span></div></div>
+        <em class="tag">先看</em>
+      </li>
+      <li id="k03" data-level="先看">
+        <a class="num" href="#k03">03</a>
+        <div><strong>听音高、响度和音色</strong><small>能描述一对短音哪里不同</small><code>S02 S09</code></div>
+        <div class="terms"><div><span>声音三要素 音高 响度 音色 对比试听</span></div><div><span lang="en">pitch loudness timbre listening examples</span></div></div>
+        <em class="tag">先看</em>
+      </li>
+      <li id="k04" data-level="先看">
+        <a class="num" href="#k04">04</a>
+        <div><strong>基频、谐波和共振峰</strong><small>看懂 F0 与 F1、F2 的分工</small><code>S02 S04</code></div>
+        <div class="terms"><div><span>声源滤波理论 基频 谐波 共振峰 频谱包络</span></div><div><span lang="en">source filter theory F0 harmonics formants F1 F2</span></div></div>
+        <em class="tag">先看</em>
+      </li>
+      <li id="k05" data-level="先看">
+        <a class="num" href="#k05">05</a>
+        <div><strong>读一张声谱图</strong><small>找到持续元音中间的稳定段</small><code>S02 S04 S05</code></div>
+        <div class="terms"><div><span>Praat 入门 波形 宽带 窄带 声谱图 音高曲线</span></div><div><span lang="en">Praat spectrogram wideband narrowband pitch track</span></div></div>
+        <em class="tag">先看</em>
+      </li>
+      <li id="k06" data-level="先看">
+        <a class="num" href="#k06">06</a>
+        <div><strong>看懂构音滑块</strong><small>能说出主动调了什么、哪些部位跟着动</small><code>S01 S03</code></div>
+        <div class="terms"><div><span>构音合成 舌体前后 下颌 唇形 声道矢状面</span></div><div><span lang="en">VoxFigura articulatory synthesis tongue body jaw coupling</span></div></div>
+        <em class="tag">先看</em>
+      </li>
+    </ol>
+  </section>
+  <section id="book" aria-labelledby="label-book">
+    <div class="section-head">
+      <h2 id="label-book">NPT 与语音判断</h2>
+      <p>读图从发声器官入手。讨论咬字时看辅音与协同构音，讨论歌唱时再看韵律。</p>
+      <div class="refs"><a href="npt/work/NPT-ZH-4.html#FIRST_56_1381">第 4 章</a> <a href="npt/work/NPT-ZH-6.html#FIRST_73_498">第 6 章</a> <a href="npt/work/NPT-ZH-10.html#MAIN_96_160">第 10 章</a> <a href="npt/work/NPT-ZH-11.html#MAIN_146_1939">第 11 章</a> <a href="voice/ROADMAP.zh-CN.md">第 12–14 章入口</a></div>
+    </div>
+    <ol start="7">
+      <li id="k07" data-level="判断">
+        <a class="num" href="#k07">07</a>
+        <div><strong>发声与构音器官</strong><small>看懂声门、声襞、舌、唇、软腭的动作</small><code>B02d B04 S01</code></div>
+        <div class="terms"><div><span>发音语音学 发声机制 构音器官 口腔剖面图</span></div><div><span lang="en">articulatory phonetics vocal folds velum sagittal section</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k08" data-level="判断">
+        <a class="num" href="#k08">08</a>
+        <div><strong>canIPA 转写层次</strong><small>分清音值、音类和括号所表达的层次</small><code>B02b B02e B06 G01</code></div>
+        <div class="terms"><div><span>自然语音学 canIPA 语音转写 音位转写 宽式 严式</span></div><div><span lang="en">Canepari natural phonetics phonetic phonemic transcription</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k09" data-level="判断">
+        <a class="num" href="#k09">09</a>
+        <div><strong>辅音分类</strong><small>能沿部位、方式、清浊三条线查表</small><code>B09 B10a B10e B10f D04 D06 S07</code></div>
+        <div class="terms"><div><span>辅音 构音部位 构音方式 气流机制 次要构音</span></div><div><span lang="en">consonant place manner voicing airstream secondary articulation</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k10" data-level="判断">
+        <a class="num" href="#k10">10</a>
+        <div><strong>闭塞、释放与送气</strong><small>听出 ja、ma、sa、ta 的主要差别</small><code>B10b B10c B10d D04 S07</code></div>
+        <div class="terms"><div><span>滑音 鼻音 擦音 塞音 起声时间 送气</span></div><div><span lang="en">glides nasals fricatives stops voice onset time VOT</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k11" data-level="判断">
+        <a class="num" href="#k11">11</a>
+        <div><strong>协同构音与过渡</strong><small>区分稳定目标和相邻动作的影响</small><code>B08b B11 S05 S06 S07</code></div>
+        <div class="terms"><div><span>协同构音 同化 构音手势重叠 构音目标未达到</span></div><div><span lang="en">coarticulation assimilation gestural overlap target undershoot</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k12" data-level="判断">
+        <a class="num" href="#k12">12</a>
+        <div><strong>音节与韵律</strong><small>分开看音节核、重音、词调和语调</small><code>B02e B12 B13 D05 S06</code></div>
+        <div class="terms"><div><span>音节结构 元音核 音长 重音 声调 语调 调位</span></div><div><span lang="en">syllable nucleus duration lexical stress tone intonation</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k13" data-level="判断">
+        <a class="num" href="#k13">13</a>
+        <div><strong>发声态与音质</strong><small>能给声线的气声、紧声等差别命名</small><code>B14 D05 S09</code></div>
+        <div class="terms"><div><span>发声态 气声 嘎裂声 嗓音音质 副语音</span></div><div><span lang="en">voice quality breathy creaky pressed phonation paraphonics</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+    </ol>
+  </section>
+  <section id="print" aria-labelledby="label-print">
+    <div class="section-head">
+      <h2 id="label-print">译审、排版与 SimonCani</h2>
+      <p>只参与审读时看 14–16。遇到缺字、错弧、复制异常，再按症状查后面的词。</p>
+      <div class="refs"><a href="npt/zh-terms.tsv">437 条术语</a> <a href="npt/zh-review-03.tsv">批次实例</a> <a href="npt/work/scripts.html">字形对照</a> <a href="npt/work/wps-codes.tsv">WPS 码表</a></div>
+    </div>
+    <ol start="14">
+      <li id="k14" data-level="判断">
+        <a class="num" href="#k14">14</a>
+        <div><strong>译审与术语管理</strong><small>能核对原文、暂译、语境例外和译注</small><code>E01 E06 E07</code></div>
+        <div class="terms"><div><span>科技翻译 双语对齐 术语库 译者注 原误 校勘</span></div><div><span lang="en">technical translation bilingual alignment terminology management errata</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k15" data-level="判断">
+        <a class="num" href="#k15">15</a>
+        <div><strong>读图与重绘</strong><small>核清坐标、箭头、阴影和跨页引用</small><code>B02c B02d E02 E03 E04</code></div>
+        <div class="terms"><div><span>语音学 构音图 腭位图 调形图 矢量重绘 图注</span></div><div><span lang="en">phonetic diagrams palatograms intonation contours vector tracing</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k16" data-level="判断">
+        <a class="num" href="#k16">16</a>
+        <div><strong>排印和回查</strong><small>区分书页、文件页、译稿页与交叉引用</small><code>B02f E05 E09 E10</code></div>
+        <div class="terms"><div><span>WPS 长文档 样式 分节 书签 目录 图表题注</span></div><div><span lang="en">Word cross references captions section breaks PDF bookmarks</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k17" data-level="动手">
+        <a class="num" href="#k17">17</a>
+        <div><strong>从字符到字形</strong><small>区分原串、码位、字素簇、字形和音段</small><code>F01 F02 G01</code></div>
+        <div class="terms"><div><span>Unicode UTF-8 组合附标 字素簇 规范化 私用区</span></div><div><span lang="en">Unicode combining marks grapheme clusters NFC NFD PUA</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k18" data-level="动手">
+        <a class="num" href="#k18">18</a>
+        <div><strong>字体轮廓与度量</strong><small>能看锚点、弧宽、字宽、基线和边距</small><code>F01 F03</code></div>
+        <div class="terms"><div><span>FontForge SFD 贝塞尔曲线 字宽 附标锚点</span></div><div><span lang="en">FontForge glyph outlines advance width side bearings anchors</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k19" data-level="动手">
+        <a class="num" href="#k19">19</a>
+        <div><strong>OpenType 整形</strong><small>定位叠标、去点、连结弧和连字问题</small><code>F03 F04 G03</code></div>
+        <div class="terms"><div><span>OpenType 字形替换 附标定位 连字 叠标</span></div><div><span lang="en">OpenType GSUB GPOS mark mkmk liga dlig HarfBuzz</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k20" data-level="动手">
+        <a class="num" href="#k20">20</a>
+        <div><strong>导出与复制映射</strong><small>区分替代字体、漏字、轮廓错误和乱码</small><code>E10 F05 F06</code></div>
+        <div class="terms"><div><span>PDF 嵌入字体 子集化 ToUnicode WPS 复制乱码</span></div><div><span lang="en">PDF embedded fonts subset CID ToUnicode CMap fontTools</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+    </ol>
+  </section>
+  <section id="math" aria-labelledby="label-math">
+    <div class="section-head">
+      <h2 id="label-math">数学、信号与系统</h2>
+      <p>按 21 → 22 → 23 → 24 → 25 查。需要看滤波器推导时再补 26、27。复变函数整门课可以暂缓。</p>
+      <div class="refs"><a href="voice/first-sound.html">从波形入手</a> <a href="voice/LEARNING.zh-CN.md">数学补课表</a></div>
+    </div>
+    <ol start="21">
+      <li id="k21" data-level="动手">
+        <a class="num" href="#k21">21</a>
+        <div><strong>时间、单位与比例</strong><small>能换算 Hz、毫秒、采样点、帧和周期</small><code>S02 P03</code></div>
+        <div class="terms"><div><span>音频 采样率 周期 频率 倒数 单位换算</span></div><div><span lang="en">sample rate period frequency audio samples milliseconds</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k22" data-level="动手">
+        <a class="num" href="#k22">22</a>
+        <div><strong>正弦、余弦与相位</strong><small>能沿横轴追一个周期，读相位累加图</small><code>S02 S06</code></div>
+        <div class="terms"><div><span>单位圆 弧度 简谐运动 正弦波 相位累加</span></div><div><span lang="en">unit circle radians sine wave phase accumulator</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k23" data-level="动手">
+        <a class="num" href="#k23">23</a>
+        <div><strong>指数、对数与分贝</strong><small>会读增益、峰值、RMS 和半音频率比</small><code>S02 S08</code></div>
+        <div class="terms"><div><span>指数对数 振幅 分贝 均方根 八度 十二平均律</span></div><div><span lang="en">amplitude gain decibels RMS semitone frequency ratio</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k24" data-level="动手">
+        <a class="num" href="#k24">24</a>
+        <div><strong>离散信号与简单系统</strong><small>看懂输入、延迟、历史值和输出</small><code>S02 S03</code></div>
+        <div class="terms"><div><span>离散时间信号 数列 递推 差分方程 线性时不变系统</span></div><div><span lang="en">discrete time signals delay difference equations LTI systems</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k25" data-level="动手">
+        <a class="num" href="#k25">25</a>
+        <div><strong>脉冲响应和卷积</strong><small>能看懂有限长度序列的卷积动画</small><code>S03 S04</code></div>
+        <div class="terms"><div><span>单位脉冲响应 离散卷积 频率响应 图解</span></div><div><span lang="en">discrete convolution impulse response frequency response visual</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k26" data-level="选修">
+        <a class="num" href="#k26">26</a>
+        <div><strong>频率响应所需的复数</strong><small>能读模、幅角、旋转以及幅频相频图</small><code>S03 P03</code></div>
+        <div class="terms"><div><span>复平面 模和辐角 欧拉公式 相量 幅频响应</span></div><div><span lang="en">complex plane Euler formula phasor magnitude phase response</span></div></div>
+        <em class="tag">选修</em>
+      </li>
+      <li id="k27" data-level="选修">
+        <a class="num" href="#k27">27</a>
+        <div><strong>自己分析递归滤波器</strong><small>读懂极点、零点与单位圆的稳定性判据</small><code>S03 P03</code></div>
+        <div class="terms"><div><span>Z 变换 传递函数 极点 零点 单位圆 稳定性</span></div><div><span lang="en">Z transform transfer function poles zeros IIR stability</span></div></div>
+        <em class="tag">选修</em>
+      </li>
+    </ol>
+  </section>
+  <section id="dsp" aria-labelledby="label-dsp">
+    <div class="section-head">
+      <h2 id="label-dsp">声学、DSP 与听辨</h2>
+      <p>接着 21–25 查。只想评价样音时，直接看 32–33。</p>
+      <div class="refs"><a href="voice/first-sound.html">打开声音实验</a> <a href="voice/voice-acceptance.tsv">测量与验收条件</a></div>
+    </div>
+    <ol start="28">
+      <li id="k28" data-level="动手">
+        <a class="num" href="#k28">28</a>
+        <div><strong>采样与重采样</strong><small>识别混叠、带限、位深与削波</small><code>S02 P03</code></div>
+        <div class="terms"><div><span>数字音频 采样定理 奈奎斯特 混叠 重采样</span></div><div><span lang="en">Nyquist sampling theorem aliasing bandlimiting resampling</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k29" data-level="动手">
+        <a class="num" href="#k29">29</a>
+        <div><strong>从波形到频谱</strong><small>能选择频谱或声谱图，知道窗长的影响</small><code>S02 S04</code></div>
+        <div class="terms"><div><span>向量投影 傅里叶变换 FFT 窗函数 频谱泄漏 短时分析</span></div><div><span lang="en">DFT FFT windowing spectral leakage STFT spectrogram</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k30" data-level="动手">
+        <a class="num" href="#k30">30</a>
+        <div><strong>滤波与共振</strong><small>区分串并联、中心频率、带宽、Q 值</small><code>S03 S04</code></div>
+        <div class="terms"><div><span>低通 带通 共振峰滤波器 FIR IIR 二阶滤波器</span></div><div><span lang="en">bandpass resonance bandwidth Q factor FIR IIR biquad</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k31" data-level="动手">
+        <a class="num" href="#k31">31</a>
+        <div><strong>从声源合成元音</strong><small>认识谐波源、噪声源、口鼻通道与反共振</small><code>S03 S04 S07</code></div>
+        <div class="terms"><div><span>共振峰合成 声门波 谱倾斜 鼻化 反共振</span></div><div><span lang="en">Klatt formant synthesis glottal source spectral tilt antiformants</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k32" data-level="判断">
+        <a class="num" href="#k32">32</a>
+        <div><strong>Praat 估计误差</strong><small>能指出高音、倍频、半频和错误轨迹</small><code>S04 S05</code></div>
+        <div class="terms"><div><span>Praat 基频检测 共振峰提取 LPC 高音 测量误差</span></div><div><span lang="en">Praat pitch octave errors formant tracking LPC high F0</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k33" data-level="判断">
+        <a class="num" href="#k33">33</a>
+        <div><strong>盲听与比较</strong><small>能区分辨认结果、自然度和个人偏好</small><code>S05 S09 V05</code></div>
+        <div class="terms"><div><span>语音感知实验 ABX 盲听 响度匹配 混淆矩阵</span></div><div><span lang="en">speech perception ABX discrimination level matching confusion matrix</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+    </ol>
+  </section>
+  <section id="sing" aria-labelledby="label-sing">
+    <div class="section-head">
+      <h2 id="label-sing">从滑块到歌唱</h2>
+      <p>先理解连续动作，再看音节、节拍和音符。想自己搭原型时，34 和 35 选一条即可。</p>
+      <div class="refs"><a href="voice/ROADMAP.zh-CN.md">声音工程路线</a> <a href="voice/first-sound.html">零安装实验</a> <a href="npt/work/NPT-ZH-12.html#MAIN_169_65">第 12 章</a></div>
+    </div>
+    <ol start="34">
+      <li id="k34" data-level="动手">
+        <a class="num" href="#k34">34</a>
+        <div><strong>plugdata 与 Pure Data</strong><small>看懂消息和信号两类连线</small><code>S02 P01</code></div>
+        <div class="terms"><div><span>plugdata 入门 振荡器 包络 控制信号 音频输出</span></div><div><span lang="en">Pure Data plugdata osc~ line~ noise~ bp~ dac~</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k35" data-level="选修">
+        <a class="num" href="#k35">35</a>
+        <div><strong>Max/MSP 与 RNBO</strong><small>选择 Max 时再查调度、补丁和导出</small><code>S02 P01</code></div>
+        <div class="terms"><div><span>Max MSP 消息 音频信号 调度 RNBO 参数导出</span></div><div><span lang="en">Max MSP signal message scheduler RNBO export parameters</span></div></div>
+        <em class="tag">选修</em>
+      </li>
+      <li id="k36" data-level="判断">
+        <a class="num" href="#k36">36</a>
+        <div><strong>声道模型与共振峰模型</strong><small>比较构音可解释性、音质和运行成本</small><code>S01 S03</code></div>
+        <div class="terms"><div><span>构音合成 声道模型 面积函数 共振峰合成 对比</span></div><div><span lang="en">VocalTractLab articulatory synthesis area function formant synthesizer</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k37" data-level="动手">
+        <a class="num" href="#k37">37</a>
+        <div><strong>连续控制和参数平滑</strong><small>能看懂从一个姿态滑向另一个姿态的曲线</small><code>S05 S06 P03</code></div>
+        <div class="terms"><div><span>关键帧 线性插值 缓入缓出 包络 参数平滑</span></div><div><span lang="en">keyframe interpolation easing envelope parameter smoothing zipper noise</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k38" data-level="判断">
+        <a class="num" href="#k38">38</a>
+        <div><strong>音节与拍点</strong><small>指出辅音开始、释放、元音核落拍的位置</small><code>S06 S07 S08</code></div>
+        <div class="terms"><div><span>歌声合成 辅音提前量 音节对齐 一字多音</span></div><div><span lang="en">singing synthesis consonant timing vowel onset alignment melisma</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k39" data-level="判断">
+        <a class="num" href="#k39">39</a>
+        <div><strong>MIDI 和演奏手感</strong><small>看懂按键、松键、速度、力度、弯音和连奏</small><code>S08 P01 P05</code></div>
+        <div class="terms"><div><span>MIDI 音符开关 速度 力度 弯音 单声部 连奏</span></div><div><span lang="en">MIDI note on note off tempo velocity pitch bend legato</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+      <li id="k40" data-level="判断">
+        <a class="num" href="#k40">40</a>
+        <div><strong>歌唱表现和可懂度</strong><small>能描述歌词、旋律、音色与换气的问题</small><code>S09 P05</code></div>
+        <div class="terms"><div><span>歌唱元音调整 颤音 滑音 汉语词调 旋律 可懂度</span></div><div><span lang="en">singing vowel modification vibrato portamento lexical tone intelligibility</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+    </ol>
+  </section>
+  <section id="notation" aria-labelledby="label-notation">
+    <div class="section-head">
+      <h2 id="label-notation">音值库与记音生成</h2>
+      <p>先看 17 的字符层次。再按音值建档、解析、生成、回标、转换的顺序查。</p>
+      <div class="refs"><a href="npt/vowels.tsv">元音表</a> <a href="npt/work/NPT-ZH-7.html">第 7 章</a> <a href="npt/work/NPT-ZH-8.html#MAIN_61_0">§8.30</a> <a href="npt/work/NPT-ZH-8.html#MAIN_61_675">§8.31</a></div>
+    </div>
+    <ol start="41">
+      <li id="k41" data-level="动手">
+        <a class="num" href="#k41">41</a>
+        <div><strong>音段与证据建模</strong><small>分栏记录书号、格号、原串、姿态、声线和测量</small><code>D01 D02 D07</code></div>
+        <div class="terms"><div><span>语音特征 数据建模 稳定标识符 数据来源 版本控制</span></div><div><span lang="en">phonetic features data modeling provenance stable identifiers JSON schema</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k42" data-level="动手">
+        <a class="num" href="#k42">42</a>
+        <div><strong>canIPA 分词与附标</strong><small>能指出连结弧、复合音、附标和韵律的作用范围</small><code>D03 G01 G05</code></div>
+        <div class="terms"><div><span>音标分词 组合附标 连结弧 作用域 词法分析</span></div><div><span lang="en">IPA tokenizer combining diacritics tie bar scope longest match</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k43" data-level="动手">
+        <a class="num" href="#k43">43</a>
+        <div><strong>按特征生成和回读</strong><small>专用符号优先，能解释取舍并保留未知输入</small><code>G02 G03 G06</code></div>
+        <div class="terms"><div><span>规则引擎 特征匹配 优先级 序列化 往返测试</span></div><div><span lang="en">phonetic feature mapping rule priority lossless round trip testing</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k44" data-level="动手">
+        <a class="num" href="#k44">44</a>
+        <div><strong>姿态回标与不确定性</strong><small>区分人工目标、自动候选、边界与未标定区</small><code>G04 S05 V03</code></div>
+        <div class="terms"><div><span>多维特征 标定 归一化 近邻分类 拒识 迟滞 防抖</span></div><div><span lang="en">feature scaling nearest neighbors rejection threshold hysteresis smoothing</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k45" data-level="判断">
+        <a class="num" href="#k45">45</a>
+        <div><strong>canIPA 和 offIPA</strong><small>能看懂直转、近似、多解、未覆盖的区别</small><code>B07 B08c X01 X02 X03 X04</code></div>
+        <div class="terms"><div><span>官方国际音标 canIPA 元音对照 同形附标 有损转换</span></div><div><span lang="en">Canepari canIPA official IPA vowel chart diacritics ambiguous mapping</span></div></div>
+        <em class="tag">判断</em>
+      </li>
+    </ol>
+  </section>
+  <section id="code" aria-labelledby="label-code">
+    <div class="section-head">
+      <h2 id="label-code">从大学 C++ 到工程代码</h2>
+      <p>想读懂或修改合成核心时从 46 开始。先能编译、调试和离线处理一段数据，再进实时音频。</p>
+      <div class="refs"><a href="voice/LEARNING.zh-CN.md">可选的 C++ 小练习</a> <a href="npt/requirements.txt">项目依赖</a></div>
+    </div>
+    <ol start="46">
+      <li id="k46" data-level="动手">
+        <a class="num" href="#k46">46</a>
+        <div><strong>编译、链接和调试</strong><small>能读构建错误与断点调用栈</small><code>G01 P03</code></div>
+        <div class="terms"><div><span>现代 C++ 头文件 链接器 CMake MSVC 断点 调用栈</span></div><div><span lang="en">C++ multiple files CMake targets linking MSVC debugger call stack</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k47" data-level="动手">
+        <a class="num" href="#k47">47</a>
+        <div><strong>对象与所有权</strong><small>知道对象由谁释放，引用何时会失效</small><code>P03 P04</code></div>
+        <div class="terms"><div><span>C++ 指针 引用 const 生命周期 RAII 智能指针 移动语义</span></div><div><span lang="en">modern C++ object lifetime RAII ownership move semantics smart pointers</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k48" data-level="动手">
+        <a class="num" href="#k48">48</a>
+        <div><strong>容器和接口</strong><small>能读参数结构、数组、缺失值和函数对象</small><code>D02 G01 P03</code></div>
+        <div class="terms"><div><span>C++ 结构体 枚举 组合 模板 容器 迭代器失效</span></div><div><span lang="en">C++ struct enum class vector array optional span lambda interfaces</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k49" data-level="动手">
+        <a class="num" href="#k49">49</a>
+        <div><strong>文件与版本恢复</strong><small>区分原始记录、可复现的派生文件和工程状态</small><code>D07 P04 P06</code></div>
+        <div class="terms"><div><span>Git 差异 分支 恢复 TSV JSON 配置版本迁移</span></div><div><span lang="en">Git diff restore branches JSON serialization schema migration</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k50" data-level="动手">
+        <a class="num" href="#k50">50</a>
+        <div><strong>测试与测量</strong><small>能读懂误差容限、峰值、静音与块边界报告</small><code>G06 P03 P05</code></div>
+        <div class="terms"><div><span>音频单元测试 浮点误差 回归测试 分块一致性 性能分析</span></div><div><span lang="en">audio unit testing floating point tolerance block invariance profiling</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k51" data-level="选修">
+        <a class="num" href="#k51">51</a>
+        <div><strong>Python 批处理</strong><small>想亲自查表、测量或跑校验时再看</small><code>F05 D07 S04</code></div>
+        <div class="terms"><div><span>Python 虚拟环境 csv 正则表达式 NumPy SciPy Praat 批处理</span></div><div><span lang="en">Python venv TSV csv NumPy SciPy signal Parselmouth batch analysis</span></div></div>
+        <em class="tag">选修</em>
+      </li>
+    </ol>
+  </section>
+  <section id="realtime" aria-labelledby="label-realtime">
+    <div class="section-head">
+      <h2 id="label-realtime">实时音频与独立版</h2>
+      <p>按 52 → 53 → 54 → 55 查。Standalone 已确定，JUCE 仅为候选框架，56 取决于是否另做 VST3。</p>
+      <div class="refs"><a href="voice/voice-acceptance.tsv">独立版 APP01</a> <a href="PROJECT-PLAN.zh-CN.md">P 线要求</a></div>
+    </div>
+    <ol start="52">
+      <li id="k52" data-level="动手">
+        <a class="num" href="#k52">52</a>
+        <div><strong>同步、回调与异步</strong><small>分清调用函数、收到回调和后台加载</small><code>P03 P04</code></div>
+        <div class="terms"><div><span>C++ 回调 lambda 异步任务 future 线程 取消</span></div><div><span lang="en">C++ callbacks asynchronous tasks future worker thread cancellation</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k53" data-level="动手">
+        <a class="num" href="#k53">53</a>
+        <div><strong>线程和共享状态</strong><small>知道谁读、谁写、谁负责释放</small><code>P03</code></div>
+        <div class="terms"><div><span>C++ 数据竞争 互斥锁 原子变量 线程安全 所有权</span></div><div><span lang="en">C++ data race mutex atomic thread safety object lifetime</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k54" data-level="动手">
+        <a class="num" href="#k54">54</a>
+        <div><strong>音频回调的时间限制</strong><small>能估算每块时限，理解预分配和掉音</small><code>P03 P05</code></div>
+        <div class="terms"><div><span>实时音频线程 缓冲区 延迟 无锁队列 双缓冲 爆音</span></div><div><span lang="en">real time audio callback deadlines preallocation SPSC queue double buffering xruns</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k55" data-level="动手">
+        <a class="num" href="#k55">55</a>
+        <div><strong>Standalone 独立程序</strong><small>关注设备选择、MIDI、控件绑定、保存重开和离线导出</small><code>P04 P05</code></div>
+        <div class="terms"><div><span>JUCE 独立应用 音频设备 MIDI 回调 预设 WAV 导出</span></div><div><span lang="en">JUCE standalone application AudioDeviceManager AudioBuffer MIDI state offline rendering</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k56" data-level="选修">
+        <a class="num" href="#k56">56</a>
+        <div><strong>VST3 乐器插件</strong><small>只在需要 DAW 内演奏、自动化和工程召回时查</small><code>P02 P04</code></div>
+        <div class="terms"><div><span>JUCE VST3 插件 宿主自动化 参数树 状态恢复</span></div><div><span lang="en">JUCE VST3 AudioProcessor prepareToPlay processBlock APVTS host automation state recall</span></div></div>
+        <em class="tag">选修</em>
+      </li>
+    </ol>
+  </section>
+  <section id="vox" aria-labelledby="label-vox">
+    <div class="section-head">
+      <h2 id="label-vox">VoxFigura 扩展</h2>
+      <p>只看滑块时回到 06。亲自改扩展时先读 42、45，再按以下顺序查。</p>
+      <div class="refs"><a href="voice/ROADMAP.zh-CN.md">参数研究说明</a> <a href="PROJECT-PLAN.zh-CN.md">V 线验收</a></div>
+    </div>
+    <ol start="57">
+      <li id="k57" data-level="动手">
+        <a class="num" href="#k57">57</a>
+        <div><strong>JavaScript 到 TypeScript</strong><small>能读输入解析模块和异步调用</small><code>V01 V04</code></div>
+        <div class="terms"><div><span>JavaScript 对象 数组 模块 Unicode 正则 Promise 异步 TypeScript 联合类型</span></div><div><span lang="en">JavaScript modules Unicode regex async await TypeScript union types</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k58" data-level="动手">
+        <a class="num" href="#k58">58</a>
+        <div><strong>运行上游项目与测试</strong><small>能按目标版本找到包、接口与测试</small><code>V01 V04 V05</code></div>
+        <div class="terms"><div><span>Node.js 包管理 工作区 锁文件 TypeScript 单元测试</span></div><div><span lang="en">Node.js workspaces lockfile TypeScript monorepo unit tests</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k59" data-level="动手">
+        <a class="num" href="#k59">59</a>
+        <div><strong>接口层次与映射</strong><small>沿原串、分词、特征、控制帧、姿态、波形排查合流</small><code>S01 V01 V03</code></div>
+        <div class="terms"><div><span>VoxFigura 模型接口 音标分词 特征向量 声道 声源 控制帧</span></div><div><span lang="en">VoxFigura MODEL_INTERFACE_SPEC G2P phonetic features M33 control frames</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k60" data-level="动手">
+        <a class="num" href="#k60">60</a>
+        <div><strong>时长与曲线交换</strong><small>能核对音段起止，另存 F0 和姿态曲线</small><code>S06 V02</code></div>
+        <div class="terms"><div><span>Praat TextGrid 区间层 时间戳 基频轨迹 插值</span></div><div><span lang="en">Praat TextGrid interval tier PitchTier F0 time alignment</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+      <li id="k61" data-level="动手">
+        <a class="num" href="#k61">61</a>
+        <div><strong>兼容性与回归</strong><small>复查 canIPA 开关、旧输入、重开工程和版本支持</small><code>V04 V05</code></div>
+        <div class="terms"><div><span>可选输入模式 兼容性 回归测试 样例快照</span></div><div><span lang="en">IPA extIPA VoQS optional input mode backward compatibility regression tests</span></div></div>
+        <em class="tag">动手</em>
+      </li>
+    </ol>
+  </section>
+  <section id="later" aria-labelledby="label-later">
+    <div class="section-head">
+      <h2 id="label-later">专题选修</h2>
+      <p>碰到具体问题再查。做物理声道或训练模型都没有列入起步要求。</p>
+      <div class="refs"><a href="npt/work/NPT-ZH-22.html">第 22 章</a> <a href="npt/README.md">资料范围</a> <a href="LICENSE">原字体许可</a></div>
+    </div>
+    <ol start="62">
+      <li id="k62" data-level="选修">
+        <a class="num" href="#k62">62</a>
+        <div><strong>历史音值与构拟</strong><small>核第 22 章时区分原文记录、历史拟音和作者判断</small><code>B22a B22b B22c B22d E08</code></div>
+        <div class="terms"><div><span>历史语言学 比较法 音系构拟 古音 证据等级</span></div><div><span lang="en">historical linguistics comparative method phonological reconstruction evidence</span></div></div>
+        <em class="tag">选修</em>
+      </li>
+      <li id="k63" data-level="选修">
+        <a class="num" href="#k63">63</a>
+        <div><strong>声道物理建模</strong><small>准备自己写声管模型时补变化率、积分和数值迭代</small><code>S03 S04</code></div>
+        <div class="terms"><div><span>声学导管 面积函数 声阻抗 散射 反射 微分方程 数值稳定性</span></div><div><span lang="en">vocal tract tube model acoustic impedance digital waveguide numerical stability</span></div></div>
+        <em class="tag">选修</em>
+      </li>
+      <li id="k64" data-level="选修">
+        <a class="num" href="#k64">64</a>
+        <div><strong>统计与现成模型</strong><small>从中位数、离散度、向量矩阵到推理与验证</small><code>S03 S05 V03</code></div>
+        <div class="terms"><div><span>线性代数 概率统计 重复测量 优化 训练验证划分 ONNX 推理</span></div><div><span lang="en">linear algebra repeated measures train validation split ONNX inference</span></div></div>
+        <em class="tag">选修</em>
+      </li>
+      <li id="k65" data-level="选修">
+        <a class="num" href="#k65">65</a>
+        <div><strong>整理交付材料</strong><small>准备分发时核查各项来源、版本、署名和许可范围</small><code>E10 F06 V05 P06</code></div>
+        <div class="terms"><div><span>字体嵌入 译本 图版 录音 模型 软件依赖 授权清单</span></div><div><span lang="en">font embedding attribution translation rights model dataset software license inventory</span></div></div>
+        <em class="tag">选修</em>
+      </li>
+    </ol>
+  </section>
+  </div>
+  </div>
+  <footer><span>两位数字是目录序号。带字母的编号对应总路线，与声音验收用例分开。多词用空格分隔。筛选只在本页生效。</span><a href="#top">回到顶部 ↑</a></footer>
+</main>
+<div id="feedback" role="status" aria-live="polite"></div>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const query = byId('q'), level = byId('level'), line = byId('line');
+const normalize = s => s.normalize('NFKC').toLowerCase();
+const sections = Array.from(document.querySelectorAll('main section'));
+const entries = Array.from(document.querySelectorAll('li[data-level]')).map(el => ({
+  el, tasks: el.querySelector('code').textContent.split(' '),
+  text: normalize([el.querySelector('a').textContent, el.querySelector('strong').textContent,
+    el.querySelector('small').textContent, ...Array.from(el.querySelectorAll('.terms span'), t => t.textContent),
+    el.closest('section').querySelector('h2').textContent].join(' '))
+}));
+function filter() {
+  const terms = normalize(query.value).split(/\s+/).filter(Boolean);
+  let count = 0;
+  for (const {el, tasks, text} of entries) {
+    const visible = (!level.value || level.value === el.dataset.level)
+      && (!line.value || tasks.some(task => task.startsWith(line.value)))
+      && terms.every(word => text.includes(word) || (/^[befdgsxvp]\d{2}[a-z]?$/.test(word)
+        && tasks.some(t => t.toLowerCase().startsWith(word))));
+    el.hidden = !visible;
+    if (visible) count++;
+  }
+  for (const group of sections) {
+    group.hidden = !group.querySelector('li:not([hidden])');
+    document.querySelector('#toc a[href="#' + group.id + '"]').hidden = group.hidden;
+  }
+  byId('total').textContent = count + ' / ' + entries.length + ' 项';
+  byId('empty').hidden = count > 0;
+  document.querySelector('aside').hidden = count === 0;
+}
+function resetFilters() {
+  query.value = level.value = line.value = '';
+  filter();
+}
+query.addEventListener('input', filter);
+for (const el of [level,line]) el.addEventListener('change',filter);
+byId('reset').addEventListener('click', () => { resetFilters(); query.focus(); });
+document.querySelectorAll('.guide a[href^="#"]').forEach(a => a.addEventListener('click', resetFilters));
+let messageTimer;
+function announce(message) {
+  byId('feedback').textContent = message;
+  clearTimeout(messageTimer);
+  messageTimer = setTimeout(() => { byId('feedback').textContent = ''; }, 2400);
+}
+async function copyTerms(span, lang) {
+  try {
+    await navigator.clipboard.writeText(span.textContent);
+    announce('已复制' + lang + '检索词');
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(span);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    announce('已选中检索词，请按 Ctrl+C 或长按复制');
+  }
+}
+for (const span of document.querySelectorAll('.terms span')) {
+  const button = document.createElement('button');
+  const lang = span.lang === 'en' ? '英文' : '中文';
+  button.type = 'button';
+  button.textContent = '复制' + lang;
+  button.setAttribute('aria-label', span.closest('li').querySelector('strong').textContent + '，复制' + lang + '检索词');
+  button.addEventListener('click', () => copyTerms(span,lang));
+  span.before(button);
+}
+byId('filter').hidden = false;
+filter();
+window.addEventListener('pageshow', filter);
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # SimonCani 项目总路线
 
-[打开可勾选的离线进度板](project-plan.html) · [NPT 资料说明](npt/README.md) · [声音工程设计](voice/ROADMAP.zh-CN.md) · [配套学习](voice/LEARNING.zh-CN.md)
+[新对话交接](HANDOFF.zh-CN.md) · [离线进度板](project-plan.html) · [NPT 资料说明](npt/README.md) · [声音工程设计](voice/ROADMAP.zh-CN.md) · [自学检索目录](study-index.html) · [声音练习](voice/LEARNING.zh-CN.md)
 
 **B02a 已完成。** [第三轮精校](npt/zh-review-03.tsv)保留 F288 章题、改译 F289–F291。[下一批 B02b](npt/work/NPT-ZH-2.html#FIRST_27_1664) 从 §2.2 的 F292 开始，先校到 F314。声音工程已确定交付 **Standalone 独立版**，VST3 插件另行选择。
 
