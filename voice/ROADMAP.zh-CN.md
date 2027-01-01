@@ -4,6 +4,18 @@
 
 [全项目交接](../HANDOFF.zh-CN.md) · [自学检索目录](../study-index.html) · [声音练习](LEARNING.zh-CN.md) · [零安装听觉实验](first-sound.html) · [验收记录表](voice-acceptance.tsv)
 
+## 这条路线从哪里来
+
+早期的 [Qt 生成器](https://github.com/l257737602/Hypothetical-steady-state-vocal-signal-IPA-generator) 用滑块展示 IPA，主要用于教学。许多控制量同时变化时，输出容易叠加大量附标，旧规则也缺少文献依据。NPT 转写和中文试译留下了可回查的原页、例词和音标，项目据此改为先建立音值记录，再分别做记音和发声。比如 [0A 与 1A 的原页](../npt/work/NPT-ZH-8.html#MAIN_34_2485)能帮助核定符号和分类，声线参数仍要实测。
+
+| 时间 | 已形成的材料或决定 | 影响 |
+| --- | --- | --- |
+| 首次交接前 · `01b32b6` | [三个声音实验](first-sound.html)能数周期、看谐波和调音色。同步建立声音路线、练习和首批 23 个验收用例。 | 先用 canIPA 记录音值，后做 offIPA 转换。参考 [VoxFigura](https://github.com/Nephelium/VoxFigura) 的构音控制，另留一条扩展路线。声音演示未做 NPT 声线标定。 |
+| B02a · `475ffd7` | 确认 Standalone 要能直接启动，增补 APP01，用例总数增至 24 个。 | 独立打开、选设备、演奏、保存与导出都要在无宿主环境下验证。 |
+| 首次交接后 · B02b · `affaaf8` | 确认 VST3 也必须交付。 | 总计划 P02 记录决定。P04 构建两版，P05 分开验收。VST3 还要进 DAW 测扫描、自动化、工程重开和离线渲染。 |
+
+[现有 24 个用例](voice-acceptance.tsv)都待实测。用例编号与[总路线](../PROJECT-PLAN.zh-CN.md#项目沿革)中的任务编号各自独立。可以先做 S01 的单参数观察，尚未选定最终合成引擎。
+
 ## 一、先分清三个问题
 
 | 问题 | 采用的依据 | 第一版如何处理 |

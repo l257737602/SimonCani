@@ -228,21 +228,130 @@ body{background:white}
  .personal .handoff,.personal .ack,.personal small{margin-left:0}
  .personal small{display:block;margin-top:4px}
 }
+/* Project history is independent of the editable task list. */
+.origins{margin:16px 0 19px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.origins>summary{display:flex;gap:8px 16px;align-items:center;list-style:none;padding:13px 19px;border-radius:12px}
+.origins>summary::-webkit-details-marker{display:none}
+.origins>summary:hover{background:#eef6f2}
+.origins>summary:after{content:"";width:8px;height:8px;border:solid var(--marine);border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 4px 4px 1px}
+.origins[open]>summary:after{transform:rotate(225deg);margin:4px 4px 0 1px}
+.origins>summary b{color:var(--marine);font-size:16px}
+.origins>summary span{font-size:14px}
+.origins>summary small{margin-left:auto}
+.origins>summary strong{font-variant-numeric:tabular-nums;color:var(--ink);font-size:15px}
+.origins[open]>summary{border-radius:12px 12px 0 0}
+#history{scroll-margin-top:70px;border-top:1px solid var(--line)}
+.origin-intro{padding:18px 22px;background:#edf6f1;border-bottom:1px solid var(--line)}
+.origin-intro h2{font-size:19px;margin-bottom:6px}
+.origin-intro p,.origin-end p{font-size:14px;color:#355561}
+.origin-list{padding:0 22px;list-style:none;margin:0;counter-reset:stage}
+.origin-list li{display:grid;grid-template-columns:35px minmax(143px,1fr) minmax(0,2.7fr) minmax(142px,.91fr);gap:0 16px;padding:20px 0 20px;position:relative;counter-increment:stage}
+.origin-list li+li{border-top:1px solid #e3ebe7}
+.origin-list li:before{content:counter(stage,decimal-leading-zero);display:grid;place-items:center;background:#e2f1eb;border:1px solid #badcca;color:#115a46;border-radius:50%;width:32px;height:32px;font:600 13px/1 "Segoe UI",sans-serif;z-index:1}
+.origin-list li:not(:last-child):after{content:"";position:absolute;top:54px;bottom:-21px;left:16px;border-left:1px solid #bfd9ce}
+.origin-list small{color:var(--marine);font-weight:600;font-size:12px;display:block}
+.origin-list h3{margin:3px 0 0;font-size:16px;line-height:1.45}
+.origin-list p{font-size:14px;line-height:1.8}
+.origin-refs{display:flex;align-items:flex-start;flex-direction:column;gap:5px;font-size:13px;padding-left:15px;border-left:1px solid var(--line)}
+.origin-end{background:#f5f8fc;padding:15px 22px;border-top:1px solid var(--line);border-radius:0 0 12px 12px}
+.origin-end .linkset{margin-top:10px;font-size:13px}
+.origin-end button{padding:4px 10px}
+@media(max-width:890px){
+ .origin-list li{grid-template-columns:35px minmax(140px,1fr) minmax(0,2.7fr)}
+ .origin-refs{grid-column:3;flex-direction:row;flex-wrap:wrap;gap:4px 16px;margin-top:8px;border:0;padding:0}
+}
+@media(max-width:640px){
+ .origins>summary{display:grid;grid-template-columns:minmax(0,1fr) auto 12px;gap:3px 9px;padding:12px 14px}
+ .origins>summary small{grid-column:2;grid-row:1;font-size:12px}
+ .origins>summary strong{font-size:13px}
+ .origins>summary span{grid-column:1/-1;grid-row:2;font-size:13px;color:var(--muted)}
+ .origins>summary:after{grid-column:3;grid-row:1}
+ #history{scroll-margin-top:95px}
+ .origin-intro,.origin-end{padding:14px}
+ .origin-intro h2{font-size:17px}
+ .origin-list{padding:0 14px}
+ .origin-list li{grid-template-columns:34px minmax(0,1fr);column-gap:10px}
+ .origin-list p,.origin-refs{grid-column:2;margin-top:7px}
+ .origin-list h3{margin:1px 0 0}
+}
+@media print{.origin-list li,.origin-end,.origin-intro{break-inside:avoid}}
 </style>
 </head>
 <body>
 <header>
  <div class="wrap bar">
   <div class="brand"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="#cbede1"/><path d="M6 17h4m1-5v10m4-15v20m4-17v14m4-10v6m2-3h3" fill="none" stroke="#143c3d" stroke-width="2" stroke-linecap="round"/></svg>SimonCani<span>项目进度板</span></div>
-  <div class="tools"><span id="save" role="status"></span><a href="HANDOFF.zh-CN.md" target="_blank" rel="noopener">项目交接</a><a href="PROJECT-PLAN.zh-CN.md" target="_blank" rel="noopener">完整路线</a><a href="study-index.html" target="_blank" rel="noopener">自学目录</a><button id="export">导出进度</button><button id="import">导入进度</button><input hidden type="file" id="picker" accept="application/json,.json"></div>
+  <div class="tools"><span id="save" role="status"></span><a href="#history">项目沿革</a><a href="HANDOFF.zh-CN.md" target="_blank" rel="noopener">项目交接</a><a href="PROJECT-PLAN.zh-CN.md" target="_blank" rel="noopener">完整路线</a><a href="study-index.html" target="_blank" rel="noopener">自学目录</a><button id="export">导出进度</button><button id="import">导入进度</button><input hidden type="file" id="picker" accept="application/json,.json"></div>
  </div>
 </header>
 <main class="wrap">
  <div class="title between"><h1>接下来做什么</h1><span class="note">“我”指 Codex，“你”指项目作者</span></div>
- <noscript>本页需要 JavaScript。也可以打开上方的完整路线。</noscript>
+ <noscript>任务勾选和筛选需要 JavaScript。下方的项目沿革可以直接阅读。</noscript>
  <div id="next" class="nextrow"></div>
  <nav id="roles" class="roles" aria-label="按分工筛选"></nav>
  <div id="resume"></div>
+ <details class="origins">
+  <summary><b>项目沿革</b><span>从补字到译书，为什么又做歌唱合成？</span><small>全稿精校 <strong id="bookTotal">259 / 3,252</strong> 组</small></summary>
+  <div id="history">
+   <div class="origin-intro">
+    <h2>交接文档建立时，书稿已经精校了 144 组</h2>
+    <p>前言和第 1 章的 140 组早于总计划。第 2 章开头的 4 组属于计划内的 B02a。<span id="verifiedCount">全稿累计数只在计划已校数上加 140 组。</span>这里按仓库记录统计，个人勾选只影响下方进度。</p>
+   </div>
+   <ol class="origin-list" aria-label="交接前的八个阶段">
+    <li>
+     <div><small>接手字体</small><h3>先查 65 个符号</h3></div>
+     <p>为把 NPT 做成可编辑的 Word 书稿，先对照上游 SimonCani、四份 SFD 源文件和 Sophonetica。图 8.3 的 60 个元音格已有对应字形。图 7.1 的 5 个内爆音在源文件里找到了候选轮廓。</p>
+     <div class="origin-refs"><a href="NPT-proof/SimonCani-proof.docx" target="_blank" rel="noopener">最初的校样</a><a href="NPT-proof/SimonCani-NPT-map.json" target="_blank" rel="noopener">65 项对照</a></div>
+    </li>
+    <li>
+     <div><small>回看原页</small><h3>同一个 Ç，四种印形</h3></div>
+     <p>打开第 22 章搜 #Ç，可以看到 71 处复制结果相同的字符，其中有右引号，也有图上的记号。项目逐页登记四份 PDF，共 361 页、874,279 次文字绘制。按轮廓和字宽区分出 3,160 种印形。</p>
+     <div class="origin-refs"><a href="npt/work/NPT-22.html" target="_blank" rel="noopener">第 22 章对读</a><a href="npt/work/chapter-signs.png" target="_blank" rel="noopener">印形与章号对照</a><a href="npt/work/review.html" target="_blank" rel="noopener">字形检索</a></div>
+    </li>
+    <li>
+     <div><small>字体 0.100–0.190</small><h3>从能显示到能输入</h3></div>
+     <p>独立试验版逐步补入元音、辅音、声调、连字和叠印。第 7–14 章的 8,294 条核对记录都有输入或试排方案。主版可排 3,072 种印形，另 88 种封面印形用 Arial 样式重排。音值仍要结合上下文判断。</p>
+     <div class="origin-refs"><a href="npt/work/reading.html" target="_blank" rel="noopener">原页核对</a><a href="npt/work/inputs.html" target="_blank" rel="noopener">244 组输入样张</a><a href="npt/work/SimonCani-Cover.docx" target="_blank" rel="noopener">可编辑封面</a></div>
+    </li>
+    <li>
+     <div><small>英文转写</small><h3>三卷书稿能回查原页</h3></div>
+     <p>FIRST、MAIN 和第 22 章转成可编辑英文稿，保留 12,126 个书签。图 10.1 的 603 个非空格可逐格编辑。WPS 导出曾漏掉附标和章号，补入 3,153 个兼容别名后，三卷校样的正文核对通过。</p>
+     <div class="origin-refs"><a href="npt/work/NPT-First.html" target="_blank" rel="noopener">前言至第 6 章</a><a href="npt/work/NPT-Main.html" target="_blank" rel="noopener">第 7–14 章</a><a href="npt/work/NPT-10.1.docx" target="_blank" rel="noopener">图 10.1</a><a href="npt/work/wps-codes.tsv" target="_blank" rel="noopener">WPS 码位</a></div>
+    </li>
+    <li>
+     <div><small>中文试译</small><h3>从 76 组选段到 3,252 组</h3></div>
+     <p>第一辑用 76 组选段、123 组音标和特殊符号试排，再逐章译完前言、第 1–14 章及第 22 章。中文统一用寒蝉半圆体，音标用 SimonCani。第 15–21 章缺原页，暂挂。选段与合订本复用分章内容，只计一次。</p>
+     <div class="origin-refs"><a href="npt/work/NPT-ZH.html" target="_blank" rel="noopener">第一辑</a><a href="npt/work/NPT-ZH-0-6.html" target="_blank" rel="noopener">第一卷合订本</a><a href="npt/work/NPT-ZH-22.html" target="_blank" rel="noopener">第 22 章译稿</a></div>
+    </li>
+    <li>
+     <div><small>2026.12.30–31</small><h3>迁盘、备份与两轮校订</h3></div>
+     <p>迁盘后分批保存原件、源文件和校样，提交 a7fcf5a 时共 3,697 个文件。第一轮跨章核对 437 条术语，修订 47 段。第二轮逐段精校前言和第 1 章的 140 组，核过 233 组例音及符号。这 140 组早于总计划。</p>
+     <div class="origin-refs"><a href="npt/zh-review-01.tsv" target="_blank" rel="noopener">第一轮修订</a><a href="npt/zh-review-02.tsv" target="_blank" rel="noopener">第二轮修订</a><a href="npt/work/NPT-ZH-0-1.html" target="_blank" rel="noopener">前言与第 1 章</a></div>
+    </li>
+    <li>
+     <div><small>项目扩展</small><h3>从 IPA 教学到歌唱合成</h3></div>
+     <p>旧 Qt 工具用于教学。新设计从 NPT 重建音值记录，优先生成 canIPA，另做 offIPA 转换。VoxFigura 提供构音控制参考，扩展和自己的合成器分开验收。已有数周期、看谐波、调音色三个演示，声线标定和产品开发仍待做。</p>
+     <div class="origin-refs"><a href="voice/first-sound.html" target="_blank" rel="noopener">试听实验</a><a href="voice/ROADMAP.zh-CN.md" target="_blank" rel="noopener">工程路线</a><a href="voice/voice-acceptance.tsv" target="_blank" rel="noopener">验收用例</a></div>
+    </li>
+    <li>
+     <div><small>2026.12.31</small><h3>第一次交接</h3></div>
+     <p>总计划分为 9 条工作线、82 项任务，余下 3,112 组分成 178 批。B02a 校了第 2 章章题和 §2.1 的 4 组，并确定要 Standalone。交接文档建立时累计精校 144 组，下一段是 F292。B02a 已在计划内。</p>
+     <div class="origin-refs"><a href="npt/zh-review-03.tsv" target="_blank" rel="noopener">B02a 修订</a><a href="HANDOFF.zh-CN.md#交接记录" target="_blank" rel="noopener">交接记录</a><a href="study-index.html" target="_blank" rel="noopener">自学目录</a></div>
+    </li>
+   </ol>
+   <div class="origin-end">
+    <p><b>交接以后</b>　B02b 期间又确定了 VST3。P02 记录两版都要，独立版和插件仍分别等待构建与验收。可以从下面的任务回看当时的决定，或继续推进音值和字体工作。</p>
+    <div class="linkset">
+     <button type="button" data-go="B02a">B02a　首批精校</button>
+     <button type="button" data-go="F01">F01　连结弧</button>
+     <button type="button" data-go="D01">D01　音值卡</button>
+     <button type="button" data-go="S01">S01　构音观察</button>
+     <button type="button" data-go="P02">P02　双版本决定</button>
+     <a href="#todo">任务清单</a>
+    </div>
+   </div>
+  </div>
+ </details>
  <section class="panel" aria-label="路线总览">
   <div class="between"><h2>项目路线</h2><div class="stats" id="stats"></div></div>
   <div id="flow"></div>
@@ -268,7 +377,7 @@ body{background:white}
    <p style="margin-top:10px">勾选和笔记保存在当前浏览器。换路径、换电脑、清除浏览器数据之前，请先导出 JSON。若提示仅本页有效，请在关闭前导出。本页不会改动原稿或源码。外部链接需要联网。</p>
   </details>
   <details class="extra"><summary>我怎样校完一批书稿？</summary><div class="steps" id="routine"></div>
-   <p style="margin-top:10px"><a href="npt/zh-terms.tsv" target="_blank" rel="noopener">查 437 条术语</a>　<a href="npt/zh-review-02.tsv" target="_blank" rel="noopener">看上一轮修订格式</a>　<a href="npt/README.md" target="_blank" rel="noopener">读项目说明</a></p>
+   <p style="margin-top:10px"><a href="npt/zh-terms.tsv" target="_blank" rel="noopener">查 437 条术语</a>　<a href="npt/zh-review-02.tsv" target="_blank" rel="noopener">看前言和第 1 章修订格式</a>　<a href="npt/README.md" target="_blank" rel="noopener">读项目说明</a></p>
   </details>
  </section>
  <section id="todo">
@@ -289,7 +398,7 @@ body{background:white}
   <div id="list"></div>
  </section>
  <footer>
-  <p>书稿第九轮已校至图 2.11 首行，下一段 F418。计划共 3,112 组，已校 119 组，还剩 2,993 组。批次按对齐表中的实际记录计数，允许段号跳号。这里的进度仅记录这份计划。</p>
+  <p>书稿第九轮已校至图 2.11 首行，下一段 F418。计划共 3,112 组，已校 119 组，还剩 2,993 组。批次按对齐表中的实际记录计数，允许段号跳号。全稿另含计划前已校的 140 组，详见<a href="#history">项目沿革</a>。</p>
   <p>任务编号与 <a href="voice/voice-acceptance.tsv" target="_blank" rel="noopener">24 个声音验收用例</a> 的编号分开使用。另见 <a href="voice/ROADMAP.zh-CN.md" target="_blank" rel="noopener">声音工程路线</a> 和 <a href="voice/LEARNING.zh-CN.md" target="_blank" rel="noopener">学习清单</a>。</p>
  </footer>
 </main>
@@ -3840,6 +3949,15 @@ const checkpoints=[
  ['review-09+dual',['B02e.F393']]
 ];
 const baseline=checkpoints[checkpoints.length-1][0];
+// Count the pre-plan chapters once. The historical snapshot ignores local checkboxes.
+const earlyPairs=140;
+const plannedCuts=lines.B.flatMap(t=>t.cuts.map(c=>[t.id+'.'+c[0],c[2]]));
+const countPairs=selection=>plannedCuts.reduce((sum,[k,n])=>sum+(!selection||selection.has(k)?n:0),0);
+const planTotal=countPairs();
+const recordedPairs=countPairs(new Set(checkpoints.flatMap(([,items])=>items)));
+const formatNumber=n=>n.toLocaleString('zh-CN');
+$('bookTotal').textContent=formatNumber(earlyPairs+recordedPairs)+' / '+formatNumber(earlyPairs+planTotal);
+$('verifiedCount').textContent='目前全稿已精校 '+earlyPairs+' + '+formatNumber(recordedPairs)+' = '+formatNumber(earlyPairs+recordedPairs)+' 组，余 '+formatNumber(planTotal-recordedPairs)+' 组。';
 const clicked=new Set(['B02e']);
 const personalTasks=tasks.filter(t=>t.personal);
 const personalIDs=new Set(personalTasks.map(t=>t.id));
@@ -3970,8 +4088,8 @@ function overview(){
  resume();renderRoles();
  const n=tasks.filter(t=>status[t.id].ok).length;
  const b=lines.B.reduce((s,t)=>s+status[t.id].n,0);
- const pairs=lines.B.flatMap(t=>t.cuts.filter(c=>done.has(t.id+'.'+c[0]))).reduce((s,c)=>s+c[2],0);
- $('stats').innerHTML='已完成 <strong>'+n+' / '+tasks.length+'</strong> 项　·　书稿 <strong>'+b+' / 178</strong> 批　·　<strong>'+pairs.toLocaleString('zh-CN')+' / 3,112</strong> 组对照';
+ const pairs=countPairs(done);
+ $('stats').innerHTML='已完成 <strong>'+n+' / '+tasks.length+'</strong> 项　·　书稿 <strong>'+b+' / '+plannedCuts.length+'</strong> 批　·　<strong>'+formatNumber(pairs)+' / '+formatNumber(planTotal)+'</strong> 组对照';
  $('next').innerHTML=suggest('book')+suggest('vox');
  $('flow').innerHTML='<div class="route book">'+node('B')+edge(true)+node('F')+edge()+node('E')+'<span class="aside">译文和字体一起回查，<br>按卷验收。</span></div>'+
  '<div class="route vox">'+node('D')+edge()+node('G')+edge()+node('X')+edge()+node('V')+'</div>'+
@@ -4047,7 +4165,7 @@ function go(id){
  el.scrollIntoView({block:'start'});el.querySelector('summary').focus({preventScroll:true});
 }
 $('group').innerHTML='<option value="">全部路线</option>'+groups.map(g=>'<option value="'+g[0]+'">'+g[0]+' · '+safe(g[1])+'</option>').join('');
-$('starter').innerHTML=starter.map(([id,title,action,stop])=>'<div><b><button data-go="'+id+'">'+id+'　'+safe(title)+'</button>　<span class="owner '+roleClass(byID[id])+'">'+byID[id].role+'</span></b>'+safe(action+stop)+'</div>').join('')+'<div><b>下一轮</b>从 B02e 第一批 F393–F417 续校，或在 D01 完成后开始 D02。修订与未决项分别记录，留下下次起点。</div>';
+$('starter').innerHTML=starter.map(([id,title,action,stop])=>'<div><b><button data-go="'+id+'">'+id+'　'+safe(title)+'</button>　<span class="owner '+roleClass(byID[id])+'">'+byID[id].role+'</span></b>'+safe(action+stop)+'</div>').join('')+'<div><b>下一轮</b>按页首推荐的下一批续校，或在 D01 完成后开始 D02。修订与未决项分别记录，留下下次起点。</div>';
 $('routine').innerHTML=routine.map(([a,b],i)=>'<div><b>'+(i+1)+'　'+a+'</b>'+safe(b)+'</div>').join('');
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
