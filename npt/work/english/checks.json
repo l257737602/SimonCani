@@ -1,0 +1,45 @@
+{
+  "scope": "NPT 0–14, 22 · E02 + E02a",
+  "source_pages": [
+    90,
+    227,
+    26,
+    18
+  ],
+  "group_count": 284,
+  "block_kinds": {
+    "plate": 268,
+    "table": 10,
+    "unlabelled": 5,
+    "ornament": 20
+  },
+  "blocks_with_labels": 278,
+  "proposed_zh": {
+    "保留原图＋另加中文图例": 236,
+    "重绘曲线＋另加中文图例": 24,
+    "重排表格": 18,
+    "保留原图": 25
+  },
+  "pages_paths": 37465,
+  "pages_text_objects": 33733,
+  "cover_arial": 204,
+  "pages": 361,
+  "pages_paints": 874279,
+  "blocks_paths": 37163,
+  "blocks_text_objects": 11660,
+  "visible_block_paints": 44282,
+  "blocks": 303,
+  "blocks_paints": 54838,
+  "distinct_block_shapes": 2280,
+  "clipped_glyphs": 0,
+  "missing_cmap": 0,
+  "source_checks": "Characters, sequence indices, sizes, coordinates (0.06 pt), crop bounds, embedded font, original bookmarks, ZIP CRC, HTML / page SVG match.",
+  "limits": "No semantic or human visual certification. Page design and figure text remain in English. Arial on the cover uses system fonts.",
+  "sha256": {
+    "NPT-English.html": "a10e531d3bde39cfaeb013b4f904b6ebfc818e2bfa6fddfd2a37141f74434d9e",
+    "NPT-English-Figures.zip": "990677db949b8b07232e85dae5d6c9572ea0da52ce92707e4c2386f24feeee24",
+    "inventory.json": "f38962c0510c8a5cb08a7de6c5e80d29cbf9b3b7a4c8c61d6aa4d88dcba07fc5",
+    "figures.tsv": "3d6db50a2e53e448dfd09d20a4ac0fedb5eceab85e2b37318bf8fc58af592373",
+    "SimonCani-NPT-Main.otf": "f8b8a451f3680aa4386d05d0269f9417634c65307f0ce82edb9c8e5c4232c544"
+  }
+}
