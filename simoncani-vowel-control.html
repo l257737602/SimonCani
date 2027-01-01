@@ -1,0 +1,201 @@
+<div class="viz-dotted-background" id="scvowel27">
+  <section class="sc-editor" aria-label="SimonCani 音段编辑器概念稿">
+    <header><b>SimonCani</b><span>音段编辑　/　无声示意</span></header>
+    <div class="sc-body">
+      <div class="sc-toolbar">
+        <div class="sc-presets" role="group" aria-label="canIPA 目标元音">
+          <button type="button" data-v="0" aria-pressed="true">i <small>0A</small></button>
+          <button type="button" data-v="1" aria-pressed="false">ᴉ <small>1A</small></button>
+          <button type="button" data-v="2" aria-pressed="false">a <small>2F</small></button>
+          <button type="button" data-v="3" aria-pressed="false">u <small>9A</small></button>
+        </div>
+        <div class="sc-modes" role="group" aria-label="编辑对象">
+          <button type="button" data-mode="shape" aria-pressed="true">构音</button>
+          <button type="button" data-mode="sing" aria-pressed="false">演唱</button>
+        </div>
+      </div>
+      <div data-pane="shape" class="sc-pair">
+        <div>
+          <div class="sc-line"><strong>元音位置</strong><span>相对坐标</span></div>
+          <div class="sc-xy">
+            <div class="sc-field" aria-hidden="true">
+              <div class="sc-grid">
+                <span style="left:0%;top:0%">i</span>
+                <span style="left:25%;top:0%">ᴉ</span>
+                <span style="left:100%;top:0%">u</span>
+                <span style="left:50%;top:100%">a</span>
+                <i class="sc-point"></i>
+              </div>
+            </div>
+            <span class="sc-high">高</span><span class="sc-low">低</span>
+            <span class="sc-front">前</span><span class="sc-back">后</span>
+          </div>
+          <div class="sc-scale" data-rows="pos"></div>
+        </div>
+        <div>
+          <div class="sc-line"><strong>颌、唇与软腭</strong><span>相对量</span></div>
+          <div class="sc-scale" data-rows="shape"></div>
+          <label class="sc-link"><input type="checkbox" checked> 开颌和唇孔随高低联动</label>
+        </div>
+      </div>
+      <div data-pane="sing" class="sc-pair" hidden>
+        <div>
+          <div class="sc-line"><strong>一字两音</strong><span>元音落在拍点</span></div>
+          <div class="sc-score" role="img" aria-label="单个辅音，两个音符共用延长的元音">
+            <div class="sc-beat"></div>
+            <div class="sc-note sc-n1">C4</div><div class="sc-note sc-n2">E4</div>
+            <svg class="sc-f0" width="100%" height="100%" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            <div class="sc-onset">m</div><div class="sc-sustain">i</div>
+          </div>
+          <div data-rows="timing" class="sc-scale"></div>
+        </div>
+        <div>
+          <div class="sc-line"><strong>发声与表情</strong><span>音符内偏移</span></div>
+          <div data-rows="sing" class="sc-scale"></div>
+        </div>
+      </div>
+      <footer aria-live="polite"><span class="sc-target"></span><span class="sc-guess"></span></footer>
+    </div>
+  </section>
+</div>
+<style>
+#scvowel27{color-scheme:light dark;container-type:inline-size;padding:12px 0}
+#scvowel27 .sc-editor{--canvas:light-dark(#fcfdfc,#17201f);--paper:light-dark(#eff5f2,#202e2b);--line:light-dark(#d9e4df,#384944);--ink:light-dark(#173430,#e3f1ec);--tone:light-dark(#536b65,#a7bdb6);--jade:light-dark(#087b67,#67dac0);--sel:light-dark(#d9efe8,#224c40);--brass:light-dark(#a35a17,#ffbd71);color:var(--ink);background:var(--canvas);font:14px/1.4 system-ui,"Microsoft YaHei",sans-serif;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+#scvowel27 *{box-sizing:border-box}
+#scvowel27 [hidden]{display:none!important}
+#scvowel27 header,#scvowel27 .sc-toolbar,#scvowel27 footer,#scvowel27 .sc-line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#scvowel27 header{background:light-dark(#173d38,#102b28);color:#ecfff8;padding:14px 16px;justify-content:flex-start;gap:17px}
+#scvowel27 header b{font-size:17px;letter-spacing:.3px;font-weight:600}
+#scvowel27 header span{font-size:12px;color:#b4dad1}
+#scvowel27 .sc-body{padding:15px 17px 12px}
+#scvowel27 .sc-presets,#scvowel27 .sc-modes{display:flex;gap:5px}
+#scvowel27 button{color:var(--ink);background:var(--paper);border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;gap:7px;height:42px;border-radius:8px;font:inherit;padding:0 13px}
+#scvowel27 .sc-presets button{font:22px Georgia,serif}
+#scvowel27 button small{font:12px system-ui,sans-serif;color:var(--tone)}
+#scvowel27 .sc-presets button[aria-pressed=true]{background:var(--sel);border-color:var(--jade);color:var(--jade)}
+#scvowel27 .sc-modes button[aria-pressed=true]{background:var(--ink);color:var(--canvas)}
+#scvowel27 .sc-pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:18px 0 12px}
+#scvowel27 .sc-pair>div{min-width:0}
+#scvowel27 .sc-line span,#scvowel27 .sc-link{font-size:12px;color:var(--tone)}
+#scvowel27 .sc-line{margin-bottom:10px}
+#scvowel27 .sc-line strong{font-weight:600}
+#scvowel27 .sc-xy,#scvowel27 .sc-score{position:relative;height:166px;margin-bottom:11px;background:var(--paper);border-radius:9px}
+#scvowel27 .sc-xy>span{position:absolute;font-size:12px;color:var(--tone);pointer-events:none}
+#scvowel27 .sc-high{left:8px;top:18px}
+#scvowel27 .sc-low{left:8px;bottom:29px}
+#scvowel27 .sc-front{left:34px;bottom:4px}
+#scvowel27 .sc-back{right:19px;bottom:4px}
+#scvowel27 .sc-field{position:absolute;inset:0;cursor:crosshair;touch-action:none;user-select:none}
+#scvowel27 .sc-grid{position:absolute;inset:26px 24px 37px 39px;background:linear-gradient(to right,var(--line) 1px,transparent 1px) 0 0/25% 100%,linear-gradient(to bottom,var(--line) 1px,transparent 1px) 0 0/100% 20%;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+#scvowel27 .sc-grid span,#scvowel27 .sc-point{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;width:25px;height:25px;border-radius:50%;font:19px Georgia,serif;color:var(--ink);background:var(--canvas);border:1px solid var(--line);pointer-events:none}
+#scvowel27 .sc-point{width:31px;height:31px;border:2px solid var(--jade);background:transparent;box-shadow:0 0 0 3px color-mix(in srgb,var(--jade) 14%,transparent)}
+#scvowel27 .sc-point:after{content:"";position:absolute;top:-4px;right:-3px;border-radius:50%;width:8px;height:8px;background:var(--jade)}
+#scvowel27 .sc-scale{display:grid;gap:6px}
+#scvowel27 .sc-slider{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:center;padding:0;font:inherit;color:var(--ink);margin:0}
+#scvowel27 output{text-align:right;color:var(--jade);font:500 13px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+#scvowel27 input{accent-color:var(--jade);margin:0}
+#scvowel27 input[type=range]{width:100%;grid-column:1/-1;min-width:0;height:24px;padding:0}
+#scvowel27 .sc-link{display:flex;gap:7px;align-items:center;min-height:30px;margin-top:5px}
+#scvowel27 .sc-link input{width:16px;height:16px}
+#scvowel27 footer{border-top:1px solid var(--line);padding-top:12px;font-size:13px;gap:4px 12px}
+#scvowel27 .sc-target{font-weight:600}
+#scvowel27 .sc-guess{color:var(--tone)}
+#scvowel27 .sc-score{overflow:hidden;background:repeating-linear-gradient(to bottom,var(--line) 0 1px,transparent 1px 25px),var(--paper);font:12px system-ui,sans-serif}
+#scvowel27 .sc-note,#scvowel27 .sc-onset,#scvowel27 .sc-sustain{position:absolute;display:grid;place-items:center;background:var(--sel);height:26px;border-radius:5px;color:var(--ink)}
+#scvowel27 .sc-n1{left:20%;top:72px;width:32%}
+#scvowel27 .sc-n2{left:52%;top:22px;width:48%}
+#scvowel27 .sc-onset,#scvowel27 .sc-sustain{top:126px;font:18px Georgia,serif}
+#scvowel27 .sc-sustain{left:20%;width:80%}
+#scvowel27 .sc-onset{right:80%;color:var(--brass);background:color-mix(in srgb,var(--brass) 14%,var(--canvas))}
+#scvowel27 .sc-beat{position:absolute;left:20%;top:0;bottom:0;width:1px;background:var(--tone)}
+#scvowel27 .sc-f0{position:absolute;inset:0;color:var(--jade)}
+@container (max-width:550px){#scvowel27 .sc-pair{grid-template-columns:1fr;gap:14px}#scvowel27 .sc-body{padding:12px}#scvowel27 button{padding:0 10px}#scvowel27 .sc-presets{width:100%}#scvowel27 .sc-presets button{flex:1;padding:0 4px}#scvowel27 .sc-modes{width:100%}#scvowel27 .sc-modes button{flex:1}#scvowel27 header{gap:10px;padding:12px}}
+@media(pointer:coarse){#scvowel27 button,#scvowel27 .sc-link{min-height:44px}#scvowel27 input[type=range]{height:32px}}
+</style>
+<script>
+(()=>{
+ const root=document.getElementById('scvowel27'),one=s=>root.querySelector(s),all=s=>Array.from(root.querySelectorAll(s));
+ const vowels=[['i','0A',0,0,14,24,0,0],['ᴉ','1A',25,0,16,25,0,0],['a','2F',50,100,86,82,0,0],['u','9A',100,0,18,12,93,77]];
+ let selected=0,mode='shape';
+ const controls={},labels={},units={},link=one('.sc-link input'),grid=one('.sc-grid'),field=one('.sc-field');
+ const rows={
+ pos:[['x','前 → 后',0,100,0,'%'],['y','高 → 低',0,100,0,'%']],
+ shape:[['jaw','下颌开度',0,100,14,'%'],['gap','唇孔开度',0,100,24,'%'],['round','圆唇程度',0,100,0,'%'],['pro','唇前伸',0,100,0,'%'],['nas','鼻腔耦合',0,100,0,'%']],
+ timing:[['lead','辅音提前',60,250,125,' ms'],['glide','音符间滑音',0,200,55,' ms']],
+ sing:[['fine','音高微调',-100,100,0,' 音分'],['drive','发声力度',0,100,60,'%'],['air','气声',0,100,15,'%'],['vib','颤音深度',0,100,30,' 音分'],['rate','颤音速度',3,9,5.5,' Hz',0.1]]
+ };
+ const value=k=>+controls[k].value;
+ const limit=x=>Math.min(100,Math.max(0,Math.round(x)));
+ function couple(){
+   if(!link.checked)return;
+   const p=vowels[selected],delta=value('y')-p[3];
+   controls.jaw.value=limit(p[4]+.72*delta);
+   controls.gap.value=limit(p[5]+.58*delta);
+ }
+ function score(){
+   const w=one('.sc-score').getBoundingClientRect().width;
+   if(w<=0)return;
+   one('.sc-onset').style.width=value('lead')/12.5+'%';
+   one('.sc-sustain').textContent=vowels[selected][0];
+   const t0=400,glide=Math.max(1,value('glide'));
+   let path='';
+   for(let t=0;t<=1000;t+=2){
+     const q=Math.max(0,Math.min(1,(t-t0)/glide+.5));
+     const n=q*q*(3-2*q),v=Math.min(1,Math.max(0,(t-440)/160));
+     const y=105-50*n-.12*(value('fine')+v*value('vib')*Math.sin(t*.002*Math.PI*value('rate')));
+     path+=(t?'L':'M')+(w*(.2+.0008*t)).toFixed(2)+' '+y.toFixed(2);
+   }
+   one('.sc-f0 path').setAttribute('d',path);
+   one('.sc-score').setAttribute('aria-label','辅音 m 提前 '+value('lead')+' 毫秒，元音 '+vowels[selected][0]+' 持续两个音符。');
+ }
+ function draw(){
+   Object.keys(controls).forEach(k=>{labels[k].textContent=value(k)+units[k]});
+   const x=value('x'),y=value('y'),v=vowels[selected];
+   one('.sc-point').style.left=x+'%';one('.sc-point').style.top=y+'%';
+   one('.sc-target').textContent='原目标　'+v[1]+'  ['+v[0]+']';
+   const refs=vowels.filter(p=>Math.hypot(p[2]-x,p[3]-y)<=15&&Math.abs(p[6]-value('round'))<=20);
+   const ref=refs.length?'邻近示例　'+refs.map(p=>p[0]).join(' / '):'四个示例以外';
+   one('.sc-guess').textContent=mode==='shape'?ref+'　·　声音未标定':'[m'+v[0]+']　·　一次起音，元音延长';
+   if(mode==='sing')score();
+ }
+ for(const [section,specs] of Object.entries(rows)){
+   const box=one('[data-rows="'+section+'"]');
+   for(const [key,title,min,max,initial,unit,step] of specs){
+     const label=document.createElement('label'),o=document.createElement('output'),input=document.createElement('input');
+     label.className='sc-slider';label.textContent=title;
+     input.type='range';input.min=min;input.max=max;input.step=step||1;input.value=initial;input.setAttribute('aria-label',title);
+     controls[key]=input;labels[key]=o;units[key]=unit;
+     label.append(o,input);box.append(label);
+     input.addEventListener('input',()=>{
+       if(key==='jaw'||key==='gap')link.checked=false;
+       if(key==='y')couple();
+       draw();
+     });
+   }
+ }
+ function preset(i){
+   selected=i;
+   all('[data-v]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.v===i)));
+   ['x','y','jaw','gap','round','pro'].forEach((k,j)=>{controls[k].value=vowels[i][j+2]});
+   controls.nas.value=0;draw();
+ }
+ all('[data-v]').forEach(b=>b.addEventListener('click',()=>preset(+b.dataset.v)));
+ all('[data-mode]').forEach(b=>b.addEventListener('click',()=>{
+   mode=b.dataset.mode;
+   all('[data-mode]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));
+   all('[data-pane]').forEach(p=>p.hidden=p.dataset.pane!==mode);
+   draw();
+ }));
+ link.addEventListener('change',()=>{couple();draw()});
+ function move(e){
+   const r=grid.getBoundingClientRect();
+   controls.x.value=limit((e.clientX-r.left)*100/r.width);
+   controls.y.value=limit((e.clientY-r.top)*100/r.height);
+   couple();draw();
+ }
+ field.addEventListener('pointerdown',e=>{field.setPointerCapture(e.pointerId);move(e)});
+ field.addEventListener('pointermove',e=>{if(field.hasPointerCapture(e.pointerId))move(e)});
+ new ResizeObserver(()=>{if(mode==='sing')score()}).observe(one('.sc-score'));
+ preset(0);
+})();
+</script>
