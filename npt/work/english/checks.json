@@ -36,10 +36,10 @@
   "source_checks": "Characters, sequence indices, sizes, coordinates (0.06 pt), crop bounds, embedded font, original bookmarks, ZIP CRC, HTML / page SVG match.",
   "limits": "No semantic or human visual certification. Page design and figure text remain in English. Arial on the cover uses system fonts.",
   "sha256": {
-    "NPT-English.html": "a10e531d3bde39cfaeb013b4f904b6ebfc818e2bfa6fddfd2a37141f74434d9e",
-    "NPT-English-Figures.zip": "990677db949b8b07232e85dae5d6c9572ea0da52ce92707e4c2386f24feeee24",
+    "NPT-English.html": "7a0983671001b643fa0c91536eced1e6ea90b819e90d82a4fbf304e54a1b3a3a",
+    "NPT-English-Figures.zip": "075ce83fb923c788eeb820fd958243db8d0084745c51fe34f5dee7b87d39a2ca",
     "inventory.json": "f38962c0510c8a5cb08a7de6c5e80d29cbf9b3b7a4c8c61d6aa4d88dcba07fc5",
-    "figures.tsv": "3d6db50a2e53e448dfd09d20a4ac0fedb5eceab85e2b37318bf8fc58af592373",
+    "figures.tsv": "e2a290ca1e1a3f0088b41d2ef1221d8ecbd9ba0a3c288d89e1d33786171eb6d1",
     "SimonCani-NPT-Main.otf": "f8b8a451f3680aa4386d05d0269f9417634c65307f0ce82edb9c8e5c4232c544"
   }
 }

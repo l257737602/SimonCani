@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NPT 中文图版 · 初译与随章精校</title>
+<style id="fonts">@@FONTS@@</style>
+<style>
+:root{--ink:#162f32;--muted:#506664;--green:#145e52;--line:#d6ded7;--cream:#fbfbf7;--warm:#915329;--tint:#e1eee8}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#eef1ec;font:14px/1.58 "Microsoft YaHei UI",system-ui,sans-serif}
+button,select,input,textarea{font:inherit;color:inherit;border-radius:6px;border:1px solid #c6d0c8;min-width:0;background:white;padding:6px 9px}button,a{cursor:pointer}button:hover{background:#e7f1eb;border-color:#669487}button:disabled,fieldset:disabled{opacity:.52;cursor:default}
+a{color:#125e54;text-decoration:underline;text-underline-offset:4px}button:focus-visible,a:focus-visible,input:focus,select:focus,textarea:focus{outline:2px solid #c1814a;outline-offset:1px}
+header,.row,.split,nav,.tools,.tabs{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.split,.tools{justify-content:space-between}header{padding:0 22px;background:#153f3e;height:74px;color:#fcfcf6;gap:18px}
+h1,h2,h3,p{margin:0}h1{font:21px/1.36 "寒蝉半圆体",serif}h1 span{display:block;letter-spacing:2.3px;font:11px/1.6 system-ui;color:#bcd6c7;letter-spacing:2.5px}
+header>span{padding-left:15px;border-left:1px solid #94b0a8;color:#e1eae5}header nav{margin-left:auto}header button{background:transparent;border-color:#74958b;color:#fff;font-size:13px}header button:hover{color:#153f3e}#save{background:#f2dfbb;color:#223f37;border-color:#f2dfbb}#state{color:#d8e9e0;margin-right:8px;font-size:13px}
+main{display:grid;grid-template-columns:246px minmax(375px,1fr) 302px;height:calc(100dvh - 74px);min-height:460px}
+aside,.side{background:var(--cream);overflow:auto;scrollbar-width:thin}aside{display:flex;flex-direction:column;border-right:1px solid var(--line)}.filters{padding:17px 14px 12px;display:grid;gap:9px}
+label,small,.dim{font-size:12px;color:var(--muted)}#pieces{flex:1;min-height:135px;overflow:auto;scrollbar-width:thin;border-top:1px solid var(--line);position:relative}#pieces button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #e2e5df;background:transparent;border-radius:0;padding:10px 15px}#pieces b{font-size:14px;font-weight:650}#pieces small{float:right;line-height:22px;color:#5f706d}#pieces span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.5;font-family:"SimonCani NPT Main","寒蝉半圆体",sans-serif;overflow:hidden;color:var(--muted);font-size:14px;margin-top:3px}
+#pieces button.active{box-shadow:inset 4px 0 var(--green);background:var(--tint);color:#0b5448}#pieces button:hover{background:#e7f0eb}#pieces p{padding:16px}#clear{font-size:12px;padding:3px 7px}
+.middle{display:flex;flex-direction:column;min-width:0;min-height:0;background:#e5e9e3}.tools{background:var(--cream);padding:12px 15px;border-bottom:1px solid var(--line)}.tools button,.tools select{padding:5px 9px;font-size:13px}
+.tabs{gap:0;flex-wrap:nowrap}.tabs button{border-radius:0}.tabs button:first-child{border-radius:6px 0 0 6px}.tabs button:last-child{border-radius:0 6px 6px 0}
+.on,.primary{color:white;background:var(--green);border-color:var(--green)}button.on:hover,button.primary:hover{background:#1f6d61}
+#stage{overflow:auto;flex:1;padding:25px 22px;display:flex;align-items:flex-start}#paper{margin:auto;flex:none;position:relative;box-shadow:0 2px 6px #1a352618,0 12px 35px #1a352614;background:white}#paper>svg{display:block;width:100%;height:auto;overflow:hidden}#paper svg[data-art]{overflow:hidden}
+#paper path,#paper rect{pointer-events:none}#paper.edit text[data-key]:not([data-key="source"]){cursor:text;pointer-events:bounding-box}#paper.edit text[data-key]:not([data-key="source"]):hover,#paper text.picked{fill:#087565}
+#paper text.revised{fill:#a54c14}#focusMark{position:absolute;border:1px solid #128578;background:#3bab8a10;pointer-events:none;border-radius:2px}
+.foot{font-size:12px;color:var(--muted);min-height:40px;background:#f4f6f1;padding:8px 15px;border-top:1px solid var(--line)}#msg{color:#874b20}
+.side{padding:0 16px;border-left:1px solid var(--line)}article{padding:16px 0;border-bottom:1px solid var(--line)}article:last-child{border:none}
+.tag{font-size:12px;color:var(--warm);letter-spacing:.45px}h2{font:18px/1.45 "SimonCani NPT Main","寒蝉半圆体",sans-serif;margin:5px 0 10px;overflow-wrap:anywhere}h3{font-size:15px;font-weight:650}article p{margin-top:7px}article a,article button{font-size:12px}article .row{gap:6px 11px;margin-top:9px}#related button,#batchLinks button{padding:3px 6px}
+select,textarea{width:100%}.tools select{width:auto}#query{width:100%}#selectText,#entry,#context,#orig,#origText,#proofNote{font-family:"SimonCani NPT Main","寒蝉半圆体",Georgia,sans-serif;overflow-wrap:anywhere}#origText{font-size:14px;max-height:80px;overflow:auto;color:var(--muted)}
+#orig,#context{font-size:15px;max-height:225px;overflow:auto}#orig{font-size:16px}fieldset{min-width:0;padding:0;margin:9px 0 0;border:none}#entry{font-size:20px;display:block;min-height:64px;resize:vertical;margin-top:7px;line-height:1.5}#selectText{font-size:15px;padding:6px}#proofNote{font-size:15px;min-height:66px;resize:vertical;margin:8px 0 0;display:block}
+.nums{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:8px 0}.nums input{width:100%;padding:5px;font-size:14px;color:#234345}#codes{max-height:74px;overflow:auto;font:12px/1.5 Consolas,monospace;color:var(--muted);overflow-wrap:anywhere}
+summary{cursor:pointer;font-size:13px}details{margin-top:9px}#sourceId{overflow-wrap:anywhere;font-family:Consolas,monospace}#usage{font-size:13px;color:var(--muted)}.off{display:none!important}
+@media(max-width:1120px){main{grid-template-columns:217px minmax(346px,1fr) 255px}.side{padding:0 12px}header{gap:8px;padding:0 14px}header>span{display:none}header button{padding:6px 8px}.tools{padding:9px}}
+@media(max-width:840px){main{display:flex;flex-direction:column;height:auto}header{height:auto;padding:12px}.filters{grid-template-columns:1fr 1fr;padding:10px}aside{height:258px}.middle{height:74dvh;min-height:440px}.side{overflow:visible;padding:0 18px}#stage{padding:16px 10px}header nav{margin:0}#state{display:none}h1{font-size:19px}}
+</style></head>
+<body>
+<header><h1><span>SIMONCANI　/　NPT</span>中文图版 · 初译</h1><span>随章精校　 /　 303 块</span>
+<nav><span id="state"></span><button id="undo">撤销</button><button id="exportLog">导出校改表</button><button id="exportSvg">导出 SVG</button><button id="save">保存全部副本</button></nav></header>
+<main>
+<aside>
+<div class="filters">
+<select id="chapter" aria-label="章节"><option value="">全部章节</option></select>
+<select id="batch" aria-label="精校批次"><option value="">全部精校批次</option></select>
+<input id="query" type="search" placeholder="图号、段号、译文或 #字形号" aria-label="检索图版">
+<div class="split"><small id="quantity"></small><button id="clear">清空筛选</button></div>
+</div><div id="pieces"></div>
+</aside>
+<section class="middle">
+<div class="tools">
+<nav><button id="prev" aria-label="上一图">←</button><button id="next" aria-label="下一图">→</button><select id="zoom" aria-label="缩放"><option value="auto">适宽</option><option value="page">整幅</option><option>100%</option><option>150%</option><option>200%</option><option>300%</option></select></nav>
+<div class="tabs"><button id="zh">中文可编辑稿</button><button id="en">英文原图</button></div></div>
+<div id="stage"><div id="paper"></div></div>
+<div class="split foot"><span id="sourceId"></span><span id="msg" role="status"></span></div>
+</section>
+<section class="side">
+<article><div id="place" class="tag"></div><h2 id="title"></h2>
+<div class="row"><a id="zhPage" target="_blank" rel="noopener">中文段落 ↗</a><a id="enPage" target="_blank" rel="noopener">英文原页 ↗</a><a id="pdf" target="_blank" rel="noopener">原 PDF ↗</a></div>
+<div id="batchLinks" class="row"></div><div id="rowJump" class="row"><select id="segment" aria-label="选择同校段落"></select></div><div class="row" id="related"></div><details id="more"><summary>正文与英文题注</summary><p id="context"></p><p id="orig" lang="en"></p></details></article>
+<article><div class="split"><h3>编辑图稿</h3><small id="kind"></small></div>
+<p class="dim" id="tip">点选图题、标注、音标或图注。重叠的文字可从列表选择。</p>
+<fieldset id="controls"><select id="selectText" aria-label="选择文字"></select>
+<div id="edit" hidden><p id="origText"></p>
+<textarea id="entry" aria-label="编辑文字" rows="2" spellcheck="false"></textarea>
+<div class="nums"><label>字号 pt<input id="size" type="number" min="0.1" max="300" step=".1"></label>
+<label>右移 pt<input id="dx" type="number" step=".5"></label>
+<label>下移 pt<input id="dy" type="number" step=".5"></label></div>
+<label><input id="fitWidth" type="checkbox"> 限制在原有行宽内</label>
+<div class="row"><button class="primary" id="apply">应用修改</button><button id="reset">还原此处</button></div>
+<p id="codes"></p></div></fieldset>
+<p class="dim">改动随副本保存。音标用原印码，改字前请核对字形。</p>
+</article>
+<article><h3>随章校记</h3><p id="check" class="dim"></p>
+<textarea id="proofNote" rows="2" placeholder="记录疑点或修订依据…" aria-label="随章校记"></textarea>
+<div class="row"><a href="figures.tsv">图版清单</a><a href="labels.tsv">标注对照</a><a href="batches.tsv">批次表</a></div>
+<details id="usage"><summary>使用说明</summary><p>校对时从批次进入，跨批表格共用一份图稿。切换英文原图只显示图内原印。点「英文原页」可在配套英文编辑页中查看整页。</p>
+<p>图题、图内标注和图注都可以按行改。长行可调整字号和位置，其他文字不会自动避让。橙色表示已改，导出时还原印刷颜色。单图 SVG 可在矢量软件里继续修改曲线。</p>
+<p>导出校改表可把改前、改后、原书定位和校记交给后续精校。保存全部副本会下载带修改的离线页面。分章文档、原 PDF 和表格使用项目内的相对路径，原稿检索仍按初译和原书执行。</p>
+<p>原书缺第 15–21 章。例词、拼写、用字高低表示音高的例句以及记音符号保留原形。图形与文字均待随章复核。</p></details>
+</article></section></main>
+<script type="application/json" id="book">@@BOOK@@</script>
+<script type="application/json" id="saved">{"changes":{},"notes":{},"selected":""}</script>
+<script>
+'use strict';
+const $=k=>document.getElementById(k),put=(k,v)=>{$(k).textContent=v},note=s=>put('msg',s),NS='http://www.w3.org/2000/svg';
+const {records,batches,codes}=JSON.parse($('book').textContent);
+const {changes,notes,selected}=JSON.parse($('saved').textContent),stack=[];
+const tidy=s=>s.toLowerCase().replace(/\s+/g,''),byId=new Map(),pieces=$('pieces');
+const el=(tag,v)=>{const n=document.createElement(tag);n.textContent=v;return n};
+function button(s,act){const b=el('button',s);b.onclick=act;return b}
+const chapters=new Map(),bodyKeys=new Map();
+for(const r of records){
+ byId.set(r.id,r);
+ if(!chapters.has(r.chapter))chapters.set(r.chapter,0);
+ chapters.set(r.chapter,chapters.get(r.chapter)+1);
+ for(const ref of r.refs)if(!bodyKeys.has(ref))bodyKeys.set(ref,r.id);
+ r.index=tidy([r.id,r.key,r.name,r.title,r.en,r.orig,r.note,r.refs.join(' '),r.search,...Object.values(r.origins),...Array.from(r.zh.matchAll(/<text [^>]*data-z="1"[^>]*>(.*?)<\/text>/gs),m=>m[1])].join(' '));
+}
+let item,mode='zh',list=[],node=null,dirty=false,changed=false,art,box,objects=new Map();
+const chapter=$('chapter'),batch=$('batch'),query=$('query');
+for(const [c,n]of chapters)chapter.add(new Option('第 '+c+' 章　·　'+n+' 块',c));
+function setBatches(){
+ const prior=batch.value;batch.replaceChildren(new Option('全部精校批次',''));
+ for(const [t,k,last]of batches)if(!chapter.value||records.some(r=>r.chapter===+chapter.value&&r.cuts.some(pair=>pair[1]===k)))batch.add(new Option(t+'　'+k+'–'+last,k));
+ if([...batch.options].some(o=>o.value===prior))batch.value=prior
+}
+function resetFilters(){chapter.value=query.value='';batch.value='';setBatches()}
+function status(){
+ put('state','改动 '+Object.keys(changes).length+' 处　校记 '+Object.values(notes).filter(Boolean).length+' 条'+(changed?' · 未保存':''));
+ $('undo').disabled=stack.length===0||mode==='en'
+}
+function renderList(reveal){
+ const q=tidy(query.value),isShape=/^#\d+$/.test(q);
+ list=records.filter(r=>(!chapter.value||r.chapter===+chapter.value)&&(!batch.value||r.cuts.some(a=>a[1]===batch.value))&&(!q||(isShape?r.shapes.includes(+q.slice(1)):r.index.includes(q))));
+ if(q&&!isShape)list.sort((a,b)=>Number([b.orig,b.pid,b.id,b.name].some(v=>tidy(v)===q))-Number([a.orig,a.pid,a.id,a.name].some(v=>tidy(v)===q)));
+ pieces.replaceChildren();
+ for(const r of list){
+  const b=button('',()=>openItem(r.id));b.dataset.id=r.id;b.classList.toggle('active',r===item);
+  const title=r.name+(r.part==='1/1'?'':' · '+r.part);
+  b.append(el('small',r.pid),el('b',title),el('span',r.title.startsWith(r.name)?r.title.slice(r.name.length).trim()||r.status:r.title));pieces.append(b)
+ }
+ put('quantity',list.length+' / '+records.length+' 块');
+ if(!list.length)pieces.append(el('p','没有匹配的图版。可缩短检索词，或清空筛选。'));
+ const i=list.indexOf(item);$('prev').disabled=i<1;$('next').disabled=!list.length||i===list.length-1;
+ if(!reveal)pieces.scrollTop=0;
+ else {const a=pieces.querySelector('.active');if(a&&(a.offsetTop<pieces.scrollTop||a.offsetTop+a.offsetHeight>pieces.scrollTop+pieces.clientHeight))pieces.scrollTop=Math.max(0,a.offsetTop-16)}
+}
+function openItem(id,clean=false){
+ if(dirty&&!apply())return;
+ if(clean)resetFilters();
+ item=byId.get(id);if(!item)return;
+ mode='zh';dirty=false;renderList(true);
+ const fragment=batch.value?'batch-'+batch.value+'-'+id:id;
+ if(location.hash.slice(1)!==fragment)history.replaceState(null,'','#'+fragment);
+ const r=item;
+ put('title',r.title);
+ put('place','第 '+r.chapter+' 章　/　书页 '+r.printed+'　/　'+r.pid);
+ put('kind',r.status);put('check',r.prompt);put('context',r.zh_excerpt);put('orig',r.en);
+ $('proofNote').value=notes[r.id]||'';
+ const refs=batch.value&&r.targets[batch.value]?r.targets[batch.value]:Object.values(r.targets).flat();
+ $('segment').replaceChildren(...refs.map(([pid,mark])=>new Option('对照段落　'+pid,mark)));
+ $('rowJump').hidden=r.refs.length<2;$('rowJump').classList.toggle('off',r.refs.length<2);
+ const point=()=>{$('zhPage').href='../NPT-ZH-'+r.chapter+'.html#'+$('segment').value};
+ $('segment').onchange=point;if(!batch.value||refs.some(a=>a[0]===r.pid))$('segment').value=r.mark;point();
+ $('enPage').href='../english/NPT-English.html#'+r.page_id;
+ $('pdf').href='../../../Natural Phonetics & Tonetics (2 pdf)/'+r.source+'#page='+r.page;
+ put('sourceId',r.id+'　·　'+r.key+'　·　'+r.part);
+ const links=$('batchLinks');links.replaceChildren();
+ for(const [t,b]of r.cuts){const btn=button(t+' · '+b,()=>jump('batch-'+b+'-'+id));btn.classList.toggle('on',batch.value===b);btn.title='筛选本批图稿';links.append(btn)}
+ const extra=$('related');extra.replaceChildren();
+ for(const f of records.filter(x=>x.key===r.key&&x!==r))extra.append(button('第 '+f.part+' 块',()=>openItem(f.id,true)));
+ if(['MAIN_59_2810','MAIN_62_754'].includes(id))extra.append(button(id==='MAIN_59_2810'?'对照图 8.15':'对照图 8.12',()=>openItem(id==='MAIN_59_2810'?'MAIN_62_754':'MAIN_59_2810',true)));
+ draw();$('stage').scrollTop=$('stage').scrollLeft=0;note('')
+}
+function jump(target){
+ resetFilters();
+ const m=/^batch-([DFM]\d+)(?:-(.+))?$/.exec(target);
+ if(m){batch.value=m[1];const group=records.filter(r=>r.cuts.some(([t,b])=>b===m[1]));if(group.length)return openItem(group.some(r=>r.id===m[2])?m[2]:group[0].id)}
+ if(/^ch-\d+$/.test(target)){chapter.value=target.slice(3);setBatches();const a=records.find(r=>r.chapter===+chapter.value);if(a)return openItem(a.id)}
+ openItem(byId.has(target)?target:bodyKeys.get(target)||'MAIN_92_30')
+}
+function layout(){
+ if(!art)return;
+ const stage=$('stage'),css=getComputedStyle(stage),v=art.viewBox.baseVal;
+ const w=Math.max(190,stage.clientWidth-2*parseFloat(css.paddingLeft)),h=stage.clientHeight-2*parseFloat(css.paddingTop),z=$('zoom').value;
+ $('paper').style.width=(z==='page'?Math.min(w,h*v.width/v.height):z==='auto'?w:v.width*parseFloat(z)/75)+'px';mark()
+}
+function mark(){
+ box.hidden=!node||mode!=='zh';if(box.hidden)return;
+ const a=node.getBoundingClientRect(),p=$('paper').getBoundingClientRect();
+ Object.assign(box.style,{left:a.left-p.left-2+'px',top:a.top-p.top-1+'px',width:Math.max(5,a.width+4)+'px',height:Math.max(6,a.height+2)+'px'})
+}
+function changeKey(k){return item.id+'/'+k}
+function redraw(k){
+ const {src,t}=objects.get(k),v=changes[changeKey(k)];
+ t.textContent=src.textContent;
+ for(const a of ['x','font-size','textLength','lengthAdjust','transform'])src.hasAttribute(a)?t.setAttribute(a,src.getAttribute(a)):t.removeAttribute(a);
+ t.classList.toggle('revised',!!v);
+ if(!v)return;
+ const oldW=t.getComputedTextLength();
+ t.textContent=v.text;t.setAttribute('font-size',v.size);
+ if(v.text!==src.textContent||v.size!==+src.getAttribute('font-size')){
+  if(Array.from(v.text).length!==Array.from(src.textContent).length||v.size!==+src.getAttribute('font-size'))t.setAttribute('x',src.getAttribute('x').split(' ')[0]);
+  t.removeAttribute('textLength');t.removeAttribute('lengthAdjust');
+  if(v.limit&&oldW>1&&t.getComputedTextLength()>oldW){t.setAttribute('textLength',oldW);t.setAttribute('lengthAdjust','spacingAndGlyphs')}
+ }
+ if(v.dx||v.dy)t.setAttribute('transform','translate('+v.dx+' '+v.dy+') '+(src.getAttribute('transform')||''))
+}
+function draw(){
+ const edit=mode==='zh',wrap=$('paper');node=null;dirty=false;
+ wrap.classList.toggle('edit',edit);wrap.innerHTML=edit?item.zh:item.english;art=wrap.querySelector('svg');
+ $('controls').hidden=!edit;$('zh').classList.toggle('on',edit);$('en').classList.toggle('on',!edit);
+ put('tip',edit?'点选图题、标注、音标或图注。重叠处可从列表选择。':'当前显示原书图内文字。切回中文稿可继续编辑。');
+ const options=$('selectText');options.replaceChildren(new Option('选择文字或音标',''));objects.clear();
+ if(edit)for(const t of art.querySelectorAll('text[data-key]')){
+  const k=t.dataset.key;if(k==='source')continue;
+  objects.set(k,{src:t.cloneNode(true),t});redraw(k);
+  const label=k.startsWith('caption')?'图题':k.startsWith('note')?'图注':t.dataset.s;
+  options.add(new Option(label+'　'+t.textContent.slice(0,80),k))
+ }
+ box=el('div','');box.id='focusMark';wrap.append(box);
+ art.onclick=e=>{if(edit&&objects.has(e.target.dataset.key))select(e.target.dataset.key)};
+ select('');layout();status()
+}
+function select(k){
+ if(dirty&&!apply()){$('selectText').value=node.dataset.key;return}
+ node?.classList.remove('picked');node=objects.get(k)?.t||null;$('selectText').value=k;
+ $('edit').hidden=!node;mark();if(!node)return;
+ node.classList.add('picked');
+ const src=objects.get(k).src,val=changes[changeKey(k)]||{dx:0,dy:0,limit:true};
+ $('entry').value=node.textContent;$('size').value=node.getAttribute('font-size');$('dx').value=val.dx;$('dy').value=val.dy;$('fitWidth').checked=val.limit;
+ const label=k.startsWith('t')?item.origins[k.slice(1)]:k.startsWith('caption')?item.en:'';
+ put('origText',label||'');
+ put('codes',k.startsWith('s')?Array.from(src.textContent,c=>'U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')+(codes[c]!=null?' · #'+codes[c]:'')).join('　'):'');
+}
+
+
+function apply(reset=false){
+ if(!node||mode==='en')return true;
+ const k=node.dataset.key,key=changeKey(k),src=objects.get(k).src;
+ const val={before:src.textContent,text:$('entry').value,size:+$('size').value,dx:+$('dx').value,dy:+$('dy').value,limit:$('fitWidth').checked};
+ if(!reset&&(!val.text||/[\u0000-\u001F]/.test(val.text)||val.size<.1||val.size>300||!Number.isFinite(val.dx)||!Number.isFinite(val.dy))){note('请使用单行文字和有效字号');return false}
+ const clear=reset||val.text===val.before&&val.size===+src.getAttribute('font-size')&&!val.dx&&!val.dy;
+ dirty=false;
+ if(JSON.stringify(changes[key])!==JSON.stringify(clear?undefined:val)){
+  stack.push({key,k,id:item.id,old:changes[key]});if(clear)delete changes[key];else changes[key]=val;changed=true;
+ }
+ redraw(k);$('selectText').selectedOptions[0].textContent=(node.dataset.s||'文字')+'　'+node.textContent.slice(0,80);
+ select(k);status();note(clear?'已还原':'已应用，请保存副本');return true
+}
+function saveAs(content,type,name){
+ const url=URL.createObjectURL(new Blob([content],{type})),a=el('a','');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
+}
+$('exportSvg').onclick=()=>{
+ if(dirty&&!apply())return;
+ const copy=art.cloneNode(true);for(const n of copy.querySelectorAll('text'))n.classList.remove('picked','revised');
+ const style=document.createElementNS(NS,'style');style.textContent=$('fonts').textContent;copy.prepend(style);
+ if(mode==='zh')copy.querySelector('title').textContent=Array.from(copy.querySelectorAll('text[data-key^="caption"]'),n=>n.textContent).join('');
+ saveAs(new XMLSerializer().serializeToString(copy),'image/svg+xml;charset=utf-8',item.id+(mode==='zh'?'-ZH':'-EN')+'.svg');note('已导出当前图稿')
+};
+$('save').onclick=()=>{
+ if(dirty&&!apply())return;
+ const doc=document.documentElement.cloneNode(true);
+ for(const id of ['paper','pieces','selectText','entry','proofNote','related','batchLinks','segment','msg','origText','codes'])doc.querySelector('#'+id).replaceChildren();
+ for(const id of ['chapter','batch'])doc.querySelector('#'+id).querySelectorAll('option:not(:first-child)').forEach(n=>n.remove());
+ doc.querySelector('#saved').textContent=JSON.stringify({changes,notes,selected:item.id}).replace(/</g,'\\u003c');
+ saveAs('<!doctype html>\n'+doc.outerHTML,'text/html;charset=utf-8','NPT-Chinese-Figures-edited.html');
+ changed=false;status();note('请保留下载的离线副本')
+};
+$('exportLog').onclick=()=>{
+ if(dirty&&!apply())return;
+ const rows=[['图版书签','中文段落','批次','对象','改前','改后','字号','右移','下移','限宽','校记']];
+ for(const r of records){
+  const head=[r.id,r.pid,r.cuts.map(q=>q.join('.')).join(' ')];
+  let hit=false;
+  for(const [k,v]of Object.entries(changes))if(k.startsWith(r.id+'/')){
+   rows.push([...head,k.split('/')[1],v.before,v.text,v.size,v.dx,v.dy,v.limit?'是':'否',notes[r.id]||'']);hit=true
+  }
+  if(!hit&&notes[r.id])rows.push([...head,'','','','','','','',notes[r.id]])
+ }
+ const quote=x=>'"'+String(x).replaceAll('"','""')+'"';
+ saveAs('\ufeff'+rows.map(r=>r.map(quote).join('\t')).join('\r\n'),'text/tab-separated-values;charset=utf-8','NPT-Chinese-Review.tsv');
+ note('已导出 '+(rows.length-1)+' 条校改记录')
+};
+$('undo').onclick=()=>{const x=stack.pop();if(!x)return;dirty=false;if(x.old)changes[x.key]=x.old;else delete changes[x.key];changed=true;openItem(x.id,true);select(x.k);note('已撤销一次修改')};
+$('apply').onclick=()=>apply();$('reset').onclick=()=>apply(true);
+$('selectText').onchange=e=>select(e.target.value);
+for(const k of ['entry','size','dx','dy','fitWidth'])$(k).oninput=()=>{dirty=true;note('待应用')};
+$('proofNote').oninput=()=>{const v=$('proofNote').value;if(v)notes[item.id]=v;else delete notes[item.id];changed=true;status()};
+for(const k of ['zh','en'])$(k).onclick=()=>{if(dirty&&!apply())return;mode=k;draw();note('')};
+function filter(){renderList(false);if(list.length)openItem(list[0].id)}
+$('prev').onclick=()=>{const x=list[list.indexOf(item)-1];if(x)openItem(x.id)};
+$('next').onclick=()=>{const x=list[list.indexOf(item)+1];if(x)openItem(x.id)};
+$('clear').onclick=()=>{resetFilters();renderList(true)};
+$('zoom').onchange=layout;
+chapter.onchange=()=>{batch.value=query.value='';setBatches();filter()};
+batch.onchange=()=>{query.value='';filter()};
+query.oninput=()=>renderList(false);query.onkeydown=e=>{if(e.key==='Enter'&&list.length)openItem(list[0].id)};
+addEventListener('resize',layout);
+addEventListener('hashchange',()=>jump(location.hash.slice(1)));
+addEventListener('beforeunload',e=>{if(changed||dirty){e.preventDefault();e.returnValue=''}});
+jump(location.hash.slice(1)||selected||'MAIN_92_30');
+document.fonts.ready.then(()=>{for(const k of objects.keys())if(changes[changeKey(k)])redraw(k);layout()});
+</script></body></html>

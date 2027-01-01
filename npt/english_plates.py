@@ -155,7 +155,7 @@ def ledger(records,verified=False):
                 '原页范围_pt':','.join(map(str,r['box'])),'全部书签':' '.join(r['marks']),
                 '绘制序号':r['ranges'],'字符绘制数':r['paints'],'图内文字':r['text'],'检索串':r['reading'],
                 '英文图稿':'SVG/'+r['id']+'.svg','英文核验':('矢量图，无排印文字' if not r['paints'] else '文字与源序号已核') if verified else '待核',
-                '中文图版':'待 E03、E04'}
+                '中文图版':'../chinese/NPT-Chinese-Figures.html#'+r['id']}
     table(OUT/'figures.tsv',[row(r) for r in records])
     (OUT/'inventory.json').write_text(json.dumps(records,ensure_ascii=False,indent=1),encoding='utf-8')
     print('Inventory:',len(records),len({r['key'] for r in records}),Counter(r['kind'] for r in records),sum(r['paints']for r in records),flush=True)

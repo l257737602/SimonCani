@@ -11,8 +11,47 @@ NPT 译本和 SimonCani 字体从第一批样张起就为记音与歌唱合成�
 | [F00a–F00e](../project-plan.html#t-F00a) | 从 [65 项对照](../NPT-proof/SimonCani-NPT-map.json)到[原页索引](work/review.html)、[8,294 条例组](work/reading.html)和 [WPS 别名](work/wps-codes.tsv) | F01 验连结弧，F02 查码位与复制。印形和音值分开核对。 |
 | [B00a–B00d](../project-plan.html#t-B00a) | 三卷英文转写、[第一辑](work/NPT-ZH.html)、分章初译和 [437 条术语](zh-terms.tsv) | [B01](../project-plan.html#t-B01) 从前言开始逐段复核。全稿 185 批，3,252 组对照。 |
 | [E00a–E00b](../project-plan.html#t-E00a) | [图 10.1](work/NPT-10.1.docx)、可编辑封面、中文阅读与中英对读稿 | E01 统一译审，合订本复用原段号。 |
-| [E02、E02a](../project-plan.html#t-E02a) | [图表清单](work/english/figures.tsv)、[英文原页与图稿](work/english/NPT-English.html)、[全套 SVG](work/english/NPT-English-Figures.zip) | E03 先做四类中文样张，E04 再按卷处理。F02 和 D 线可直接回查图内印形。 |
+| [E02、E02a](../project-plan.html#t-E02a) | [图表清单](work/english/figures.tsv)、[英文原页与图稿](work/english/NPT-English.html)、[全套 SVG](work/english/NPT-English-Figures.zip) | F02 和 D 线可直接回查图内印形。 |
+| [E03](../project-plan.html#t-E03) | [中文图版初译](work/chinese/NPT-Chinese-Figures.html)、[中文 SVG 全套](work/chinese/NPT-Chinese-Figures.zip)、[随章精校批次](work/chinese/batches.tsv) | 逐批与 B 线正文同校，E04 汇合修订、分卷排版。 |
 | [D00](../project-plan.html#t-D00) | [元音格](vowels.tsv)、[辅音格](contoids.tsv)、[主调记号](tones.tsv) | D01 用四张卡记录原页依据，供 [canIPA 生成](../project-plan.html#t-G00)和[声线标定](../project-plan.html#t-S04)共用。 |
+
+## E03 · 中文图版初译与随章精校
+
+[中文图版编辑页](work/chinese/NPT-Chinese-Figures.html)收齐现有四份 PDF 的 284 组、303 块。第 0 至 14 章及第 22 章中有 13 章含图表。原书跨页图按块编辑，沿用英文版的图版书签。每块都可回查对应中文段落、英文原页和 PDF。要找一批图，可以从[项目路线](../project-plan.html#route)中点击该批的「校图」，也可在编辑页按章节、批次、图号、段号或字形号筛选。
+
+| 处理 | 块数 | 同校时看什么 |
+| --- | ---: | --- |
+| 图内译为中文 | 64 | 1,123 处标注、表头和释义。核对[图 7.1 官方用表](work/chinese/NPT-Chinese-Figures.html#MAIN_2_63)与图 7.3 的术语差异。[图 10.1](work/chinese/NPT-Chinese-Figures.html#MAIN_92_30)第二页同位印了两次的表头在中文里只排一次。 |
+| 保留原位音标、例音及图号 | 212 | 对照中文图题与读图说明。[图 8.12](work/chinese/NPT-Chinese-Figures.html#MAIN_59_2810)的 43 个位置均保留，正文所称的 42 个另记待核。 |
+| 例句的字位表示音高 | 2 | 图 6.21 和图 13.2.1 保留原句、字位与调形，中文句意附在图下。 |
+| 无字图、花饰 | 5 + 20 | 按原页保留矢量图形，用中文图题或所在小节定位。 |
+
+**校改与交接**
+
+1. [185 批对照](work/chinese/batches.tsv)中有 127 批涉及图版。先按批次看图题和正文互引，再点「英文原图」查标注、例音、图例、表格顺序和译注。如 [§8.30](work/chinese/NPT-Chinese-Figures.html#batch-M644)的表和说明分属 B08b、B08c，五个批次共用同一个书签。右侧可选同校段落跳回原文。
+2. 点图中文字或在列表中选取，改字、调字号或移位后点「应用修改」。关闭前用「保存全部副本」另存含字体与全部修改的 HTML，再用「导出校改表」保存修订和笔记。继续改时从副本打开。保留原目录关系才能访问外部原页和正文。单图导出 SVG 会嵌入字体，线条、曲线和网格可交矢量编辑器调整。
+3. [中文 SVG 包](work/chinese/NPT-Chinese-Figures.zip)含 303 份独立图稿、共用字体和三份清单。整包解压，若排版程序不加载相对路径字体，安装包内两款字体后再核对。图 6.18 图注中的 ā、ǎ 由系统字体补显。WPS 中的正式排印留待 E04 核验。
+4. [逐图清单](work/chinese/figures.tsv)关联正文、图题和后续排版建议。[标注对照](work/chinese/labels.tsv)按原页绘制序号记录 1,243 个区间，包括合行、竖排拼接及重复项。图稿的校改不会自动写回正文或 Word。每批按书签合并确认的修订，分别更新图内译名、图注和正文。E04 按章复核、分卷排版，验收中文阅读版与对读版。
+5. 维护时先对照 [zh_plate_labels.py](zh_plate_labels.py)、[zh_plates.py](zh_plates.py) 和[编辑页模板](zh_plates.template.html)，把确认的修改写回对应源文件，再从仓库根目录运行 `python -B npt/zh_plates.py --build` 重建。只验证用 `python -B npt/zh_plates.py --check`。[核验记录](work/chinese/checks.json)覆盖 54,838 次原印、37,163 条图形路径、字体、定位、批次和打包文件。语义与原版细节继续随章精校。
+
+### 第 2 章图版回查
+
+[本章 12 块](work/chinese/NPT-Chinese-Figures.html#ch-2)在正文精校后才交付。下列图稿均待回查，保留正文已校至 F436 的记录。图 2.11 跨两批，只计一块。第 3 章无独立图块，后续从 B04 的 F492 批起随正文一起校图。
+
+| 同校批次 | 段号 | 图稿 | 核对主题 |
+| --- | --- | --- | --- |
+| B02c.F332 | [F336](work/NPT-ZH-2.html#FIRST_33_2552) | [图 2.1](work/chinese/NPT-Chinese-Figures.html#FIRST_33_2587) | 元音音素的标记 |
+| B02c.F332 | [F340](work/NPT-ZH-2.html#FIRST_34_703) | [图 2.2](work/chinese/NPT-Chinese-Figures.html#FIRST_34_2800) | 变体记号 |
+| B02c.F332 | [F348](work/NPT-ZH-2.html#FIRST_35_919) | [图 2.3](work/chinese/NPT-Chinese-Figures.html#FIRST_35_2472) | 重读和非重读双元音 |
+| B02c.F332 | [F354](work/NPT-ZH-2.html#FIRST_36_29) | [图 2.4](work/chinese/NPT-Chinese-Figures.html#FIRST_36_2151) | 单元音、双元音与译注 |
+| B02c.F332 | [F358](work/NPT-ZH-2.html#FIRST_36_1416) | [图 2.5](work/chinese/NPT-Chinese-Figures.html#FIRST_36_2510) | 双元音的方向 |
+| B02c.F360 | [F362](work/NPT-ZH-2.html#FIRST_37_434) | [§2.12](work/chinese/NPT-Chinese-Figures.html#FIRST_37_2846) | 元音“项链”的 25 项 |
+| B02d.F365 | [F369](work/NPT-ZH-2.html#FIRST_38_149) | [图 2.6](work/chinese/NPT-Chinese-Figures.html#FIRST_38_2094) | 无沟与有沟狭音 |
+| B02d.F365 | [F373](work/NPT-ZH-2.html#FIRST_38_1027) | [图 2.7](work/chinese/NPT-Chinese-Figures.html#FIRST_38_2108) | 颤音、轻击音和闪音 |
+| B02d.F365 | [F376](work/NPT-ZH-2.html#FIRST_38_1736) | [图 2.8](work/chinese/NPT-Chinese-Figures.html#FIRST_38_2122) | 双侧与单侧边音 |
+| B02d.F365 | [F385](work/NPT-ZH-2.html#FIRST_39_2509) | [图 2.9](work/chinese/NPT-Chinese-Figures.html#FIRST_39_2752) | 清浊的图示 |
+| B02e.F393 | [F395](work/NPT-ZH-2.html#FIRST_41_612) | [图 2.10](work/chinese/NPT-Chinese-Figures.html#FIRST_41_2762) | 语调与声调 |
+| B02e.F393、B02e.F418 | [F416–F430](work/NPT-ZH-2.html#FIRST_43_3234) | [图 2.11](work/chinese/NPT-Chinese-Figures.html#FIRST_43_2428) | 14 行标记法及逐行转写 |
 
 ## E02、E02a · 英文原页与可编辑图版
 
@@ -34,7 +73,7 @@ NPT 译本和 SimonCani 字体从第一批样张起就为记音与歌唱合成�
 
 原三卷的 293 块包含 268 块图内标注、20 块花饰和 5 块无字图。另收此前排成原生文字或表格的 10 块，含图 2.11、§7.32 两页、§8.21、图 8.11、§8.30、§11.22 两页、图 12.1 和 §22.34。共 278 块含文字或音标。按原编号及条目合为 284 组，同一组的分块仍独立编辑。保留原页重号和第 14 章印作 4.7 的图号。整页同时覆盖未单列为图块的正文内例子。
 
-E02 按块提出中文方案。236 块保留图形并加中文图例，24 块重绘曲线并加图例，18 块重排表格或文字行，25 块保留原图。E02a 对所有类别保留英文原貌和图形路径。E03 用图 8.12、8.15 试排元音图，另选辅音表、口腔剖面和调形图，叠对后再据此逐卷做 E04。三卷 Word、既有 WPS 校样及中文稿保持原样。第 15 至 21 章缺原页，中文图例和正式排印尚待后续工作。
+E02 按块提出中文方案。236 块保留图形并加中文图例，24 块重绘曲线并加图例，18 块重排表格或文字行，25 块保留原图。E02a 对所有类别保留英文原貌和图形路径。E03 已把上述四类全部做成中文可编辑稿。E04 在随章精校后核定各图的重排和重绘方案。三卷 Word、既有 WPS 校样及中文正文稿保持原样。第 15 至 21 章缺原页。
 
 ### 英文版核验与维护
 

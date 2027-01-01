@@ -1,0 +1,48 @@
+{
+  "scope": "E03 · 现有第 0–14、22 章所含图表，待逐章精校",
+  "blocks": 303,
+  "groups": 284,
+  "chapters": {
+    "2": 12,
+    "4": 5,
+    "5": 3,
+    "6": 22,
+    "7": 6,
+    "8": 27,
+    "9": 5,
+    "10": 78,
+    "11": 16,
+    "12": 10,
+    "13": 12,
+    "14": 12,
+    "22": 95
+  },
+  "by_type": {
+    "图内中译": 64,
+    "保留音标、例音及图号": 212,
+    "无字图": 5,
+    "保留调形例句，附句意": 2,
+    "花饰": 20
+  },
+  "batch_total": 185,
+  "batches_with_figures": 127,
+  "label_ranges": 1243,
+  "source_prints": 54838,
+  "figure_paths": 37163,
+  "translated_labels": 1123,
+  "text_objects": 12796,
+  "inside_objects": 11656,
+  "inside_translated_blocks": 64,
+  "pinyin_system_fallback": [
+    "ā",
+    "ǎ"
+  ],
+  "note": "图中原字按绘制序号逐一核对保留与替换范围。英中图形路径、视框、SVG、ZIP、字形、书签和精校批次已核。初译未作逐章终审。",
+  "sha256": {
+    "NPT-Chinese-Figures.html": "1c94abecf9f9f28cd9573f6121bb9a8e89b9ae336e0c65adc34b9e978eb1351a",
+    "NPT-Chinese-Figures.zip": "efb4f8b2547f7cda69d2890de69849e9472e608d81fd8cda7810657a3eeb77bf",
+    "figures.tsv": "7671c26efda624031768c8bb8b77d6ad895dc870f2f9b18a4d63e50433a4e06d",
+    "labels.tsv": "e0d394c32a879629a6127b9489df8474f85ed1ccfa91c6f810ebf7ca2dcbaab3",
+    "batches.tsv": "31c8493f3ddc8f1ec4560e4e2721ea6f063528d769a3caf30a1c795ce7a8903a"
+  }
+}

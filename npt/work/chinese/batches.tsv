@@ -1,0 +1,186 @@
+﻿任务	首段	末段	图块数	图版书签	编辑入口	随段核对
+B01	F148	F170	0			
+B01	F171	F193	0			
+B01	F194	F209	0			
+B01	F210	F232	0			
+B01	F233	F253	0			
+B01	F254	F268	0			
+B01	F269	F287	0			
+B02a	F288	F291	0			
+B02b	F292	F314	0			
+B02b	F315	F331	0			
+B02c	F332	F358	5	FIRST_33_2587 FIRST_34_2800 FIRST_35_2472 FIRST_36_2151 FIRST_36_2510	NPT-Chinese-Figures.html#batch-F332	图题、表头、图内字、音标、图注、正文互引
+B02c	F360	F364	1	FIRST_37_2846	NPT-Chinese-Figures.html#batch-F360	图题、表头、图内字、音标、图注、正文互引
+B02d	F365	F385	4	FIRST_38_2094 FIRST_38_2108 FIRST_38_2122 FIRST_39_2752	NPT-Chinese-Figures.html#batch-F365	图题、表头、图内字、音标、图注、正文互引
+B02d	F387	F392	0			
+B02e	F393	F417	2	FIRST_41_2762 FIRST_43_2428	NPT-Chinese-Figures.html#batch-F393	图题、表头、图内字、音标、图注、正文互引
+B02e	F418	F431	1	FIRST_43_2428	NPT-Chinese-Figures.html#batch-F418	图题、表头、图内字、音标、图注、正文互引
+B02f	F432	F436	0			
+B03	F437	F455	0			
+B03	F456	F472	0			
+B03	F473	F491	0			
+B04	F492	F511	3	FIRST_56_2003 FIRST_57_850 FIRST_57_1433	NPT-Chinese-Figures.html#batch-F492	图题、表头、图内字、音标、图注、正文互引
+B04	F512	F530	1	FIRST_61_1775	NPT-Chinese-Figures.html#batch-F512	图题、表头、图内字、音标、图注、正文互引
+B04	F531	F547	0			
+B04	F548	F564	1	FIRST_65_2683	NPT-Chinese-Figures.html#batch-F548	图题、表头、图内字、音标、图注、正文互引
+B04	F565	F576	0			
+B05	F577	F593	1	FIRST_71_2943	NPT-Chinese-Figures.html#batch-F577	图题、表头、图内字、音标、图注、正文互引
+B05	F595	F602	2	FIRST_72_fig5_2 FIRST_72_fig5_3	NPT-Chinese-Figures.html#batch-F595	图题、表头、图内字、音标、图注、正文互引
+B06	F604	F621	2	FIRST_74_2601 FIRST_75_1167	NPT-Chinese-Figures.html#batch-F604	图题、表头、图内字、音标、图注、正文互引
+B06	F622	F643	4	FIRST_76_1973 FIRST_77_1939 FIRST_77_1950 FIRST_77_1965	NPT-Chinese-Figures.html#batch-F622	图题、表头、图内字、音标、图注、正文互引
+B06	F644	F664	4	FIRST_79_1734 FIRST_79_1720 FIRST_79_1724 FIRST_79_1731	NPT-Chinese-Figures.html#batch-F644	图题、表头、图内字、音标、图注、正文互引
+B06	F665	F683	4	FIRST_80_2498 FIRST_81_2446 FIRST_81_2426 FIRST_82_3003	NPT-Chinese-Figures.html#batch-F665	图题、表头、图内字、音标、图注、正文互引
+B06	F685	F707	3	FIRST_83_2375 FIRST_83_2382 FIRST_84_2613	NPT-Chinese-Figures.html#batch-F685	图题、表头、图内字、音标、图注、正文互引
+B06	F708	F730	4	FIRST_87_2436 FIRST_87_2511 FIRST_88_2640 FIRST_88_2759	NPT-Chinese-Figures.html#batch-F708	图题、表头、图内字、音标、图注、正文互引
+B06	F732	F741	1	FIRST_89_2479	NPT-Chinese-Figures.html#batch-F732	图题、表头、图内字、音标、图注、正文互引
+B07	M1	M18	1	MAIN_2_63	NPT-Chinese-Figures.html#batch-M1	图题、表头、图内字、音标、图注、正文互引
+B07	M19	M27	0			
+B07	M28	M46	0			
+B07	M47	M65	0			
+B07	M66	M85	3	MAIN_13_1677 MAIN_14_333 MAIN_16_1288	NPT-Chinese-Figures.html#batch-M66	图题、表头、图内字、音标、图注、正文互引
+B07	M86	M97	0			
+B07	M98	M105	0			
+B07	M106	M129	2	MAIN_23_1072 MAIN_24_1319	NPT-Chinese-Figures.html#batch-M106	图题、表头、图内字、音标、图注、正文互引
+B07	M130	M153	1	MAIN_23_1072	NPT-Chinese-Figures.html#batch-M130	图题、表头、图内字、音标、图注、正文互引
+B07	M154	M177	1	MAIN_23_1072	NPT-Chinese-Figures.html#batch-M154	图题、表头、图内字、音标、图注、正文互引
+B07	M178	M202	2	MAIN_23_1072 MAIN_24_1319	NPT-Chinese-Figures.html#batch-M178	图题、表头、图内字、音标、图注、正文互引
+B07	M203	M228	1	MAIN_24_1319	NPT-Chinese-Figures.html#batch-M203	图题、表头、图内字、音标、图注、正文互引
+B07	M229	M255	1	MAIN_24_1319	NPT-Chinese-Figures.html#batch-M229	图题、表头、图内字、音标、图注、正文互引
+B07	M256	M281	1	MAIN_24_1319	NPT-Chinese-Figures.html#batch-M256	图题、表头、图内字、音标、图注、正文互引
+B07	M282	M309	1	MAIN_24_1319	NPT-Chinese-Figures.html#batch-M282	图题、表头、图内字、音标、图注、正文互引
+B07	M310	M328	1	MAIN_24_1319	NPT-Chinese-Figures.html#batch-M310	图题、表头、图内字、音标、图注、正文互引
+B07	M329	M341	0			
+B07	M342	M353	0			
+B08a	M354	M371	2	MAIN_32_3050 MAIN_33_2771	NPT-Chinese-Figures.html#batch-M354	图题、表头、图内字、音标、图注、正文互引
+B08a	M373	M391	1	MAIN_35_2301	NPT-Chinese-Figures.html#batch-M373	图题、表头、图内字、音标、图注、正文互引
+B08a	M392	M409	0			
+B08a	M410	M437	5	MAIN_41_1711 MAIN_41_1652 MAIN_42_2373 MAIN_43_1011 MAIN_43_988	NPT-Chinese-Figures.html#batch-M410	图题、表头、图内字、音标、图注、正文互引
+B08a	M438	M455	1	MAIN_45_46	NPT-Chinese-Figures.html#batch-M438	图题、表头、图内字、音标、图注、正文互引
+B08a	M456	M463	0			
+B08a	M464	M470	0			
+B08b	M471	M494	1	MAIN_51_1658	NPT-Chinese-Figures.html#batch-M471	图题、表头、图内字、音标、图注、正文互引
+B08b	M495	M518	1	MAIN_51_1658	NPT-Chinese-Figures.html#batch-M495	图题、表头、图内字、音标、图注、正文互引
+B08b	M519	M537	3	MAIN_51_1658 MAIN_52_1905 MAIN_53_407	NPT-Chinese-Figures.html#batch-M519	图题、表头、图内字、音标、图注、正文互引
+B08b	M538	M549	0			
+B08b	M550	M574	1	MAIN_56_2607	NPT-Chinese-Figures.html#batch-M550	图题、表头、图内字、音标、图注、正文互引
+B08b	M575	M598	1	MAIN_56_2607	NPT-Chinese-Figures.html#batch-M575	图题、表头、图内字、音标、图注、正文互引
+B08b	M599	M618	1	MAIN_56_2607	NPT-Chinese-Figures.html#batch-M599	图题、表头、图内字、音标、图注、正文互引
+B08b	M619	M643	2	MAIN_59_2810 MAIN_60_1033	NPT-Chinese-Figures.html#batch-M619	图题、表头、图内字、音标、图注、正文互引
+B08b	M644	M667	1	MAIN_60_1033	NPT-Chinese-Figures.html#batch-M644	图题、表头、图内字、音标、图注、正文互引
+B08b	M668	M691	1	MAIN_60_1033	NPT-Chinese-Figures.html#batch-M668	图题、表头、图内字、音标、图注、正文互引
+B08b	M692	M707	1	MAIN_60_1033	NPT-Chinese-Figures.html#batch-M692	图题、表头、图内字、音标、图注、正文互引
+B08c	M709	M731	7	MAIN_60_1033 MAIN_61_2309 MAIN_61_2318 MAIN_62_754 MAIN_62_723 MAIN_63_583 MAIN_63_600	NPT-Chinese-Figures.html#batch-M709	图题、表头、图内字、音标、图注、正文互引
+B08c	M732	M753	6	MAIN_64_1437 MAIN_64_1445 MAIN_64_1406 MAIN_65_463 MAIN_65_236 MAIN_66_2004	NPT-Chinese-Figures.html#batch-M732	图题、表头、图内字、音标、图注、正文互引
+B08c	M754	M759	0			
+B09	M760	M776	0			
+B09	M777	M801	4	MAIN_71_618 MAIN_71_765 MAIN_71_888 MAIN_72_2585	NPT-Chinese-Figures.html#batch-M777	图题、表头、图内字、音标、图注、正文互引
+B09	M802	M815	0			
+B09	M816	M832	0			
+B09	M833	M849	0			
+B09	M850	M862	0			
+B09	M863	M874	0			
+B09	M875	M890	0			
+B09	M891	M900	0			
+B09	M901	M907	0			
+B09	M908	M920	0			
+B09	M921	M927	1	MAIN_90_3024	NPT-Chinese-Figures.html#batch-M921	图题、表头、图内字、音标、图注、正文互引
+B10a	M929	M951	4	MAIN_92_30 MAIN_93_30 MAIN_94_30 MAIN_95_2343	NPT-Chinese-Figures.html#batch-M929	图题、表头、图内字、音标、图注、正文互引
+B10b	M952	M975	0			
+B10b	M976	M993	1	MAIN_97_788	NPT-Chinese-Figures.html#batch-M976	图题、表头、图内字、音标、图注、正文互引
+B10b	M995	M1018	0			
+B10b	M1019	M1044	2	MAIN_98_1413 MAIN_99_524	NPT-Chinese-Figures.html#batch-M1019	图题、表头、图内字、音标、图注、正文互引
+B10b	M1045	M1068	0			
+B10b	M1069	M1071	1	MAIN_100_1454	NPT-Chinese-Figures.html#batch-M1069	图题、表头、图内字、音标、图注、正文互引
+B10c	M1072	M1095	0			
+B10c	M1096	M1113	1	MAIN_102_842	NPT-Chinese-Figures.html#batch-M1096	图题、表头、图内字、音标、图注、正文互引
+B10c	M1115	M1138	0			
+B10c	M1139	M1163	5	MAIN_103_1328 MAIN_103_901 MAIN_104_1093 MAIN_104_1192 MAIN_104_1092	NPT-Chinese-Figures.html#batch-M1139	图题、表头、图内字、音标、图注、正文互引
+B10d	M1164	M1187	0			
+B10d	M1188	M1212	1	MAIN_106_1637	NPT-Chinese-Figures.html#batch-M1188	图题、表头、图内字、音标、图注、正文互引
+B10d	M1213	M1235	1	MAIN_107_1233	NPT-Chinese-Figures.html#batch-M1213	图题、表头、图内字、音标、图注、正文互引
+B10d	M1236	M1255	2	MAIN_108_1680 MAIN_108_1786	NPT-Chinese-Figures.html#batch-M1236	图题、表头、图内字、音标、图注、正文互引
+B10d	M1257	M1276	2	MAIN_109_1951 MAIN_109_1827	NPT-Chinese-Figures.html#batch-M1257	图题、表头、图内字、音标、图注、正文互引
+B10d	M1278	M1302	3	MAIN_110_1215 MAIN_110_1063 MAIN_110_1159	NPT-Chinese-Figures.html#batch-M1278	图题、表头、图内字、音标、图注、正文互引
+B10d	M1304	M1329	2	MAIN_111_525 MAIN_111_524	NPT-Chinese-Figures.html#batch-M1304	图题、表头、图内字、音标、图注、正文互引
+B10d	M1330	M1353	0			
+B10d	M1354	M1379	2	MAIN_113_1003 MAIN_114_2013	NPT-Chinese-Figures.html#batch-M1354	图题、表头、图内字、音标、图注、正文互引
+B10d	M1380	M1404	1	MAIN_115_626	NPT-Chinese-Figures.html#batch-M1380	图题、表头、图内字、音标、图注、正文互引
+B10d	M1405	M1428	0			
+B10d	M1429	M1456	3	MAIN_116_2356 MAIN_117_1445 MAIN_117_1392	NPT-Chinese-Figures.html#batch-M1429	图题、表头、图内字、音标、图注、正文互引
+B10e	M1457	M1480	0			
+B10e	M1481	M1505	1	MAIN_119_1019	NPT-Chinese-Figures.html#batch-M1481	图题、表头、图内字、音标、图注、正文互引
+B10e	M1506	M1530	1	MAIN_120_659	NPT-Chinese-Figures.html#batch-M1506	图题、表头、图内字、音标、图注、正文互引
+B10e	M1531	M1548	1	MAIN_121_2117	NPT-Chinese-Figures.html#batch-M1531	图题、表头、图内字、音标、图注、正文互引
+B10e	M1550	M1571	3	MAIN_122_1448 MAIN_122_1575 MAIN_122_1753	NPT-Chinese-Figures.html#batch-M1550	图题、表头、图内字、音标、图注、正文互引
+B10e	M1572	M1593	3	MAIN_123_larynx MAIN_123_2095 MAIN_123_1898	NPT-Chinese-Figures.html#batch-M1572	图题、表头、图内字、音标、图注、正文互引
+B10e	M1594	M1617	3	MAIN_124_1203 MAIN_124_1202 MAIN_125_1340	NPT-Chinese-Figures.html#batch-M1594	图题、表头、图内字、音标、图注、正文互引
+B10e	M1619	M1640	2	MAIN_126_894 MAIN_126_1003	NPT-Chinese-Figures.html#batch-M1619	图题、表头、图内字、音标、图注、正文互引
+B10e	M1642	M1665	4	MAIN_126_1098 MAIN_127_586 MAIN_127_512 MAIN_127_465	NPT-Chinese-Figures.html#batch-M1642	图题、表头、图内字、音标、图注、正文互引
+B10e	M1666	M1690	1	MAIN_128_1131	NPT-Chinese-Figures.html#batch-M1666	图题、表头、图内字、音标、图注、正文互引
+B10e	M1691	M1711	1	MAIN_129_1552	NPT-Chinese-Figures.html#batch-M1691	图题、表头、图内字、音标、图注、正文互引
+B10e	M1713	M1731	2	MAIN_130_1733 MAIN_130_1857	NPT-Chinese-Figures.html#batch-M1713	图题、表头、图内字、音标、图注、正文互引
+B10e	M1733	M1749	1	MAIN_131_788	NPT-Chinese-Figures.html#batch-M1733	图题、表头、图内字、音标、图注、正文互引
+B10e	M1751	M1756	2	MAIN_131_680 MAIN_131_679	NPT-Chinese-Figures.html#batch-M1751	图题、表头、图内字、音标、图注、正文互引
+B10f	M1757	M1781	8	MAIN_132_941 MAIN_132_1044 MAIN_132_1142 MAIN_133_2727 MAIN_134_629 MAIN_134_890 MAIN_134_902 MAIN_134_1102	NPT-Chinese-Figures.html#batch-M1757	图题、表头、图内字、音标、图注、正文互引
+B10f	M1783	M1807	9	MAIN_135_1563 MAIN_135_1533 MAIN_136_1013 MAIN_136_1334 MAIN_137_551 MAIN_137_268 MAIN_138_455 MAIN_138_231 MAIN_139_1124	NPT-Chinese-Figures.html#batch-M1783	图题、表头、图内字、音标、图注、正文互引
+B10f	M1808	M1823	3	MAIN_140_811 MAIN_141_883 MAIN_142_1292	NPT-Chinese-Figures.html#batch-M1808	图题、表头、图内字、音标、图注、正文互引
+B10f	M1824	M1834	0			
+B10f	M1835	M1842	2	MAIN_145_2362 MAIN_145_2270	NPT-Chinese-Figures.html#batch-M1835	图题、表头、图内字、音标、图注、正文互引
+B11	M1844	M1868	1	MAIN_148_2349	NPT-Chinese-Figures.html#batch-M1844	图题、表头、图内字、音标、图注、正文互引
+B11	M1869	M1885	1	MAIN_151_2884	NPT-Chinese-Figures.html#batch-M1869	图题、表头、图内字、音标、图注、正文互引
+B11	M1887	M1908	2	MAIN_152_2283 MAIN_152_2241	NPT-Chinese-Figures.html#batch-M1887	图题、表头、图内字、音标、图注、正文互引
+B11	M1909	M1931	4	MAIN_154_408 MAIN_155_404 MAIN_155_1630 MAIN_156_2582	NPT-Chinese-Figures.html#batch-M1909	图题、表头、图内字、音标、图注、正文互引
+B11	M1932	M1955	1	MAIN_158_2742	NPT-Chinese-Figures.html#batch-M1932	图题、表头、图内字、音标、图注、正文互引
+B11	M1956	M1970	1	MAIN_161_2764	NPT-Chinese-Figures.html#batch-M1956	图题、表头、图内字、音标、图注、正文互引
+B11	M1971	M1988	2	MAIN_163_2733 MAIN_164_2490	NPT-Chinese-Figures.html#batch-M1971	图题、表头、图内字、音标、图注、正文互引
+B11	M1989	M2013	3	MAIN_166_30 MAIN_166_112 MAIN_167_842	NPT-Chinese-Figures.html#batch-M1989	图题、表头、图内字、音标、图注、正文互引
+B11	M2014	M2037	1	MAIN_166_112	NPT-Chinese-Figures.html#batch-M2014	图题、表头、图内字、音标、图注、正文互引
+B11	M2038	M2063	1	MAIN_166_112	NPT-Chinese-Figures.html#batch-M2038	图题、表头、图内字、音标、图注、正文互引
+B11	M2064	M2088	3	MAIN_166_112 MAIN_167_842 MAIN_167_0	NPT-Chinese-Figures.html#batch-M2064	图题、表头、图内字、音标、图注、正文互引
+B11	M2089	M2112	1	MAIN_167_842	NPT-Chinese-Figures.html#batch-M2089	图题、表头、图内字、音标、图注、正文互引
+B11	M2113	M2141	1	MAIN_167_842	NPT-Chinese-Figures.html#batch-M2113	图题、表头、图内字、音标、图注、正文互引
+B11	M2142	M2160	1	MAIN_167_842	NPT-Chinese-Figures.html#batch-M2142	图题、表头、图内字、音标、图注、正文互引
+B12	M2163	M2180	2	MAIN_168_157 MAIN_168_269	NPT-Chinese-Figures.html#batch-M2163	图题、表头、图内字、音标、图注、正文互引
+B12	M2181	M2205	1	MAIN_171_1822	NPT-Chinese-Figures.html#batch-M2181	图题、表头、图内字、音标、图注、正文互引
+B12	M2207	M2232	1	MAIN_171_1822	NPT-Chinese-Figures.html#batch-M2207	图题、表头、图内字、音标、图注、正文互引
+B12	M2233	M2242	1	MAIN_171_1822	NPT-Chinese-Figures.html#batch-M2233	图题、表头、图内字、音标、图注、正文互引
+B12	M2243	M2256	0			
+B12	M2257	M2266	0			
+B12	M2267	M2283	1	MAIN_178_2752	NPT-Chinese-Figures.html#batch-M2267	图题、表头、图内字、音标、图注、正文互引
+B12	M2284	M2301	1	MAIN_180_2101	NPT-Chinese-Figures.html#batch-M2284	图题、表头、图内字、音标、图注、正文互引
+B12	M2302	M2326	2	MAIN_184_fig12_4 MAIN_184_fig12_5	NPT-Chinese-Figures.html#batch-M2302	图题、表头、图内字、音标、图注、正文互引
+B12	M2327	M2344	0			
+B12	M2345	M2363	2	MAIN_188_1922 MAIN_188_1882	NPT-Chinese-Figures.html#batch-M2345	图题、表头、图内字、音标、图注、正文互引
+B12	M2364	M2381	0			
+B12	M2382	M2386	1	MAIN_193_29	NPT-Chinese-Figures.html#batch-M2382	图题、表头、图内字、音标、图注、正文互引
+B13	M2388	M2407	0			
+B13	M2408	M2424	1	MAIN_196_2207	NPT-Chinese-Figures.html#batch-M2408	图题、表头、图内字、音标、图注、正文互引
+B13	M2425	M2442	2	MAIN_197_2102 MAIN_198_2198	NPT-Chinese-Figures.html#batch-M2425	图题、表头、图内字、音标、图注、正文互引
+B13	M2443	M2459	1	MAIN_201_2245	NPT-Chinese-Figures.html#batch-M2443	图题、表头、图内字、音标、图注、正文互引
+B13	M2460	M2479	1	MAIN_202_2492	NPT-Chinese-Figures.html#batch-M2460	图题、表头、图内字、音标、图注、正文互引
+B13	M2480	M2496	0			
+B13	M2497	M2513	0			
+B13	M2514	M2532	2	MAIN_209_2157 MAIN_209_2301	NPT-Chinese-Figures.html#batch-M2514	图题、表头、图内字、音标、图注、正文互引
+B13	M2533	M2554	1	MAIN_210_2503	NPT-Chinese-Figures.html#batch-M2533	图题、表头、图内字、音标、图注、正文互引
+B13	M2555	M2571	1	MAIN_213_2315	NPT-Chinese-Figures.html#batch-M2555	图题、表头、图内字、音标、图注、正文互引
+B13	M2572	M2591	0			
+B13	M2592	M2599	3	MAIN_216_2565 MAIN_217_30 MAIN_217_0	NPT-Chinese-Figures.html#batch-M2592	图题、表头、图内字、音标、图注、正文互引
+B14	M2602	M2617	0			
+B14	M2618	M2647	6	MAIN_220_1403 MAIN_220_1492 MAIN_221_440 MAIN_221_549 MAIN_222_2582 MAIN_223_2302	NPT-Chinese-Figures.html#batch-M2618	图题、表头、图内字、音标、图注、正文互引
+B14	M2648	M2672	6	MAIN_224_1182 MAIN_224_1240 MAIN_224_1292 MAIN_225_889 MAIN_226_947 MAIN_227_1502	NPT-Chinese-Figures.html#batch-M2648	图题、表头、图内字、音标、图注、正文互引
+B22a	D1	D20	4	DL22_3_1217 DL22_3_1456 DL22_4_1051 DL22_4_1301	NPT-Chinese-Figures.html#batch-D1	图题、表头、图内字、音标、图注、正文互引
+B22a	D22	D37	9	DL22_5_1430 DL22_5_1615 DL22_6_497 DL22_6_598 DL22_6_886 DL22_7_623 DL22_7_688 DL22_7_865 DL22_8_786	NPT-Chinese-Figures.html#batch-D22	图题、表头、图内字、音标、图注、正文互引
+B22a	D39	D54	8	DL22_8_970 DL22_9_625 DL22_9_768 DL22_10_891 DL22_10_1076 DL22_11_917 DL22_11_1288 DL22_12_1051	NPT-Chinese-Figures.html#batch-D39	图题、表头、图内字、音标、图注、正文互引
+B22a	D56	D69	7	DL22_13_769 DL22_13_1075 DL22_14_903 DL22_14_1175 DL22_15_666 DL22_15_898 DL22_16_361	NPT-Chinese-Figures.html#batch-D56	图题、表头、图内字、音标、图注、正文互引
+B22a	D71	D85	9	DL22_16_636 DL22_16_914 DL22_17_652 DL22_17_753 DL22_17_904 DL22_18_488 DL22_18_535 DL22_18_770 DL22_19_1040	NPT-Chinese-Figures.html#batch-D71	图题、表头、图内字、音标、图注、正文互引
+B22b	D87	D112	2	DL22_19_1269 DL22_20_0	NPT-Chinese-Figures.html#batch-D87	图题、表头、图内字、音标、图注、正文互引
+B22b	D113	D138	1	DL22_20_0	NPT-Chinese-Figures.html#batch-D113	图题、表头、图内字、音标、图注、正文互引
+B22b	D139	D166	1	DL22_20_0	NPT-Chinese-Figures.html#batch-D139	图题、表头、图内字、音标、图注、正文互引
+B22b	D168	D197	1	DL22_20_0	NPT-Chinese-Figures.html#batch-D168	图题、表头、图内字、音标、图注、正文互引
+B22b	D198	D218	1	DL22_20_0	NPT-Chinese-Figures.html#batch-D198	图题、表头、图内字、音标、图注、正文互引
+B22b	D219	D231	7	DL22_21_1563 DL22_21_1728 DL22_22_1349 DL22_22_1472 DL22_23_587 DL22_23_774 DL22_24_641	NPT-Chinese-Figures.html#batch-D219	图题、表头、图内字、音标、图注、正文互引
+B22c	D233	D262	15	DL22_24_807 DL22_25_262 DL22_25_442 DL22_26_879 DL22_26_1032 DL22_27_855 DL22_27_1017 DL22_28_749 DL22_28_977 DL22_29_680 DL22_29_820 DL22_30_281 DL22_30_545 DL22_31_507 DL22_31_571	NPT-Chinese-Figures.html#batch-D233	图题、表头、图内字、音标、图注、正文互引
+B22c	D264	D283	9	DL22_31_732 DL22_32_889 DL22_32_1410 DL22_33_814 DL22_33_915 DL22_34_1041 DL22_34_1209 DL22_35_1053 DL22_35_1320	NPT-Chinese-Figures.html#batch-D264	图题、表头、图内字、音标、图注、正文互引
+B22c	D284	D292	5	DL22_36_900 DL22_36_1067 DL22_37_775 DL22_37_961 DL22_38_376	NPT-Chinese-Figures.html#batch-D284	图题、表头、图内字、音标、图注、正文互引
+B22d	D294	D311	12	DL22_38_622 DL22_38_757 DL22_39_794 DL22_39_913 DL22_39_1111 DL22_40_765 DL22_40_919 DL22_40_1034 DL22_41_773 DL22_41_866 DL22_41_1066 DL22_42_658	NPT-Chinese-Figures.html#batch-D294	图题、表头、图内字、音标、图注、正文互引
+B22d	D314	D326	8	DL22_42_792 DL22_42_962 DL22_43_480 DL22_43_558 DL22_43_716 DL22_44_494 DL22_44_558 DL22_44_746	NPT-Chinese-Figures.html#batch-D314	图题、表头、图内字、音标、图注、正文互引

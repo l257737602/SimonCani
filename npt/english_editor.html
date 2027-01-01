@@ -62,7 +62,7 @@ fieldset{margin:0;border:none;padding:0;min-width:0}#choose,#txt{width:100%;marg
 <div class="right">
 <article><div id="meta"></div><h2 id="title"></h2><div id="cap" lang="en"></div><div id="mark"></div>
 <div class="row" id="siblings"></div>
-<div class="row tiny"><a target="_blank" rel="noopener" id="pdf">原 PDF ↗</a><a target="_blank" rel="noopener" id="mother">英文母稿 ↗</a><a href="figures.tsv">总表</a></div></article>
+<div class="row tiny"><a target="_blank" rel="noopener" id="pdf">原 PDF ↗</a><a target="_blank" rel="noopener" id="mother">英文母稿 ↗</a><a href="figures.tsv">总表</a><a id="chinese" target="_blank" rel="noopener">中文初译 ↗</a></div></article>
 <article><div class="pair"><h3>编辑文字</h3><span class="mute" id="ntext"></span></div>
 <p id="hint" class="mute">点选纸面上的文字或音标。重叠处可从列表选择。</p>
 <fieldset id="controls"><select id="choose" aria-label="原页文字对象"></select><div id="edit">
@@ -184,6 +184,9 @@ function draw(){
   const b=el('button',fig?'第 '+f.part+' 块':label(f));b.onclick=()=>go(f.id,true);other.append(b)
  }
  $('pdf').href='../../../'+data.src[pg.d]+'#page='+pg.p;
+ const pair=fig||pg.children[0];
+ $('chinese').hidden=!pair;
+ if(pair)$('chinese').href='../chinese/NPT-Chinese-Figures.html#'+pair.id;
  $('mother').href='../NPT-'+pg.vol+'.html'+'#'+(fig?fig.id:pg.mark);
  text('rule',fig?'中文处理建议':'原页范围');text('ledger',fig?fig.method+'。'+fig.check+'。':'原页保留图题、页眉、图中标注和上下文。第 15–21 章未收录。');
  text('where',pg.id+'　·　'+(fig?'图内文字':'整页文字'));
