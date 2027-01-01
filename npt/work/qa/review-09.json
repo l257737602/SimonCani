@@ -1,0 +1,257 @@
+{
+  "batch": "B02e",
+  "chapter": "2",
+  "checks": {
+    "chapter_2_index": 227,
+    "cross_references": [
+      "FIRST_22_62",
+      "FIRST_76_2281",
+      "FIRST_86_3128",
+      "FIRST_89_1497",
+      "MAIN_92_81",
+      "MAIN_181_45",
+      "MAIN_197_978",
+      "MAIN_216_1178"
+    ],
+    "figure_2_11": {
+      "caption": "FIRST_43_3234",
+      "draw_range": [
+        2428,
+        3233
+      ],
+      "graphemic": 1,
+      "high_dot_sequences": [
+        2612,
+        2703,
+        2908
+      ],
+      "pending": [
+        "F418",
+        "F430"
+      ],
+      "reviewed": [
+        "F417"
+      ],
+      "rows": [
+        "F417",
+        "F430"
+      ],
+      "sentence": 9,
+      "word": 4
+    },
+    "intonation": {
+      "alias_roundtrips": 40,
+      "checked_files": {
+        "docx": 6,
+        "pdf": 8
+      },
+      "page": 43,
+      "pairs": 7,
+      "question_mark_end_dot": {
+        "code": "U+F0271",
+        "line": "FIRST_43_1699",
+        "sequence": 1754,
+        "sid": 625,
+        "wps": "U+EB6B"
+      },
+      "spans": 17
+    },
+    "layout": "沿用原固定版页界和基线，重排改译的中文和两条译注。两本合订校样的改页已逐页比对正文和图位。未重新调用 WPS 或 LibreOffice 导出。",
+    "printed_pages": [
+      30,
+      31,
+      32,
+      33
+    ],
+    "proof_pages_changed": {
+      "0-5": [
+        31,
+        33
+      ],
+      "0-5-EN": [
+        62,
+        68
+      ],
+      "0-6": [
+        31,
+        33
+      ],
+      "0-6-EN": [
+        62,
+        68
+      ],
+      "2": [
+        12,
+        14
+      ],
+      "2-EN": [
+        23,
+        28
+      ]
+    },
+    "source_notes": {
+      "F394": "三组都以字形 608 表音节。FIRST 第 41 页 179–180、321–322、608–609。",
+      "F396": "图 2.10 位于 FIRST_41_2762，图版本身不计入对照。左图为英语语调，右图为汉语第四声。",
+      "F402–F406": "按转写层级区分单双斜线和单双层方括号。尖括号内拼写和音标的用途有别。",
+      "F410": "正文保留原文的十行，图下译注按实际行数另记。",
+      "F413": "回查 F412，合用跨口音和跨语言转写。",
+      "F415": "简记和转写共七对，第六对简记留空。段首三组分别重现于第 4、6、16 组。",
+      "F417": "原印序号 2459、2467 分别在 do 前、again 的 a 与 g 之间。问号在右尖括号内。"
+    },
+    "source_pages": [
+      40,
+      41,
+      42,
+      43
+    ],
+    "through_5_index": 694,
+    "through_6_index": 995
+  },
+  "indexes": {
+    "NPT-ZH-0-5-check.tsv": "bd997351ff403aa9d8f2ac5f00f521277fbc05ea925f0d48bd3f8ff01083f349",
+    "NPT-ZH-0-6-check.tsv": "1e7de1467b1382f4c5d845abcc57fe4b508e5bc826eba571ae94babdeb0835b0",
+    "NPT-ZH-2-check.tsv": "57ab99a93ff8361d94e24ff1b22707a331c9f5b31ee79a45a75f705a4b20b48c",
+    "NPT-ZH-2-intonation.tsv": "6d3c86111697e41358a0dd156127fb57ff5c3e14d21450a64f295737aeb69833",
+    "NPT-ZH-2-notation.tsv": "7db017c41d941218573dea31e291fe5ea1273cb45e49c28df86c063ebe105cff",
+    "zh-review-09.tsv": "9d4ae4e4cd38aff80605ca2c929311427a91452d9a42ad5f8e867c74a17f4c4e"
+  },
+  "next": [
+    "B02e",
+    "F418",
+    "FIRST_43_2475"
+  ],
+  "part": 1,
+  "parts": [
+    {
+      "end": "F417",
+      "examples": 40,
+      "figure_notes": 2,
+      "modified": 15,
+      "pairs": 24,
+      "retained": 9,
+      "start": "F393"
+    }
+  ],
+  "pdf": {
+    "NPT-ZH-0-5-EN-proof.pdf": [
+      "520a6276eb4dc0e4569057aaf5b722b8c82458e6575d81b9176b408120be32d7",
+      "88b8a67ac169bc488ddd49c086a30f8687bb66f2a7d337b3766a6a7fe65c7633"
+    ],
+    "NPT-ZH-0-5-proof.pdf": [
+      "e9c83b6a87dc719f695e3513ee66075b7f710b55284f8edcb26869cf2cdd6c3b",
+      "1b57cff21633fbb76297b130da4bfc06ecef5455d32f7380f8f62e282b8ba1e6"
+    ],
+    "NPT-ZH-0-6-EN-proof.pdf": [
+      "90a7e39232786664cfa8a64db11a2c01dcceaf9222926496f24b4b96917d62f7",
+      "6f84547cf6f93bbf6aedb68eada69797380125ff90f60404da44a192a790adc1"
+    ],
+    "NPT-ZH-0-6-proof.pdf": [
+      "dcb912751dbd45b384c0842e5d09335695e5528ed59b8fb9754d574fdd1ad18f",
+      "aaf77a0bb5a5940ea9b15448ae3a04293b7df9f39eeaf323c8b77de6c44f7dd7"
+    ],
+    "NPT-ZH-2-EN-proof.pdf": [
+      "a0697985963c9ddcacd38b43918f6fd286d19de747d7f568982e7f6e9a4352a0",
+      "8138bad36b920a837e3a0c10bae736464a0bb28e0a11720b7e8cf97fc9a77118"
+    ],
+    "NPT-ZH-2-EN.pdf": [
+      "f82e97d0d93e594e95af97fefa2f05426aedae4cf55b19afea6f6358306a96c5",
+      "09958c7f00f8f3f6fa7b7b67830f681d797d8cf7e3ca8bbe6d81f4ce1363d68a"
+    ],
+    "NPT-ZH-2-proof.pdf": [
+      "9da1de0ec8ebfa70bbb3bf0844e1a570f6fe8fa360389e5d8f3c23a47045c36d",
+      "11fb7bc93af13956e20c70342a1b86b470870b1c1fa3088746adce07fe20bab4"
+    ],
+    "NPT-ZH-2.pdf": [
+      "231b314daafa2429d2bb4befb4da222fe32388bd4e9bf48d9a1c207d7fc2e8e6",
+      "a2f0d76e2b9c54ee65e570786f21d747bea8122a323fe311f89c9407ea3f9ea6"
+    ]
+  },
+  "scope": [
+    "F393",
+    "F394",
+    "F395",
+    "F397",
+    "F398",
+    "F399",
+    "F400",
+    "F401",
+    "F402",
+    "F403",
+    "F404",
+    "F405",
+    "F406",
+    "F407",
+    "F408",
+    "F409",
+    "F410",
+    "F411",
+    "F412",
+    "F413",
+    "F414",
+    "F415",
+    "F416",
+    "F417"
+  ],
+  "source": [
+    "FIRST_40_2543",
+    "FIRST_43_2428"
+  ],
+  "text": {
+    "NPT-ZH-0-5-EN.docx": [
+      "9644792607890ef44cc5341b4c39a2405d49e7a81acd250242b1a4935889fc44",
+      "8adf1c2e55943caf7bdaedd844a5c11e3eca0f66fe517fb87e6de7a57d53912b"
+    ],
+    "NPT-ZH-0-5-aligned.tsv": [
+      "f49027464cf001632e6ea33a5f62636b79af1c8eff9ffeba6b97bd0743e5bd8c",
+      "1a36c543d72be9e2f22f3622d2c2d18832b440aa354215141ba72cb4e02cee79"
+    ],
+    "NPT-ZH-0-5.docx": [
+      "95aa76bfa567dbf42a4418eb516d95e0238de0a7259865fc83d8930c70bd5751",
+      "2b026ad5261487780b08f879e3c67f647dcc4f86e255ccd8c495ea5856dc3d0c"
+    ],
+    "NPT-ZH-0-5.html": [
+      "e3b90e6c20b2d2e0a79910869dc45bc40ad4c1287997bb9479213a13dc1d3221",
+      "2e1e61a94a7bee4b278c9ee5e992ccdb4b6297e9d307dbc281db05cc77069565"
+    ],
+    "NPT-ZH-0-6-EN.docx": [
+      "2558642d5e98339a44b1f58b2496c87f15b177fb2aae980f089ddc273fa8d630",
+      "c077e4237bc669edcc58c65e16df529f1a2e2e9d51a9cdcc2fd2bfad1bfc54e8"
+    ],
+    "NPT-ZH-0-6-aligned.tsv": [
+      "027e81ed671dd822cb2988c11a772d6d026a1bb32f4ab3811f2c9062ce7841d0",
+      "a8c21bb0b29d5d2a8a1810eafecc7a3e6902931dc8f180889068a599ba7431d5"
+    ],
+    "NPT-ZH-0-6.docx": [
+      "ea3110186658d2830eacada321f27a00832a555e1ac1356adfafe8388c800b67",
+      "0a8dd738ba331acd1c16078bd6b6b19ad2cbd1602de3914703527e762a1e3ee4"
+    ],
+    "NPT-ZH-0-6.html": [
+      "7aca53c550ccc12f34e75e6593557e736ff444fa3916de027a49d793aa4d2e7a",
+      "ef7ee10185c35b2d0e0694be61c71acb7023979b3ad69855bfcceb87820acd3e"
+    ],
+    "NPT-ZH-2-EN.docx": [
+      "1eb6662137a4003b0cc2237f3e9fec8d20b2116bfe984d61da6fae2f4a0af930",
+      "942d8f693ba2000a46b070300aec971e0c401113ceeaece04a95db5586604704"
+    ],
+    "NPT-ZH-2-aligned.tsv": [
+      "fbe0301f9c6c24d8f9f138ebc55573eb4b04eaae0e8c60f06a538799feafd70b",
+      "b04d0d929584dd72b84dc306df9bdbc6e3c7580021f5783b75d4d3a3d51bcb03"
+    ],
+    "NPT-ZH-2.docx": [
+      "e4c05124e555db1720be7fef3a4c1ce2e5aa4214da0248cad84507a957a536bf",
+      "37c177a104059b6e84631a654936f5ca34d45ac12a2f2a337c7a49e2679326e3"
+    ],
+    "NPT-ZH-2.html": [
+      "078f0616f6099943fb88d8543b06ce7bca4cad9f4095580468ecee3e1dce562a",
+      "0a6bb156916538550173b24c87cc2f72dfb04dca2bf5718250dffc0121a5690f"
+    ],
+    "zh-2-figures.tsv": [
+      "4b4afbfa74e682bd9202a8c87ab071f70dff72cc660cc47c22a8bce269abdcdd",
+      "efc844176cde99b4e5a295d920f0ea107efc95e50142f22789b6f777af78feef"
+    ],
+    "zh-2.txt": [
+      "79ebf0f918a21ecf4a5a32d2be3bcc895407c63fc15168228c23975f6ecab6e2",
+      "92b0f7ed4ee2180484c2ca3ae9158e1ef7ab7514cbc3bd79f90401c8d0a942ef"
+    ]
+  }
+}

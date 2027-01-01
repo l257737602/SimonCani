@@ -1,0 +1,15 @@
+﻿图 2.11 行号	段落	类型	原题签（含标点）	中文题签	原行书签	FIRST 文件页	书页	绘制序号范围	例音及符号组数	高点 U+F0271 绘制序号	B02e 第一批复核范围	说明
+1	F417	字位标示	graphemic indication:	字位标示	FIRST_43_2428	43	33	2428–2474	1		已逐段精校	do 之前为 U+F0272，again 的 a 与 g 之间为 U+F0273。问号在右尖括号内。
+2	F418	句子转写	phoneTic/taxophonic transcription:	语音转写／条件音素转写	FIRST_43_2475	43	33	2475–2530	1		已核行序，逐段精校留第二批	
+3	F419	句子转写	phoneMic transcription:	音位转写	FIRST_43_2531	43	33	2531–2574	1		已核行序，逐段精校留第二批	
+4	F420	句子转写	ToneTic transcription:	音调转写	FIRST_43_2575	43	33	2575–2614	1	2612	已核行序，逐段精校留第二批	
+5	F421	句子转写	ToneMic transcription:	调位转写	FIRST_43_2615	43	33	2615–2653	1		已核行序，逐段精校留第二批	
+6	F422	句子转写	PHonoToneTic transcription:	语音与音调的综合转写	FIRST_43_2654	43	33	2654–2705	1	2703	已核行序，逐段精校留第二批	
+7	F423	句子转写	PHonoToneMic transcription:	音位与调位的综合转写	FIRST_43_2706	43	33	2706–2755	1		已核行序，逐段精校留第二批	
+8	F424	句子转写	hyperphoneTic transcription:	精细语音转写	FIRST_43_2756	43	33	2756–2806	1		已核行序，逐段精校留第二批	
+9	F425	句子转写	hyperphoneMic transcription:	抽象音位转写	FIRST_43_2807	43	33	2807–2857	1		已核行序，逐段精校留第二批	
+10	F426	句子转写	paraphonic transcription:	副语音转写	FIRST_43_2858	43	33	2858–2911	1	2908	已核行序，逐段精校留第二批	
+11	F427	单词转写	diaphoneMic transcription:	跨口音音位转写	FIRST_43_2912	43	33	2912–2998	4		已核行序，逐段精校留第二批	
+12	F428	单词转写	interphoneMic transcription:	跨语言音位转写	FIRST_43_2999	43	33	2999–3070	4		已核行序，逐段精校留第二批	
+13	F429	单词转写	intraphoneMic transcription::	语内音位转写	FIRST_43_3071	43	33	3071–3142	4		已核行序，逐段精校留第二批	原稿题签末有两个冒号，照录。
+14	F430	单词转写	phoneTic/taxophonic transcription:	语音转写／条件音素转写	FIRST_43_3143	43	33	3143–3233	4		已核行序，逐段精校留第二批	
