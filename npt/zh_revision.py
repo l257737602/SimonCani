@@ -34,6 +34,7 @@ SIXTH_REVIEW=WORK/'qa'/'review-06.json'
 SEVENTH_REVIEW=WORK/'qa'/'review-07.json'
 EIGHTH_REVIEW=WORK/'qa'/'review-08.json'
 NINTH_REVIEW=WORK/'qa'/'review-09.json'
+TENTH_REVIEW=WORK/'qa'/'review-10.json'
 TERMS=BASE/'zh-terms.tsv'
 VOLUMES=['0-1',*map(str, range(2,15)),'22']
 RULES=[
@@ -345,7 +346,8 @@ def verify(part,published=False):
                 ('06',SIXTH_REVIEW,('-2','-0-5','-0-6')),
                 ('07',SEVENTH_REVIEW,('-2','-0-5','-0-6')),
                 ('08',EIGHTH_REVIEW,('-2','-0-5','-0-6')),
-                ('09',NINTH_REVIEW,('-2','-0-5','-0-6'))):
+                ('09',NINTH_REVIEW,('-2','-0-5','-0-6')),
+                ('10',TENTH_REVIEW,('-2','-0-5','-0-6'))):
             if not manifest.exists():
                 continue
             assert int(num)==len(rounds)+2,manifest
@@ -362,6 +364,8 @@ def verify(part,published=False):
                     indexes.extend(WORK/'qa'/f'NPT-ZH-2-{name}.tsv' for name in ('signs','markers'))
                 if num=='09':
                     indexes.extend(WORK/'qa'/f'NPT-ZH-2-{name}.tsv' for name in ('intonation','notation'))
+                if num=='10':
+                    indexes.append(WORK/'qa'/'NPT-ZH-2-forms.tsv')
                 assert review['indexes'].keys()=={p.name for p in indexes}
                 for p in indexes:
                     check_digest(p,review['indexes'][p.name])

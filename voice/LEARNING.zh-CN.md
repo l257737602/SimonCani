@@ -2,7 +2,9 @@
 
 只想搜资料时，先用[全项目自学检索目录](../study-index.html)按任务查中英文关键词。下面是可选的声音练习，按“能做出什么”排序。起点只用到变量、数组、循环、函数和四则运算。
 
-[打开声音实验](first-sound.html) · [查看项目路线](ROADMAP.zh-CN.md) · [查看产品验收表](voice-acceptance.tsv)
+[项目路线](../project-plan.html#route) · [S00 声音实验](first-sound.html) · [声音工程路线](ROADMAP.zh-CN.md) · [产品验收表](voice-acceptance.tsv)
+
+想把练习接到项目上，可以从 [D00 格位索引](../project-plan.html#t-D00)选一个元音，在 [S00](../project-plan.html#t-S00) 里听音高和音色的区别。声线参数要到 S04 才根据实测标定。
 
 ## 先做七次小练习
 

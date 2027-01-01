@@ -1,10 +1,17 @@
 # SimonCani
 
-[新对话从这里接手](HANDOFF.zh-CN.md) · [项目沿革](PROJECT-PLAN.zh-CN.md#项目沿革) · [项目总路线](PROJECT-PLAN.zh-CN.md) · [离线进度板](project-plan.html) · [自学检索目录](study-index.html)
+[项目路线](project-plan.html#route) · [任务与验收](PROJECT-PLAN.zh-CN.md#总流程) · [新对话交接](HANDOFF.zh-CN.md) · [自学检索目录](study-index.html)
 
-本工作区包含 NPT 译本、SimonCani 字体、音值库、canIPA 记音与 offIPA 转换、VoxFigura 扩展和人声合成器。每轮接手与收尾见 [AGENTS.md](AGENTS.md)。
+SimonCani 从翻译 Luciano Canepari 的 *Natural Phonetics & Tonetics*（NPT）和制作 canIPA 字体起步，目标是让同一条发音记录既能准确记下来，也能唱出来。译本和字体各自交付，并为记音生成器、VoxFigura 扩展和歌唱合成器提供可以回查的依据。
 
-项目最初要解决的是把 NPT 里的音标准确放进 Word。从[最早的 65 个符号](NPT-proof/SimonCani-NPT-map.json)起步，逐步做出独立的 [SimonCani NPT 字体](npt/README.md#字体与转写沿革)、三卷可编辑英文稿和 3,252 组英中对照。这些材料现在也用来设计 canIPA 记音工具和歌唱合成器。打开[进度板上的项目沿革](project-plan.html#history)，可以按顺序查看校样、转写稿、译稿与早期声音实验。
+| 项目路线 | 已有成果 | 沿着这条线继续 |
+| --- | --- | --- |
+| F · 字体与输入 | [F00a 试排 65 个符号](NPT-proof/SimonCani-proof.docx)，逐页核对印形，补齐[试验字体和 WPS 输入](npt/README.md#字体与输入) | [F01](project-plan.html#t-F01) 检查连结弧、附标和复制 |
+| B、E · 译本与成书 | [B00a 三卷英文稿](project-plan.html#t-B00a)、[第一辑](npt/work/NPT-ZH.html)、3,252 组初译和[两种阅读版](project-plan.html#t-E00b) | 从 [B01 前言和第 1 章](project-plan.html#t-B01)逐段精校。当前段号见[交接页](HANDOFF.zh-CN.md) |
+| D、G、X、V · 音值与记音 | [D00 格位索引](project-plan.html#t-D00)和[G00 重构方案](project-plan.html#t-G00) | [D01](project-plan.html#t-D01) 从四个元音建卡，再做 canIPA 生成、offIPA 转换和 VoxFigura 扩展 |
+| S、P · 歌唱合成 | [S00 三个声音实验](voice/first-sound.html)与[两版交付目标](project-plan.html#t-P02) | [S01](project-plan.html#t-S01) 观察滑块，逐步验证元音、过渡与短句，分别验收 Standalone 和 VST3 |
+
+每轮接手与收尾见 [AGENTS.md](AGENTS.md)。
 
 [![CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
 

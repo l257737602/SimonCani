@@ -4,17 +4,18 @@
 
 [全项目交接](../HANDOFF.zh-CN.md) · [自学检索目录](../study-index.html) · [声音练习](LEARNING.zh-CN.md) · [零安装听觉实验](first-sound.html) · [验收记录表](voice-acceptance.tsv)
 
-## 这条路线从哪里来
+## 从 NPT 的音标到能唱的短句
 
-早期的 [Qt 生成器](https://github.com/l257737602/Hypothetical-steady-state-vocal-signal-IPA-generator) 用滑块展示 IPA，主要用于教学。许多控制量同时变化时，输出容易叠加大量附标，旧规则也缺少文献依据。NPT 转写和中文试译留下了可回查的原页、例词和音标，项目据此改为先建立音值记录，再分别做记音和发声。比如 [0A 与 1A 的原页](../npt/work/NPT-ZH-8.html#MAIN_34_2485)能帮助核定符号和分类，声线参数仍要实测。
+翻译 NPT、核对 SimonCani 字体，是为了把记号、发音动作和声音接在一起。打开[第 8 章的 0A 与 1A](../npt/work/NPT-ZH-8.html#MAIN_34_2485)，可以核对两个格位的原文、字形与分类。要让一条声线唱出两者的差别，还要试构音参数、测声学结果、听实际输出。
 
-| 时间 | 已形成的材料或决定 | 影响 |
+| [项目路线](../project-plan.html#route) | 已有成果 | 要验证的下一步 |
 | --- | --- | --- |
-| 首次交接前 · `01b32b6` | [三个声音实验](first-sound.html)能数周期、看谐波和调音色。同步建立声音路线、练习和首批 23 个验收用例。 | 先用 canIPA 记录音值，后做 offIPA 转换。参考 [VoxFigura](https://github.com/Nephelium/VoxFigura) 的构音控制，另留一条扩展路线。声音演示未做 NPT 声线标定。 |
-| B02a · `475ffd7` | 确认 Standalone 要能直接启动，增补 APP01，用例总数增至 24 个。 | 独立打开、选设备、演奏、保存与导出都要在无宿主环境下验证。 |
-| 首次交接后 · B02b · `affaaf8` | 确认 VST3 也必须交付。 | 总计划 P02 记录决定。P04 构建两版，P05 分开验收。VST3 还要进 DAW 测扫描、自动化、工程重开和离线渲染。 |
+| B、F、D · 查音值 | [三卷英文母稿](../project-plan.html#t-B00a)、分章对读、[字形和输入](../npt/README.md#字体与输入)及 [D00 格位索引](../project-plan.html#t-D00) | D01 先建四张元音卡，分开保存原书证据、工程假设和实测值。 |
+| [G00](../project-plan.html#t-G00) · 设计记音器 | [旧 Qt 生成器](https://github.com/l257737602/Hypothetical-steady-state-vocal-signal-IPA-generator)用于教学。多个滑块容易叠出大量附标，原有拼接规则缺少文献依据。重构先做 canIPA。 | G 线验证解析与回标，X 线保留 offIPA 转换损失。V 线单独验证 [VoxFigura](https://github.com/Nephelium/VoxFigura) 的 canIPA 输入。 |
+| [S00](../project-plan.html#t-S00) · 验证声音 | [三个实验](first-sound.html)可数周期、看谐波和调音色。 | S01 观察单个滑块，S02 试听，随后校准声线，验证连音和歌唱。 |
+| [P02](../project-plan.html#t-P02) · 确定交付版本 | 已确定独立版与 VST3 共用合成核心。 | P04 构建两版，P05 分验独立启动与 DAW 加载、自动化、重开、离线渲染。 |
 
-[现有 24 个用例](voice-acceptance.tsv)都待实测。用例编号与[总路线](../PROJECT-PLAN.zh-CN.md#项目沿革)中的任务编号各自独立。可以先做 S01 的单参数观察，尚未选定最终合成引擎。
+[24 个用例](voice-acceptance.tsv)均待实测。用例编号和[项目任务编号](../PROJECT-PLAN.zh-CN.md#总流程)各自独立，APP01 验独立版，用例 P01 验插件，用例 P02 测两版性能。
 
 ## 一、先分清三个问题
 
