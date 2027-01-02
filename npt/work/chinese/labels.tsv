@@ -112,27 +112,27 @@ FIRST_75_1167	1457	1463	t1457	󰁣󰃋󰃍󰃪󰁠󰃍󰃸	diagram	图式	图内
 FIRST_75_1167	1476	1482	t1476	󰃖󰃫󰃸󰃩󰁟󰃧󰃖	symbols	符号	图内标注	1
 FIRST_75_1167	1580	1585	t1580	󰃍󰃓󰃕󰃭󰃍󰃧	actual	实际	图内标注	1
 FIRST_75_1167	1686	1692	t1686	󰃓󰃭󰁠󰁠󰁡󰃔󰃕	current	通行	图内标注	1
-FIRST_76_1973	1973	1977	t1973	n󰂃s󰂃󰁾	nasal	鼻音	图内标注	1
-FIRST_76_1973	1983	1986	t1983	stop	stop	塞音	图内标注	0.929
-FIRST_76_1973	2007	2020	t2007	stop-st󰁼󰂇󰂆t󰂇ve	stop-strictive	塞狭音	图内标注	1
-FIRST_76_1973	2026	2037	t2026	󰂆onst󰁼󰂇󰂆t󰂇ve	constrictive	狭音	图内标注	1
-FIRST_76_1973	2038	2049	t2038	g󰁼ooved 󰂆on.	grooved con.	有沟狭音	图内标注	1
-FIRST_76_1973	2070	2080	t2070	󰂃pp󰁼ox󰂇m󰂃nt	approximant	近音	图内标注	1
-FIRST_76_1973	2085	2089	t2085	t󰁼󰂇󰁾󰁾	trill	颤音	图内标注	0.82
-FIRST_76_1973	2092	2098	t2092	󰁾󰂃te󰁼󰂃󰁾	lateral	边音	图内标注	1
+FIRST_76_1973	1973	1977	t1973	n󰂃s󰂃󰁾	nasal	鼻音	图内标注 · 行头对齐	1.0
+FIRST_76_1973	1983	1986	t1983	stop	stop	塞音	图内标注 · 行头对齐	1.0
+FIRST_76_1973	2007	2020	t2007	stop-st󰁼󰂇󰂆t󰂇ve	stop-strictive	塞狭音	图内标注 · 行头对齐	1.0
+FIRST_76_1973	2026	2037	t2026	󰂆onst󰁼󰂇󰂆t󰂇ve	constrictive	狭音	图内标注 · 行头对齐	1.0
+FIRST_76_1973	2038	2049	t2038	g󰁼ooved 󰂆on.	grooved con.	有沟狭音	图内标注 · 行头对齐	1.0
+FIRST_76_1973	2070	2080	t2070	󰂃pp󰁼ox󰂇m󰂃nt	approximant	近音	图内标注 · 行头对齐	1.0
+FIRST_76_1973	2085	2089	t2085	t󰁼󰂇󰁾󰁾	trill	颤音	图内标注 · 行头对齐	1.0
+FIRST_76_1973	2092	2098	t2092	󰁾󰂃te󰁼󰂃󰁾	lateral	边音	图内标注 · 行头对齐	1.0
 FIRST_76_1973	2099	2161	t2099	(symbo󰁾s 󰂇n b󰁼󰂃󰂆kets –o󰁼 st󰂃nd󰂇ng 󰂃󰁾one 󰅢ex󰂆ept 󰂒]– 󰂃󰁼e 󰄞󰁟󰃋󰃓󰁡󰁣󰃺	(symbols in brackets –or standing alone [except h]– are voiced)	（括号内的符号和单列的符号表示浊音，h 除外）	图内标注	1
-FIRST_76_1973	2164	2171	t2164	b󰂇󰁾󰂃b󰂇󰂃󰁾	bilabial	双唇	图内标注	1
-FIRST_76_1973	2172	2182	t2172	󰁾󰂃b󰂇odent󰂃󰁾	labiodental	唇齿	图内标注	1
-FIRST_76_1973	2183	2188	t2183	dent󰂃󰁾	dental	齿	图内标注	1
-FIRST_76_1973	2189	2196	t2189	󰂃󰁾veo󰁾󰂃󰁼	alveolar	齿龈	图内标注	1
-FIRST_76_1973	2197	2208	t2197	post󰂃󰁾veo󰁾󰂃󰁼	postalveolar	龈后	图内标注	1
-FIRST_76_1973	2209	2224	t2209	post󰂃󰁾veo-p󰂃󰁾󰂃- 	postalveo-pala- 	前突唇	图内标注	1
-FIRST_76_1973	2225	2240	t2225	   t󰂃󰁾 p󰁼ot󰁼uded	   tal protruded	龈后硬腭	图内标注	1
-FIRST_76_1973	2241	2247	t2241	p󰂃󰁾󰂃t󰂃󰁾	palatal	硬腭	图内标注	1
-FIRST_76_1973	2248	2252	t2248	ve󰁾󰂃󰁼	velar	软腭	图内标注	1
-FIRST_76_1973	2253	2265	t2253	ve󰁾󰂃󰁼 󰁼ounded	velar rounded	圆唇软腭	图内标注	1
-FIRST_76_1973	2266	2271	t2266	uvu󰁾󰂃󰁼	uvular	小舌	图内标注	1
-FIRST_76_1973	2272	2280	t2272	󰁾󰂃󰁼ynge󰂃󰁾	laryngeal	喉	图内标注	1
+FIRST_76_1973	2164	2171	t2164	b󰂇󰁾󰂃b󰂇󰂃󰁾	bilabial	双唇	图内标注 · 直立竖排列头	1.0
+FIRST_76_1973	2172	2182	t2172	󰁾󰂃b󰂇odent󰂃󰁾	labiodental	唇齿	图内标注 · 直立竖排列头	1.0
+FIRST_76_1973	2183	2188	t2183	dent󰂃󰁾	dental	齿	图内标注 · 直立竖排列头	1.0
+FIRST_76_1973	2189	2196	t2189	󰂃󰁾veo󰁾󰂃󰁼	alveolar	齿龈	图内标注 · 直立竖排列头	1.0
+FIRST_76_1973	2197	2208	t2197	post󰂃󰁾veo󰁾󰂃󰁼	postalveolar	龈后	图内标注 · 直立竖排列头	1.0
+FIRST_76_1973	2209	2224	t2209	post󰂃󰁾veo-p󰂃󰁾󰂃- 	postalveo-pala- 	前突唇龈后硬腭	完整列名 t2209 · 直立竖排列头	1.0
+FIRST_76_1973	2225	2240	t2209	   t󰂃󰁾 p󰁼ot󰁼uded	   tal protruded		同列并入 t2209	0
+FIRST_76_1973	2241	2247	t2241	p󰂃󰁾󰂃t󰂃󰁾	palatal	硬腭	图内标注 · 直立竖排列头	1.0
+FIRST_76_1973	2248	2252	t2248	ve󰁾󰂃󰁼	velar	软腭	图内标注 · 直立竖排列头	1.0
+FIRST_76_1973	2253	2265	t2253	ve󰁾󰂃󰁼 󰁼ounded	velar rounded	软腭圆唇	图内标注 · 直立竖排列头	1.0
+FIRST_76_1973	2266	2271	t2266	uvu󰁾󰂃󰁼	uvular	小舌	图内标注 · 直立竖排列头	1.0
+FIRST_76_1973	2272	2280	t2272	󰁾󰂃󰁼ynge󰂃󰁾	laryngeal	喉	图内标注 · 直立竖排列头	1.0
 FIRST_88_2640	2640	2650	t2640	󰂆on󰂆󰁾us󰂇ve 	conclusive 	完结	图内标注	1
 FIRST_88_2640	2669	2679	t2669	suspens󰂇ve 	suspensive 	悬置	图内标注	1
 FIRST_88_2640	2698	2711	t2698	󰂇nte󰁼󰁼og󰂃t󰂇ve 	interrogative 	疑问	图内标注	1
@@ -209,7 +209,7 @@ MAIN_2_63	1059	1067	t1059	󰃐󰂃s󰂃󰁾󰂇zed	Nasalized	鼻化	图内标注
 MAIN_2_63	1070	1082	t1070	󰃐󰂃s󰂃󰁾 󰁼e󰁾e󰂃se	Nasal release	鼻腔除阻	图内标注	1
 MAIN_2_63	1085	1099	t1085	󰃒󰂃te󰁼󰂃󰁾 󰁼e󰁾e󰂃se	Lateral release	边音除阻	图内标注	1
 MAIN_2_63	1102	1117	t1102	󰃐o 󰂃ud󰂇b󰂇󰁾e 󰁼e󰁾.	No audibile rel.	除阻无声	图内标注	1
-MAIN_2_63	1332	1339	t1332	B󰂇󰁾󰂃b󰂇󰂃󰁾	Bilabial	双唇	图内标注	1
+MAIN_2_63	1332	1339	t1332	B󰂇󰁾󰂃b󰂇󰂃󰁾	Bilabial	双唇	图内标注 · 横排列头	1.0
 MAIN_2_63	1340	1346	t1340	P󰁾os󰂇ve	Plosive	爆破音	图内标注	1
 MAIN_2_63	1347	1366	t1347	󰃣󰃡󰃙󰃤󰃡󰃙󰃚󰃙󰃛 (󰃟󰃜󰊬󰄁󰃡󰃙󰁝󰃣)	CONSONANT (PULMONIC)	辅音（肺气流）	图内标注	1
 MAIN_2_63	1367	1391	t1367	󰃣󰃡󰃙󰃤󰃡󰃙󰃚󰃙󰃛󰃤 (󰃙󰃡󰃙-󰃟󰃜󰊬󰄁󰃡󰃙󰁝󰃣)	CONSONANTS (NON-PULMONIC)	辅音（非肺气流）	图内标注	1
@@ -222,18 +222,18 @@ MAIN_2_63	1434	1446	t1434	󰃒󰂃te󰁼󰂃󰁾 󰂌󰁼󰂇󰂆.	Lateral fric.
 MAIN_2_63	1447	1455	t1447	App󰁼ox󰂇m.	Approxim.	近音	图内标注	1
 MAIN_2_63	1456	1467	t1456	󰃒󰂃te󰁼󰂃󰁾 󰂃pp.	Lateral app.	边近音	图内标注	1
 MAIN_2_63	1468	1581	t1468	󰄥e󰁼e symbo󰁾s 󰂃ppe󰂃󰁼 󰂇n p󰂃󰂇󰁼s, the one to the 󰁼󰂇ght 󰂇s vo󰂇󰂆ed. 󰂯h󰂃ded 󰂃󰁼e󰂃s denote 󰂃󰁼t󰂇󰂆u󰁾󰂃t󰂇ons 󰃘udged 󰂇mposs󰂇b󰁾e.	󰄥ere symbols appear in pairs, the one to the right is voiced. Shaded areas denote articulations judged impossible.	同一格内符号成对时，右边的表示浊音。灰底表示编表者认为不可能的构音。	图内标注	1
-MAIN_2_63	1582	1591	t1582	󰃒󰂃b󰂇odent.	Labiodent.	唇齿	图内标注	1
-MAIN_2_63	1592	1597	t1592	Dent󰂃󰁾	Dental	齿	图内标注	1
-MAIN_2_63	1598	1605	t1598	A󰁾veo󰁾󰂃󰁼	Alveolar	齿龈	图内标注	1
-MAIN_2_63	1606	1616	t1606	Post󰂃󰁾veo󰁾.	Postalveol.	龈后	图内标注	1
-MAIN_2_63	1617	1624	t1617	󰂧et󰁼oﬂex	Retroﬂex	卷舌	图内标注	1
-MAIN_2_63	1625	1631	t1625	P󰂃󰁾󰂃t󰂃󰁾	Palatal	硬腭	图内标注	1
-MAIN_2_63	1632	1636	t1632	󰂪e󰁾󰂃󰁼	Velar	软腭	图内标注	1
-MAIN_2_63	1637	1642	t1637	Uvu󰁾󰂃󰁼	Uvular	小舌	图内标注	1
-MAIN_2_63	1643	1650	t1643	Ph󰂃󰁼yng.	Pharyng.	咽	图内标注	1
-MAIN_2_63	1651	1657	t1651	G󰁾ott󰂃󰁾	Glottal	声门	图内标注	1
-MAIN_2_63	1658	1688	t1658	󰁝󰃙󰃛󰃢󰃝󰃙󰃚󰃛󰁝󰃡󰃙󰃚󰊬 󰃟󰃠󰃡󰃙󰃢󰃛󰁝󰃣 󰃚󰊬󰃟󰃠󰃚󰄨󰃢󰃛	INTERNATIONAL PHONETIC ALPHABET	国际音标	图内标注	1
-MAIN_2_63	1690	1743	t1690	(oﬃ󰂆󰂇󰂃󰁾, 1993, 󰂆o󰁼󰁼e󰂆ted 󰂇n 1996, 󰂃nd upd󰂃ted 󰂇n 2005)	(oﬃcial, 1993, corrected in 1996, and updated in 2005)	（官方版，1993 年，1996 年修订，2005 年更新）	图内标注	1
+MAIN_2_63	1582	1591	t1582	󰃒󰂃b󰂇odent.	Labiodent.	唇齿	图内标注 · 横排列头	1.0
+MAIN_2_63	1592	1597	t1592	Dent󰂃󰁾	Dental	齿	图内标注 · 横排列头	1.0
+MAIN_2_63	1598	1605	t1598	A󰁾veo󰁾󰂃󰁼	Alveolar	齿龈	图内标注 · 横排列头	1.0
+MAIN_2_63	1606	1616	t1606	Post󰂃󰁾veo󰁾.	Postalveol.	龈后	图内标注 · 横排列头	1.0
+MAIN_2_63	1617	1624	t1617	󰂧et󰁼oﬂex	Retroﬂex	卷舌	图内标注 · 横排列头	1.0
+MAIN_2_63	1625	1631	t1625	P󰂃󰁾󰂃t󰂃󰁾	Palatal	硬腭	图内标注 · 横排列头	1.0
+MAIN_2_63	1632	1636	t1632	󰂪e󰁾󰂃󰁼	Velar	软腭	图内标注 · 横排列头	1.0
+MAIN_2_63	1637	1642	t1637	Uvu󰁾󰂃󰁼	Uvular	小舌	图内标注 · 横排列头	1.0
+MAIN_2_63	1643	1650	t1643	Ph󰂃󰁼yng.	Pharyng.	咽	图内标注 · 横排列头	1.0
+MAIN_2_63	1651	1657	t1651	G󰁾ott󰂃󰁾	Glottal	声门	图内标注 · 横排列头	1.0
+MAIN_2_63	1658	1688	t1658	󰁝󰃙󰃛󰃢󰃝󰃙󰃚󰃛󰁝󰃡󰃙󰃚󰊬 󰃟󰃠󰃡󰃙󰃢󰃛󰁝󰃣 󰃚󰊬󰃟󰃠󰃚󰄨󰃢󰃛	INTERNATIONAL PHONETIC ALPHABET	国际音标	图内标注 · 图内标题留边	1.0
+MAIN_2_63	1690	1743	t1690	(oﬃ󰂆󰂇󰂃󰁾, 1993, 󰂆o󰁼󰁼e󰂆ted 󰂇n 1996, 󰂃nd upd󰂃ted 󰂇n 2005)	(oﬃcial, 1993, corrected in 1996, and updated in 2005)	（官方版，1993 年，1996 年修订，2005 年更新）	图内标注 · 图内标题留边	1.0
 MAIN_2_63	1744	1751	t1744	B󰂇󰁾󰂃b󰂇󰂃󰁾	Bilabial	双唇	图内标注	1
 MAIN_2_63	1752	1757	t1752	󰂬󰁾󰂇󰂆ks	Clicks	吸着音	图内标注	0.923
 MAIN_2_63	1760	1765	t1760	Dent󰂃󰁾	Dental	齿	图内标注	1
@@ -278,71 +278,71 @@ MAIN_2_63	2360	2363	t2360	Open	Open	开	图内标注	1
 MAIN_2_63	2364	2401	t2364	󰄥e󰁼e symbo󰁾s 󰂃ppe󰂃󰁼 󰂇n p󰂃󰂇󰁼s, the one 	󰄥ere symbols appear in pairs, the one 	两个符号并列时，右边的	图内标注	1
 MAIN_2_63	2402	2420	t2402	 to the 󰁼󰂇ght (󰂃nd 	 to the right (and 	符号（以及	图内标注	1
 MAIN_2_63	2422	2434	t2422	) 󰂇s 󰁼ounded.	) is rounded.	）表示圆唇。	图内标注	0.948
-MAIN_13_1677	1677	1684	t1677	h󰂇gh (󰃚)	high (A)	高 (A)	图内标注	1
-MAIN_13_1677	1685	1698	t1685	󰁾owe󰁼-h󰂇gh (󰄨)	lower-high (B)	次高 (B)	图内标注	1
-MAIN_13_1677	1699	1712	t1699	h󰂇ghe󰁼-m󰂇d (󰃣)	higher-mid (C)	半高 (C)	图内标注	1
-MAIN_13_1677	1713	1725	t1713	󰁾owe󰁼-m󰂇d (󰄀)	lower-mid (D)	半低 (D)	图内标注	1
-MAIN_13_1677	1726	1738	t1726	h󰂇ghe󰁼-󰁾ow(󰃢)	higher-low(E)	次低 (E)	图内标注	1
-MAIN_13_1677	1739	1745	t1739	󰁾ow (󰄈)	low (F)	低 (F)	图内标注	1
-MAIN_13_1677	1746	1758	t1746	󰂌󰁼ont 󰁼ounded	front rounded	前圆唇	图内标注	1
-MAIN_13_1677	1759	1776	t1759	󰂌󰁼ont-󰂆ent. 󰁼ound.	front-cent. round.	前央圆唇	图内标注	1
-MAIN_13_1677	1777	1791	t1777	󰂆ent󰁼󰂃󰁾 󰁼ounded	central rounded	央圆唇	图内标注	1
-MAIN_13_1677	1792	1808	t1792	b󰂃󰂆k-󰂆ent. 󰁼ound.	back-cent. round.	后央圆唇	图内标注	1
-MAIN_13_1677	1809	1820	t1809	b󰂃󰂆k 󰁼ounded	back rounded	后圆唇	图内标注	1
-MAIN_13_1677	1864	1868	t1864	󰂌󰁼ont	front	前	图内标注	1
-MAIN_13_1677	1869	1881	t1869	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾	front-central	前央	图内标注	1
-MAIN_13_1677	1882	1888	t1882	󰂆ent󰁼󰂃󰁾	central	央	图内标注	1
-MAIN_13_1677	1889	1900	t1889	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾	back-central	后央	图内标注	1
-MAIN_13_1677	1901	1904	t1901	b󰂃󰂆k	back	后	图内标注	1
-MAIN_13_1677	1953	1960	t1953	h󰂇gh (󰃚)	high (A)	高 (A)	图内标注	1
-MAIN_13_1677	1961	1974	t1961	󰁾owe󰁼-h󰂇gh (󰄨)	lower-high (B)	次高 (B)	图内标注	1
-MAIN_13_1677	1975	1988	t1975	h󰂇ghe󰁼-m󰂇d (󰃣)	higher-mid (C)	半高 (C)	图内标注	1
-MAIN_13_1677	1989	2001	t1989	󰁾owe󰁼-m󰂇d (󰄀)	lower-mid (D)	半低 (D)	图内标注	1
-MAIN_13_1677	2002	2014	t2002	h󰂇ghe󰁼-󰁾ow(󰃢)	higher-low(E)	次低 (E)	图内标注	1
-MAIN_13_1677	2015	2021	t2015	󰁾ow (󰄈)	low (F)	低 (F)	图内标注	1
-MAIN_14_333	333	338	t333	B󰂇󰁾󰂃- 	Bila- 	双	图内标注	1
-MAIN_14_333	339	342	t339	b󰂇󰂃󰁾	bial	唇	图内标注	1
-MAIN_14_333	343	350	t343	 󰃒󰂃b󰂇o- 	 Labio- 	唇	图内标注	1
-MAIN_14_333	351	356	t351	dent󰂃󰁾	dental	齿	图内标注	1
-MAIN_14_333	357	361	t357	Den- 	Den- 	齿	图内标注	1
-MAIN_14_333	362	364		t󰂃󰁾	tal		图内标注	0
-MAIN_14_333	365	371	t365	A󰁾veo- 	Alveo- 	齿	图内标注	1
-MAIN_14_333	372	374	t372	󰁾󰂃󰁼	lar	龈	图内标注	1
-MAIN_14_333	375	381	t375	󰈲󰁡󰃕󰁠󰁟- 	Retro- 	卷	图内标注	1
-MAIN_14_333	382	384	t382	󰇤󰁡󰃬	󰇤ex	舌	图内标注	1
-MAIN_14_333	385	390	t385	P󰂃󰁾󰂃- 	Pala- 	硬	图内标注	1
-MAIN_14_333	391	393	t391	t󰂃󰁾	tal	腭	图内标注	1
-MAIN_14_333	394	398	t394	󰂪e󰁾󰂃󰁼	Velar	软腭	图内标注	1
-MAIN_14_333	399	403	t399	Uvu- 	Uvu- 	小	图内标注	1
-MAIN_14_333	404	406	t404	󰁾󰂃󰁼	lar	舌	图内标注	1
-MAIN_14_333	407	414	t407	Ph󰂃󰁼yn- 	Pharyn- 	咽	图内标注	1
-MAIN_14_333	415	418		ge󰂃󰁾	geal		图内标注	0
-MAIN_14_333	419	424	t419	󰉜󰃧󰁟󰃕- 	Glot- 	声	图内标注	1
-MAIN_14_333	425	427	t425	󰃕󰃍󰃧	tal	门	图内标注	1
-MAIN_14_333	428	435	t428	󰂎󰁟󰃖󰃕󰃍󰃧- 	Postal- 	龈	图内标注	1
-MAIN_14_333	436	441	t436	󰄞󰁡󰁟󰃧󰃍󰁠	veolar	后	图内标注	1
-MAIN_14_333	442	447	t442	B󰂇󰁾󰂃- 	Bila- 	双	图内标注	1
-MAIN_14_333	448	451	t448	b󰂇󰂃󰁾	bial	唇	图内标注	1
-MAIN_14_333	452	459	t452	 󰃒󰂃b󰂇o- 	 Labio- 	唇	图内标注	1
-MAIN_14_333	460	465	t460	dent󰂃󰁾	dental	齿	图内标注	1
-MAIN_14_333	466	470	t466	Den- 	Den- 	齿	图内标注	1
-MAIN_14_333	471	473		t󰂃󰁾	tal		图内标注	0
-MAIN_14_333	474	480	t474	A󰁾veo- 	Alveo- 	齿	图内标注	1
-MAIN_14_333	481	483	t481	󰁾󰂃󰁼	lar	龈	图内标注	1
-MAIN_14_333	484	491	t484	Post󰂃󰁾- 	Postal- 	龈	图内标注	1
-MAIN_14_333	492	497	t492	veo󰁾󰂃󰁼	veolar	后	图内标注	1
-MAIN_14_333	498	503	t498	P󰂃󰁾󰂃- 	Pala- 	硬	图内标注	1
-MAIN_14_333	504	506	t504	t󰂃󰁾	tal	腭	图内标注	1
-MAIN_14_333	507	511	t507	󰂪e󰁾󰂃󰁼	Velar	软腭	图内标注	1
-MAIN_14_333	512	516	t512	Uvu- 	Uvu- 	小	图内标注	1
-MAIN_14_333	517	519	t517	󰁾󰂃󰁼	lar	舌	图内标注	1
-MAIN_14_333	520	527	t520	Ph󰂃󰁼yn- 	Pharyn- 	咽	图内标注	1
-MAIN_14_333	528	531		ge󰂃󰁾	geal		图内标注	0
-MAIN_14_333	532	538	t532	󰃒󰂃󰁼yn- 	Laryn- 	喉	图内标注	1
-MAIN_14_333	539	542		ge󰂃󰁾	geal		图内标注	0
-MAIN_14_333	543	550	t543	Post󰂃󰁾- 	Postal- 	龈	图内标注	1
-MAIN_14_333	551	555	t551	veo- 	veo- 	后舌	图内标注	1
-MAIN_14_333	556	561	t556	do󰁼s󰂃󰁾	dorsal	背	图内标注	1
+MAIN_13_1677	1677	1684	t1677	h󰂇gh (󰃚)	high (A)	高 (A)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	1685	1698	t1685	󰁾owe󰁼-h󰂇gh (󰄨)	lower-high (B)	次高 (B)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	1699	1712	t1699	h󰂇ghe󰁼-m󰂇d (󰃣)	higher-mid (C)	半高 (C)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	1713	1725	t1713	󰁾owe󰁼-m󰂇d (󰄀)	lower-mid (D)	半低 (D)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	1726	1738	t1726	h󰂇ghe󰁼-󰁾ow(󰃢)	higher-low(E)	次低 (E)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	1739	1745	t1739	󰁾ow (󰄈)	low (F)	低 (F)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	1746	1758	t1746	󰂌󰁼ont 󰁼ounded	front rounded	前圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_13_1677	1759	1776	t1759	󰂌󰁼ont-󰂆ent. 󰁼ound.	front-cent. round.	前央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_13_1677	1777	1791	t1777	󰂆ent󰁼󰂃󰁾 󰁼ounded	central rounded	央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_13_1677	1792	1808	t1792	b󰂃󰂆k-󰂆ent. 󰁼ound.	back-cent. round.	后央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_13_1677	1809	1820	t1809	b󰂃󰂆k 󰁼ounded	back rounded	后圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_13_1677	1864	1868	t1864	󰂌󰁼ont	front	前	图内标注 · 直立竖排列头	1.0
+MAIN_13_1677	1869	1881	t1869	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾	front-central	前央	图内标注 · 直立竖排列头	1.0
+MAIN_13_1677	1882	1888	t1882	󰂆ent󰁼󰂃󰁾	central	央	图内标注 · 直立竖排列头	1.0
+MAIN_13_1677	1889	1900	t1889	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾	back-central	后央	图内标注 · 直立竖排列头	1.0
+MAIN_13_1677	1901	1904	t1901	b󰂃󰂆k	back	后	图内标注 · 直立竖排列头	1.0
+MAIN_13_1677	1953	1960	t1953	h󰂇gh (󰃚)	high (A)	高 (A)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	1961	1974	t1961	󰁾owe󰁼-h󰂇gh (󰄨)	lower-high (B)	次高 (B)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	1975	1988	t1975	h󰂇ghe󰁼-m󰂇d (󰃣)	higher-mid (C)	半高 (C)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	1989	2001	t1989	󰁾owe󰁼-m󰂇d (󰄀)	lower-mid (D)	半低 (D)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	2002	2014	t2002	h󰂇ghe󰁼-󰁾ow(󰃢)	higher-low(E)	次低 (E)	图内标注 · 行头对齐	1.0
+MAIN_13_1677	2015	2021	t2015	󰁾ow (󰄈)	low (F)	低 (F)	图内标注 · 行头对齐	1.0
+MAIN_14_333	333	338	t333	B󰂇󰁾󰂃- 	Bila- 	双唇	完整列名 t333 · 横排列头	1.0
+MAIN_14_333	339	342	t333	b󰂇󰂃󰁾	bial		同列并入 t333	0
+MAIN_14_333	343	350	t343	 󰃒󰂃b󰂇o- 	 Labio- 	唇齿	完整列名 t343 · 横排列头	1.0
+MAIN_14_333	351	356	t343	dent󰂃󰁾	dental		同列并入 t343	0
+MAIN_14_333	357	361	t357	Den- 	Den- 	齿	完整列名 t357 · 横排列头	1.0
+MAIN_14_333	362	364	t357	t󰂃󰁾	tal		同列并入 t357	0
+MAIN_14_333	365	371	t365	A󰁾veo- 	Alveo- 	齿龈	完整列名 t365 · 横排列头	1.0
+MAIN_14_333	372	374	t365	󰁾󰂃󰁼	lar		同列并入 t365	0
+MAIN_14_333	375	381	t375	󰈲󰁡󰃕󰁠󰁟- 	Retro- 	卷舌	完整列名 t375 · 横排列头	1.0
+MAIN_14_333	382	384	t375	󰇤󰁡󰃬	󰇤ex		同列并入 t375	0
+MAIN_14_333	385	390	t385	P󰂃󰁾󰂃- 	Pala- 	硬腭	完整列名 t385 · 横排列头	1.0
+MAIN_14_333	391	393	t385	t󰂃󰁾	tal		同列并入 t385	0
+MAIN_14_333	394	398	t394	󰂪e󰁾󰂃󰁼	Velar	软腭	完整列名 t394 · 横排列头	1.0
+MAIN_14_333	399	403	t399	Uvu- 	Uvu- 	小舌	完整列名 t399 · 横排列头	1.0
+MAIN_14_333	404	406	t399	󰁾󰂃󰁼	lar		同列并入 t399	0
+MAIN_14_333	407	414	t407	Ph󰂃󰁼yn- 	Pharyn- 	咽	完整列名 t407 · 横排列头	1.0
+MAIN_14_333	415	418	t407	ge󰂃󰁾	geal		同列并入 t407	0
+MAIN_14_333	419	424	t419	󰉜󰃧󰁟󰃕- 	Glot- 	声门	完整列名 t419 · 横排列头	1.0
+MAIN_14_333	425	427	t419	󰃕󰃍󰃧	tal		同列并入 t419	0
+MAIN_14_333	428	435	t428	󰂎󰁟󰃖󰃕󰃍󰃧- 	Postal- 	龈后	完整列名 t428 · 横排列头	1.0
+MAIN_14_333	436	441	t428	󰄞󰁡󰁟󰃧󰃍󰁠	veolar		同列并入 t428	0
+MAIN_14_333	442	447	t442	B󰂇󰁾󰂃- 	Bila- 	双唇	完整列名 t442 · 横排列头	1.0
+MAIN_14_333	448	451	t442	b󰂇󰂃󰁾	bial		同列并入 t442	0
+MAIN_14_333	452	459	t452	 󰃒󰂃b󰂇o- 	 Labio- 	唇齿	完整列名 t452 · 横排列头	1.0
+MAIN_14_333	460	465	t452	dent󰂃󰁾	dental		同列并入 t452	0
+MAIN_14_333	466	470	t466	Den- 	Den- 	齿	完整列名 t466 · 横排列头	1.0
+MAIN_14_333	471	473	t466	t󰂃󰁾	tal		同列并入 t466	0
+MAIN_14_333	474	480	t474	A󰁾veo- 	Alveo- 	齿龈	完整列名 t474 · 横排列头	1.0
+MAIN_14_333	481	483	t474	󰁾󰂃󰁼	lar		同列并入 t474	0
+MAIN_14_333	484	491	t484	Post󰂃󰁾- 	Postal- 	龈后	完整列名 t484 · 横排列头	1.0
+MAIN_14_333	492	497	t484	veo󰁾󰂃󰁼	veolar		同列并入 t484	0
+MAIN_14_333	498	503	t498	P󰂃󰁾󰂃- 	Pala- 	硬腭	完整列名 t498 · 横排列头	1.0
+MAIN_14_333	504	506	t498	t󰂃󰁾	tal		同列并入 t498	0
+MAIN_14_333	507	511	t507	󰂪e󰁾󰂃󰁼	Velar	软腭	完整列名 t507 · 横排列头	1.0
+MAIN_14_333	512	516	t512	Uvu- 	Uvu- 	小舌	完整列名 t512 · 横排列头	1.0
+MAIN_14_333	517	519	t512	󰁾󰂃󰁼	lar		同列并入 t512	0
+MAIN_14_333	520	527	t520	Ph󰂃󰁼yn- 	Pharyn- 	咽	完整列名 t520 · 横排列头	1.0
+MAIN_14_333	528	531	t520	ge󰂃󰁾	geal		同列并入 t520	0
+MAIN_14_333	532	538	t532	󰃒󰂃󰁼yn- 	Laryn- 	喉	完整列名 t532 · 横排列头	1.0
+MAIN_14_333	539	542	t532	ge󰂃󰁾	geal		同列并入 t532	0
+MAIN_14_333	543	550	t543	Post󰂃󰁾- 	Postal- 	龈后舌背	完整列名 t543 · 横排列头	1.0
+MAIN_14_333	551	555	t543	veo- 	veo- 		同列并入 t543	0
+MAIN_14_333	556	561	t543	do󰁼s󰂃󰁾	dorsal		同列并入 t543	0
 MAIN_14_333	562	567	t562	󰃐󰂃s󰂃󰁾 	Nasal 	鼻音	图内标注	1
 MAIN_14_333	570	574	t570	󰂯top 	Stop 	塞音	图内标注	1
 MAIN_14_333	577	591	t577	󰂯top-st󰁼󰂇󰂆t󰂇ve 	Stop-strictive 	塞狭音	图内标注	1
@@ -376,42 +376,42 @@ MAIN_16_1288	1330	1336	t1330	󰁼ounded	rounded	圆唇	图内标注	1
 MAIN_16_1288	1337	1343	t1337	T󰂃p/ﬂ󰂃p	Tap/ﬂap	轻击音／闪音	图内标注	0.619
 MAIN_16_1288	1344	1347	t1344	s󰁾󰂇t	slit	缝隙型	图内标注	0.922
 MAIN_16_1288	1348	1354	t1348	g󰁼ooved	grooved	有沟型	图内标注	1
-MAIN_16_1288	1355	1362	t1355	B󰂇󰁾󰂃b󰂇󰂃󰁾	Bilabial	双唇	图内标注	1
-MAIN_16_1288	1363	1373	t1363	󰃒󰂃b󰂇odent󰂃󰁾	Labiodental	唇齿	图内标注	1
-MAIN_16_1288	1374	1379	t1374	Dent󰂃󰁾	Dental	齿	图内标注	1
-MAIN_16_1288	1380	1387	t1380	A󰁾veo󰁾󰂃󰁼	Alveolar	齿龈	图内标注	1
-MAIN_16_1288	1388	1406	t1388	(Ap󰂇󰂆o)Post󰂃󰁾veo󰁾󰂃󰁼	(Apico)Postalveolar	（舌尖）龈后	图内标注	1
-MAIN_16_1288	1407	1424	t1407	‹Post󰂃󰁾veo-do󰁼s󰂃󰁾›	‹Postalveo-dorsal›	“龈后舌背”	图内标注	1
-MAIN_16_1288	1425	1431	t1425	P󰂃󰁾󰂃t󰂃󰁾	Palatal	硬腭	图内标注	1
-MAIN_16_1288	1432	1441	t1432	Ph󰂃󰁼ynge󰂃󰁾	Pharyngeal	咽	图内标注	1
-MAIN_16_1288	1442	1458	t1442	G󰁾ott󰂃󰁾/󰁾󰂃󰁼ynge󰂃󰁾	Glottal/laryngeal	声门／喉	图内标注	1
-MAIN_16_1288	1459	1464	t1459	󰂪󰃡󰁝󰃣󰃢 	VOICE 	清浊	图内标注	1
-MAIN_16_1288	1465	1469	t1465	󰂪e󰁾󰂃󰁼	Velar	软腭	图内标注	1
-MAIN_16_1288	1470	1475	t1470	Uvu󰁾󰂃󰁼	Uvular	小舌	图内标注	1
+MAIN_16_1288	1355	1362	t1355	B󰂇󰁾󰂃b󰂇󰂃󰁾	Bilabial	双唇	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1363	1373	t1363	󰃒󰂃b󰂇odent󰂃󰁾	Labiodental	唇齿	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1374	1379	t1374	Dent󰂃󰁾	Dental	齿	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1380	1387	t1380	A󰁾veo󰁾󰂃󰁼	Alveolar	齿龈	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1388	1406	t1388	(Ap󰂇󰂆o)Post󰂃󰁾veo󰁾󰂃󰁼	(Apico)Postalveolar	（舌尖）龈后	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1407	1424	t1407	‹Post󰂃󰁾veo-do󰁼s󰂃󰁾›	‹Postalveo-dorsal›	“龈后舌背”	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1425	1431	t1425	P󰂃󰁾󰂃t󰂃󰁾	Palatal	硬腭	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1432	1441	t1432	Ph󰂃󰁼ynge󰂃󰁾	Pharyngeal	咽	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1442	1458	t1442	G󰁾ott󰂃󰁾/󰁾󰂃󰁼ynge󰂃󰁾	Glottal/laryngeal	声门／喉	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1459	1464	t1459	󰂪󰃡󰁝󰃣󰃢 	VOICE 	清浊	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1465	1469	t1465	󰂪e󰁾󰂃󰁼	Velar	软腭	图内标注 · 直立竖排列头	1.0
+MAIN_16_1288	1470	1475	t1470	Uvu󰁾󰂃󰁼	Uvular	小舌	图内标注 · 直立竖排列头	1.0
 MAIN_16_1288	1476	1483	t1476	󰃒󰃚󰃛󰃢󰃝󰃚󰊬 	LATERAL 	边音	图内标注	1
 MAIN_16_1288	1484	1498	t1484	󰂯󰃛󰃡󰃟-󰃤󰃛󰃝󰁝󰃣󰃛󰁝󰁜󰃢 	STOP-STRICTIVE 	塞狭音	图内标注	1
 MAIN_16_1288	1499	1502	t1499	s󰁾󰂇t	slit	缝隙型	图内标注	0.922
 MAIN_16_1288	1503	1509	t1503	g󰁼ooved	grooved	有沟型	图内标注	1
 MAIN_16_1288	1510	1521	t1510	󰂆onst󰁼󰂇󰂆t󰂇ve	constrictive	狭音	图内标注	1
-MAIN_35_2301	2301	2308	t2301	h󰂇gh (󰃚)	high (A)	高 (A)	图内标注	1
+MAIN_35_2301	2301	2308	t2301	h󰂇gh (󰃚)	high (A)	高 (A)	图内标注 · 行头对齐	1.0
 MAIN_35_2301	2309	2314	t2309	󰃣󰊬󰃡󰃤󰃢 	CLOSE 	闭	图内标注	1
 MAIN_35_2301	2315	2318	t2315	󰄁󰁝󰄀 	MID 	中	图内标注	1
 MAIN_35_2301	2319	2322	t2319	󰃡󰃟󰃢󰃙	OPEN	开	图内标注	1
-MAIN_35_2301	2323	2336	t2323	󰁾owe󰁼-h󰂇gh (󰄨)	lower-high (B)	次高 (B)	图内标注	1
-MAIN_35_2301	2337	2350	t2337	h󰂇ghe󰁼-m󰂇d (󰃣)	higher-mid (C)	半高 (C)	图内标注	1
-MAIN_35_2301	2351	2363	t2351	󰁾owe󰁼-m󰂇d (󰄀)	lower-mid (D)	半低 (D)	图内标注	1
-MAIN_35_2301	2364	2377	t2364	h󰂇ghe󰁼-󰁾ow (󰃢)	higher-low (E)	次低 (E)	图内标注	1
-MAIN_35_2301	2378	2384	t2378	󰁾ow (󰄈)	low (F)	低 (F)	图内标注	1
-MAIN_35_2301	2385	2389	t2385	󰂌󰁼ont	front	前	图内标注	1
-MAIN_35_2301	2390	2402	t2390	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾	front-central	前央	图内标注	1
-MAIN_35_2301	2403	2409	t2403	󰂆ent󰁼󰂃󰁾	central	央	图内标注	1
-MAIN_35_2301	2410	2421	t2410	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾	back-central	后央	图内标注	1
-MAIN_35_2301	2422	2425	t2422	b󰂃󰂆k	back	后	图内标注	1
-MAIN_35_2301	2426	2438	t2426	󰂌󰁼ont 󰁼ounded	front rounded	前圆唇	图内标注	1
-MAIN_35_2301	2439	2458	t2439	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾 󰁼ound.	front-central round.	前央圆唇	图内标注	1
-MAIN_35_2301	2459	2473	t2459	󰂆ent󰁼󰂃󰁾 󰁼ounded	central rounded	央圆唇	图内标注	1
-MAIN_35_2301	2474	2492	t2474	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾 󰁼ound.	back-central round.	后央圆唇	图内标注	1
-MAIN_35_2301	2493	2504	t2493	b󰂃󰂆k 󰁼ounded	back rounded	后圆唇	图内标注	1
+MAIN_35_2301	2323	2336	t2323	󰁾owe󰁼-h󰂇gh (󰄨)	lower-high (B)	次高 (B)	图内标注 · 行头对齐	1.0
+MAIN_35_2301	2337	2350	t2337	h󰂇ghe󰁼-m󰂇d (󰃣)	higher-mid (C)	半高 (C)	图内标注 · 行头对齐	1.0
+MAIN_35_2301	2351	2363	t2351	󰁾owe󰁼-m󰂇d (󰄀)	lower-mid (D)	半低 (D)	图内标注 · 行头对齐	1.0
+MAIN_35_2301	2364	2377	t2364	h󰂇ghe󰁼-󰁾ow (󰃢)	higher-low (E)	次低 (E)	图内标注 · 行头对齐	1.0
+MAIN_35_2301	2378	2384	t2378	󰁾ow (󰄈)	low (F)	低 (F)	图内标注 · 行头对齐	1.0
+MAIN_35_2301	2385	2389	t2385	󰂌󰁼ont	front	前	图内标注 · 直立竖排列头	1.0
+MAIN_35_2301	2390	2402	t2390	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾	front-central	前央	图内标注 · 直立竖排列头	1.0
+MAIN_35_2301	2403	2409	t2403	󰂆ent󰁼󰂃󰁾	central	央	图内标注 · 直立竖排列头	1.0
+MAIN_35_2301	2410	2421	t2410	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾	back-central	后央	图内标注 · 直立竖排列头	1.0
+MAIN_35_2301	2422	2425	t2422	b󰂃󰂆k	back	后	图内标注 · 直立竖排列头	1.0
+MAIN_35_2301	2426	2438	t2426	󰂌󰁼ont 󰁼ounded	front rounded	前圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_35_2301	2439	2458	t2439	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾 󰁼ound.	front-central round.	前央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_35_2301	2459	2473	t2459	󰂆ent󰁼󰂃󰁾 󰁼ounded	central rounded	央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_35_2301	2474	2492	t2474	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾 󰁼ound.	back-central round.	后央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_35_2301	2493	2504	t2493	b󰂃󰂆k 󰁼ounded	back rounded	后圆唇	图内标注 · 直立竖排列头	1.0
 MAIN_45_46	46	53	t46	󰁠󰁟󰃭󰃔󰁣󰁡󰁣 	rounded 	圆唇	图内标注	1
 MAIN_45_46	55	63	t55	󰃭󰃔󰁠󰁟󰃭󰃔󰁣󰁡󰁣	unrounded	不圆唇	图内标注	1
 MAIN_51_1658	1104	1121	t1104	Un󰁼ounded vo󰂆o󰂇ds:	Unrounded vocoids:	不圆唇元音音素	分章译文 M472	1
@@ -534,25 +534,25 @@ MAIN_60_1033	2285	2287	t2285	o󰁼 	or 	或	图内标注	1
 MAIN_60_1033	2311	2313	t2311	o󰁼 	or 	或	图内标注	1
 MAIN_65_463	463	471	t463	󰃭󰃔󰁠󰁟󰃭󰃔󰁣󰁡󰁣	unrounded	不圆唇	图内标注	1
 MAIN_65_463	472	478	t472	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_65_463	479	486	t479	h󰂇gh (󰃚)	high (A)	高 (A)	图内标注	1
+MAIN_65_463	479	486	t479	h󰂇gh (󰃚)	high (A)	高 (A)	图内标注 · 行头对齐	1.0
 MAIN_65_463	487	492	t487	󰃣󰊬󰃡󰃤󰃢 	CLOSE 	闭	图内标注	1
 MAIN_65_463	493	496	t493	󰄁󰁝󰄀 	MID 	中	图内标注	1
 MAIN_65_463	497	500	t497	󰃡󰃟󰃢󰃙	OPEN	开	图内标注	1
-MAIN_65_463	501	514	t501	󰁾owe󰁼-h󰂇gh (󰄨)	lower-high (B)	次高 (B)	图内标注	1
-MAIN_65_463	515	528	t515	h󰂇ghe󰁼-m󰂇d (󰃣)	higher-mid (C)	半高 (C)	图内标注	1
-MAIN_65_463	529	541	t529	󰁾owe󰁼-m󰂇d (󰄀)	lower-mid (D)	半低 (D)	图内标注	1
-MAIN_65_463	542	555	t542	h󰂇ghe󰁼-󰁾ow (󰃢)	higher-low (E)	次低 (E)	图内标注	1
-MAIN_65_463	556	562	t556	󰁾ow (󰄈)	low (F)	低 (F)	图内标注	1
-MAIN_65_463	563	567	t563	󰂌󰁼ont	front	前	图内标注	1
-MAIN_65_463	568	580	t568	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾	front-central	前央	图内标注	1
-MAIN_65_463	581	587	t581	󰂆ent󰁼󰂃󰁾	central	央	图内标注	1
-MAIN_65_463	588	599	t588	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾	back-central	后央	图内标注	1
-MAIN_65_463	600	603	t600	b󰂃󰂆k	back	后	图内标注	1
-MAIN_65_463	604	616	t604	󰂌󰁼ont 󰁼ounded	front rounded	前圆唇	图内标注	1
-MAIN_65_463	617	636	t617	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾 󰁼ound.	front-central round.	前央圆唇	图内标注	1
-MAIN_65_463	637	651	t637	󰂆ent󰁼󰂃󰁾 󰁼ounded	central rounded	央圆唇	图内标注	1
-MAIN_65_463	652	670	t652	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾 󰁼ound.	back-central round.	后央圆唇	图内标注	1
-MAIN_65_463	671	682	t671	b󰂃󰂆k 󰁼ounded	back rounded	后圆唇	图内标注	1
+MAIN_65_463	501	514	t501	󰁾owe󰁼-h󰂇gh (󰄨)	lower-high (B)	次高 (B)	图内标注 · 行头对齐	1.0
+MAIN_65_463	515	528	t515	h󰂇ghe󰁼-m󰂇d (󰃣)	higher-mid (C)	半高 (C)	图内标注 · 行头对齐	1.0
+MAIN_65_463	529	541	t529	󰁾owe󰁼-m󰂇d (󰄀)	lower-mid (D)	半低 (D)	图内标注 · 行头对齐	1.0
+MAIN_65_463	542	555	t542	h󰂇ghe󰁼-󰁾ow (󰃢)	higher-low (E)	次低 (E)	图内标注 · 行头对齐	1.0
+MAIN_65_463	556	562	t556	󰁾ow (󰄈)	low (F)	低 (F)	图内标注 · 行头对齐	1.0
+MAIN_65_463	563	567	t563	󰂌󰁼ont	front	前	图内标注 · 直立竖排列头	1.0
+MAIN_65_463	568	580	t568	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾	front-central	前央	图内标注 · 直立竖排列头	1.0
+MAIN_65_463	581	587	t581	󰂆ent󰁼󰂃󰁾	central	央	图内标注 · 直立竖排列头	1.0
+MAIN_65_463	588	599	t588	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾	back-central	后央	图内标注 · 直立竖排列头	1.0
+MAIN_65_463	600	603	t600	b󰂃󰂆k	back	后	图内标注 · 直立竖排列头	1.0
+MAIN_65_463	604	616	t604	󰂌󰁼ont 󰁼ounded	front rounded	前圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_65_463	617	636	t617	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾 󰁼ound.	front-central round.	前央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_65_463	637	651	t637	󰂆ent󰁼󰂃󰁾 󰁼ounded	central rounded	央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_65_463	652	670	t652	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾 󰁼ound.	back-central round.	后央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_65_463	671	682	t671	b󰂃󰂆k 󰁼ounded	back rounded	后圆唇	图内标注 · 直立竖排列头	1.0
 MAIN_66_2004	2004	2040	t2004	B󰁼󰂇t󰂇sh Eng󰁾󰂇sh: d󰂇ﬀe󰁼en󰂆es between  	British English: diﬀerences between  	英国英语若干单元音	图内标注	1
 MAIN_66_2004	2041	2080	t2041	m󰂃󰁾e, 󰂌em󰂃󰁾e, 󰂃nd 󰂆h󰂇󰁾d vo󰂇󰂆es 󰂌o󰁼 some 	male, female, and child voices for some 	在男声、女声、童声之间的差异	图内标注	1
 MAIN_66_2004	2081	2119	t2081	monophthongs (󰂇n󰂆󰁾. unst󰁼essed 󰄋i, u󰄋).	monophthongs (incl. unstressed 󰄋i, u󰄋).	（含非重读的 /i, u/）。	图内标注	1
@@ -567,110 +567,112 @@ MAIN_71_765	780	797	t780	(󰂃pp󰁼.) un󰂇󰁾󰂃te󰁼󰂃󰁾	(appr.) unil
 MAIN_71_765	798	815	t798	󰂆onst󰁼. un󰂇󰁾󰂃te󰁼󰂃󰁾	constr. unilateral	单侧狭边音	图内标注	1
 MAIN_71_765	816	825	t816	ﬂ󰂃t tongue	ﬂat tongue	舌面平展	图内标注	1
 MAIN_71_765	826	839	t826	g󰁼ooved tongue	grooved tongue	舌面成沟	图内标注	1
-MAIN_92_30	57	64	t57	󰂪󰃡󰁝󰃣󰁝󰃙󰅫 	VOICING 	清浊	图内标注	1
-MAIN_92_30	213	221	t213	B󰁝󰊬󰃚󰄨󰁝󰃚󰊬 	BILABIAL 	双唇	图内标注	1
-MAIN_92_30	254	269	t254	B󰂇󰁾󰂃b󰂇󰂃󰁾 󰁠󰁟󰃭󰃔󰁣󰁡󰁣	Bilabial rounded	圆唇双唇	图内标注	1
-MAIN_92_30	292	311	t292	P󰂃󰁾󰂃t󰂃󰁾󰂇zed b󰂇󰁾󰂃b󰂇󰂃󰁾	Palatalized bilabial	硬腭化双唇	图内标注	1
-MAIN_92_30	314	332	t314	Uvu󰁾󰂃󰁼󰂇zed b󰂇󰁾󰂃b󰂇󰂃󰁾	Uvularized bilabial	小舌化双唇	图内标注	1
-MAIN_92_30	339	351	t339	󰃒󰂃b󰂇󰂃󰁾-󰂃p󰂇󰂆󰂃󰁾	Labial-apical	唇舌尖	图内标注	1
-MAIN_92_30	355	366	t355	󰃒󰃚󰄨󰁝󰃡󰄀󰃢󰃙󰃛󰃚󰊬 	LABIODENTAL 	唇齿	图内标注	1
-MAIN_92_30	397	414	t397	󰃒󰂃b󰂇odent󰂃󰁾 󰁠󰁟󰃭󰃔󰁣󰄜	Labiodental round.	圆唇唇齿	图内标注	1
-MAIN_92_30	431	450	t431	P󰂃󰁾󰂃t󰂃󰁾. 󰁾󰂃b󰂇odent󰂃󰁾	Palatal. labiodental	硬腭化唇齿	图内标注	1
-MAIN_92_30	453	471	t453	Uvu󰁾󰂃󰁼. 󰁾󰂃b󰂇odent󰂃󰁾	Uvular. labiodental	小舌化唇齿	图内标注	1
-MAIN_92_30	477	491	t477	Dent󰂃󰁾–b󰂇󰁾󰂃b󰂇󰂃󰁾	Dental–bilabial	齿–双唇	图内标注	1
-MAIN_92_30	497	506	t497	P󰁼e-dent󰂃󰁾	Pre-dental	前齿	图内标注	1
-MAIN_92_30	510	519	t510	P󰁼o-dent󰂃󰁾	Pro-dental	齿前	图内标注	1
-MAIN_92_30	538	544	t538	D󰃢󰃙󰃛󰃚󰊬 	DENTAL 	齿	图内标注	1
-MAIN_92_30	545	561	t545	󰃒󰂃b󰂇odent. dent󰂃󰁾	Labiodent. dental	唇齿化齿	图内标注	1
-MAIN_92_30	564	577	t564	Dent󰂃󰁾 󰁠󰁟󰃭󰃔󰁣󰁡󰁣	Dental rounded	圆唇齿	图内标注	1
-MAIN_92_30	581	597	t581	Uvu󰁾󰂃󰁼󰂇zed dent󰂃󰁾	Uvularized dental	小舌化齿	图内标注	1
-MAIN_92_30	601	614	t601	Dent󰂇-󰂃󰁾veo󰁾󰂃󰁼	Denti-alveolar	齿龈交界	图内标注	1
-MAIN_92_30	617	625	t617	A󰊬󰁜󰃢󰃡󰊬󰃚󰃝 	ALVEOLAR 	齿龈	图内标注	1
-MAIN_92_30	626	637	t626	󰃣󰃡󰃙󰃛󰃡󰁝󰄀󰃤 󰗇1󰗈	CONTOIDS 󰗇1󰗈	辅音音素（1）	图内标注	0.898
-MAIN_92_30	638	643	t638	󰃐󰃚󰃤󰃚󰊬 	NASAL 	鼻音	图内标注	1
-MAIN_92_30	647	657	t647	󰂯em󰂇-n󰂃s󰂃󰁾 	Semi-nasal 	半鼻音	图内标注	1
-MAIN_92_30	661	665	t661	󰂯󰃛󰃡󰃟 	STOP 	塞音	图内标注	1
-MAIN_92_30	669	686	t669	󰃪󰁠󰁟󰁟󰄞󰁡󰁣 󰂆onst󰁼󰂇󰂆. 	grooved constric. 	有沟狭音	图内标注	1
-MAIN_92_30	690	702	t690	A󰃟󰃟󰃝󰃡󰄊󰁝󰄁󰃚󰃙󰃛  	APPROXIMANT  	近音	图内标注	1
-MAIN_92_30	706	722	t706	󰃧󰃍󰃕󰁡󰁠󰃍󰃧󰃋󰃨󰁡󰁣 󰂃pp. 	lateralized app. 	边化近音	图内标注	1
-MAIN_92_30	726	731	t726	T󰃝󰁝󰊬󰊬 	TRILL 	颤音	图内标注	1
-MAIN_92_30	735	753	t735	󰃓󰁟󰃔󰃖󰃕󰁠󰃋󰃓󰃕󰃋󰄞󰁡 t󰁼󰂇󰁾󰁾 	constrictive trill 	狭颤音	图内标注	1
-MAIN_92_30	757	760	t757	ﬂ󰂃p 	ﬂap 	闪音	图内标注	0.959
-MAIN_92_30	764	767	t764	t󰂃p 	tap 	轻击音	图内标注	0.559
-MAIN_92_30	771	782	t771	󰁾󰂃te󰁼󰂃󰁾 󰃕󰃍󰃌 	lateral tap 	边化轻击音	图内标注	0.942
-MAIN_92_30	786	801	t786	󰃒󰃚󰃛󰃢󰃝󰃚󰊬 (󰂃pp󰁼.) 	LATERAL (appr.) 	边近音	图内标注	1
-MAIN_92_30	805	825	t805	󰁾󰂃te󰁼󰂃󰁾 󰃓󰁟󰃔󰃖󰃕󰁠󰃋󰃓󰃕󰃋󰄞󰁡 	lateral constrictive 	狭边音	图内标注	1
-MAIN_92_30	829	846	t829	󰃭󰃔󰃋󰁾󰂃te󰁼. (󰂃pp󰁼.) 	unilater. (appr.) 	单侧边近音	图内标注	1
-MAIN_92_30	850	861	t850	󰃖󰁡󰃸󰃋󰄟atera󰄟 	semi󰄟atera󰄟 	半边音	图内标注	1
-MAIN_92_30	865	878	t865	󰂬󰃡󰃙󰃤󰃛󰃝󰁝󰃣󰃛󰁝󰁜󰃢  	CONSTRICTIVE  	狭音	图内标注	1
-MAIN_92_30	882	899	t882	󰃪󰁠󰁟󰁟󰄞󰁡󰁣 stop-st󰁼. 	grooved stop-str. 	有沟塞狭音	图内标注	1
-MAIN_92_30	903	918	t903	󰂯󰃛󰃡󰃟-󰃤󰃛󰃝󰁝󰃣󰃛󰁝󰁜󰃢  	STOP-STRICTIVE  	塞狭音	图内标注	1
-MAIN_93_30	57	64	t57	󰂪󰃡󰁝󰃣󰁝󰃙󰅫 	VOICING 	清浊	图内标注	1
-MAIN_93_30	131	142	t131	󰃣󰃡󰃙󰃛󰃡󰁝󰄀󰃤 󰗇2󰗈	CONTOIDS 󰗇2󰗈	辅音音素（2）	图内标注	0.898
-MAIN_93_30	146	154	t146	A󰊬󰁜󰃢󰃡󰊬󰃚󰃝 	ALVEOLAR 	齿龈	图内标注	1
-MAIN_93_30	204	212	t204	A󰁾veo󰁾󰂃󰁼 	Alveolar 	齿龈	图内标注	1
-MAIN_93_30	213	219	t213	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_93_30	241	259	t241	󰃒󰂃b󰂇obent. 󰂃󰁾veo󰁾󰂃󰁼	Labiobent. alveolar	唇齿化齿龈	图内标注	1
-MAIN_93_30	263	276	t263	A󰁾veo-p󰁼eve󰁾󰂃󰁼	Alveo-prevelar	齿龈–前软腭	图内标注	1
-MAIN_93_30	295	312	t295	󰂪e󰁾󰂃󰁼󰂇zed 󰂃󰁾veo󰁾󰂃󰁼	Velarized alveolar	软腭化齿龈	图内标注	1
-MAIN_93_30	320	338	t320	Uvu󰁾󰂃󰁼󰂇zed 󰂃󰁾veo󰁾󰂃󰁼	Uvularized alveolar	小舌化齿龈	图内标注	1
-MAIN_93_30	380	400	t380	󰄄A󰃟󰁝󰃣󰃡-]P󰃡󰃤󰃛󰃚󰊬󰁜󰃢󰃡󰊬󰃚󰃝 	[APICO-]POSTALVEOLAR 	〔舌尖〕龈后	图内标注	1
-MAIN_93_30	415	435	t415	󰄄Ap󰂇󰂆o-]Post󰂃󰁾veo󰁾󰂃󰁼 	[Apico-]Postalveolar 	〔舌尖〕龈后	图内标注	1
-MAIN_93_30	436	440	t436	󰁠󰁟󰃭󰃔󰄜	roun.	圆唇	图内标注	1
-MAIN_93_30	458	482	t458	󰂪e󰁾󰂃󰁼. 󰂃p󰂇󰂆o-post󰂃󰁾veo󰁾󰂃󰁼	Velar. apico-postalveolar	软腭化舌尖龈后	图内标注	1
-MAIN_93_30	491	515	t491	󰂪e󰁾󰂃󰁼. 󰂃p󰂇󰂆o-post󰂃󰁾veo󰁾. 	Velar. apico-postalveol. 	软腭化舌尖龈后	图内标注	1
-MAIN_93_30	534	546	t534	Ap󰂇󰂆o-p󰂃󰁾󰂃t󰂃󰁾	Apico-palatal	舌尖硬腭	图内标注	1
-MAIN_93_30	560	573	t560	Ap󰂇󰂆o-p󰂃󰁾󰂃t󰂃󰁾 	Apico-palatal 	舌尖硬腭	图内标注	1
-MAIN_93_30	574	580	t574	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_93_30	624	640	t624	Post󰂃󰁾veo-p󰂃󰁾󰂃t󰂃󰁾	Postalveo-palatal	龈后硬腭	图内标注	1
-MAIN_93_30	641	668	t641	Post󰂃󰁾veo-p󰂃󰁾󰂃t󰂃󰁾 󰁟󰄞󰁡󰁠-󰁠󰁟󰃭󰃔󰄜	Postalveo-palatal over-roun.	过度圆唇龈后硬腭	图内标注	1
-MAIN_93_30	678	702	t678	P󰃡󰃤󰃛󰃚󰊬󰁜󰃢󰃡-󰃟󰃚󰊬󰃚󰃛. 󰃌󰁠󰁟󰃕󰁠󰃭󰁣󰄜	POSTALVEO-PALAT. protrud.	前突唇龈后硬腭	图内标注	1
-MAIN_93_30	712	733	t712	󰂪e󰁾󰂃󰁼󰂇zed post󰂃󰁾veo󰁾󰂃󰁼	Velarized postalveolar	软腭化龈后	图内标注	1
-MAIN_93_30	742	768	t742	󰂪e󰁾󰂃󰁼. post󰂃󰁾veo󰁾. 󰃌󰁠󰁟󰃕󰁠󰃭󰁣󰄜	Velar. postalveol. protrud.	前突唇软腭化龈后	图内标注	1
-MAIN_93_30	772	782	t772	P󰃝󰃢󰃟󰃚󰊬󰃚󰃛󰃚󰊬 	PREPALATAL 	前腭	图内标注	1
-MAIN_93_30	794	817	t794	B󰂇󰁾󰂃b󰂇󰂃󰁾󰂇zed p󰁼ep󰂃󰁾󰂃t󰂃󰁾 	Bilabialized prepalatal 	双唇化前腭	图内标注	1
-MAIN_93_30	818	835	t818	P󰁼ep󰂃󰁾󰂃t󰂃󰁾 󰁠󰁟󰃭󰃔󰁣󰁡󰁣	Prepalatal rounded	圆唇前腭	图内标注	1
-MAIN_93_30	839	846	t839	P󰃚󰊬󰃚󰃛󰃚󰊬 	PALATAL 	硬腭	图内标注	1
-MAIN_93_30	852	874	t852	󰃒󰂃b󰂇odent󰂃󰁾󰂇zed p󰂃󰁾󰂃t󰂃󰁾	Labiodentalized palatal	唇齿化硬腭	图内标注	1
+MAIN_92_30	57	64	t57	󰂪󰃡󰁝󰃣󰁝󰃙󰅫 	VOICING 	清浊	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	213	221	t213	B󰁝󰊬󰃚󰄨󰁝󰃚󰊬 	BILABIAL 	双唇	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	254	269	t254	B󰂇󰁾󰂃b󰂇󰂃󰁾 󰁠󰁟󰃭󰃔󰁣󰁡󰁣	Bilabial rounded	双唇圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	292	311	t292	P󰂃󰁾󰂃t󰂃󰁾󰂇zed b󰂇󰁾󰂃b󰂇󰂃󰁾	Palatalized bilabial	硬腭化双唇	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	314	332	t314	Uvu󰁾󰂃󰁼󰂇zed b󰂇󰁾󰂃b󰂇󰂃󰁾	Uvularized bilabial	小舌化双唇	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	339	351	t339	󰃒󰂃b󰂇󰂃󰁾-󰂃p󰂇󰂆󰂃󰁾	Labial-apical	唇舌尖	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	355	366	t355	󰃒󰃚󰄨󰁝󰃡󰄀󰃢󰃙󰃛󰃚󰊬 	LABIODENTAL 	唇齿	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	397	414	t397	󰃒󰂃b󰂇odent󰂃󰁾 󰁠󰁟󰃭󰃔󰁣󰄜	Labiodental round.	唇齿圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	431	450	t431	P󰂃󰁾󰂃t󰂃󰁾. 󰁾󰂃b󰂇odent󰂃󰁾	Palatal. labiodental	硬腭化唇齿	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	453	471	t453	Uvu󰁾󰂃󰁼. 󰁾󰂃b󰂇odent󰂃󰁾	Uvular. labiodental	小舌化唇齿	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	477	491	t477	Dent󰂃󰁾–b󰂇󰁾󰂃b󰂇󰂃󰁾	Dental–bilabial	齿–双唇	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	497	506	t497	P󰁼e-dent󰂃󰁾	Pre-dental	前齿	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	510	519	t510	P󰁼o-dent󰂃󰁾	Pro-dental	齿前	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	538	544	t538	D󰃢󰃙󰃛󰃚󰊬 	DENTAL 	齿	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	545	561	t545	󰃒󰂃b󰂇odent. dent󰂃󰁾	Labiodent. dental	唇齿化齿	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	564	577	t564	Dent󰂃󰁾 󰁠󰁟󰃭󰃔󰁣󰁡󰁣	Dental rounded	齿圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	581	597	t581	Uvu󰁾󰂃󰁼󰂇zed dent󰂃󰁾	Uvularized dental	小舌化齿	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	601	614	t601	Dent󰂇-󰂃󰁾veo󰁾󰂃󰁼	Denti-alveolar	齿龈交界	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	617	625	t617	A󰊬󰁜󰃢󰃡󰊬󰃚󰃝 	ALVEOLAR 	齿龈	图内标注 · 直立竖排列头	1.0
+MAIN_92_30	626	637	t626	󰃣󰃡󰃙󰃛󰃡󰁝󰄀󰃤 󰗇1󰗈	CONTOIDS 󰗇1󰗈	辅音音素（1）	图内标注 · 图内标题留边	1.0
+MAIN_92_30	638	643	t638	󰃐󰃚󰃤󰃚󰊬 	NASAL 	鼻音	图内标注 · 行头对齐	1.0
+MAIN_92_30	647	657	t647	󰂯em󰂇-n󰂃s󰂃󰁾 	Semi-nasal 	半鼻音	图内标注 · 行头对齐	1.0
+MAIN_92_30	661	665	t661	󰂯󰃛󰃡󰃟 	STOP 	塞音	图内标注 · 行头对齐	1.0
+MAIN_92_30	669	686	t669	󰃪󰁠󰁟󰁟󰄞󰁡󰁣 󰂆onst󰁼󰂇󰂆. 	grooved constric. 	有沟狭音	图内标注 · 行头对齐	1.0
+MAIN_92_30	690	702	t690	A󰃟󰃟󰃝󰃡󰄊󰁝󰄁󰃚󰃙󰃛  	APPROXIMANT  	近音	图内标注 · 行头对齐	1.0
+MAIN_92_30	706	722	t706	󰃧󰃍󰃕󰁡󰁠󰃍󰃧󰃋󰃨󰁡󰁣 󰂃pp. 	lateralized app. 	边化近音	图内标注 · 行头对齐	1.0
+MAIN_92_30	726	731	t726	T󰃝󰁝󰊬󰊬 	TRILL 	颤音	图内标注 · 行头对齐	1.0
+MAIN_92_30	735	753	t735	󰃓󰁟󰃔󰃖󰃕󰁠󰃋󰃓󰃕󰃋󰄞󰁡 t󰁼󰂇󰁾󰁾 	constrictive trill 	狭颤音	图内标注 · 行头对齐	1.0
+MAIN_92_30	757	760	t757	ﬂ󰂃p 	ﬂap 	闪音	图内标注 · 行头对齐	1.0
+MAIN_92_30	764	767	t764	t󰂃p 	tap 	轻击音	图内标注 · 行头对齐	1.0
+MAIN_92_30	771	782	t771	󰁾󰂃te󰁼󰂃󰁾 󰃕󰃍󰃌 	lateral tap 	边化轻击音	图内标注 · 行头对齐	1.0
+MAIN_92_30	786	801	t786	󰃒󰃚󰃛󰃢󰃝󰃚󰊬 (󰂃pp󰁼.) 	LATERAL (appr.) 	边近音	图内标注 · 行头对齐	1.0
+MAIN_92_30	805	825	t805	󰁾󰂃te󰁼󰂃󰁾 󰃓󰁟󰃔󰃖󰃕󰁠󰃋󰃓󰃕󰃋󰄞󰁡 	lateral constrictive 	狭边音	图内标注 · 行头对齐	1.0
+MAIN_92_30	829	846	t829	󰃭󰃔󰃋󰁾󰂃te󰁼. (󰂃pp󰁼.) 	unilater. (appr.) 	单侧边近音	图内标注 · 行头对齐	1.0
+MAIN_92_30	850	861	t850	󰃖󰁡󰃸󰃋󰄟atera󰄟 	semi󰄟atera󰄟 	半边音	图内标注 · 行头对齐	1.0
+MAIN_92_30	865	878	t865	󰂬󰃡󰃙󰃤󰃛󰃝󰁝󰃣󰃛󰁝󰁜󰃢  	CONSTRICTIVE  	狭音	图内标注 · 行头对齐	1.0
+MAIN_92_30	882	899	t882	󰃪󰁠󰁟󰁟󰄞󰁡󰁣 stop-st󰁼. 	grooved stop-str. 	有沟塞狭音	图内标注 · 行头对齐	1.0
+MAIN_92_30	903	918	t903	󰂯󰃛󰃡󰃟-󰃤󰃛󰃝󰁝󰃣󰃛󰁝󰁜󰃢  	STOP-STRICTIVE  	塞狭音	图内标注 · 行头对齐	1.0
+MAIN_93_30	57	64	t57	󰂪󰃡󰁝󰃣󰁝󰃙󰅫 	VOICING 	清浊	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	131	142	t131	󰃣󰃡󰃙󰃛󰃡󰁝󰄀󰃤 󰗇2󰗈	CONTOIDS 󰗇2󰗈	辅音音素（2）	图内标注 · 图内标题留边	1.0
+MAIN_93_30	146	154	t146	A󰊬󰁜󰃢󰃡󰊬󰃚󰃝 	ALVEOLAR 	齿龈	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	204	212	t204	A󰁾veo󰁾󰂃󰁼 	Alveolar 	齿龈圆唇	完整列名 t204 · 直立竖排列头	1.0
+MAIN_93_30	213	219	t204	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t204	0
+MAIN_93_30	241	259	t241	󰃒󰂃b󰂇obent. 󰂃󰁾veo󰁾󰂃󰁼	Labiobent. alveolar	唇齿化齿龈	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	263	276	t263	A󰁾veo-p󰁼eve󰁾󰂃󰁼	Alveo-prevelar	齿龈–前软腭	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	295	312	t295	󰂪e󰁾󰂃󰁼󰂇zed 󰂃󰁾veo󰁾󰂃󰁼	Velarized alveolar	软腭化齿龈	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	320	338	t320	Uvu󰁾󰂃󰁼󰂇zed 󰂃󰁾veo󰁾󰂃󰁼	Uvularized alveolar	小舌化齿龈	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	380	400	t380	󰄄A󰃟󰁝󰃣󰃡-]P󰃡󰃤󰃛󰃚󰊬󰁜󰃢󰃡󰊬󰃚󰃝 	[APICO-]POSTALVEOLAR 	〔舌尖〕龈后	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	415	435	t415	󰄄Ap󰂇󰂆o-]Post󰂃󰁾veo󰁾󰂃󰁼 	[Apico-]Postalveolar 	〔舌尖〕龈后圆唇	完整列名 t415 · 直立竖排列头	1.0
+MAIN_93_30	436	440	t415	󰁠󰁟󰃭󰃔󰄜	roun.		同列并入 t415	0
+MAIN_93_30	458	482	t458	󰂪e󰁾󰂃󰁼. 󰂃p󰂇󰂆o-post󰂃󰁾veo󰁾󰂃󰁼	Velar. apico-postalveolar	软腭化舌尖龈后	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	491	515	t491	󰂪e󰁾󰂃󰁼. 󰂃p󰂇󰂆o-post󰂃󰁾veo󰁾. 	Velar. apico-postalveol. 	软腭化舌尖龈后圆唇	完整列名 t491 · 直立竖排列头	1.0
+MAIN_93_30	516	517	t491	󰁠󰄜	r.		同列并入 t491	0
+MAIN_93_30	534	546	t534	Ap󰂇󰂆o-p󰂃󰁾󰂃t󰂃󰁾	Apico-palatal	舌尖硬腭	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	560	573	t560	Ap󰂇󰂆o-p󰂃󰁾󰂃t󰂃󰁾 	Apico-palatal 	舌尖硬腭圆唇	完整列名 t560 · 直立竖排列头	1.0
+MAIN_93_30	574	580	t560	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t560	0
+MAIN_93_30	624	640	t624	Post󰂃󰁾veo-p󰂃󰁾󰂃t󰂃󰁾	Postalveo-palatal	龈后硬腭	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	641	668	t641	Post󰂃󰁾veo-p󰂃󰁾󰂃t󰂃󰁾 󰁟󰄞󰁡󰁠-󰁠󰁟󰃭󰃔󰄜	Postalveo-palatal over-roun.	过度圆唇龈后硬腭	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	678	702	t678	P󰃡󰃤󰃛󰃚󰊬󰁜󰃢󰃡-󰃟󰃚󰊬󰃚󰃛. 󰃌󰁠󰁟󰃕󰁠󰃭󰁣󰄜	POSTALVEO-PALAT. protrud.	前突唇龈后硬腭	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	712	733	t712	󰂪e󰁾󰂃󰁼󰂇zed post󰂃󰁾veo󰁾󰂃󰁼	Velarized postalveolar	软腭化龈后	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	742	768	t742	󰂪e󰁾󰂃󰁼. post󰂃󰁾veo󰁾. 󰃌󰁠󰁟󰃕󰁠󰃭󰁣󰄜	Velar. postalveol. protrud.	前突唇软腭化龈后	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	772	782	t772	P󰃝󰃢󰃟󰃚󰊬󰃚󰃛󰃚󰊬 	PREPALATAL 	前腭	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	794	817	t794	B󰂇󰁾󰂃b󰂇󰂃󰁾󰂇zed p󰁼ep󰂃󰁾󰂃t󰂃󰁾 	Bilabialized prepalatal 	双唇化前腭	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	818	835	t818	P󰁼ep󰂃󰁾󰂃t󰂃󰁾 󰁠󰁟󰃭󰃔󰁣󰁡󰁣	Prepalatal rounded	前腭圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	839	846	t839	P󰃚󰊬󰃚󰃛󰃚󰊬 	PALATAL 	硬腭	图内标注 · 直立竖排列头	1.0
+MAIN_93_30	852	874	t852	󰃒󰂃b󰂇odent󰂃󰁾󰂇zed p󰂃󰁾󰂃t󰂃󰁾	Labiodentalized palatal	唇齿化硬腭	图内标注 · 直立竖排列头	1.0
 MAIN_93_30	973	979		P󰃚󰊬󰃚󰃛󰃚 	PALATA 		原图 PALATA 与 PALATAL 同位，已合并至硬腭表头	0
-MAIN_93_30	984	991	t984	P󰂃󰁾󰂃t󰂃󰁾 	Palatal 	硬腭	图内标注	1
-MAIN_93_30	992	998	t992	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_94_30	57	64	t57	󰂪󰃡󰁝󰃣󰁝󰃙󰅫 	VOICING 	清浊	图内标注	1
-MAIN_94_30	134	141	t134	P󰂃󰁾󰂃t󰂃󰁾 	Palatal 	硬腭	图内标注	1
-MAIN_94_30	142	148	t142	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_94_30	149	160	t149	Postp󰂃󰁾󰂃t󰂃󰁾 	Postpalatal 	后腭	图内标注	1
-MAIN_94_30	161	167	t161	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_94_30	168	185	t168	Uvu󰁾󰂃󰁼󰂇zed p󰂃󰁾󰂃t󰂃󰁾	Uvularized palatal	小舌化硬腭	图内标注	1
-MAIN_94_30	186	196	t186	Postp󰂃󰁾󰂃t󰂃󰁾	Postpalatal	后腭	图内标注	1
-MAIN_94_30	199	206	t199	P󰁼eve󰁾󰂃󰁼	Prevelar	前软腭	图内标注	1
-MAIN_94_30	217	225	t217	P󰁼eve󰁾󰂃󰁼 	Prevelar 	前软腭	图内标注	1
-MAIN_94_30	226	232	t226	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_94_30	233	253	t233	Post󰂃󰁾veo󰁾. p󰁼eve󰁾󰂃󰁼 	Postalveol. prevelar 	龈后前软腭	图内标注	1
-MAIN_94_30	254	259	t254	󰁠󰁟󰃭󰃔󰁣󰄜	round.	圆唇	图内标注	1
-MAIN_94_30	353	373	t353	󰂪e󰁾󰂃󰁼–dent󰂃󰁾/󰂃󰁾veo󰁾󰂃󰁼	Velar–dental/alveolar	软腭–齿／齿龈	图内标注	1
-MAIN_94_30	377	390	t377	󰂪e󰁾󰂃󰁼–b󰂇󰁾󰂃b󰂇󰂃󰁾	Velar–bilabial	软腭–双唇	图内标注	1
-MAIN_94_30	391	411	t391	󰃒󰂃b󰂇odent󰂃󰁾󰂇zed ve󰁾󰂃󰁼	Labiodentalized velar	唇齿化软腭	图内标注	1
-MAIN_94_30	418	425	t418	P󰁼ove󰁾󰂃󰁼	Provelar	软腭前部	图内标注	0.915
-MAIN_94_30	426	434	t426	P󰁼ove󰁾󰂃󰁼 	Provelar 	软腭前部	图内标注	0.985
-MAIN_94_30	435	441	t435	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_94_30	448	453	t448	󰂪󰃢󰊬󰃚󰃝 	VELAR 	软腭	图内标注	1
-MAIN_94_30	458	463	t458	󰂪e󰁾󰂃󰁼 	Velar 	软腭	图内标注	1
-MAIN_94_30	464	470	t464	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_94_30	476	504	t476	Uvu󰁾o-post󰂃󰁾veo󰁾󰂃󰁼󰂇zed ve󰁾󰂃󰁼 	Uvulo-postalveolarized velar 	小舌龈后化软腭	图内标注	1
-MAIN_94_30	513	519	t513	U󰁜󰃜󰊬󰃚󰃝 	UVULAR 	小舌	图内标注	1
-MAIN_94_30	524	530	t524	Uvu󰁾󰂃󰁼 	Uvular 	小舌	图内标注	1
-MAIN_94_30	531	537	t531	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_94_30	548	568	t548	Ph󰂃󰁼ynge󰂃󰁾󰂇zed uvu󰁾󰂃󰁼	Pharyngealized uvular	咽化小舌	图内标注	1
-MAIN_94_30	578	596	t578	Ph󰂃󰁼ynge󰂃󰁾. uvu󰁾󰂃󰁼 	Pharyngeal. uvular 	咽化小舌	图内标注	1
-MAIN_94_30	597	602	t597	󰁠󰁟󰃭󰃔󰁣󰄜	round.	圆唇	图内标注	1
-MAIN_94_30	614	626	t614	P󰁼eph󰂃󰁼ynge󰂃󰁾	Prepharyngeal	前咽	图内标注	1
-MAIN_94_30	642	652	t642	P󰃠󰃚󰃝󰇳󰃙󰅫󰃢󰃚󰊬 	PHARYNGEAL 	咽	图内标注	1
-MAIN_94_30	665	675	t665	Ph󰂃󰁼ynge󰂃󰁾 	Pharyngeal 	咽	图内标注	1
-MAIN_94_30	676	682	t676	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_94_30	693	702	t693	󰃒󰃚󰃝󰇳󰃙󰅫󰃢󰃚󰊬 	LARYNGEAL 	喉	图内标注	1
-MAIN_94_30	715	724	t715	󰃒󰂃󰁼ynge󰂃󰁾 	Laryngeal 	喉	图内标注	1
-MAIN_94_30	725	731	t725	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_94_30	833	844	t833	󰃣󰃡󰃙󰃛󰃡󰁝󰄀󰃤 󰗇3󰗈	CONTOIDS 󰗇3󰗈	辅音音素（3）	图内标注	0.898
+MAIN_93_30	984	991	t984	P󰂃󰁾󰂃t󰂃󰁾 	Palatal 	硬腭圆唇	完整列名 t984 · 直立竖排列头	1.0
+MAIN_93_30	992	998	t984	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t984	0
+MAIN_94_30	57	64	t57	󰂪󰃡󰁝󰃣󰁝󰃙󰅫 	VOICING 	清浊	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	134	141	t134	P󰂃󰁾󰂃t󰂃󰁾 	Palatal 	硬腭圆唇	完整列名 t134 · 直立竖排列头	1.0
+MAIN_94_30	142	148	t134	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t134	0
+MAIN_94_30	149	160	t149	Postp󰂃󰁾󰂃t󰂃󰁾 	Postpalatal 	后腭圆唇	完整列名 t149 · 直立竖排列头	1.0
+MAIN_94_30	161	167	t149	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t149	0
+MAIN_94_30	168	185	t168	Uvu󰁾󰂃󰁼󰂇zed p󰂃󰁾󰂃t󰂃󰁾	Uvularized palatal	小舌化硬腭	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	186	196	t186	Postp󰂃󰁾󰂃t󰂃󰁾	Postpalatal	后腭	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	199	206	t199	P󰁼eve󰁾󰂃󰁼	Prevelar	前软腭	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	217	225	t217	P󰁼eve󰁾󰂃󰁼 	Prevelar 	前软腭圆唇	完整列名 t217 · 直立竖排列头	1.0
+MAIN_94_30	226	232	t217	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t217	0
+MAIN_94_30	233	253	t233	Post󰂃󰁾veo󰁾. p󰁼eve󰁾󰂃󰁼 	Postalveol. prevelar 	龈后前软腭圆唇	完整列名 t233 · 直立竖排列头	1.0
+MAIN_94_30	254	259	t233	󰁠󰁟󰃭󰃔󰁣󰄜	round.		同列并入 t233	0
+MAIN_94_30	353	373	t353	󰂪e󰁾󰂃󰁼–dent󰂃󰁾/󰂃󰁾veo󰁾󰂃󰁼	Velar–dental/alveolar	软腭–齿／齿龈	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	377	390	t377	󰂪e󰁾󰂃󰁼–b󰂇󰁾󰂃b󰂇󰂃󰁾	Velar–bilabial	软腭–双唇	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	391	411	t391	󰃒󰂃b󰂇odent󰂃󰁾󰂇zed ve󰁾󰂃󰁼	Labiodentalized velar	唇齿化软腭	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	418	425	t418	P󰁼ove󰁾󰂃󰁼	Provelar	软腭前部	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	426	434	t426	P󰁼ove󰁾󰂃󰁼 	Provelar 	软腭前部圆唇	完整列名 t426 · 直立竖排列头	1.0
+MAIN_94_30	435	441	t426	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t426	0
+MAIN_94_30	448	453	t448	󰂪󰃢󰊬󰃚󰃝 	VELAR 	软腭	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	458	463	t458	󰂪e󰁾󰂃󰁼 	Velar 	软腭圆唇	完整列名 t458 · 直立竖排列头	1.0
+MAIN_94_30	464	470	t458	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t458	0
+MAIN_94_30	476	504	t476	Uvu󰁾o-post󰂃󰁾veo󰁾󰂃󰁼󰂇zed ve󰁾󰂃󰁼 	Uvulo-postalveolarized velar 	小舌龈后化软腭圆唇	完整列名 t476 · 直立竖排列头	1.0
+MAIN_94_30	505	506	t476	󰁠󰄜	r.		同列并入 t476	0
+MAIN_94_30	513	519	t513	U󰁜󰃜󰊬󰃚󰃝 	UVULAR 	小舌	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	524	530	t524	Uvu󰁾󰂃󰁼 	Uvular 	小舌圆唇	完整列名 t524 · 直立竖排列头	1.0
+MAIN_94_30	531	537	t524	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t524	0
+MAIN_94_30	548	568	t548	Ph󰂃󰁼ynge󰂃󰁾󰂇zed uvu󰁾󰂃󰁼	Pharyngealized uvular	咽化小舌	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	578	596	t578	Ph󰂃󰁼ynge󰂃󰁾. uvu󰁾󰂃󰁼 	Pharyngeal. uvular 	咽化小舌圆唇	完整列名 t578 · 直立竖排列头	1.0
+MAIN_94_30	597	602	t578	󰁠󰁟󰃭󰃔󰁣󰄜	round.		同列并入 t578	0
+MAIN_94_30	614	626	t614	P󰁼eph󰂃󰁼ynge󰂃󰁾	Prepharyngeal	前咽	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	642	652	t642	P󰃠󰃚󰃝󰇳󰃙󰅫󰃢󰃚󰊬 	PHARYNGEAL 	咽	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	665	675	t665	Ph󰂃󰁼ynge󰂃󰁾 	Pharyngeal 	咽圆唇	完整列名 t665 · 直立竖排列头	1.0
+MAIN_94_30	676	682	t665	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t665	0
+MAIN_94_30	693	702	t693	󰃒󰃚󰃝󰇳󰃙󰅫󰃢󰃚󰊬 	LARYNGEAL 	喉	图内标注 · 直立竖排列头	1.0
+MAIN_94_30	715	724	t715	󰃒󰂃󰁼ynge󰂃󰁾 	Laryngeal 	喉圆唇	完整列名 t715 · 直立竖排列头	1.0
+MAIN_94_30	725	731	t715	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded		同列并入 t715	0
+MAIN_94_30	833	844	t833	󰃣󰃡󰃙󰃛󰃡󰁝󰄀󰃤 󰗇3󰗈	CONTOIDS 󰗇3󰗈	辅音音素（3）	图内标注 · 图内标题留边	1.0
 MAIN_123_2095	2096	2106	t2096	󰂃pp󰁼ox󰂇m󰂃nt	approximant	近音	图内标注	1
 MAIN_123_2095	2109	2120	t2109	sem󰂇-󰁾󰂃te󰁼󰂃󰁾	semi-lateral	半边音	图内标注	1
 MAIN_123_2095	2122	2138	t2122	󰁾󰂃te󰁼󰂃󰁾 (󰂃pp󰁼ox.)	lateral (approx.)	边近音	图内标注	1
@@ -678,27 +680,27 @@ MAIN_123_2095	2140	2157	t2140	󰁾󰂃te󰁼󰂃󰁾󰂇z. 󰂃pp󰁼ox.	lateral
 MAIN_132_941	948	957	t948	󰃭󰃔-󰃪󰁠󰁟󰁟󰄞󰁡󰁣	un-grooved	无沟	图内标注	1
 MAIN_132_941	958	964	t958	󰃪󰁠󰁟󰁟󰄞󰁡󰁣	grooved	有沟	图内标注	1
 MAIN_132_941	968	979	t968	󰃖󰁡󰃸󰃋-󰃪󰁠󰁟󰁟󰄞󰁡󰁣	semi-grooved	半有沟	图内标注	1
-MAIN_135_1563	1563	1573	t1563	p󰁼e-p󰂃󰁾󰂃t󰂃󰁾	pre-palatal	前腭	图内标注	1
-MAIN_135_1563	1574	1580	t1574	p󰂃󰁾󰂃t󰂃󰁾	palatal	硬腭	图内标注	1
-MAIN_135_1563	1581	1591	t1581	postp󰂃󰁾󰂃t󰂃󰁾	postpalatal	后腭	图内标注	1
-MAIN_135_1563	1592	1600	t1592	p󰁼e-ve󰁾󰂃󰁼	pre-velar	前软腭	图内标注	1
-MAIN_135_1563	1601	1609	t1601	p󰁼o-ve󰁾󰂃󰁼	pro-velar	软腭前部	图内标注	0.975
-MAIN_135_1563	1610	1614	t1610	ve󰁾󰂃󰁼	velar	软腭	图内标注	1
-MAIN_135_1563	1615	1632	t1615	ve󰁾󰂃󰁼󰂇zed 󰂃󰁾veo󰁾󰂃󰁼	velarized alveolar	软腭化齿龈	图内标注	1
-MAIN_135_1563	1633	1653	t1633	ve󰁾󰂃󰁼󰂇zed 󰂃󰁾veo󰁾󰂃󰁼 󰁼.	velarized alveolar r.	圆唇软腭化齿龈	图内标注	1
-MAIN_135_1563	1654	1672	t1654	p󰁼e-p󰂃󰁾󰂃t󰂃󰁾 󰁼ounded	pre-palatal rounded	圆唇前腭	图内标注	1
-MAIN_135_1563	1673	1687	t1673	p󰂃󰁾󰂃t󰂃󰁾 󰁼ounded	palatal rounded	圆唇硬腭	图内标注	1
-MAIN_135_1563	1688	1706	t1688	postp󰂃󰁾󰂃t󰂃󰁾 󰁼ounded	postpalatal rounded	圆唇后腭	图内标注	1
-MAIN_135_1563	1707	1723	t1707	p󰁼e-ve󰁾󰂃󰁼 󰁼ounded	pre-velar rounded	圆唇前软腭	图内标注	1
-MAIN_135_1563	1724	1740	t1724	p󰁼o-ve󰁾󰂃󰁼 󰁼ounded	pro-velar rounded	圆唇软腭前部	图内标注	1
-MAIN_135_1563	1741	1753	t1741	ve󰁾󰂃󰁼 󰁼ounded	velar rounded	圆唇软腭	图内标注	1
-MAIN_135_1563	1754	1772	t1754	uvu󰁾󰂃󰁼󰂇zed ve󰁾󰂃󰁼 󰁼.	uvularized velar r.	圆唇小舌化软腭	图内标注	1
-MAIN_135_1563	1773	1784	t1773	󰂆onst󰁼󰂇󰂆t󰂇ve	constrictive	狭音	图内标注	1
-MAIN_135_1563	1785	1801	t1785	sem󰂇-󰂆onst󰁼󰂇󰂆t󰂇ve	semi-constrictive	半狭音	图内标注	1
-MAIN_135_1563	1804	1814	t1804	󰂃pp󰁼ox󰂇m󰂃nt	approximant	近音	图内标注	1
-MAIN_135_1563	1815	1828	t1815	sem󰂇-󰂃pp󰁼ox󰂇m.	semi-approxim.	半近音	图内标注	1
-MAIN_135_1563	1829	1840	t1829	sem󰂇-󰁾󰂃te󰁼󰂃󰁾	semi-lateral	半边音	图内标注	1
-MAIN_135_1563	1841	1852	t1841	󰂒󰃋󰃪󰂒 󰄞󰁟󰃓󰁟󰃋󰁣󰃖	high vocoids	高元音音素	图内标注	1
+MAIN_135_1563	1563	1573	t1563	p󰁼e-p󰂃󰁾󰂃t󰂃󰁾	pre-palatal	前腭	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1574	1580	t1574	p󰂃󰁾󰂃t󰂃󰁾	palatal	硬腭	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1581	1591	t1581	postp󰂃󰁾󰂃t󰂃󰁾	postpalatal	后腭	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1592	1600	t1592	p󰁼e-ve󰁾󰂃󰁼	pre-velar	前软腭	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1601	1609	t1601	p󰁼o-ve󰁾󰂃󰁼	pro-velar	软腭前部	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1610	1614	t1610	ve󰁾󰂃󰁼	velar	软腭	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1615	1632	t1615	ve󰁾󰂃󰁼󰂇zed 󰂃󰁾veo󰁾󰂃󰁼	velarized alveolar	软腭化齿龈	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1633	1653	t1633	ve󰁾󰂃󰁼󰂇zed 󰂃󰁾veo󰁾󰂃󰁼 󰁼.	velarized alveolar r.	软腭化齿龈圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1654	1672	t1654	p󰁼e-p󰂃󰁾󰂃t󰂃󰁾 󰁼ounded	pre-palatal rounded	前腭圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1673	1687	t1673	p󰂃󰁾󰂃t󰂃󰁾 󰁼ounded	palatal rounded	硬腭圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1688	1706	t1688	postp󰂃󰁾󰂃t󰂃󰁾 󰁼ounded	postpalatal rounded	后腭圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1707	1723	t1707	p󰁼e-ve󰁾󰂃󰁼 󰁼ounded	pre-velar rounded	前软腭圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1724	1740	t1724	p󰁼o-ve󰁾󰂃󰁼 󰁼ounded	pro-velar rounded	软腭前部圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1741	1753	t1741	ve󰁾󰂃󰁼 󰁼ounded	velar rounded	软腭圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1754	1772	t1754	uvu󰁾󰂃󰁼󰂇zed ve󰁾󰂃󰁼 󰁼.	uvularized velar r.	小舌化软腭圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_135_1563	1773	1784	t1773	󰂆onst󰁼󰂇󰂆t󰂇ve	constrictive	狭音	图内标注 · 行头对齐	1.0
+MAIN_135_1563	1785	1801	t1785	sem󰂇-󰂆onst󰁼󰂇󰂆t󰂇ve	semi-constrictive	半狭音	图内标注 · 行头对齐	1.0
+MAIN_135_1563	1804	1814	t1804	󰂃pp󰁼ox󰂇m󰂃nt	approximant	近音	图内标注 · 行头对齐	1.0
+MAIN_135_1563	1815	1828	t1815	sem󰂇-󰂃pp󰁼ox󰂇m.	semi-approxim.	半近音	图内标注 · 行头对齐	1.0
+MAIN_135_1563	1829	1840	t1829	sem󰂇-󰁾󰂃te󰁼󰂃󰁾	semi-lateral	半边音	图内标注 · 行头对齐	1.0
+MAIN_135_1563	1841	1852	t1841	󰂒󰃋󰃪󰂒 󰄞󰁟󰃓󰁟󰃋󰁣󰃖	high vocoids	高元音音素	图内标注 · 行头对齐	1.0
 MAIN_136_1013	1014	1024	t1014	󰂃pp󰁼ox󰂇m󰂃nt	approximant	近音	图内标注	1
 MAIN_136_1013	1032	1043	t1032	sem󰂇-󰁾󰂃te󰁼󰂃󰁾	semi-lateral	半边音	图内标注	1
 MAIN_136_1013	1045	1056	t1045	sem󰂇-󰂃pp󰁼ox.	semi-approx.	半近音	图内标注	1
@@ -755,25 +757,25 @@ MAIN_136_1334	2031	2043	t2031	by p󰁼opo󰁼t󰂇on	by proportion	按时长比�
 MAIN_136_1334	2048	2059	t2048	by detent󰂇on	by detention	按持阻松紧	图内标注	1
 MAIN_138_455	455	463	t455	󰃭󰃔󰁠󰁟󰃭󰃔󰁣󰁡󰁣	unrounded	不圆唇	图内标注	1
 MAIN_138_455	464	470	t464	󰁠󰁟󰃭󰃔󰁣󰁡󰁣	rounded	圆唇	图内标注	1
-MAIN_138_455	471	478	t471	h󰂇gh (󰃚)	high (A)	高 (A)	图内标注	1
+MAIN_138_455	471	478	t471	h󰂇gh (󰃚)	high (A)	高 (A)	图内标注 · 行头对齐	1.0
 MAIN_138_455	479	484	t479	󰃣󰊬󰃡󰃤󰃢 	CLOSE 	闭	图内标注	1
 MAIN_138_455	485	488	t485	󰄁󰁝󰄀 	MID 	中	图内标注	1
 MAIN_138_455	489	492	t489	󰃡󰃟󰃢󰃙	OPEN	开	图内标注	1
-MAIN_138_455	493	506	t493	󰁾owe󰁼-h󰂇gh (󰄨)	lower-high (B)	次高 (B)	图内标注	1
-MAIN_138_455	507	520	t507	h󰂇ghe󰁼-m󰂇d (󰃣)	higher-mid (C)	半高 (C)	图内标注	1
-MAIN_138_455	521	533	t521	󰁾owe󰁼-m󰂇d (󰄀)	lower-mid (D)	半低 (D)	图内标注	1
-MAIN_138_455	534	547	t534	h󰂇ghe󰁼-󰁾ow (󰃢)	higher-low (E)	次低 (E)	图内标注	1
-MAIN_138_455	548	554	t548	󰁾ow (󰄈)	low (F)	低 (F)	图内标注	1
-MAIN_138_455	555	559	t555	󰂌󰁼ont	front	前	图内标注	1
-MAIN_138_455	560	572	t560	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾	front-central	前央	图内标注	1
-MAIN_138_455	573	579	t573	󰂆ent󰁼󰂃󰁾	central	央	图内标注	1
-MAIN_138_455	580	591	t580	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾	back-central	后央	图内标注	1
-MAIN_138_455	592	595	t592	b󰂃󰂆k	back	后	图内标注	1
-MAIN_138_455	596	608	t596	󰂌󰁼ont 󰁼ounded	front rounded	前圆唇	图内标注	1
-MAIN_138_455	609	628	t609	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾 󰁼ound.	front-central round.	前央圆唇	图内标注	1
-MAIN_138_455	629	643	t629	󰂆ent󰁼󰂃󰁾 󰁼ounded	central rounded	央圆唇	图内标注	1
-MAIN_138_455	644	662	t644	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾 󰁼ound.	back-central round.	后央圆唇	图内标注	1
-MAIN_138_455	663	674	t663	b󰂃󰂆k 󰁼ounded	back rounded	后圆唇	图内标注	1
+MAIN_138_455	493	506	t493	󰁾owe󰁼-h󰂇gh (󰄨)	lower-high (B)	次高 (B)	图内标注 · 行头对齐	1.0
+MAIN_138_455	507	520	t507	h󰂇ghe󰁼-m󰂇d (󰃣)	higher-mid (C)	半高 (C)	图内标注 · 行头对齐	1.0
+MAIN_138_455	521	533	t521	󰁾owe󰁼-m󰂇d (󰄀)	lower-mid (D)	半低 (D)	图内标注 · 行头对齐	1.0
+MAIN_138_455	534	547	t534	h󰂇ghe󰁼-󰁾ow (󰃢)	higher-low (E)	次低 (E)	图内标注 · 行头对齐	1.0
+MAIN_138_455	548	554	t548	󰁾ow (󰄈)	low (F)	低 (F)	图内标注 · 行头对齐	1.0
+MAIN_138_455	555	559	t555	󰂌󰁼ont	front	前	图内标注 · 直立竖排列头	1.0
+MAIN_138_455	560	572	t560	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾	front-central	前央	图内标注 · 直立竖排列头	1.0
+MAIN_138_455	573	579	t573	󰂆ent󰁼󰂃󰁾	central	央	图内标注 · 直立竖排列头	1.0
+MAIN_138_455	580	591	t580	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾	back-central	后央	图内标注 · 直立竖排列头	1.0
+MAIN_138_455	592	595	t592	b󰂃󰂆k	back	后	图内标注 · 直立竖排列头	1.0
+MAIN_138_455	596	608	t596	󰂌󰁼ont 󰁼ounded	front rounded	前圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_138_455	609	628	t609	󰂌󰁼ont-󰂆ent󰁼󰂃󰁾 󰁼ound.	front-central round.	前央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_138_455	629	643	t629	󰂆ent󰁼󰂃󰁾 󰁼ounded	central rounded	央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_138_455	644	662	t644	b󰂃󰂆k-󰂆ent󰁼󰂃󰁾 󰁼ound.	back-central round.	后央圆唇	图内标注 · 直立竖排列头	1.0
+MAIN_138_455	663	674	t663	b󰂃󰂆k 󰁼ounded	back rounded	后圆唇	图内标注 · 直立竖排列头	1.0
 MAIN_154_408	613	638	t613	(med󰂇󰂃t󰂇󰂆 B󰁼󰂇t󰂇sh Eng󰁾󰂇sh)	(mediatic British English)	（英国媒体英语）	图内标注	1
 MAIN_154_408	639	655	t639	(B󰁼󰂇t󰂇sh Eng󰁾󰂇sh)	(British English)	（英国英语）	图内标注	1
 MAIN_154_408	730	759	t730	(󰄄Ame󰁼󰂇󰂆󰂃n 󰂔 B󰁼󰂇t󰂇sh] Eng󰁾󰂇sh)	([American & British] English)	（美国英语和英国英语）	图内标注	1
@@ -1107,7 +1109,7 @@ MAIN_223_2302	2397	2429	t2397	4 s󰂇de v󰂇ew 󰂌o󰁼 󰂃 󰃧󰁟󰁢󰁡�
 MAIN_224_1240	1240	1251	t1240	󰃐o󰁼m󰂃󰁾 b󰂃nds	Normal bands	正常音区	图内标注	1
 MAIN_224_1240	1252	1270	t1252	‘B󰁾󰂃󰂆k-vo󰂇󰂆e’ b󰂃nds	‘Black-voice’ bands	“黑人嗓音”的音区	图内标注	1
 MAIN_224_1240	1271	1289	t1271	󰂧e-no󰁼m󰂃󰁾󰂇zed b󰂃nds	Re-normalized bands	重新归一化的音区	图内标注	1
-MAIN_224_1292	1292	1304	t1292	− 󰃝󰃢󰃤󰃡󰃙󰃚󰃙󰃣󰃢 +	− RESONANCE +	−　共鸣　+	图内标注	1
+MAIN_224_1292	1292	1304	t1292	− 󰃝󰃢󰃤󰃡󰃙󰃚󰃙󰃣󰃢 +	− RESONANCE +	−　共鸣　+	图内标注 · 图内标题留边	1.0
 MAIN_224_1292	1307	1307		󰃝	R		纵轴 REGISTER	0
 MAIN_224_1292	1308	1308		󰃢	E		纵轴 REGISTER	0
 MAIN_224_1292	1309	1309		󰅫	G		纵轴 REGISTER	0
@@ -1149,7 +1151,7 @@ MAIN_225_889	1471	1488	t1471	19  D󰂇onne W󰂃󰁼w󰂇󰂆k	19  Dionne Warwic
 MAIN_225_889	1489	1505	t1489	20  F󰁼󰂃nk 󰂯󰂇n󰂃t󰁼󰂃	20  Frank Sinatra	20　弗兰克·辛纳屈	zh-14-voices.tsv 第 20 项	1
 MAIN_225_889	1506	1522	t1506	21  󰫊󰁾v󰂇s P󰁼es󰁾ey	21  󰫊lvis Presley	21　埃尔维斯·普雷斯利	zh-14-voices.tsv 第 21 项	1
 MAIN_225_889	1523	1541	t1523	22  W󰂃y󰁾on 󰅅enn󰂇ngs	22  Waylon Jennings	22　韦伦·詹宁斯	zh-14-voices.tsv 第 22 项	1
-MAIN_225_889	1542	1554	t1542	− 󰃝󰃢󰃤󰃡󰃙󰃚󰃙󰃣󰃢 +	− RESONANCE +	−　共鸣　+	图内标注	1
+MAIN_225_889	1542	1554	t1542	− 󰃝󰃢󰃤󰃡󰃙󰃚󰃙󰃣󰃢 +	− RESONANCE +	−　共鸣　+	图内标注 · 图内标题留边	1.0
 MAIN_225_889	1557	1557		󰃝	R		纵轴 REGISTER	0
 MAIN_225_889	1558	1558		󰃢	E		纵轴 REGISTER	0
 MAIN_225_889	1559	1559		󰅫	G		纵轴 REGISTER	0
@@ -1216,7 +1218,7 @@ MAIN_226_947	1595	1595	t1595	󰃤	S	区	纵轴 REGISTER	0.865
 MAIN_226_947	1596	1596		󰃛	T		纵轴 REGISTER	0
 MAIN_226_947	1597	1597		󰃢	E		纵轴 REGISTER	0
 MAIN_226_947	1598	1598		󰃝	R		纵轴 REGISTER	0
-MAIN_226_947	1600	1612	t1600	− 󰃝󰃢󰃤󰃡󰃙󰃚󰃙󰃣󰃢 +	− RESONANCE +	−　共鸣　+	图内标注	1
+MAIN_226_947	1600	1612	t1600	− 󰃝󰃢󰃤󰃡󰃙󰃚󰃙󰃣󰃢 +	− RESONANCE +	−　共鸣　+	图内标注 · 图内标题留边	1.0
 MAIN_226_947	1615	1615		󰃝	R		纵轴 REGISTER	0
 MAIN_226_947	1616	1616		󰃢	E		纵轴 REGISTER	0
 MAIN_226_947	1617	1617		󰅫	G		纵轴 REGISTER	0

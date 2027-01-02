@@ -172,6 +172,107 @@ def textpart(src,k0,k1):
     n.set('data-key','s'+n.get('data-s'))
     n.text=src.text[k0:k1]
     return n
+# Layout is in the unscaled PDF coordinate system. A heading is one text node,
+# even when its original spelling ran across several separate drawing commands.
+VERTICAL_COUNTS={22:11,43:10,45:12,50:10,72:10,80:19,81:24,82:25,144:15,150:10}
+
+def table_headers(i,source,body):
+    if i not in VERTICAL_COUNTS and i not in (42,44,204,205,206):return {}
+    originals=list(source.iter(TAG+'text'))
+    by_start={n.get('data-s'):n for n in body.iter(TAG+'text') if n.get('data-z')}
+    def label(k):return by_start[originals[k].get('data-s')]
+    def place(k,x,y,em,anchor,role):
+        t=label(k)
+        for a in ('textLength','lengthAdjust','transform'):t.attrib.pop(a,None)
+        t.attrib.update({'x':num(x),'y':num(y),'font-size':num(em),'text-anchor':anchor,'data-head':role})
+        return t
+    def vertical(k,x,foot,em):
+        t=place(k,x,foot,em,'end','column')
+        # SVG 1.1 and CSS writing modes for vector editors and browsers.
+        t.attrib.update({'writing-mode':'tb','style':'writing-mode:vertical-rl;text-orientation:mixed'})
+    def centers(cols,left,step,em,y):
+        for j,k in enumerate(cols):place(k,left+(j+.5)*step,y,em if len(label(k).text)<4 else 7.9,'middle','column')
+    turned=[]
+    for k,t in enumerate(originals):
+        if t.get('data-s') not in by_start:continue
+        if t.get('transform','').startswith('matrix('):
+            a,b,c,d,x,y=map(float,t.get('transform')[7:-1].split())
+            if b:turned.append((x,k))
+    turned.sort()
+    assert len(turned)==VERTICAL_COUNTS.get(i,0),(i,turned)
+    if i in (80,81,82,144):
+        # Grid lines, not widths of former rotated English strings, set the centers.
+        edges=[]
+        for p in source.iter(TAG+'path'):
+            if not p.get('stroke'):continue
+            for row in re.findall(r'M([0-9.]+) ([0-9.]+)L([0-9.]+) ([0-9.]+)',p.get('d')):
+                x,y,x2,y2=map(float,row)
+                if abs(x-x2)<.01 and abs(y-y2)>(90 if i==144 else 370):edges.append(x)
+        groups=[]
+        for x in sorted(edges):
+            # Page 94 overprints one rule. In 10.9.7 the double rule is a
+            # separator, not an extra column.
+            if not groups or x-groups[-1][-1]>3:groups.append([])
+            groups[-1].append(x)
+        assert len(groups)==len(turned)+1,(i,groups)
+        foot,em={80:(209.6,11.6),81:(208.4,11.6),82:(210.6,11.6),144:(338.5,11.25)}[i]
+        for (old,k),left,right in zip(turned,groups[:-1],groups[1:],strict=True):
+            assert left[-1]<old<right[0],(i,k,old)
+            vertical(k,(left[-1]+right[0])/2,foot,em)
+        if i in (80,81,82):
+            k={80:162,81:56,82:283}[i]
+            y=float(source.get('viewBox').split()[1])+17
+            place(k,float(label(k).get('x')),y,11.85,'start','title')
+        if i==144:
+            for k,y in zip((15,16,18,19,20,21),(356.6,375.4,394.6,413.6,432.2,449.9)):
+                place(k,209.6,y,11,'end','row')
+        elif i==80:
+            for k in (163,164,167,169,171,173,174,175,177,178,179,180,181,183,184,185,187,189):
+                y=float(label(k).get('y'))
+                # A class code may be part of the same original text run or
+                # continue in a second one. Keep the parenthesized IPA intact.
+                right=143.5 if '(' in originals[k].text else 163.6
+                place(k,right,y,10.5,'end','row')
+    elif i in (43,50,72,150):
+        left,right,width,top={43:(128.547,343.391,95.846,322.33),50:(60.31,169.304,99.84,498.353),
+            72:(111.592,245.996,99.84,237.948),150:(124.551,258.955,99.84,162.904)}[i]
+        for j,(_,k) in enumerate(turned):
+            vertical(k,(left if j<5 else right)+(j%5+.5)*width/5,top-5,11.3)
+        # The height scale is repeated beside each diagram. Align all six names.
+        if i==43:
+            for start,x in ((0,296.3),(77,296.9)):
+                for k in range(start,start+6):place(k,x,float(label(k).get('y')),9.6,'end','row')
+        else:
+            offset=0 if i==50 else 2
+            for k in (0,4,5,6,7,8):
+                place(k+offset,right+width+12,top+width*((0 if not k else k-3)+.5)/6+3.25,9.65,'start','row')
+    elif i==22:
+        for (_,k),cx in zip(turned,[178.8,208.4,239.36,271.65,303.94,335.4,366.0,395.83,424.82,453.8,482.64],strict=True):
+            vertical(k,cx,635.3,9.1)
+        for k in (0,5,10,12,13,18,23,26):
+            y=float(originals[k].get('transform')[7:-1].split()[-1])
+            place(k,158.6,y,9.3,'end','row')
+    elif i==45:
+        for j,(_,k) in enumerate(turned):
+            vertical(k,168.033+(j+.5)*14.584,319,9.55)
+    elif i==44:
+        # These wide cells have room for a whole horizontal term. Keep the
+        # two sets of place names distinct and center each name once.
+        centers((21,23,25,27,29,40,31,33,34,36,38),151.3,34.29,10.2,208.3)
+        centers((0,2,4,6,19,8,10,12,13,15,17),151.2,34.29,10.2,507.65)
+    elif i in (204,205,206):
+        # Leave room for the top strokes of 共鸣 inside the original crop.
+        k,cx,y={204:(0,291.43,634.75),205:(79,232.64,310.0),206:(88,215.16,120.6)}[i]
+        place(k,cx,y,11.25,'middle','title')
+    elif i==42:
+        place(247,307,117.9,11.45,'middle','title')
+        place(249,307,129.8,9.5,'middle','title')
+        centers((224,237,238,239,240,241,242,243,244,245,246),126.1,37.25,9.5,161.15)
+    return {int(n.get('data-s')):('直立竖排列头' if n.get('writing-mode')else
+            '横排列头' if n.get('data-head')=='column'else
+            '图内标题留边' if n.get('data-head')=='title'else '行头对齐')
+            for n in by_start.values() if n.get('data-head')}
+
 def render_body(i,source,edits):
     body=svg(svgxml(source))
     rows=[]
@@ -203,7 +304,6 @@ def render_body(i,source,edits):
             if i in (204,205,206) and why.startswith('纵轴'):start-=1.5
             em2=em*(.84 if i in (171,172) else .89)
             if len(txt)==1:room=max(room,em2*.88)
-            if i in (204,205,206) and '共鸣'in txt:start+=max(0,(room-width(txt,em2))/2)
             if i==206 and k==40:
                 # The separate falsetto mark at the far right stays at the original anchor.
                 room=450-start
@@ -220,8 +320,6 @@ def render_body(i,source,edits):
             if why.startswith('纵轴'):
                 y+= -2.15 if txt=='声' else 2.15
                 if txt=='声':start-=.48
-            if i==80 and 163<=k<=189:
-                start+=max(0,room-width(txt,em2)-1)
             n=make_text('t'+str(seq+lo),txt,start,y,em2,attrs)
             n.set('data-s',str(seq+lo))
             n.set('data-z','1')
@@ -237,6 +335,10 @@ def render_body(i,source,edits):
         if n.tag in (TAG+'title',TAG+'style'):body.remove(n)
     for g in reversed(list(body.iter(TAG+'g'))):
         if not len(g):g.getparent().remove(g)
+    headers=table_headers(i,source,body)
+    if headers:
+        rows=[(a,b,o,z,why+' · '+headers[a],1.0) if a in headers else (a,b,o,z,why,ratio)
+              for a,b,o,z,why,ratio in rows]
     return body,rows
 
 def sheet(meta,body):
@@ -327,11 +429,20 @@ def compile_all():
         audit_body(body,objects[i],maps,key)
         m['labels']=sum(bool(r[3]) for r in maps)
         m['origins']={str(row[0]):readable(row[2]) for row in maps if row[3]}
+        # A label can cover discontiguous source runs. The TSV and the editor
+        # both point back to the single editable object for that heading.
+        targets={}
+        for start,end,old,zh,why,scale in maps:
+            if zh:targets[start]='t'+str(start)
+            elif why.startswith('同列并入 t'):
+                ref=why.removeprefix('同列并入 ')
+                targets[start]=ref
+                m['origins'][ref[1:]]+=readable(old)
         m['nText']=len(list(body.iter(TAG+'text')))
         m['status']=('图内中译' if m['labels'] else '花饰' if f['kind']=='ornament' else '无字图' if not f['paints'] else
                     '保留调形例句，附句意' if i in (41,185) else '保留音标、例音及图号')
         for start,end,old,zh,why,scale in maps:
-            wordlist.append({'图版书签':key,'起始序号':start,'结束序号':end,'对象':'t'+str(start)if zh else '',
+            wordlist.append({'图版书签':key,'起始序号':start,'结束序号':end,'对象':targets.get(start,''),
                      '原印':old,'释读参考':readable(old),'中文初译':zh,'来源或合并说明':why,'横向比例':scale})
         m['zh']=svgxml(sheet(m,body))
         for n in list(docs[i]):
@@ -376,7 +487,8 @@ def build():
         add('说明.txt',('\ufeffSimonCani / NPT · E03 中文可编辑图版初译\r\n\r\n'
             '整包解压。SVG 按三卷英文母稿的图版书签命名，图题、标注、音标、图下注释是文字对象，线条是矢量路径。'
             '若软件不能加载相对路径字体，请安装包内的 SimonCani-NPT-Main.otf 和 ChillRoundM.otf。图中原书私用码依赖主字体。\r\n'
-            'figures.tsv 查图题、书签和段落。labels.tsv 对照图内中译和原印文字，合并到邻行的片段单独列出。batches.tsv 按精校批次检索。\r\n'
+            '中文窄列名用直立竖排，一个列名选一次即可整体编辑。请使用支持 SVG 竖排的浏览器或编辑器查看。\r\n'
+            'figures.tsv 查图题、书签和段落。labels.tsv 对照图内中译和原印文字，同列的原印片段共用对象编号。batches.tsv 按精校批次检索。\r\n'
             '同目录外的 NPT-Chinese-Figures.html 内嵌字体，可离线编辑、改位置、保存全部修改和导出单图。'
             '全套为初译。课堂或出版使用前仍须核对原稿与使用权限。\r\n').encode())
         for name,b in tsvs.items():add(name,b)
@@ -428,6 +540,29 @@ def check(data=None):
             assert len(nodes)==len({n.attrib['data-key']for n in nodes})
             chnodes=[t for t in art.iter(TAG+'text')if t.get('data-z')]
             assert len(chnodes)==r['labels']
+            # Keep the proof in the editor and the exported SVG identical.
+            cols=[t for t in chnodes if t.get('data-head')=='column']
+            verts=[t for t in cols if t.get('writing-mode')=='tb']
+            rows=[t for t in chnodes if t.get('data-head')=='row']
+            assert len(verts)==VERTICAL_COUNTS.get(i,0),(i,len(verts))
+            assert len(cols)=={42:11,44:22}.get(i,len(verts))
+            assert all(not t.get('transform') and not t.get('textLength') for t in chnodes if t.get('data-head'))
+            assert all(t.get('text-anchor')=='end' and 'vertical-rl' in t.get('style','') for t in verts)
+            assert len(set((t.get('x'),t.get('y')) for t in cols))==len(cols)
+            assert not any(t.get('transform','').startswith('matrix(') and
+                           float(t.get('transform').split()[1]) for t in chnodes)
+            if i in (80,81,82,144):
+                assert not any(t.text.strip() in {'r.','圆唇'} for t in art.iter(TAG+'text'))
+                for t in verts:
+                    old=r['origins'][t.get('data-s')].strip()
+                    if re.search(r' (?:r|roun|round|rounded)\.?$',old,re.I):assert t.text.endswith('圆唇'),(i,old)
+            if i==81:assert {'舌尖硬腭圆唇','软腭化舌尖龈后圆唇'}<={t.text for t in verts}
+            if i==82:assert '小舌龈后化软腭圆唇' in {t.text for t in verts}
+            if i==144:
+                assert [t.text for t in sorted(rows,key=lambda t:float(t.get('y')))]==['狭音','半狭音','近音','半近音','半边音','高元音音素']
+                assert len({t.get('x') for t in rows})==1 and all(t.get('text-anchor')=='end' for t in rows)
+            counts['vertical_headers']+=len(verts)
+            counts['blocks_with_vertical_headers']+=bool(verts)
             counts['translated_labels']+=len(chnodes)
             counts['text_objects']+=len(nodes)
             counts['inside_objects']+=r['nText']
@@ -441,6 +576,10 @@ def check(data=None):
                 for v in tab(HERE/'zh-14-voices.tsv'):
                     if v['图号']==r['orig']:assert v['中文'] in ''.join(n.text for n in chnodes)
     assert not (missing-{'ā','ǎ'}),missing
+    origins=defaultdict(str)
+    for row in labels:
+        if row['对象']:origins[row['图版书签'],row['对象']]+=row['释读参考']
+    assert origins=={(r['id'],'t'+k):v for r in records for k,v in r['origins'].items()}
     assert counts['source_prints']==54838
     assert counts['translated_labels']==sum(bool(row['中文初译'])for row in labels)
     assert {m for b in batch for m in b['图版书签'].split()}==set(r['id']for r in records)
@@ -448,7 +587,7 @@ def check(data=None):
        'groups':len(set(r['key']for r in records)),'chapters':dict(sorted(Counter(r['chapter']for r in records).items())),
        'by_type':dict(Counter(r['status']for r in records)),'batch_total':len(batch),
        'batches_with_figures':len(info['batches']),'label_ranges':len(labels),**counts,
-       'pinyin_system_fallback':sorted(missing),'note':'图中原字按绘制序号逐一核对保留与替换范围。英中图形路径、视框、SVG、ZIP、字形、书签和精校批次已核。初译未作逐章终审。',
+       'pinyin_system_fallback':sorted(missing),'note':'图中原字按绘制序号逐一核对保留与替换范围。已核同列合并、竖排列名、英中路径和视框、SVG、ZIP、字形、书签和精校批次。初译未作逐章终审。',
        'sha256':{p.name:digest(p.read_bytes())for p in [HTML,ZIP,OUT/'figures.tsv',OUT/'labels.tsv',OUT/'batches.tsv']}}
     result=json.dumps(summary,ensure_ascii=False,indent=2)+'\n'
     if data is None:assert (OUT/'checks.json').read_text('utf-8')==result

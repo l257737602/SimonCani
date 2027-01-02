@@ -21,7 +21,7 @@ NPT 译本和 SimonCani 字体从第一批样张起就为记音与歌唱合成�
 
 | 处理 | 块数 | 同校时看什么 |
 | --- | ---: | --- |
-| 图内译为中文 | 64 | 1,123 处标注、表头和释义。核对[图 7.1 官方用表](work/chinese/NPT-Chinese-Figures.html#MAIN_2_63)与图 7.3 的术语差异。[图 10.1](work/chinese/NPT-Chinese-Figures.html#MAIN_92_30)第二页同位印了两次的表头在中文里只排一次。 |
+| 图内译为中文 | 64 | 1,092 处标注、表头和释义。核对[图 7.1 官方用表](work/chinese/NPT-Chinese-Figures.html#MAIN_2_63)与图 7.3 的术语差异。[图 10.1](work/chinese/NPT-Chinese-Figures.html#MAIN_92_30)第二页同位印了两次的表头在中文里只排一次。 |
 | 保留原位音标、例音及图号 | 212 | 对照中文图题与读图说明。[图 8.12](work/chinese/NPT-Chinese-Figures.html#MAIN_59_2810)的 43 个位置均保留，正文所称的 42 个另记待核。 |
 | 例句的字位表示音高 | 2 | 图 6.21 和图 13.2.1 保留原句、字位与调形，中文句意附在图下。 |
 | 无字图、花饰 | 5 + 20 | 按原页保留矢量图形，用中文图题或所在小节定位。 |
@@ -31,8 +31,21 @@ NPT 译本和 SimonCani 字体从第一批样张起就为记音与歌唱合成�
 1. [185 批对照](work/chinese/batches.tsv)中有 127 批涉及图版。先按批次看图题和正文互引，再点「英文原图」查标注、例音、图例、表格顺序和译注。如 [§8.30](work/chinese/NPT-Chinese-Figures.html#batch-M644)的表和说明分属 B08b、B08c，五个批次共用同一个书签。右侧可选同校段落跳回原文。
 2. 点图中文字或在列表中选取，改字、调字号或移位后点「应用修改」。关闭前用「保存全部副本」另存含字体与全部修改的 HTML，再用「导出校改表」保存修订和笔记。继续改时从副本打开。保留原目录关系才能访问外部原页和正文。单图导出 SVG 会嵌入字体，线条、曲线和网格可交矢量编辑器调整。
 3. [中文 SVG 包](work/chinese/NPT-Chinese-Figures.zip)含 303 份独立图稿、共用字体和三份清单。整包解压，若排版程序不加载相对路径字体，安装包内两款字体后再核对。图 6.18 图注中的 ā、ǎ 由系统字体补显。WPS 中的正式排印留待 E04 核验。
-4. [逐图清单](work/chinese/figures.tsv)关联正文、图题和后续排版建议。[标注对照](work/chinese/labels.tsv)按原页绘制序号记录 1,243 个区间，包括合行、竖排拼接及重复项。图稿的校改不会自动写回正文或 Word。每批按书签合并确认的修订，分别更新图内译名、图注和正文。E04 按章复核、分卷排版，验收中文阅读版与对读版。
+4. [逐图清单](work/chinese/figures.tsv)关联正文、图题和后续排版建议。[标注对照](work/chinese/labels.tsv)按原页绘制序号记录 1,245 个区间。同一列名的英文片段在「对象」栏共用编号，中文稿只需编辑一次。图稿的校改不会自动写回正文或 Word。每批按书签合并确认的修订，分别更新图内译名、图注和正文。E04 按章复核、分卷排版，验收中文阅读版与对读版。
 5. 维护时先对照 [zh_plate_labels.py](zh_plate_labels.py)、[zh_plates.py](zh_plates.py) 和[编辑页模板](zh_plates.template.html)，把确认的修改写回对应源文件，再从仓库根目录运行 `python -B npt/zh_plates.py --build` 重建。只验证用 `python -B npt/zh_plates.py --check`。[核验记录](work/chinese/checks.json)覆盖 54,838 次原印、37,163 条图形路径、字体、定位、批次和打包文件。语义与原版细节继续随章精校。
+
+### 中文表头
+
+窄列的汉字直立、自上而下，居中对准各列，下端与表格留出间距。宽列名整词横排居中。保留英文原稿和原有音标位置，按中文完整列名选取、搜索和导出。竖排使用 SVG 文字属性，查看导出的单图时需使用支持竖排的阅读器。
+
+| 查看校样 | 核对要点 |
+| --- | --- |
+| 图 10.1 [第一页](work/chinese/NPT-Chinese-Figures.html#MAIN_92_30) · [第二页](work/chinese/NPT-Chinese-Figures.html#MAIN_93_30) · [第三页](work/chinese/NPT-Chinese-Figures.html#MAIN_94_30) | 三页 68 个列名均直立。英文构音部位后的 `r.` 指 rounded，第 4.4、9.6 列均补“圆唇”。“舌尖硬腭圆唇”等 16 个分印列名各合成一项。第一页行名为同一行的分类音标留空。 |
+| [图 10.9.7](work/chinese/NPT-Chinese-Figures.html#MAIN_135_1563) | 15 个列名按网格居中。左边六个行名沿右缘对齐，末行“高元音音素”对应框下的一行。 |
+| [图 10.9.12](work/chinese/NPT-Chinese-Figures.html#MAIN_138_455) · 图 7.2、8.3、8.20 | 两组元音列名各五列，分别在对应格上方直立。高低各级的行名对齐，保留行号和音标。 |
+| 图 6.2、7.4 · [图 7.3](work/chinese/NPT-Chinese-Figures.html#MAIN_14_333) · 图 7.1 | 前两图竖排，含“前突唇龈后硬腭”。后两图用宽格居中横排，图 7.3 的两套表头各有 11 个完整列名。 |
+
+8 幅图、10 个图块共 146 个竖排列名。另为图 7.1、10.1、14.9.A–C 的图内标题留出上边距。合并后可选的中文对象减少，原印区间比旧版增加两条，分别对应漏译的两处 `r.`。图中文字和图形仍须随章复核。
 
 ### 第 2 章图版回查
 
@@ -97,7 +110,7 @@ E02 按块提出中文方案。236 块保留图形并加中文图例，24 块重
 
 ## 第十轮 · B02e 第二批和 B02f
 
-**第 2 章已校完。** FIRST 文件第 43–44 页（书页 33–34），[F418–F436](zh-review-10.tsv) 共 19 组对照，改译 4 组、保留 15 组。[逐例表](work/qa/NPT-ZH-2-forms.tsv)核过 68 组例音及符号。全章 138 组对照、227 组例音及符号、11 幅图。随后由 [B03 的 F437](work/NPT-ZH-3.html#FIRST_45_0)。
+**第 2 章已校完。** FIRST 文件第 43–44 页（书页 33–34），[F418–F436](zh-review-10.tsv) 共 19 组对照，改译 4 组、保留 15 组。[逐例表](work/qa/NPT-ZH-2-forms.tsv)核过 68 组例音及符号。全章 138 组对照、227 组例音及符号、11 幅图。下一轮从 [B03 的 F437](work/NPT-ZH-3.html#FIRST_45_0) 开始。
 
 | 任务 | 本批范围 | 复核结论 |
 | --- | --- | --- |
@@ -297,7 +310,7 @@ B02a 已完成。核对 FIRST 文件第 27 页（印刷页 17）的 F288–F291�
 | vocal folds | 声襞 | 解释通称、对举真声带和假声带时保留“声带”。 |
 | taxophone | 条件音素 | §6.1.2 和第 22 章按英文逐处核对。§22.38、§22.74 的一般性 variants 保留“变体”。 |
 
-第一轮校对前的文件在 `work/qa/before-review/`，第一轮定稿及校验清单在 `work/qa/review-01/`。[第二轮校验清单](work/qa/review-02.json) 记录第二轮文件变更及五份索引的摘要。[第三轮校验清单](work/qa/review-03.json) 衔接 B02a，[第四轮校验清单](work/qa/review-04.json) 衔接 B02b，[第五轮校验清单](work/qa/review-05.json) 衔接 B02c 第一批，[第六轮校验清单](work/qa/review-06.json) 衔接第二批并汇总 B02c，[第七轮校验清单](work/qa/review-07.json) 衔接 B02d 第一批，[第八轮校验清单](work/qa/review-08.json) 衔接第二批并汇总 B02d，[第九轮校验清单](work/qa/review-09.json) 衔接 B02e 第一批，[第十轮校验清单](work/qa/review-10.json) 汇总 B02e、B02f。以下命令从仓库根目录只读核验十轮修订。请在重新排版或生成新文件之前运行。
+第一轮校对前的文件在 `work/qa/before-review/`，第一轮定稿及校验清单在 `work/qa/review-01/`。[第二轮校验清单](work/qa/review-02.json) 记录第二轮文件变更及五份索引的摘要。[第三轮校验清单](work/qa/review-03.json) 衔接 B02a，[第四轮校验清单](work/qa/review-04.json) 衔接 B02b，[第五轮校验清单](work/qa/review-05.json) 衔接 B02c 第一批，[第六轮校验清单](work/qa/review-06.json) 衔接第二批并汇总 B02c，[第七轮校验清单](work/qa/review-07.json) 衔接 B02d 第一批，[第八轮校验清单](work/qa/review-08.json) 衔接第二批并汇总 B02d，[第九轮校验清单](work/qa/review-09.json) 衔接 B02e 第一批，[第十轮校验清单](work/qa/review-10.json) 汇总 B02e、B02f。[第十一轮校验清单](work/qa/review-11.json)接续 B03，旧合订校样的例音索引见[第十一轮前的备份](work/qa/before-review-11/)。下列命令在仓库根目录只读核验十一轮修订。第十一轮在本机按清单离线核对文件摘要和排版结果。
 
 ```powershell
 python npt/zh_revision.py text --check

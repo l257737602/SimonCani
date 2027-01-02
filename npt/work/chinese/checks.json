@@ -26,23 +26,25 @@
   },
   "batch_total": 185,
   "batches_with_figures": 127,
-  "label_ranges": 1243,
+  "label_ranges": 1245,
   "source_prints": 54838,
   "figure_paths": 37163,
-  "translated_labels": 1123,
-  "text_objects": 12796,
-  "inside_objects": 11656,
+  "vertical_headers": 146,
+  "blocks_with_vertical_headers": 10,
+  "translated_labels": 1092,
+  "text_objects": 12763,
+  "inside_objects": 11623,
   "inside_translated_blocks": 64,
   "pinyin_system_fallback": [
     "ā",
     "ǎ"
   ],
-  "note": "图中原字按绘制序号逐一核对保留与替换范围。英中图形路径、视框、SVG、ZIP、字形、书签和精校批次已核。初译未作逐章终审。",
+  "note": "图中原字按绘制序号逐一核对保留与替换范围。已核同列合并、竖排列名、英中路径和视框、SVG、ZIP、字形、书签和精校批次。初译未作逐章终审。",
   "sha256": {
-    "NPT-Chinese-Figures.html": "1c94abecf9f9f28cd9573f6121bb9a8e89b9ae336e0c65adc34b9e978eb1351a",
-    "NPT-Chinese-Figures.zip": "efb4f8b2547f7cda69d2890de69849e9472e608d81fd8cda7810657a3eeb77bf",
-    "figures.tsv": "7671c26efda624031768c8bb8b77d6ad895dc870f2f9b18a4d63e50433a4e06d",
-    "labels.tsv": "e0d394c32a879629a6127b9489df8474f85ed1ccfa91c6f810ebf7ca2dcbaab3",
+    "NPT-Chinese-Figures.html": "5992c38a16897e2a5d6c51664ddbf6a17d8509ee54d7048f88b7aecb8209da38",
+    "NPT-Chinese-Figures.zip": "5cadafc9f4a69f5b40d0a10dfe8dfcdc04c83f9bb8bf7b1bd7ff26e78ddbd989",
+    "figures.tsv": "886b2722d91ef9b495e39e4171f035724557a5443d962658f2d7b839ab1f7d5f",
+    "labels.tsv": "95b34729b0bc4dc169162e206fc120d75418e7491d80065385a3066b71cff34a",
     "batches.tsv": "31c8493f3ddc8f1ec4560e4e2721ea6f063528d769a3caf30a1c795ce7a8903a"
   }
 }

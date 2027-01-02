@@ -4,23 +4,22 @@
 
 ## 现在从哪里继续
 
-**2027-01-02 · 临时停点**　B03 已完成，已更新第十一轮清单、六份 DOCX、六份 PDF、对读页和进度板。接着按作者要求改图 10.1、10.9.7、10.9.12 和同类中文表头。完成后合并本轮交接，下一批 B04 F492。
-
-**2027-01-02 · E03 已按新范围完成现有各章的中文可编辑图版初译。** [中文编辑页](npt/work/chinese/NPT-Chinese-Figures.html)默认显示图 10.1。图版从 B 线随章精校，E04 汇总修订并分卷排版。第 2 章的 12 块另列回查。B 线停在 F436，下一批 B03 为 F437–F455。无待作者确认事项。P02 已定，Standalone 和 VST3 都要，两版构建与验收尚未开始。
+**2027-01-02 · B03 三批校完，已按作者意见修订 E03 中文表头。** [第 3 章](npt/work/NPT-ZH-3.html)校至 F491。下一步 B04 从 F492 开始，正文与中文图版同校。第 2 章的 12 块另列回查。无待作者确认事项。P02 已定，Standalone 和 VST3 都要，两版构建与验收尚未开始。
 
 | 接手时要找的内容 | 位置与动作 |
 | --- | --- |
-| 本轮成果 | [全套中文 SVG](npt/work/chinese/NPT-Chinese-Figures.zip)计 284 组、303 块。64 块有 1,123 个图内中译标注，212 块保留音标、例音和图号，2 块保留调形例句并附句意，5 块无字图，20 块花饰。[逐图清单](npt/work/chinese/figures.tsv) · [标注对照](npt/work/chinese/labels.tsv) · [批次对照](npt/work/chinese/batches.tsv) · [核验记录](npt/work/chinese/checks.json) |
+| 表头修订 | [图 10.1 第 1 页](npt/work/chinese/NPT-Chinese-Figures.html#MAIN_92_30) · [第 2 页](npt/work/chinese/NPT-Chinese-Figures.html#MAIN_93_30) · [第 3 页](npt/work/chinese/NPT-Chinese-Figures.html#MAIN_94_30) · [图 10.9.7](npt/work/chinese/NPT-Chinese-Figures.html#MAIN_135_1563) · [图 10.9.12](npt/work/chinese/NPT-Chinese-Figures.html#MAIN_138_455)。8 幅图共 146 个窄列名改成直立竖排，保留英文原貌。[校样说明](npt/README.md#中文表头) |
+| 中文图版 | [全套中文 SVG](npt/work/chinese/NPT-Chinese-Figures.zip)计 284 组、303 块。64 块有 1,092 个图内中译标注，212 块保留音标、例音和图号，2 块保留调形例句并附句意，5 块无字图，20 块花饰。[逐图清单](npt/work/chinese/figures.tsv) · [标注对照](npt/work/chinese/labels.tsv) · [批次对照](npt/work/chinese/batches.tsv) · [核验记录](npt/work/chinese/checks.json) |
 | 英文底稿 | [英文编辑页](npt/work/english/NPT-English.html) · [图表总表](npt/work/english/figures.tsv) 284 组、303 块。[图稿包](npt/work/english/NPT-English-Figures.zip)含 361 张完整英文原页和 303 张单图。278 块有文字或音标，另有 20 块花饰、5 幅无字图。[回读记录](npt/work/english/checks.json)覆盖 874,279 次印字。第 15 至 21 章缺原件。 |
-| 上次精校 | [第十轮修订](npt/zh-review-10.tsv)核 F418–F436 共 19 组对照、[68 组例音及符号](npt/work/qa/NPT-ZH-2-forms.tsv)，改译 4 组、保留 15 组。分章与 0–5、0–6 两部合订本已同步。[中英校样](npt/work/NPT-ZH-2-EN-proof.pdf) · [校验记录](npt/work/qa/review-10.json) |
+| 本轮精校 | [第十一轮修订](npt/zh-review-11.tsv)核 F437–F491，55 组对照改译 36 组、保留 19 组，核了 [35 组例音及符号](npt/work/qa/NPT-ZH-3-forms.tsv)和 4 条译注。第 3 章及 0–5、0–6 合订本均已同步。[中文校样](npt/work/NPT-ZH-3-proof.pdf) · [中英校样](npt/work/NPT-ZH-3-EN-proof.pdf) · [核验记录](npt/work/qa/review-11.json) · [旧定位表](npt/work/qa/before-review-11/) |
 | 原书出入 | F410 保留原文的“十行”。[图 2.11](npt/work/NPT-ZH-2.html#FIRST_43_3234)实际为一行字位标示、九行句子转写和四行单词转写，已在图下注明。[全图行序表](npt/work/qa/NPT-ZH-2-notation.tsv)和逐段精校均已覆盖全图。高点、两个冒号、正斜体对照和 GIF 两读见[核对依据](npt/README.md)。 |
-| 只说“继续” | 做 B03，先校 [F437](npt/work/NPT-ZH-3.html#FIRST_45_0) 至 F455，共 19 组对照、5 组例音及符号。第 3 章三批分别从 F437、F456、F473 开始，合计 55 组对照、35 组例音及符号。回查 F438、F489–F491 的译注。第 3 章无独立图块，从 [B04 的 F492 批](npt/work/chinese/NPT-Chinese-Figures.html#batch-F492)起逐批同校图文。 |
+| 只说“继续” | 做 [B04](project-plan.html#t-B04)，先校 [F492](npt/work/NPT-ZH-4.html#FIRST_56_0) 至 F511，共 17 组对照，无单列例音。随正文核 [图 4.1–4.3](npt/work/chinese/NPT-Chinese-Figures.html#batch-F492) 和[字母编号释义](npt/work/zh-4-figures.tsv)，留意图 4.3 的接句。全章 80 组对照、127 组例音及符号、5 批。 |
 | 继续图版 | [E04](project-plan.html#t-E04) 先按[回查表](npt/README.md#第-2-章图版回查)核第 2 章 [12 块](npt/work/chinese/NPT-Chinese-Figures.html#ch-2)，图 2.11 跨两批。后续逐章合并修订，核重排、重绘和分卷版式。第 8 章保留[图 8.12](npt/work/chinese/NPT-Chinese-Figures.html#MAIN_59_2810)的 43 个位置及原文“42”的出入。E01 译审规则和 F02 图中印形复核可并行。E01、E04、F02 均未计完成。 |
 | 声音设计 | 要求按时间编辑并行构音轨道。先看[声音路线](voice/ROADMAP.zh-CN.md#多部位闭塞)的 14 个输入、轻击与闪音对照和 VOT 判据。单帧只读当前控制值，判别塞音、轻击音、闪音和颤音须结合时序。上一版元音面板只作讨论样例。尚未选择引擎，未实测。 |
 | 记音器讨论 | [旧手稿](voice/ROADMAP.zh-CN.md#旧手稿与两种记音操作)和[单音控件提案](voice/ROADMAP.zh-CN.md#单音版的控件设计)已记录。单音可直接指定方式，多处成阻可并列。用图 10.9.1 的三种沟形、双唇半鼻音、齿龈击打和元音格检查区分能力。共用规则、分两个入口仍是提案。时序版可保留采用 VoxFigura 控件、用 JUCE 封装的设想，未选型。 |
 | 想切换工作线 | D01 从 0A 的音值卡起步，F01 做连结弧样张，S01 做 VoxFigura 单参数观察。三项均可先做，无须等整书译完。 |
 
-仓库已完成 **25 / 98 项**，书稿已校 **17 / 185 批，278 / 3,252 组**。B01 含前言和第 1 章的 140 组，按原有小节分成 7 批。B02a–B02f 合计 138 组、10 批。F、E、D、G、S 的成果以及 B00a–B00d 和 P02 只计入任务数。浏览器个人勾选可能不同。
+仓库已完成 **26 / 98 项**，书稿已校 **20 / 185 批，333 / 3,252 组**。B01 含前言和第 1 章的 140 组，按原有小节分成 7 批。B02a–B02f 合计 138 组、10 批。B03 合计 55 组、3 批。F、E、D、G、S 的成果以及 B00a–B00d 和 P02 只计入任务数。浏览器个人勾选可能不同。
 
 **新对话可直接说**　“读根目录 AGENTS.md 和 HANDOFF.zh-CN.md，核对工作区后从当前停点继续，本轮结束前更新交接。” 如用户点名某项，直接按该编号找对应成果和验收条件。
 
@@ -30,7 +29,7 @@ SimonCani 从翻译 Luciano Canepari 的 *Natural Phonetics & Tonetics*（NPT）
 
 | 总路线 | 仓库中已有的基础 | 下一项可验证的成果 |
 | --- | --- | --- |
-| B · NPT 精校 | [B00a](project-plan.html#t-B00a) 转写四份 PDF 共 361 页，三卷英文母稿有 12,126 个书签。[B00b](project-plan.html#t-B00b) 选译 76 组，B00c 扩至 3,252 组，B00d 核词。B01 起已精校 278 组 | 余 2,974 组、168 批。第 15–21 章缺原页，暂挂，保留互引。合订本和选段不重复计数 |
+| B · NPT 精校 | [B00a](project-plan.html#t-B00a) 转写四份 PDF 共 361 页，三卷英文母稿有 12,126 个书签。[B00b](project-plan.html#t-B00b) 选译 76 组，B00c 扩至 3,252 组，B00d 核词。B01 起已精校 333 组 | 余 2,919 组、165 批。第 15–21 章缺原页，暂挂，保留互引。合订本和选段不重复计数 |
 | E · 图表与成书 | [E00a](project-plan.html#t-E00a) 重建[图 10.1](npt/work/NPT-10.1.docx)与封面。E00b 排出 15 套分章、两套合订和第一辑，共 18 套[双版稿](npt/README.md)。另有 [437 条术语](npt/zh-terms.tsv) | E02 已按图登记中文建议，[E02a](project-plan.html#t-E02a) 已还原英文图稿。[E03](project-plan.html#t-E03) 已完成现有全部图版的中文初译。接 E01 译审及 E04 随章校图与分卷排版。E10 分别验收中文阅读版、中英对读版及可追溯底稿 |
 | F · 字体 | [F00a 试排 65 个符号](NPT-proof/SimonCani-proof.docx)，F00b 从 874,279 次绘制区分 3,160 种印形。F00c、F00d [补字和试排](npt/README.md#字体与输入)，3,072 种可用主版，88 种按封面样式排。[F00e](project-plan.html#t-F00e) 核 WPS 别名和三卷导出 | F01 同排 /ʧ̑/、/ʧ/、/t͡ʃ/，核原页、编辑器、PDF 与复制结果。F02 梳理码位、别名和输入。F06 交可复用字体包 |
 | D · 音值库 | [D00](project-plan.html#t-D00) 编出[元音表](npt/vowels.tsv)、[辅音格](npt/contoids.tsv)、[声调表](npt/tones.tsv) 可作索引 | D01 从 [§8.6](npt/work/NPT-ZH-8.html#MAIN_34_2485) 和 [§8.21](npt/work/NPT-ZH-8.html#MAIN_51_337) 核 0A i、1A ᴉ、2F a、9A u 四张卡。D02 定共用记录，未测频率留空 |
@@ -43,6 +42,7 @@ SimonCani 从翻译 Luciano Canepari 的 *Natural Phonetics & Tonetics*（NPT）
 ## 已确定的取舍
 
 - **图版先做全，再随章精校。** E02 清点图表，E02a 保留所有英文原页与可编辑单图，E03 为每一块制作中文可编辑初译。原位保留音标、例词和承担调形的句子，中文说明随图放置。B 线有图的批次从进度板「校图」进入，对照图题、图内字、图注、原印与正文。跨批表共用图版书签，核定修订后同步原始数据和清单，再按[图稿维护说明](npt/README.md#e03--中文图版初译与随章精校)重建和回读。原页或书签改变时先按[英文版核验与维护](npt/README.md#英文版核验与维护)更新英文底稿。E04 合并修订、分卷排入并核版。用户另存的编辑副本与校改表单独保留。
+- **中文表头按汉语阅读方向排。** 窄列用直立汉字自上而下，宽列可横排居中。原英文分印的词片按列合并，完整列名作为一个可编辑对象。构音部位后的 r. 表示 rounded，译作“圆唇”。行名贴近表格一侧对齐，给分类音标留空。重建时保留这些规则，核对[表头校样](npt/README.md#中文表头)和导出后的文字方向。
 - **沿用同一条项目路线。** 记录进度时把每项成果放回对应任务，注明依据、下一步用途与尚待实测的部分。各页从项目目标和任务出发，文档创建日期与提交顺序只放在本页的交接记录中。
 - **重建旧项目。** [原 Qt 项目](https://github.com/l257737602/Hypothetical-steady-state-vocal-signal-IPA-generator) 留作历史资料。旧规则源于教学尝试，缺少文献支撑。新系统从 NPT 重新建模，参考 VoxFigura 的控制设计并实测，旧拼符号逻辑和输出不作判据。
 - **canIPA 优先。** 先选有依据的专用符号，附标只表达额外差别并注明作用域。保留原串、音段编号、字形与语义。offIPA 指官方 IPA，另做转换器。同形字母和附标要按语境查义。
@@ -54,16 +54,16 @@ SimonCani 从翻译 Luciano Canepari 的 *Natural Phonetics & Tonetics*（NPT）
 
 ## 接手书稿时的核对顺序
 
-1. 从仓库根目录检查工作树和最近提交。改稿前用具备 [依赖](npt/requirements.txt) 的 Python 在根目录运行下列只读检查。若校验失败，先查差异来源，保留已有工作。
+1. 从仓库根目录检查工作树和最近提交。改稿前核对前轮清单及文件摘要。若环境支持纯本地执行，可用具备[依赖](npt/requirements.txt)的 Python 在根目录做下列只读检查。第十一轮自动审批曾拦截伴随的 Visual Studio 遥测请求。遇此情况保留阻断，按历轮清单离线比对文件、索引和备份。若校验失败，先查差异来源，保留已有工作。
 
    ```powershell
    python npt/zh_revision.py text --check
    python npt/zh_revision.py pdf --check
    ```
 
-2. 对照 [FIRST 原页](npt/work/NPT-First.html)、[英文母稿](npt/work/NPT-First.docx)、[逐段表](npt/work/NPT-ZH-3-aligned.tsv) 与[例音定位表](npt/work/qa/NPT-ZH-3-check.tsv)。原书页、文件页和译稿页分开。按书签核印形，保留原书疑点并另加译注。
-3. 改[中文底稿](npt/work/zh-3.txt)时查术语和前后段，按[上批格式](npt/zh-review-10.tsv)另存改前、改后、理由、定位、未决项。保留原 PDF、根目录 OTF/SFD、历史清单和备份。中文正文用寒蝉半圆体 v1.805，音标沿用项目字体，[WPS 别名](npt/work/wps-codes.tsv)只在兼容稿使用。
-4. 同步受影响的分章、选段、合订本及两种阅读版。复核文字、图表、例音、书签、目录、页码、嵌入与复制。以 WPS 为主要实测环境。上批在原固定版重排，原有字体类型警告仍需留意。未测环境如实注明。新一轮要在 [校验脚本](npt/zh_revision.py) 中接续清单，旧清单通过只说明旧版本一致。
+2. 对照 [FIRST 原页](npt/work/NPT-First.html)、[英文母稿](npt/work/NPT-First.docx)、[逐段表](npt/work/NPT-ZH-4-aligned.tsv) 与[例音定位表](npt/work/qa/NPT-ZH-4-check.tsv)。原书页、文件页和译稿页分开。按书签核印形，保留原书疑点并另加译注。
+3. 改[中文底稿](npt/work/zh-4.txt)时查术语和前后段，按[上批格式](npt/zh-review-11.tsv)另存改前、改后、理由、定位、未决项。保留原 PDF、根目录 OTF/SFD、历史清单和备份。中文正文用寒蝉半圆体 v1.805，音标沿用项目字体，[WPS 别名](npt/work/wps-codes.tsv)只在兼容稿使用。
+4. 同步受影响的分章、选段、合订本及两种阅读版。复核文字、图表、例音、书签、目录、页码、嵌入与复制。以 WPS 为主要实测环境。第十一轮用 LibreOffice 重新导出六份 PDF，已更新页码和例音定位，WPS 待复测。未测环境如实注明。新一轮要在 [校验脚本](npt/zh_revision.py) 中接续清单，旧清单通过只说明旧版本一致。
 5. 同步任务与交接页。进度板的勾选、笔记和交接状态存在浏览器本地，换路径或设备可能不同。保留个人记录、原任务编号和导出的 JSON。按 AGENTS.md 约定同步项目路线，保留原件、中间结果、校样和既有备份，不新增排除这些文件的 .gitignore 规则。核进度看实际文件与验收记录，任务卡上的通过条件只描述目标。
 
 ## 交接记录
@@ -110,3 +110,4 @@ SimonCani 从翻译 Luciano Canepari 的 *Natural Phonetics & Tonetics*（NPT）
 | 2027-01-01 | 对照原书第 130、139、140、142 页。图 8.12 的 43 形均在主版、WPS、Study 0.190 中，16 形见 §8.29，1 形另见 §8.19，26 形仅见图版。单音试样的嵌入子集未收这 43 形。核过[逐处核对](npt/work/reading.html)的图 8.12 筛选与三卷图版独有码位 | 进度未变。E01–E04 提前安排仍属建议。未改字体、试样、译文或任务顺序，B 线停在 F436。 |
 | 2027-01-02 | 完成 E02 和新增的 E02a。原有 293 个图块加 10 个文字表块，交付[英文编辑页](npt/work/english/NPT-English.html)、[清单](npt/work/english/figures.tsv)及[整页与单图 SVG](npt/work/english/NPT-English-Figures.zip)。按源序号和坐标核对四份 PDF 的 361 页，核过图内字形裁切范围，浏览器读回 33,733 个文字对象，试过图 8.12 编辑、导出、保存和重开。进度板保留原勾选与笔记。 | 24 / 98 项。B 线仍为 17 批、278 组，接 B03。图版接 E03。自动审批因未授权的 Visual Studio 遥测请求中止旧中文稿校验和逐图字体打包。旧稿未改，另用本地已核数据生成共用字体的 SVG 包与内嵌字体的 HTML，独立核验通过。未逐图人工审校，未复测 WPS。 |
 | 2027-01-02 | 按要求把 E03 从四类样张扩至现有全部图表，交付[中文编辑页](npt/work/chinese/NPT-Chinese-Figures.html)和 [303 块 SVG](npt/work/chinese/NPT-Chinese-Figures.zip)。核过 54,838 次原印和 37,163 条路径，浏览器逐块检查中文标注范围，试改、移位、撤销、校改表与 SVG 导出、保存重开。英文页补中文入口，进度板 127 批有校图链接，试过旧笔记和勾选迁移、§8.30 跨批定位。 | 25 / 98 项。初译待随章精校，正文仍为 17 批、278 组，接 B03。第 2 章另回查 12 块。图 6.18 注中 ā、ǎ 用系统字体显示。未改三卷 Word、中文正文及旧校样，正式版式和 WPS 留给 E04。 |
+| 2027-01-02 | [B03 第十一轮](npt/zh-review-11.tsv)完成三批 55 组及 35 组例音，改译 36 组，修订 3 条译注。同步分章、两部合订本、对读页、6 份 DOCX、6 份 PDF 和定位表。按作者意见修订[中文图版](npt/work/chinese/NPT-Chinese-Figures.html)，图 10.1 补第 4.4、9.6 列的“圆唇”并合并 16 个分印列名，图 10.9.7 对齐六个行名，图 10.9.12 等改直立竖排。浏览器核过 303 块的标注范围，试过整词搜索、改字、撤销、保存重开及导出 SVG。 | 26 / 98 项，20 批、333 组。接 B04 F492–F511 和图 4.1–4.3。自动审批因无法确认 Visual Studio 遥测内容而拦截原校验及批处理，另在本地逐字回读校样、比对文件摘要和索引。未在 WPS 复测。表头修订仅入 E03 中文版，英文图版未动，图文同校与分卷排版待续。 |
