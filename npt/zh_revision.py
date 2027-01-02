@@ -35,6 +35,7 @@ SEVENTH_REVIEW=WORK/'qa'/'review-07.json'
 EIGHTH_REVIEW=WORK/'qa'/'review-08.json'
 NINTH_REVIEW=WORK/'qa'/'review-09.json'
 TENTH_REVIEW=WORK/'qa'/'review-10.json'
+ELEVENTH_REVIEW=WORK/'qa'/'review-11.json'
 TERMS=BASE/'zh-terms.tsv'
 VOLUMES=['0-1',*map(str, range(2,15)),'22']
 RULES=[
@@ -347,7 +348,8 @@ def verify(part,published=False):
                 ('07',SEVENTH_REVIEW,('-2','-0-5','-0-6')),
                 ('08',EIGHTH_REVIEW,('-2','-0-5','-0-6')),
                 ('09',NINTH_REVIEW,('-2','-0-5','-0-6')),
-                ('10',TENTH_REVIEW,('-2','-0-5','-0-6'))):
+                ('10',TENTH_REVIEW,('-2','-0-5','-0-6')),
+                ('11',ELEVENTH_REVIEW,('-3','-0-5','-0-6'))):
             if not manifest.exists():
                 continue
             assert int(num)==len(rounds)+2,manifest
@@ -366,8 +368,17 @@ def verify(part,published=False):
                     indexes.extend(WORK/'qa'/f'NPT-ZH-2-{name}.tsv' for name in ('intonation','notation'))
                 if num=='10':
                     indexes.append(WORK/'qa'/'NPT-ZH-2-forms.tsv')
+                if num=='11':
+                    indexes.append(WORK/'qa'/'NPT-ZH-3-forms.tsv')
+                    assert set(review['previous_indexes'])=={f'NPT-ZH{v}-check.tsv' for v in volumes}
+                    for old,ref in review['previous_indexes'].items():
+                        check_digest(WORK/'qa'/'before-review-11'/old,ref)
                 assert review['indexes'].keys()=={p.name for p in indexes}
                 for p in indexes:
+                    # The full LibreOffice reflow in round 11 moved examples.
+                    if int(num)<11 and ELEVENTH_REVIEW.exists() and p.name in {
+                            'NPT-ZH-0-5-check.tsv','NPT-ZH-0-6-check.tsv'}:
+                        p=WORK/'qa'/'before-review-11'/p.name
                     check_digest(p,review['indexes'][p.name])
         for name,path in allowed.items():
             if name in changes:
